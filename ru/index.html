@@ -65,6 +65,11 @@ h2{font:800 clamp(28px,3.6vw,42px)/1.1 Unbounded,sans-serif;margin:0 0 14px;lett
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-bottom:10px}
 .faq summary{cursor:pointer;font-weight:700;font-size:17.5px}.faq p{color:var(--mut);margin:10px 0 0}
 .final{text-align:center}.final img{width:200px;margin:0 auto 10px}
+.partner{display:flex;align-items:center;gap:16px;margin:0 0 22px;padding:14px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.04);max-width:560px;text-decoration:none;color:var(--ink)}
+.partner .pl{flex:0 0 auto;width:88px;height:76px;border-radius:14px;background:#fff;display:grid;place-items:center;padding:6px}
+.partner .pl img{width:100%;height:100%;object-fit:contain}
+.partner b{display:block;font-weight:700;font-size:15px;color:var(--ink)}.partner span{font-size:13.5px;color:var(--mut);line-height:1.45}
+.partner:hover{border-color:rgba(255,255,255,.28)}
 footer{border-top:1px solid var(--line);padding:30px 0 48px;color:var(--mut);font-size:14px}
 footer .row{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer a{color:var(--mut)}
 @media (max-width:720px){.nav a.l{display:none}.hero{background-position:62% bottom;align-items:flex-end;padding:120px 0 40px}.hero:before{background:linear-gradient(0deg,rgba(11,16,48,.98) 0%,rgba(11,16,48,.75) 55%,rgba(11,16,48,.15) 100%)}section{padding:60px 0}}
@@ -248,6 +253,7 @@ const hcq = window.HeyCatchQ || []; window.HeyCatchQ = {push: c => { try { analy
 </main>
 
 <footer><div class="wrap">
+  <a class="partner" href="https://www.instagram.com/neyrohelp_uz/" target="_blank" rel="noopener"><span class="pl"><img src="/art/neyrohelp-logo.webp" alt="Neyrohelp" width="240" height="206" loading="lazy"></span><span><b data-en="Project partner: Neyrohelp neurology clinic" data-ru="Партнёр проекта — клиника неврологии Neyrohelp">Партнёр проекта — клиника неврологии Neyrohelp</b><span data-en="Tashkent, Uzbekistan. Our doctor character wears the clinic's badge." data-ru="Ташкент, Узбекистан. Наш доктор носит значок этой клиники.">Ташкент, Узбекистан. Наш доктор носит значок этой клиники.</span></span></a>
   <div class="row"><span>© 2026 GreenGo Partners LLC</span><a href="/ru/voprosy/">Бесплатные вопросы</a><a href="/ru/gajdy/">Гайды</a><a href="/terms/" data-en="Terms" data-ru="Условия">Условия</a><a href="/privacy/" data-en="Privacy" data-ru="Конфиденциальность">Конфиденциальность</a><a href="/refund/" data-en="Refunds" data-ru="Возвраты">Возвраты</a><a href="mailto:support@playtopass.app">support@playtopass.app</a></div>
   <p data-en="Play to Pass is an independent study tool. It is not affiliated with or endorsed by the NBME, FSMB or ECFMG. USMLE® is a registered trademark of the FSMB and NBME. For education only; not medical advice." data-ru="Play to Pass — независимое учебное приложение. Оно не связано с NBME, FSMB и ECFMG и не одобрено ими. USMLE® — зарегистрированный товарный знак FSMB и NBME. Только для обучения; не медицинская консультация.">Play to Pass — независимое учебное приложение. Оно не связано с NBME, FSMB и ECFMG и не одобрено ими. USMLE® — зарегистрированный товарный знак FSMB и NBME. Только для обучения; не медицинская консультация.</p>
 </div></footer>
