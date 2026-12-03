@@ -1,0 +1,18 @@
+# Play to Pass
+> Gamified USMLE Step 1 and Step 2 CK exam prep: 700+ original practice questions with explanations, FSRS-6 spaced repetition, 3D anatomy and physiology simulators, timed blocks and NBME-style practice exams, duels and leagues. Bilingual: English and Russian. Free tier: 70 bank questions (7 new a day), chapter quests, duels and the 3D atlas, with no sign-up and no card. Pro: $4.99 a week, $12.99 a month or $79.99 a year, with a 7-day free trial on the monthly and yearly plans.
+
+## Key pages
+- [Play to Pass: USMLE prep that plays like a game](https://playtopass.app/): product overview, pricing, FAQ
+- [Free USMLE practice questions with explanations](https://playtopass.app/questions/): free Step 1 and Step 2 CK questions by body system, each with an explanation of every answer choice
+- [USMLE guides](https://playtopass.app/guides/): Step 1, Step 2 CK and the path for international medical graduates
+- [Play to Pass in Russian](https://playtopass.app/ru/): the full Russian version
+- [Вопросы USMLE на русском](https://playtopass.app/ru/voprosy/): free USMLE questions in Russian with explanations
+- [Гайды по USMLE на русском](https://playtopass.app/ru/gajdy/): guides in Russian
+
+## Facts
+- All questions are original, written in the USMLE one-best-answer style; no real exam items are used.
+- Every question, explanation and screen is available in English and Russian.
+- Exams covered: USMLE Step 1 and Step 2 CK.
+- Spaced repetition: FSRS-6.
+- Play to Pass is an independent study tool. It is not affiliated with or endorsed by the NBME, FSMB or ECFMG. For education only; not medical advice.
+- Operated by GreenGo Partners LLC, New York, USA. Contact: support@playtopass.app

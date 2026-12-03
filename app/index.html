@@ -4615,7 +4615,7 @@ const PRO = (() => {
     const storeTerms = R2(`Оплата спишется с вашего аккаунта ${STORE()} при подтверждении покупки. Подписка продлевается автоматически, если не отменить её минимум за 24 часа до конца текущего периода. Управление и отмена — в настройках аккаунта ${STORE()}.`, `Payment is charged to your ${STORE()} account when you confirm the purchase. The subscription renews automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel it in your ${STORE()} account settings.`);
     const finePlus = IAP()
       ? `${esc(storeTerms)} <a href="https://playtopass.app/terms/">${esc(R2('Условия использования (EULA)', 'Terms of Use (EULA)'))}</a> · <a href="https://playtopass.app/privacy/">${esc(R2('Конфиденциальность', 'Privacy Policy'))}</a>`
-      : `${esc(R2('Налог с продаж добавляется при оплате, если он положен. Оплата через Stripe.', 'Sales tax is added at checkout where it applies. Payments by Stripe.'))} <a href="/terms/" target="_blank" rel="noopener">${esc(R2('Условия', 'Terms'))}</a> · <a href="/privacy/" target="_blank" rel="noopener">${esc(R2('Конфиденциальность', 'Privacy'))}</a>`;
+      : `${esc(R2('Налог с продаж добавляется при оплате, если он положен. Оплата через Stripe.', 'Sales tax is added at checkout where it applies. Payments by Stripe.'))} <a href="/terms/" target="_blank" rel="noopener">${esc(R2('Условия', 'Terms'))}</a> · <a href="/privacy/" target="_blank" rel="noopener">${esc(R2('Конфиденциальность', 'Privacy'))}</a> · <a href="/refund/" target="_blank" rel="noopener">${esc(R2('Возвраты', 'Refunds'))}</a>`;
     const waiting = IAP() && !store;
     if (waiting) setTimeout(loadStore, 0);
     const head = bf ? (bfY ? R2(`Первый год Pro за ${money(SALE.usd.yearly)} — ${money(SALE.usd.yearly / 12)} в месяц`, `Your first year of Pro for ${money(SALE.usd.yearly)} — ${money(SALE.usd.yearly / 12)} a month`) : R2(`Pro за ${money(SALE.usd.monthly)} в месяц первые 3 месяца`, `Pro for ${money(SALE.usd.monthly)} a month for 3 months`))
@@ -5072,7 +5072,7 @@ const Tour = (() => {
   function repaint() { if (!root || busy) return; const c = root.querySelector('.tcard'); c.innerHTML = card(); place(); }
   function first() {
     const q = new URLSearchParams(location.search);
-    if (q.get('diag') === '1') { history.replaceState(null, '', location.pathname); if (!S.tour) { S.tour = 1; save(); } ACT.diag(); return; }
+    if (q.get('diag') === '1') { history.replaceState(null, '', location.pathname); if (!S.tour) { S.tour = 1; save(); } if (!S.onb && !Object.keys(S.qstats || {}).length) ACT.diag(); return; }
     if (q.get('duel') === '1') { history.replaceState(null, '', location.pathname); if (!S.tour) { S.tour = 1; save(); } go('versus'); return; }
     if (q.get('tour') === '1') { start(); return; }
     if (q.get('install') === '1') { Install.open(); return; }
