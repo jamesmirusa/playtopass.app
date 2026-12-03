@@ -57,7 +57,7 @@
     });
     (d.body || d.documentElement).appendChild(a);
     /* sit above a sale bar pinned to the bottom of the page, and come back down when it is closed */
-    var lift = function () { var b = d.getElementById('bfbar'), cs = b ? getComputedStyle(b) : null, h = cs && cs.display !== 'none' && cs.position === 'fixed' ? b.getBoundingClientRect().height : 0; a.style.bottom = h ? 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom,0px))' : ''; };
+    var lift = function () { var h = 0, bars = d.querySelectorAll('#bfbar, .mcta'); for (var i = 0; i < bars.length; i++) { var cs = getComputedStyle(bars[i]); if (cs.display !== 'none' && cs.position === 'fixed') h += bars[i].getBoundingClientRect().height; } a.style.bottom = h ? 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom,0px))' : ''; };
     lift(); setTimeout(lift, 600); setTimeout(lift, 2500); d.addEventListener('click', function () { setTimeout(lift, 50); });
   } catch (e) {}
 })();
