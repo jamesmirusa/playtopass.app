@@ -36,3 +36,28 @@
     }, true);
   } catch (e) {}
 })();
+/* "Install the app" pill on every site page: a glowing, dismissible button that opens the app's own install sheet
+   (/app/?install=1: one-tap install on Chrome/Edge/Android, short "Add to Home Screen" steps on iPhone). Hidden when the site
+   already runs as an installed app and for 7 days after it is closed. */
+(function () {
+  try {
+    var d = document, ls = localStorage;
+    if (/^\/app\//.test(location.pathname) || d.querySelector('.ptpinst')) return;
+    if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return;
+    var off = +ls.getItem('ptp_inst_x') || 0; if (off && Date.now() - off < 7 * 864e5) return;
+    var ru = (d.documentElement.lang || '').slice(0, 2) === 'ru';
+    var st = d.createElement('style');
+    st.textContent = '.ptpinst{position:fixed;z-index:60;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;padding:11px 10px 11px 16px;border-radius:999px;background:#ffb020;color:#1b1400;font:700 15px/1 system-ui,-apple-system,Segoe UI,sans-serif;text-decoration:none;box-shadow:0 8px 24px rgba(255,176,32,.45);animation:ptpglow 2.2s ease-in-out infinite}.ptpinst svg{width:18px;height:18px;flex-shrink:0}.ptpinst button{border:0;background:rgba(0,0,0,.14);color:inherit;width:24px;height:24px;border-radius:50%;font:700 15px/1 system-ui,sans-serif;cursor:pointer;padding:0}.ptpinst:focus-visible,.ptpinst button:focus-visible{outline:3px solid #fff;outline-offset:2px}@keyframes ptpglow{0%,100%{box-shadow:0 8px 24px rgba(255,176,32,.45),0 0 0 0 rgba(255,176,32,.6)}50%{box-shadow:0 8px 28px rgba(255,176,32,.6),0 0 0 13px rgba(255,176,32,0)}}@media (prefers-reduced-motion:reduce){.ptpinst{animation:none}}';
+    d.head.appendChild(st);
+    var a = d.createElement('a'); a.className = 'ptpinst'; a.href = '/app/?install=1&lang=' + (ru ? 'ru' : 'en');
+    a.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span>' + (ru ? 'Установить приложение' : 'Install the app') + '</span><button type="button" aria-label="' + (ru ? 'Скрыть' : 'Hide') + '">×</button>';
+    a.addEventListener('click', function (e) {
+      if (e.target.tagName === 'BUTTON') { e.preventDefault(); try { ls.setItem('ptp_inst_x', String(Date.now())); } catch (x) {} a.remove(); if (window.ptpTrack) window.ptpTrack('install_dismiss', {src: 'site'}); return; }
+      if (window.ptpTrack) window.ptpTrack('install_open', {src: 'site'});
+    });
+    (d.body || d.documentElement).appendChild(a);
+    /* sit above a sale bar pinned to the bottom of the page, and come back down when it is closed */
+    var lift = function () { var b = d.getElementById('bfbar'), cs = b ? getComputedStyle(b) : null, h = cs && cs.display !== 'none' && cs.position === 'fixed' ? b.getBoundingClientRect().height : 0; a.style.bottom = h ? 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom,0px))' : ''; };
+    lift(); setTimeout(lift, 600); setTimeout(lift, 2500); d.addEventListener('click', function () { setTimeout(lift, 50); });
+  } catch (e) {}
+})();
