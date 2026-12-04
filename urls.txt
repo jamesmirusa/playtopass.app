@@ -52,6 +52,7 @@ https://playtopass.app/questions/diabetic-ketoacidosis-with-hypokalemia-potassiu
 https://playtopass.app/questions/disclosure-of-a-medication-error-to-the-patient/
 https://playtopass.app/questions/drug-induced-hyperkalemia-with-ecg-changes-immediate/
 https://playtopass.app/questions/early-localized-lyme-disease-treat-erythema-migrans-with/
+https://playtopass.app/questions/ecological-fallacy-inferring-individual-level-risk-from/
 https://playtopass.app/questions/empiric-therapy-for-community-acquired-bacterial-meningitis/
 https://playtopass.app/questions/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
 https://playtopass.app/questions/erythromycin-speeds-gastric-emptying-in-diabetic/
@@ -68,6 +69,8 @@ https://playtopass.app/questions/gilbert-syndrome-mildly-reduced-ugt1a1-activity
 https://playtopass.app/questions/glucose-titration-curve-splay-glucosuria-begins-below-the/
 https://playtopass.app/questions/guillain-barr-syndrome-serial-vital-capacity-monitoring-and/
 https://playtopass.app/questions/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
+https://playtopass.app/questions/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
+https://playtopass.app/questions/health-maintenance-iron-supplementation-1-mg-kg-day-for/
 https://playtopass.app/questions/hepatitis-b-immunoprophylaxis-for-a-preterm-infant-of-an/
 https://playtopass.app/questions/hereditary-angioedema-c1-inhibitor-deficiency-and-bradykinin/
 https://playtopass.app/questions/hereditary-hemochromatosis-hfe-c282y-and-low-hepcidin/
@@ -149,7 +152,9 @@ https://playtopass.app/questions/postpartum-hemorrhage-from-uterine-atony-uterin
 https://playtopass.app/questions/postpartum-hemorrhage-in-a-jehovah-s-witness-with-capacity/
 https://playtopass.app/questions/poststreptococcal-glomerulonephritis-in-a-child-excellent/
 https://playtopass.app/questions/precision-reliability-versus-accuracy-validity-consistent/
+https://playtopass.app/questions/prevention-of-contrast-associated-acute-kidney-injury/
 https://playtopass.app/questions/progesterone-from-the-corpus-luteum-raises-basal-body/
+https://playtopass.app/questions/prognosis-of-acute-hepatitis-b-in-an-immunocompetent-adult/
 https://playtopass.app/questions/prolonged-fasting-once-liver-glycogen-is-depleted-after/
 https://playtopass.app/questions/q-fever-coxiella-burnetii-atypical-pneumonia-with-hepatitis/
 https://playtopass.app/questions/reducing-central-line-associated-bloodstream-infection-in-an/
@@ -158,6 +163,8 @@ https://playtopass.app/questions/research-participant-who-wants-to-leave-a-trial
 https://playtopass.app/questions/romantic-invitation-from-a-current-patient-decline-and-keep/
 https://playtopass.app/questions/sarcoidosis-hypercalcemia-from-macrophage-1-alpha/
 https://playtopass.app/questions/secondary-hyperparathyroidism-in-chronic-kidney-disease/
+https://playtopass.app/questions/selenium-deficiency-on-long-term-parenteral-nutrition/
+https://playtopass.app/questions/separation-anxiety-disorder-in-a-school-age-child-cognitive/
 https://playtopass.app/questions/sertoli-cell-injury-after-alkylating-chemotherapy-low/
 https://playtopass.app/questions/severe-obstructive-sleep-apnea-continuous-positive-airway/
 https://playtopass.app/questions/severe-plasmodium-falciparum-malaria-intravenous-artesunate/
@@ -270,6 +277,7 @@ https://playtopass.app/ru/voprosy/diabetic-ketoacidosis-with-hypokalemia-potassi
 https://playtopass.app/ru/voprosy/disclosure-of-a-medication-error-to-the-patient/
 https://playtopass.app/ru/voprosy/drug-induced-hyperkalemia-with-ecg-changes-immediate/
 https://playtopass.app/ru/voprosy/early-localized-lyme-disease-treat-erythema-migrans-with/
+https://playtopass.app/ru/voprosy/ecological-fallacy-inferring-individual-level-risk-from/
 https://playtopass.app/ru/voprosy/empiric-therapy-for-community-acquired-bacterial-meningitis/
 https://playtopass.app/ru/voprosy/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
 https://playtopass.app/ru/voprosy/erythromycin-speeds-gastric-emptying-in-diabetic/
@@ -286,6 +294,8 @@ https://playtopass.app/ru/voprosy/gilbert-syndrome-mildly-reduced-ugt1a1-activit
 https://playtopass.app/ru/voprosy/glucose-titration-curve-splay-glucosuria-begins-below-the/
 https://playtopass.app/ru/voprosy/guillain-barr-syndrome-serial-vital-capacity-monitoring-and/
 https://playtopass.app/ru/voprosy/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
+https://playtopass.app/ru/voprosy/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
+https://playtopass.app/ru/voprosy/health-maintenance-iron-supplementation-1-mg-kg-day-for/
 https://playtopass.app/ru/voprosy/hepatitis-b-immunoprophylaxis-for-a-preterm-infant-of-an/
 https://playtopass.app/ru/voprosy/hereditary-angioedema-c1-inhibitor-deficiency-and-bradykinin/
 https://playtopass.app/ru/voprosy/hereditary-hemochromatosis-hfe-c282y-and-low-hepcidin/
@@ -367,7 +377,9 @@ https://playtopass.app/ru/voprosy/postpartum-hemorrhage-from-uterine-atony-uteri
 https://playtopass.app/ru/voprosy/postpartum-hemorrhage-in-a-jehovah-s-witness-with-capacity/
 https://playtopass.app/ru/voprosy/poststreptococcal-glomerulonephritis-in-a-child-excellent/
 https://playtopass.app/ru/voprosy/precision-reliability-versus-accuracy-validity-consistent/
+https://playtopass.app/ru/voprosy/prevention-of-contrast-associated-acute-kidney-injury/
 https://playtopass.app/ru/voprosy/progesterone-from-the-corpus-luteum-raises-basal-body/
+https://playtopass.app/ru/voprosy/prognosis-of-acute-hepatitis-b-in-an-immunocompetent-adult/
 https://playtopass.app/ru/voprosy/prolonged-fasting-once-liver-glycogen-is-depleted-after/
 https://playtopass.app/ru/voprosy/q-fever-coxiella-burnetii-atypical-pneumonia-with-hepatitis/
 https://playtopass.app/ru/voprosy/reducing-central-line-associated-bloodstream-infection-in-an/
@@ -376,6 +388,8 @@ https://playtopass.app/ru/voprosy/research-participant-who-wants-to-leave-a-tria
 https://playtopass.app/ru/voprosy/romantic-invitation-from-a-current-patient-decline-and-keep/
 https://playtopass.app/ru/voprosy/sarcoidosis-hypercalcemia-from-macrophage-1-alpha/
 https://playtopass.app/ru/voprosy/secondary-hyperparathyroidism-in-chronic-kidney-disease/
+https://playtopass.app/ru/voprosy/selenium-deficiency-on-long-term-parenteral-nutrition/
+https://playtopass.app/ru/voprosy/separation-anxiety-disorder-in-a-school-age-child-cognitive/
 https://playtopass.app/ru/voprosy/sertoli-cell-injury-after-alkylating-chemotherapy-low/
 https://playtopass.app/ru/voprosy/severe-obstructive-sleep-apnea-continuous-positive-airway/
 https://playtopass.app/ru/voprosy/severe-plasmodium-falciparum-malaria-intravenous-artesunate/
