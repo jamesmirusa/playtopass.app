@@ -14,6 +14,12 @@
 - [Play to Pass: USMLE prep that plays like a game](https://playtopass.app/): product overview, pricing, FAQ
 - [Free USMLE practice questions with explanations](https://playtopass.app/questions/): free Step 1 and Step 2 CK questions by body system, each with an explanation of every answer choice
 
+- [USMLE articles and tutorials](https://playtopass.app/blog/): tutorials built around the question bank
+- [Free USMLE Practice Questions: The Definitive Hub for Step 1 and Step 2 CK Prep](https://playtopass.app/blog/free-usmle-practice-questions/): Free USMLE Step 1 and Step 2 CK practice questions with an explanation of every answer choice: where to find them, how to use them and what to skip.
+- [USMLE Cardiology Questions Tutorial: Master High-Yield Vignettes in 7 Steps](https://playtopass.app/blog/usmle-cardiology-questions/): A seven-step tutorial for USMLE cardiology questions: read the stem, name the trap, mine the explanation, card the objective and train your pace under a clock.
+- [USMLE Step 2 CK Practice Questions: Free High-Yield Prep](https://playtopass.app/blog/step-2-ck-practice-questions/): Free Step 2 CK practice questions and how to use them: the 218 passing standard, spaced retrieval, timed blocks and the analytics that find your weak systems.
+- [USMLE Pharmacology Questions Tutorial](https://playtopass.app/blog/usmle-pharmacology-questions/): A five-step tutorial for USMLE pharmacology questions: deconstruct the vignette, name the pathophysiology, predict the drug class, then check side effects.
+- [How to Pass USMLE Step 1 on Your First Attempt](https://playtopass.app/blog/how-to-pass-usmle-step-1/): How to pass USMLE Step 1 on the first attempt: start question blocks on day one, review every distractor, run spaced repetition daily and protect the streak.
 - [USMLE guides](https://playtopass.app/guides/): Step 1, Step 2 CK and the path for international medical graduates
 - [Play to Pass in Russian](https://playtopass.app/ru/): the full Russian version
 - [Вопросы USMLE на русском](https://playtopass.app/ru/voprosy/): free USMLE questions in Russian with explanations
