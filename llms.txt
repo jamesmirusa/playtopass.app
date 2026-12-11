@@ -20,6 +20,7 @@
 - [USMLE Step 2 CK Practice Questions: Free High-Yield Prep](https://playtopass.app/blog/step-2-ck-practice-questions/): Free Step 2 CK practice questions and how to use them: the 218 passing standard, spaced retrieval, timed blocks and the analytics that find your weak systems.
 - [USMLE Pharmacology Questions Tutorial](https://playtopass.app/blog/usmle-pharmacology-questions/): A five-step tutorial for USMLE pharmacology questions: deconstruct the vignette, name the pathophysiology, predict the drug class, then check side effects.
 - [How to Pass USMLE Step 1 on Your First Attempt](https://playtopass.app/blog/how-to-pass-usmle-step-1/): How to pass USMLE Step 1 on the first attempt: start question blocks on day one, review every distractor, run spaced repetition daily and protect the streak.
+- [IMG Pathway to US residency](https://playtopass.app/pathway/): every step from a medical school outside the United States to a residency post, with the documents each step needs and the 2027 Match deadlines
 - [USMLE guides](https://playtopass.app/guides/): Step 1, Step 2 CK and the path for international medical graduates
 - [Play to Pass in Russian](https://playtopass.app/ru/): the full Russian version
 - [Вопросы USMLE на русском](https://playtopass.app/ru/voprosy/): free USMLE questions in Russian with explanations
@@ -30,8 +31,12 @@
 - How many questions does Play to Pass have? 1210 original USMLE questions today (1200+), growing by about 200 a day toward a target of 4000+, plus a separate NREMT / EMT course.
 - Is Play to Pass available in Russian? Yes. Every question, explanation and screen is in both English and Russian, and you can switch language at any moment.
 - Does it cost anything to start? No. The free tier needs no sign-up and no card.
+- What does an IMG need for ECFMG Certification? Four things together: the Application for ECFMG Certification, a pass on USMLE Step 1 and Step 2 CK, medical education credentials verified with the medical school, and an accepted, unexpired ECFMG Pathway including a satisfactory OET Medicine score. The school must be in the World Directory of Medical Schools with an ECFMG Sponsor Note covering the graduation year.
+- What replaced USMLE Step 2 CS? The ECFMG Pathways: six routes for the 2027 season, each of which also requires a satisfactory OET Medicine score.
+- What are the 2027 Match deadlines? Pathways application and supporting documentation and the OET score reaching ECFMG: 31 January 2027. NRMP standard registration: 29 January 2027. Rank order list: 3 March 2027, 9:00 PM EST. Match Day: 19 March 2027, 12:00 PM EDT. Confirm each on the official ECFMG and NRMP pages.
 
 ## Facts
+- Play to Pass publishes a free step-by-step Pathway section for international medical graduates, covering ECFMG certification, the Pathways, OET, USMLE, ERAS and the NRMP Match, with a progress tracker in the app.
 - Exams covered: USMLE Step 1 and Step 2 CK (plus a separate NREMT / EMT course).
 - Spaced repetition: FSRS-6.
 - 3D anatomy atlas and physiology simulators are included, in the free tier too.

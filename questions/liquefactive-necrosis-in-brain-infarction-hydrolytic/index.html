@@ -54,6 +54,11 @@ article p,article li{max-width:72ch}article table{border-collapse:collapse;width
 article pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;overflow-x:auto;-webkit-overflow-scrolling:touch;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace}
 article code{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--card);border-radius:5px;padding:1px 5px}article pre code{background:none;padding:0;font-size:inherit}
 article h2{margin-top:34px}article h3{margin-top:22px}
+.lbl{margin:14px 0 4px;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.nw{white-space:nowrap}
+.pwt table{min-width:0}.pwt td{font-size:15px}
+.due{background:var(--gold-soft);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 14px}
+.note{color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:14px;margin-top:28px}
 .note{border-left:3px solid var(--gold);padding:6px 14px;color:var(--mut);background:rgba(255,201,77,.06);border-radius:0 12px 12px 0}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 44px;color:var(--mut);font-size:13.5px}footer a{color:var(--mut)}footer .row{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
 .pills a.pill{text-decoration:none;margin-bottom:6px}.pills a.pill:hover{color:var(--ink);border-color:rgba(79,227,193,.6)}h3 a.sys{color:var(--ink);text-decoration:none}h3 a.sys:hover{text-decoration:underline}
@@ -68,7 +73,7 @@ const hcq = window.HeyCatchQ || []; window.HeyCatchQ = {push: c => { try { analy
 </head>
 <body><header class="top"><div class="wrap nav">
 <a class="brand" href="/"><img src="/art/app-icon.webp" alt="" width="32" height="32">Play to Pass</a><span class="sp"></span>
-<a class="l" href="/questions/">Free questions</a><a class="l" href="/blog/">Blog</a><a class="l" href="/guides/">Guides</a><a class="l" href="/app/?diag=1&amp;lang=en" data-setlang="en">Play free</a>
+<a class="l" href="/questions/">Free questions</a><a class="l" href="/blog/">Blog</a><a class="l" href="/pathway/">Pathway</a><a class="l" href="/guides/">Guides</a><a class="l" href="/app/?diag=1&amp;lang=en" data-setlang="en">Play free</a>
 <a class="lang" href="/ru/voprosy/liquefactive-necrosis-in-brain-infarction-hydrolytic/" hreflang="ru" lang="ru" data-setlang="ru">RU</a>
 </div></header>
 <main class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/questions/">Free questions</a> › <a href="/questions/topics/general-principles/">General Principles</a> › Liquefactive necrosis in brain infarction: hydrolytic digestion and cystic cavity formation</nav>
@@ -86,7 +91,7 @@ const hcq = window.HeyCatchQ || []; window.HeyCatchQ = {push: c => { try { analy
 <script defer src="/q.js"></script>
 <h2>More free questions in this system</h2><div class="grid"><a href="/questions/injury-that-appears-when-blood-flow-is-restored-to-ischemic/">Injury that appears when blood flow is restored to ischemic myocardium: a burst of free radicals and mitochondrial calcium overload<small>USMLE Step 1 · General Principles</small></a><a href="/questions/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/">Follicular lymphoma t(14;18): BCL-2 blocks intrinsic apoptosis<small>USMLE Step 1 · General Principles</small></a><a href="/questions/autoimmune-lymphoproliferative-syndrome-defective-fas/">Autoimmune lymphoproliferative syndrome: defective Fas-mediated (extrinsic) apoptosis of lymphocytes<small>USMLE Step 1 · General Principles</small></a><a href="/questions/barrett-esophagus-intestinal-metaplasia-as-a-reversible/">Barrett esophagus: intestinal metaplasia as a reversible adaptive change that predisposes to dysplasia<small>USMLE Step 1 · General Principles</small></a><a href="/questions/fever-cytokine-induced-prostaglandin-e2-raises-the/">Fever: cytokine-induced prostaglandin E2 raises the hypothalamic set point<small>USMLE Step 1 · General Principles</small></a></div>
 <p><a href="/questions/topics/general-principles/">All questions in this system →</a> &nbsp; <a href="/questions/">All free questions →</a></p></main>
-<footer><div class="wrap"><div class="row"><span>© 2026 GreenGo Partners LLC · 42 Broadway, New York, NY 10004</span><a href="/">Home</a><a href="/questions/">Free questions</a><a href="/blog/">Blog</a><a href="/guides/">Guides</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/refund/">Refunds</a><a href="mailto:support@playtopass.app">support@playtopass.app</a></div>
+<footer><div class="wrap"><div class="row"><span>© 2026 GreenGo Partners LLC · 42 Broadway, New York, NY 10004</span><a href="/">Home</a><a href="/questions/">Free questions</a><a href="/blog/">Blog</a><a href="/pathway/">Pathway</a><a href="/guides/">Guides</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/refund/">Refunds</a><a href="mailto:support@playtopass.app">support@playtopass.app</a></div>
 <p>Play to Pass is an independent study tool. It is not affiliated with or endorsed by the NBME, FSMB or ECFMG. USMLE® is a registered trademark of the FSMB and NBME. For education only; not medical advice.</p></div></footer>
 <div class="mcta"><span>Free · no sign-up, no card</span><a class="btn" href="/app/?diag=1&amp;lang=en" data-setlang="en">Start free</a></div>
 <script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('ptp_lang',a.getAttribute('data-setlang'))}catch(e){}})})</script>
