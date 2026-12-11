@@ -61,3 +61,12 @@
     lift(); setTimeout(lift, 600); setTimeout(lift, 2500); d.addEventListener('click', function () { setTimeout(lift, 50); });
   } catch (e) {}
 })();
+
+/* Meta Pixel for our own Instagram and Facebook ads: /px.js loads on the home, pathway and partners pages only,
+   never on question or guide pages; px.js itself honours ?notrack=1, Do Not Track and Global Privacy Control. */
+(function () {
+  try {
+    if (!/^\/(ru\/)?(index\.html)?$|^\/(ru\/)?pathway\/|^\/partners\//.test(location.pathname)) return;
+    var s = document.createElement('script'); s.src = '/px.js'; s.defer = true; document.head.appendChild(s);
+  } catch (e) {}
+})();

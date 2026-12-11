@@ -1597,6 +1597,7 @@ import { analytics } from "https://esm.sh/@heycatch/sdk@0.8.5";
 analytics.init({projectKey: 'hck_pk_tNa9NAhsIj-spj3Z9hGquObWv0NEnolg', install: {framework: 'web', agent: 'claude-code'}});
 const hcq = window.HeyCatchQ || []; window.HeyCatchQ = {push: c => { try { analytics[c[0]](...c.slice(1)); } catch (e) {} }}; hcq.forEach(window.HeyCatchQ.push);
 </script>
+<script src="/px.js"></script>
 </head>
 <body>
 <div class="app">
@@ -2088,6 +2089,7 @@ const TRK = (() => {
     }
   } catch (e) { on = false; }
   return (name, props) => {
+    try { window.ptpPx && window.ptpPx(name); } catch (e) {}
     if (!on) return;
     try {
       const c = C(), body = JSON.stringify({vid, sid, uid: window.__ptpUid || null, name, path: location.pathname, ref: document.referrer || '', utm, ft, lang: (typeof S !== 'undefined' && S && S.lang) || document.documentElement.lang || '', native: !!window.ReactNativeWebView, tz: (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } })(), props: REFCODE ? Object.assign({}, props || {}, {rc: REFCODE}) : (props || {})});
