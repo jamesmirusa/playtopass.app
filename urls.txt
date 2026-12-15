@@ -38,6 +38,7 @@ https://playtopass.app/questions/adult-granulosa-cell-tumor-estrogen-secreting-o
 https://playtopass.app/questions/allergic-contact-dermatitis-to-nickel-hapten-specific-t/
 https://playtopass.app/questions/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/questions/an-infant-with-eczema-and-a-family-worried-about-food-early/
+https://playtopass.app/questions/an-intervention-given-at-admission-for-variceal-bleeding/
 https://playtopass.app/questions/analysing-a-trial-that-randomized-clinics-as-though-it-had/
 https://playtopass.app/questions/anterior-epistaxis-that-persists-after-correct-compression/
 https://playtopass.app/questions/anterior-spinal-artery-syndrome-after-thoracoabdominal/
@@ -82,6 +83,7 @@ https://playtopass.app/questions/common-variable-immunodeficiency-low-igg-and-ig
 https://playtopass.app/questions/competent-patient-with-als-requests-withdrawal-of-mechanical/
 https://playtopass.app/questions/complete-hydatidiform-mole-androgenetic-46-xx-and-very-high/
 https://playtopass.app/questions/conduction-aphasia-arcuate-fasciculus-lesion-with-fluent/
+https://playtopass.app/questions/confusion-with-autonomic-instability-three-days-after-the/
 https://playtopass.app/questions/conjugate-polysaccharide-vaccines-t-cell-dependent-response/
 https://playtopass.app/questions/consanguinity-related-parents-are-far-more-likely-to-carry/
 https://playtopass.app/questions/constitutional-delay-of-growth-and-puberty-short-stature/
@@ -120,6 +122,7 @@ https://playtopass.app/questions/fick-principle-cardiac-output-equals-oxygen-con
 https://playtopass.app/questions/finasteride-lowers-psa-by-about-half-double-the-measured/
 https://playtopass.app/questions/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/questions/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
+https://playtopass.app/questions/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/questions/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
 https://playtopass.app/questions/giant-cell-arteritis-with-transient-monocular-vision-loss-iv/
 https://playtopass.app/questions/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/
@@ -128,6 +131,7 @@ https://playtopass.app/questions/guillain-barr-syndrome-serial-vital-capacity-mo
 https://playtopass.app/questions/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
 https://playtopass.app/questions/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
 https://playtopass.app/questions/health-maintenance-iron-supplementation-1-mg-kg-day-for/
+https://playtopass.app/questions/heart-failure-from-valve-destruction-as-an-indication-for/
 https://playtopass.app/questions/hemodynamically-stable-blunt-splenic-injury-without/
 https://playtopass.app/questions/hepatitis-b-immunoprophylaxis-for-a-preterm-infant-of-an/
 https://playtopass.app/questions/hepatorenal-syndrome-aki-not-responding-to-albumin-and/
@@ -169,6 +173,7 @@ https://playtopass.app/questions/klinefelter-syndrome-47-xxy-from-meiotic-nondis
 https://playtopass.app/questions/knee-osteoarthritis-exercise-weight-loss-and-topical-nsaids/
 https://playtopass.app/questions/lactational-amenorrhea-suckling-induced-prolactin-suppresses/
 https://playtopass.app/questions/lambert-eaton-myasthenic-syndrome-as-a-paraneoplastic/
+https://playtopass.app/questions/late-endocrine-sequel-after-a-severe-delayed-drug/
 https://playtopass.app/questions/legg-calve-perthes-disease-anteroposterior-and-frog-leg/
 https://playtopass.app/questions/lichen-planus-band-like-lymphocytic-infiltrate-at-the/
 https://playtopass.app/questions/liddle-syndrome-gain-of-function-enac-mutation-with-low/
@@ -203,6 +208,7 @@ https://playtopass.app/questions/near-miss-an-error-intercepted-by-a-pharmacist-
 https://playtopass.app/questions/necrotizing-soft-tissue-infection-emergency-surgical/
 https://playtopass.app/questions/negative-urine-anion-gap-in-diarrhea-induced-normal-anion/
 https://playtopass.app/questions/neuroleptic-malignant-syndrome-dopamine-d2-blockade/
+https://playtopass.app/questions/new-breathlessness-and-hypoxemia-weeks-after-starting-a/
 https://playtopass.app/questions/new-hiv-diagnosis-with-refusal-to-inform-a-partner-public/
 https://playtopass.app/questions/new-unexplained-unilateral-pleural-effusion-diagnostic/
 https://playtopass.app/questions/nocardiosis-in-a-transplant-recipient-weakly-acid-fast/
@@ -229,6 +235,7 @@ https://playtopass.app/questions/parathyroid-hormone-lowers-serum-phosphate-by-i
 https://playtopass.app/questions/pcsk9-monoclonal-antibodies-evolocumab-alirocumab-prevent/
 https://playtopass.app/questions/pegaspargase-induced-pancreatitis-in-acute-lymphoblastic/
 https://playtopass.app/questions/pemphigus-vulgaris-autoantibodies-against-desmoglein-3/
+https://playtopass.app/questions/persistent-intense-yearning-18-months-after-a-death-beyond/
 https://playtopass.app/questions/person-time-before-treatment-began-counted-as-treated-time/
 https://playtopass.app/questions/phagocytes-that-ingest-organisms-but-cannot-kill-them/
 https://playtopass.app/questions/pharmacokinetics-volume-of-distribution-and-oral-loading/
@@ -255,6 +262,7 @@ https://playtopass.app/questions/pyruvate-kinase-deficiency-low-red-cell-atp-cau
 https://playtopass.app/questions/q-fever-coxiella-burnetii-atypical-pneumonia-with-hepatitis/
 https://playtopass.app/questions/recurrence-of-a-de-novo-dominant-disorder-in-siblings-of/
 https://playtopass.app/questions/recurrent-meningococcal-infection-suggesting-terminal/
+https://playtopass.app/questions/recurrent-unexplained-illness-in-a-child-that-resolves-when/
 https://playtopass.app/questions/redistribution-not-elimination-ends-the-effect-of-a-single/
 https://playtopass.app/questions/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/questions/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
@@ -312,6 +320,7 @@ https://playtopass.app/questions/testicular-seminoma-fried-egg-cells-with-lympho
 https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
 https://playtopass.app/questions/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/questions/thrombosed-external-hemorrhoid-presenting-within-72-hours-of/
+https://playtopass.app/questions/timing-and-content-of-prophylaxis-after-a-hollow-needle/
 https://playtopass.app/questions/topics/biochemistry/
 https://playtopass.app/questions/topics/biostatistics/
 https://playtopass.app/questions/topics/cardiovascular/
@@ -390,6 +399,7 @@ https://playtopass.app/ru/voprosy/adult-granulosa-cell-tumor-estrogen-secreting-
 https://playtopass.app/ru/voprosy/allergic-contact-dermatitis-to-nickel-hapten-specific-t/
 https://playtopass.app/ru/voprosy/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/ru/voprosy/an-infant-with-eczema-and-a-family-worried-about-food-early/
+https://playtopass.app/ru/voprosy/an-intervention-given-at-admission-for-variceal-bleeding/
 https://playtopass.app/ru/voprosy/analysing-a-trial-that-randomized-clinics-as-though-it-had/
 https://playtopass.app/ru/voprosy/anterior-epistaxis-that-persists-after-correct-compression/
 https://playtopass.app/ru/voprosy/anterior-spinal-artery-syndrome-after-thoracoabdominal/
@@ -434,6 +444,7 @@ https://playtopass.app/ru/voprosy/common-variable-immunodeficiency-low-igg-and-i
 https://playtopass.app/ru/voprosy/competent-patient-with-als-requests-withdrawal-of-mechanical/
 https://playtopass.app/ru/voprosy/complete-hydatidiform-mole-androgenetic-46-xx-and-very-high/
 https://playtopass.app/ru/voprosy/conduction-aphasia-arcuate-fasciculus-lesion-with-fluent/
+https://playtopass.app/ru/voprosy/confusion-with-autonomic-instability-three-days-after-the/
 https://playtopass.app/ru/voprosy/conjugate-polysaccharide-vaccines-t-cell-dependent-response/
 https://playtopass.app/ru/voprosy/consanguinity-related-parents-are-far-more-likely-to-carry/
 https://playtopass.app/ru/voprosy/constitutional-delay-of-growth-and-puberty-short-stature/
@@ -472,6 +483,7 @@ https://playtopass.app/ru/voprosy/fick-principle-cardiac-output-equals-oxygen-co
 https://playtopass.app/ru/voprosy/finasteride-lowers-psa-by-about-half-double-the-measured/
 https://playtopass.app/ru/voprosy/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/ru/voprosy/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
+https://playtopass.app/ru/voprosy/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/ru/voprosy/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
 https://playtopass.app/ru/voprosy/giant-cell-arteritis-with-transient-monocular-vision-loss-iv/
 https://playtopass.app/ru/voprosy/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/
@@ -480,6 +492,7 @@ https://playtopass.app/ru/voprosy/guillain-barr-syndrome-serial-vital-capacity-m
 https://playtopass.app/ru/voprosy/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
 https://playtopass.app/ru/voprosy/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
 https://playtopass.app/ru/voprosy/health-maintenance-iron-supplementation-1-mg-kg-day-for/
+https://playtopass.app/ru/voprosy/heart-failure-from-valve-destruction-as-an-indication-for/
 https://playtopass.app/ru/voprosy/hemodynamically-stable-blunt-splenic-injury-without/
 https://playtopass.app/ru/voprosy/hepatitis-b-immunoprophylaxis-for-a-preterm-infant-of-an/
 https://playtopass.app/ru/voprosy/hepatorenal-syndrome-aki-not-responding-to-albumin-and/
@@ -521,6 +534,7 @@ https://playtopass.app/ru/voprosy/klinefelter-syndrome-47-xxy-from-meiotic-nondi
 https://playtopass.app/ru/voprosy/knee-osteoarthritis-exercise-weight-loss-and-topical-nsaids/
 https://playtopass.app/ru/voprosy/lactational-amenorrhea-suckling-induced-prolactin-suppresses/
 https://playtopass.app/ru/voprosy/lambert-eaton-myasthenic-syndrome-as-a-paraneoplastic/
+https://playtopass.app/ru/voprosy/late-endocrine-sequel-after-a-severe-delayed-drug/
 https://playtopass.app/ru/voprosy/legg-calve-perthes-disease-anteroposterior-and-frog-leg/
 https://playtopass.app/ru/voprosy/lichen-planus-band-like-lymphocytic-infiltrate-at-the/
 https://playtopass.app/ru/voprosy/liddle-syndrome-gain-of-function-enac-mutation-with-low/
@@ -555,6 +569,7 @@ https://playtopass.app/ru/voprosy/near-miss-an-error-intercepted-by-a-pharmacist
 https://playtopass.app/ru/voprosy/necrotizing-soft-tissue-infection-emergency-surgical/
 https://playtopass.app/ru/voprosy/negative-urine-anion-gap-in-diarrhea-induced-normal-anion/
 https://playtopass.app/ru/voprosy/neuroleptic-malignant-syndrome-dopamine-d2-blockade/
+https://playtopass.app/ru/voprosy/new-breathlessness-and-hypoxemia-weeks-after-starting-a/
 https://playtopass.app/ru/voprosy/new-hiv-diagnosis-with-refusal-to-inform-a-partner-public/
 https://playtopass.app/ru/voprosy/new-unexplained-unilateral-pleural-effusion-diagnostic/
 https://playtopass.app/ru/voprosy/nocardiosis-in-a-transplant-recipient-weakly-acid-fast/
@@ -581,6 +596,7 @@ https://playtopass.app/ru/voprosy/parathyroid-hormone-lowers-serum-phosphate-by-
 https://playtopass.app/ru/voprosy/pcsk9-monoclonal-antibodies-evolocumab-alirocumab-prevent/
 https://playtopass.app/ru/voprosy/pegaspargase-induced-pancreatitis-in-acute-lymphoblastic/
 https://playtopass.app/ru/voprosy/pemphigus-vulgaris-autoantibodies-against-desmoglein-3/
+https://playtopass.app/ru/voprosy/persistent-intense-yearning-18-months-after-a-death-beyond/
 https://playtopass.app/ru/voprosy/person-time-before-treatment-began-counted-as-treated-time/
 https://playtopass.app/ru/voprosy/phagocytes-that-ingest-organisms-but-cannot-kill-them/
 https://playtopass.app/ru/voprosy/pharmacokinetics-volume-of-distribution-and-oral-loading/
@@ -607,6 +623,7 @@ https://playtopass.app/ru/voprosy/pyruvate-kinase-deficiency-low-red-cell-atp-ca
 https://playtopass.app/ru/voprosy/q-fever-coxiella-burnetii-atypical-pneumonia-with-hepatitis/
 https://playtopass.app/ru/voprosy/recurrence-of-a-de-novo-dominant-disorder-in-siblings-of/
 https://playtopass.app/ru/voprosy/recurrent-meningococcal-infection-suggesting-terminal/
+https://playtopass.app/ru/voprosy/recurrent-unexplained-illness-in-a-child-that-resolves-when/
 https://playtopass.app/ru/voprosy/redistribution-not-elimination-ends-the-effect-of-a-single/
 https://playtopass.app/ru/voprosy/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/ru/voprosy/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
@@ -686,6 +703,7 @@ https://playtopass.app/ru/voprosy/testicular-seminoma-fried-egg-cells-with-lymph
 https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
 https://playtopass.app/ru/voprosy/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/ru/voprosy/thrombosed-external-hemorrhoid-presenting-within-72-hours-of/
+https://playtopass.app/ru/voprosy/timing-and-content-of-prophylaxis-after-a-hollow-needle/
 https://playtopass.app/ru/voprosy/toxic-shock-syndrome-toxin-1-superantigen-bridging-mhc-class/
 https://playtopass.app/ru/voprosy/transfusion-related-acute-lung-injury-after-plasma-stop-the/
 https://playtopass.app/ru/voprosy/trastuzumab-cardiotoxicity-her2-blockade-causes-mostly/
