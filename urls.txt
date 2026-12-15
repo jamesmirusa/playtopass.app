@@ -20,7 +20,11 @@ https://playtopass.app/pathway/pathways/
 https://playtopass.app/pathway/start/
 https://playtopass.app/questions/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
+https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
+https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/questions/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
 https://playtopass.app/questions/acute-bacterial-prostatitis-in-a-young-man-who-can-take-oral/
 https://playtopass.app/questions/acute-calcium-pyrophosphate-arthritis-of-the-knee-once/
@@ -128,6 +132,7 @@ https://playtopass.app/questions/giant-cell-arteritis-with-transient-monocular-v
 https://playtopass.app/questions/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/
 https://playtopass.app/questions/glucose-titration-curve-splay-glucosuria-begins-below-the/
 https://playtopass.app/questions/guillain-barr-syndrome-serial-vital-capacity-monitoring-and/
+https://playtopass.app/questions/haemolysis-that-worsens-in-the-cold-with-agglutination-on/
 https://playtopass.app/questions/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
 https://playtopass.app/questions/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
 https://playtopass.app/questions/health-maintenance-iron-supplementation-1-mg-kg-day-for/
@@ -169,6 +174,7 @@ https://playtopass.app/questions/kallmann-syndrome-failed-gnrh-neuron-migration-
 https://playtopass.app/questions/kawasaki-disease-mucocutaneous-lymph-node-syndrome-untreated/
 https://playtopass.app/questions/keloid-excessive-disorganized-collagen-synthesis-extending/
 https://playtopass.app/questions/kernicterus-after-a-sulfonamide-in-a-neonate-displacement-of/
+https://playtopass.app/questions/kidney-failure-in-an-older-patient-with-bone-pain-and/
 https://playtopass.app/questions/klinefelter-syndrome-47-xxy-from-meiotic-nondisjunction-with/
 https://playtopass.app/questions/knee-osteoarthritis-exercise-weight-loss-and-topical-nsaids/
 https://playtopass.app/questions/lactational-amenorrhea-suckling-induced-prolactin-suppresses/
@@ -182,6 +188,7 @@ https://playtopass.app/questions/limited-plaque-psoriasis-under-about-5-of-body-
 https://playtopass.app/questions/liquefactive-necrosis-in-brain-infarction-hydrolytic/
 https://playtopass.app/questions/listeria-monocytogenes-in-pregnancy-actin-based-cell-to-cell/
 https://playtopass.app/questions/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
+https://playtopass.app/questions/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
 https://playtopass.app/questions/lynch-syndrome-defective-dna-mismatch-repair-and/
 https://playtopass.app/questions/major-burns-modified-parkland-formula-fluid-resuscitation/
 https://playtopass.app/questions/maple-syrup-urine-disease-branched-chain-alpha-ketoacid/
@@ -252,6 +259,7 @@ https://playtopass.app/questions/postpartum-hemorrhage-from-uterine-atony-uterin
 https://playtopass.app/questions/postpartum-hemorrhage-in-a-jehovah-s-witness-with-capacity/
 https://playtopass.app/questions/poststreptococcal-glomerulonephritis-in-a-child-excellent/
 https://playtopass.app/questions/precision-reliability-versus-accuracy-validity-consistent/
+https://playtopass.app/questions/preparing-a-patient-with-poor-kidney-function-for-a-scan/
 https://playtopass.app/questions/primary-raynaud-phenomenon-with-frequent-attacks-despite/
 https://playtopass.app/questions/probenecid-raises-and-prolongs-the-plasma-level-of/
 https://playtopass.app/questions/progesterone-from-the-corpus-luteum-raises-basal-body/
@@ -364,7 +372,10 @@ https://playtopass.app/questions/vocal-cord-dysfunction-exercise-induced-larynge
 https://playtopass.app/questions/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/questions/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/questions/warfarin-induced-skin-necrosis-early-protein-c-depletion/
+https://playtopass.app/questions/what-a-newborn-screening-panel-actually-measures-when-it/
+https://playtopass.app/questions/when-inherited-thrombophilia-testing-gives-a-result-that/
 https://playtopass.app/questions/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
+https://playtopass.app/questions/why-several-unrelated-glands-are-attacked-in-one-young/
 https://playtopass.app/ru/
 https://playtopass.app/ru/gajdy/
 https://playtopass.app/ru/gajdy/probnyj-test-usmle-step-1-na-russkom/
@@ -381,7 +392,11 @@ https://playtopass.app/ru/pathway/pathways/
 https://playtopass.app/ru/pathway/start/
 https://playtopass.app/ru/voprosy/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
+https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
+https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/ru/voprosy/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
 https://playtopass.app/ru/voprosy/acute-bacterial-prostatitis-in-a-young-man-who-can-take-oral/
 https://playtopass.app/ru/voprosy/acute-calcium-pyrophosphate-arthritis-of-the-knee-once/
@@ -489,6 +504,7 @@ https://playtopass.app/ru/voprosy/giant-cell-arteritis-with-transient-monocular-
 https://playtopass.app/ru/voprosy/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/
 https://playtopass.app/ru/voprosy/glucose-titration-curve-splay-glucosuria-begins-below-the/
 https://playtopass.app/ru/voprosy/guillain-barr-syndrome-serial-vital-capacity-monitoring-and/
+https://playtopass.app/ru/voprosy/haemolysis-that-worsens-in-the-cold-with-agglutination-on/
 https://playtopass.app/ru/voprosy/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
 https://playtopass.app/ru/voprosy/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
 https://playtopass.app/ru/voprosy/health-maintenance-iron-supplementation-1-mg-kg-day-for/
@@ -530,6 +546,7 @@ https://playtopass.app/ru/voprosy/kallmann-syndrome-failed-gnrh-neuron-migration
 https://playtopass.app/ru/voprosy/kawasaki-disease-mucocutaneous-lymph-node-syndrome-untreated/
 https://playtopass.app/ru/voprosy/keloid-excessive-disorganized-collagen-synthesis-extending/
 https://playtopass.app/ru/voprosy/kernicterus-after-a-sulfonamide-in-a-neonate-displacement-of/
+https://playtopass.app/ru/voprosy/kidney-failure-in-an-older-patient-with-bone-pain-and/
 https://playtopass.app/ru/voprosy/klinefelter-syndrome-47-xxy-from-meiotic-nondisjunction-with/
 https://playtopass.app/ru/voprosy/knee-osteoarthritis-exercise-weight-loss-and-topical-nsaids/
 https://playtopass.app/ru/voprosy/lactational-amenorrhea-suckling-induced-prolactin-suppresses/
@@ -543,6 +560,7 @@ https://playtopass.app/ru/voprosy/limited-plaque-psoriasis-under-about-5-of-body
 https://playtopass.app/ru/voprosy/liquefactive-necrosis-in-brain-infarction-hydrolytic/
 https://playtopass.app/ru/voprosy/listeria-monocytogenes-in-pregnancy-actin-based-cell-to-cell/
 https://playtopass.app/ru/voprosy/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
+https://playtopass.app/ru/voprosy/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
 https://playtopass.app/ru/voprosy/lynch-syndrome-defective-dna-mismatch-repair-and/
 https://playtopass.app/ru/voprosy/major-burns-modified-parkland-formula-fluid-resuscitation/
 https://playtopass.app/ru/voprosy/maple-syrup-urine-disease-branched-chain-alpha-ketoacid/
@@ -613,6 +631,7 @@ https://playtopass.app/ru/voprosy/postpartum-hemorrhage-from-uterine-atony-uteri
 https://playtopass.app/ru/voprosy/postpartum-hemorrhage-in-a-jehovah-s-witness-with-capacity/
 https://playtopass.app/ru/voprosy/poststreptococcal-glomerulonephritis-in-a-child-excellent/
 https://playtopass.app/ru/voprosy/precision-reliability-versus-accuracy-validity-consistent/
+https://playtopass.app/ru/voprosy/preparing-a-patient-with-poor-kidney-function-for-a-scan/
 https://playtopass.app/ru/voprosy/primary-raynaud-phenomenon-with-frequent-attacks-despite/
 https://playtopass.app/ru/voprosy/probenecid-raises-and-prolongs-the-plasma-level-of/
 https://playtopass.app/ru/voprosy/progesterone-from-the-corpus-luteum-raises-basal-body/
@@ -725,4 +744,7 @@ https://playtopass.app/ru/voprosy/vocal-cord-dysfunction-exercise-induced-laryng
 https://playtopass.app/ru/voprosy/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/ru/voprosy/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/ru/voprosy/warfarin-induced-skin-necrosis-early-protein-c-depletion/
+https://playtopass.app/ru/voprosy/what-a-newborn-screening-panel-actually-measures-when-it/
+https://playtopass.app/ru/voprosy/when-inherited-thrombophilia-testing-gives-a-result-that/
 https://playtopass.app/ru/voprosy/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
+https://playtopass.app/ru/voprosy/why-several-unrelated-glands-are-attacked-in-one-young/
