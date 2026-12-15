@@ -15,7 +15,7 @@
       var nx = c.querySelector('.nx'), r = nx.querySelector('.nxr');
       r.textContent = r.getAttribute(ok ? 'data-ok' : 'data-no'); r.className = 'nxr ' + (ok ? 'ok' : 'no'); nx.hidden = false;
       var d = c.querySelector('details.ans'); if (d) d.open = true;
-      try { window.ptpTrack && window.ptpTrack('seo_answer', {q: c.getAttribute('data-q'), ok: ok ? 1 : 0, pick: 'ABCDE'[i]}); } catch (e) {}
+      try { window.ptpTrack && window.ptpTrack('seo_answer', {q: c.getAttribute('data-q'), ok: ok ? 1 : 0, pick: 'ABCDEFGH'[i]}); } catch (e) {}
     });
   });
   var l = c.querySelector('[data-cta]');
