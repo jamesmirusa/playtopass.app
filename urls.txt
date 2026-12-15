@@ -87,6 +87,7 @@ https://playtopass.app/questions/common-variable-immunodeficiency-low-igg-and-ig
 https://playtopass.app/questions/competent-patient-with-als-requests-withdrawal-of-mechanical/
 https://playtopass.app/questions/complete-hydatidiform-mole-androgenetic-46-xx-and-very-high/
 https://playtopass.app/questions/conduction-aphasia-arcuate-fasciculus-lesion-with-fluent/
+https://playtopass.app/questions/confusion-after-the-pressure-is-brought-down-to-a-normal/
 https://playtopass.app/questions/confusion-with-autonomic-instability-three-days-after-the/
 https://playtopass.app/questions/conjugate-polysaccharide-vaccines-t-cell-dependent-response/
 https://playtopass.app/questions/consanguinity-related-parents-are-far-more-likely-to-carry/
@@ -232,6 +233,7 @@ https://playtopass.app/questions/one-clinical-phenotype-arising-from-mutations-a
 https://playtopass.app/questions/operant-conditioning-a-parent-who-gives-candy-to-stop-a/
 https://playtopass.app/questions/opioid-use-disorder-fentanyl-emergency-department/
 https://playtopass.app/questions/ostium-secundum-atrial-septal-defect-septum-primum/
+https://playtopass.app/questions/output-rises-after-an-infusion-although-the-heart-itself-is/
 https://playtopass.app/questions/ovarian-torsion-emergency-laparoscopy-with-detorsion-and/
 https://playtopass.app/questions/paget-disease-of-bone-overactive-giant-osteoclasts-followed/
 https://playtopass.app/questions/painless-cervical-lymphadenopathy-with-b-symptoms-and-a/
@@ -280,6 +282,7 @@ https://playtopass.app/questions/request-to-treat-a-close-relative-routine-care-
 https://playtopass.app/questions/research-participant-who-wants-to-leave-a-trial-may/
 https://playtopass.app/questions/reye-syndrome-after-aspirin-during-a-viral-illness/
 https://playtopass.app/questions/rhinocerebral-mucormycosis-in-diabetic-ketoacidosis-broad/
+https://playtopass.app/questions/rising-dead-space-after-bleeding-and-a-higher-ventilator/
 https://playtopass.app/questions/romantic-invitation-from-a-current-patient-decline-and-keep/
 https://playtopass.app/questions/sarcoidosis-hypercalcemia-from-macrophage-1-alpha/
 https://playtopass.app/questions/scarlet-fever-with-positive-rapid-strep-test-oral/
@@ -374,6 +377,7 @@ https://playtopass.app/questions/von-willebrand-disease-type-1-desmopressin-rele
 https://playtopass.app/questions/warfarin-induced-skin-necrosis-early-protein-c-depletion/
 https://playtopass.app/questions/what-a-newborn-screening-panel-actually-measures-when-it/
 https://playtopass.app/questions/when-inherited-thrombophilia-testing-gives-a-result-that/
+https://playtopass.app/questions/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/questions/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
 https://playtopass.app/questions/why-several-unrelated-glands-are-attacked-in-one-young/
 https://playtopass.app/ru/
@@ -459,6 +463,7 @@ https://playtopass.app/ru/voprosy/common-variable-immunodeficiency-low-igg-and-i
 https://playtopass.app/ru/voprosy/competent-patient-with-als-requests-withdrawal-of-mechanical/
 https://playtopass.app/ru/voprosy/complete-hydatidiform-mole-androgenetic-46-xx-and-very-high/
 https://playtopass.app/ru/voprosy/conduction-aphasia-arcuate-fasciculus-lesion-with-fluent/
+https://playtopass.app/ru/voprosy/confusion-after-the-pressure-is-brought-down-to-a-normal/
 https://playtopass.app/ru/voprosy/confusion-with-autonomic-instability-three-days-after-the/
 https://playtopass.app/ru/voprosy/conjugate-polysaccharide-vaccines-t-cell-dependent-response/
 https://playtopass.app/ru/voprosy/consanguinity-related-parents-are-far-more-likely-to-carry/
@@ -604,6 +609,7 @@ https://playtopass.app/ru/voprosy/one-clinical-phenotype-arising-from-mutations-
 https://playtopass.app/ru/voprosy/operant-conditioning-a-parent-who-gives-candy-to-stop-a/
 https://playtopass.app/ru/voprosy/opioid-use-disorder-fentanyl-emergency-department/
 https://playtopass.app/ru/voprosy/ostium-secundum-atrial-septal-defect-septum-primum/
+https://playtopass.app/ru/voprosy/output-rises-after-an-infusion-although-the-heart-itself-is/
 https://playtopass.app/ru/voprosy/ovarian-torsion-emergency-laparoscopy-with-detorsion-and/
 https://playtopass.app/ru/voprosy/paget-disease-of-bone-overactive-giant-osteoclasts-followed/
 https://playtopass.app/ru/voprosy/painless-cervical-lymphadenopathy-with-b-symptoms-and-a/
@@ -652,6 +658,7 @@ https://playtopass.app/ru/voprosy/request-to-treat-a-close-relative-routine-care
 https://playtopass.app/ru/voprosy/research-participant-who-wants-to-leave-a-trial-may/
 https://playtopass.app/ru/voprosy/reye-syndrome-after-aspirin-during-a-viral-illness/
 https://playtopass.app/ru/voprosy/rhinocerebral-mucormycosis-in-diabetic-ketoacidosis-broad/
+https://playtopass.app/ru/voprosy/rising-dead-space-after-bleeding-and-a-higher-ventilator/
 https://playtopass.app/ru/voprosy/romantic-invitation-from-a-current-patient-decline-and-keep/
 https://playtopass.app/ru/voprosy/sarcoidosis-hypercalcemia-from-macrophage-1-alpha/
 https://playtopass.app/ru/voprosy/scarlet-fever-with-positive-rapid-strep-test-oral/
@@ -746,5 +753,6 @@ https://playtopass.app/ru/voprosy/von-willebrand-disease-type-1-desmopressin-rel
 https://playtopass.app/ru/voprosy/warfarin-induced-skin-necrosis-early-protein-c-depletion/
 https://playtopass.app/ru/voprosy/what-a-newborn-screening-panel-actually-measures-when-it/
 https://playtopass.app/ru/voprosy/when-inherited-thrombophilia-testing-gives-a-result-that/
+https://playtopass.app/ru/voprosy/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/ru/voprosy/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
 https://playtopass.app/ru/voprosy/why-several-unrelated-glands-are-attacked-in-one-young/
