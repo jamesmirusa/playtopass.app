@@ -25,6 +25,7 @@ https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but
 https://playtopass.app/questions/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-chart-review-of-4000-records-that-the-board-allows-without/
+https://playtopass.app/questions/a-child-with-a-small-jaw-a-hole-in-the-palate-and-a-faint/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
 https://playtopass.app/questions/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
 https://playtopass.app/questions/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
@@ -42,7 +43,9 @@ https://playtopass.app/questions/a-hemoglobin-of-6-8-on-the-second-hospital-day-
 https://playtopass.app/questions/a-hot-swollen-foot-in-a-man-who-feels-no-pain-in-it/
 https://playtopass.app/questions/a-liver-full-of-iron-in-a-pale-young-man-who-has-never-been/
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
+https://playtopass.app/questions/a-man-who-lost-height-and-a-scan-that-explains-why/
 https://playtopass.app/questions/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
+https://playtopass.app/questions/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/questions/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/questions/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
@@ -51,6 +54,7 @@ https://playtopass.app/questions/a-rash-around-the-mouth-and-buttocks-of-an-infa
 https://playtopass.app/questions/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/questions/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
 https://playtopass.app/questions/a-resident-who-writes-1-prescription-a-month-in-his-own-name/
+https://playtopass.app/questions/a-resistance-that-is-lowest-in-the-middle-of-a-breath/
 https://playtopass.app/questions/a-rhythm-that-twists-after-a-second-drug-is-added-to-the/
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
@@ -457,6 +461,7 @@ https://playtopass.app/questions/whipple-disease-tropheryma-whipplei-with-pas-po
 https://playtopass.app/questions/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
 https://playtopass.app/questions/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/questions/why-several-unrelated-glands-are-attacked-in-one-young/
+https://playtopass.app/questions/why-the-top-of-an-upright-lung-is-ventilated-but-barely/
 https://playtopass.app/ru/
 https://playtopass.app/ru/gajdy/
 https://playtopass.app/ru/gajdy/probnyj-test-usmle-step-1-na-russkom/
@@ -478,6 +483,7 @@ https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-bu
 https://playtopass.app/ru/voprosy/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-chart-review-of-4000-records-that-the-board-allows-without/
+https://playtopass.app/ru/voprosy/a-child-with-a-small-jaw-a-hole-in-the-palate-and-a-faint/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
 https://playtopass.app/ru/voprosy/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
 https://playtopass.app/ru/voprosy/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
@@ -495,7 +501,9 @@ https://playtopass.app/ru/voprosy/a-hemoglobin-of-6-8-on-the-second-hospital-day
 https://playtopass.app/ru/voprosy/a-hot-swollen-foot-in-a-man-who-feels-no-pain-in-it/
 https://playtopass.app/ru/voprosy/a-liver-full-of-iron-in-a-pale-young-man-who-has-never-been/
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
+https://playtopass.app/ru/voprosy/a-man-who-lost-height-and-a-scan-that-explains-why/
 https://playtopass.app/ru/voprosy/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
+https://playtopass.app/ru/voprosy/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/ru/voprosy/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/ru/voprosy/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
@@ -504,6 +512,7 @@ https://playtopass.app/ru/voprosy/a-rash-around-the-mouth-and-buttocks-of-an-inf
 https://playtopass.app/ru/voprosy/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/ru/voprosy/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
 https://playtopass.app/ru/voprosy/a-resident-who-writes-1-prescription-a-month-in-his-own-name/
+https://playtopass.app/ru/voprosy/a-resistance-that-is-lowest-in-the-middle-of-a-breath/
 https://playtopass.app/ru/voprosy/a-rhythm-that-twists-after-a-second-drug-is-added-to-the/
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
@@ -910,3 +919,4 @@ https://playtopass.app/ru/voprosy/whipple-disease-tropheryma-whipplei-with-pas-p
 https://playtopass.app/ru/voprosy/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
 https://playtopass.app/ru/voprosy/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/ru/voprosy/why-several-unrelated-glands-are-attacked-in-one-young/
+https://playtopass.app/ru/voprosy/why-the-top-of-an-upright-lung-is-ventilated-but-barely/
