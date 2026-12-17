@@ -19,6 +19,7 @@ https://playtopass.app/pathway/match/
 https://playtopass.app/pathway/pathways/
 https://playtopass.app/pathway/start/
 https://playtopass.app/questions/
+https://playtopass.app/questions/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/questions/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
@@ -28,6 +29,7 @@ https://playtopass.app/questions/a-composite-outcome-falls-from-14-0-to-12-0-but
 https://playtopass.app/questions/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/questions/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
+https://playtopass.app/questions/a-fourth-chest-infection-in-8-months-in-a-woman-whose-b/
 https://playtopass.app/questions/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/questions/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
 https://playtopass.app/questions/a-hemoglobin-of-6-8-on-the-second-hospital-day-in-a/
@@ -35,12 +37,15 @@ https://playtopass.app/questions/a-liver-full-of-iron-in-a-pale-young-man-who-ha
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/questions/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/questions/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
 https://playtopass.app/questions/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/questions/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/questions/a-student-is-told-to-practice-an-examination-on-an/
+https://playtopass.app/questions/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
 https://playtopass.app/questions/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
+https://playtopass.app/questions/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
 https://playtopass.app/questions/a-wound-isolate-reported-as-susceptible-to-one-drug-that/
 https://playtopass.app/questions/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
 https://playtopass.app/questions/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
@@ -137,6 +142,7 @@ https://playtopass.app/questions/drug-induced-hyperkalemia-with-ecg-changes-imme
 https://playtopass.app/questions/duodenal-atresia-in-a-newborn-with-down-syndrome-failed/
 https://playtopass.app/questions/early-localized-lyme-disease-treat-erythema-migrans-with/
 https://playtopass.app/questions/ecological-fallacy-inferring-individual-level-risk-from/
+https://playtopass.app/questions/edema-fluid-whose-protein-is-85-of-the-protein-in-plasma/
 https://playtopass.app/questions/empiric-therapy-for-community-acquired-bacterial-meningitis/
 https://playtopass.app/questions/enterobiasis-confirmed-by-perianal-tape-test-single-dose/
 https://playtopass.app/questions/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
@@ -406,6 +412,8 @@ https://playtopass.app/questions/tube-feeding-formula-given-through-an-intraveno
 https://playtopass.app/questions/tuberous-sclerosis-complex-tsc1-tsc2-loss-releases-mtorc1/
 https://playtopass.app/questions/tumor-lysis-syndrome-rasburicase-mechanism-and-g6pd/
 https://playtopass.app/questions/turner-syndrome-primary-amenorrhea-from-accelerated-oocyte/
+https://playtopass.app/questions/two-hours-of-paralysis-after-a-drug-meant-to-last-8-minutes/
+https://playtopass.app/questions/two-skins-of-very-different-color-whose-pigment-cells-are/
 https://playtopass.app/questions/uncomplicated-urogenital-gonorrhea-with-chlamydia-excluded/
 https://playtopass.app/questions/ureteral-injury-during-uterine-artery-ligation-at/
 https://playtopass.app/questions/vaccination-before-elective-splenectomy-pneumococcal/
@@ -445,6 +453,7 @@ https://playtopass.app/ru/pathway/match/
 https://playtopass.app/ru/pathway/pathways/
 https://playtopass.app/ru/pathway/start/
 https://playtopass.app/ru/voprosy/
+https://playtopass.app/ru/voprosy/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/ru/voprosy/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
@@ -454,6 +463,7 @@ https://playtopass.app/ru/voprosy/a-composite-outcome-falls-from-14-0-to-12-0-bu
 https://playtopass.app/ru/voprosy/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/ru/voprosy/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
+https://playtopass.app/ru/voprosy/a-fourth-chest-infection-in-8-months-in-a-woman-whose-b/
 https://playtopass.app/ru/voprosy/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/ru/voprosy/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
 https://playtopass.app/ru/voprosy/a-hemoglobin-of-6-8-on-the-second-hospital-day-in-a/
@@ -461,12 +471,15 @@ https://playtopass.app/ru/voprosy/a-liver-full-of-iron-in-a-pale-young-man-who-h
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/ru/voprosy/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/ru/voprosy/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
 https://playtopass.app/ru/voprosy/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/ru/voprosy/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/ru/voprosy/a-student-is-told-to-practice-an-examination-on-an/
+https://playtopass.app/ru/voprosy/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
 https://playtopass.app/ru/voprosy/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
+https://playtopass.app/ru/voprosy/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
 https://playtopass.app/ru/voprosy/a-wound-isolate-reported-as-susceptible-to-one-drug-that/
 https://playtopass.app/ru/voprosy/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
 https://playtopass.app/ru/voprosy/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
@@ -563,6 +576,7 @@ https://playtopass.app/ru/voprosy/drug-induced-hyperkalemia-with-ecg-changes-imm
 https://playtopass.app/ru/voprosy/duodenal-atresia-in-a-newborn-with-down-syndrome-failed/
 https://playtopass.app/ru/voprosy/early-localized-lyme-disease-treat-erythema-migrans-with/
 https://playtopass.app/ru/voprosy/ecological-fallacy-inferring-individual-level-risk-from/
+https://playtopass.app/ru/voprosy/edema-fluid-whose-protein-is-85-of-the-protein-in-plasma/
 https://playtopass.app/ru/voprosy/empiric-therapy-for-community-acquired-bacterial-meningitis/
 https://playtopass.app/ru/voprosy/enterobiasis-confirmed-by-perianal-tape-test-single-dose/
 https://playtopass.app/ru/voprosy/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
@@ -832,6 +846,8 @@ https://playtopass.app/ru/voprosy/tube-feeding-formula-given-through-an-intraven
 https://playtopass.app/ru/voprosy/tuberous-sclerosis-complex-tsc1-tsc2-loss-releases-mtorc1/
 https://playtopass.app/ru/voprosy/tumor-lysis-syndrome-rasburicase-mechanism-and-g6pd/
 https://playtopass.app/ru/voprosy/turner-syndrome-primary-amenorrhea-from-accelerated-oocyte/
+https://playtopass.app/ru/voprosy/two-hours-of-paralysis-after-a-drug-meant-to-last-8-minutes/
+https://playtopass.app/ru/voprosy/two-skins-of-very-different-color-whose-pigment-cells-are/
 https://playtopass.app/ru/voprosy/uncomplicated-urogenital-gonorrhea-with-chlamydia-excluded/
 https://playtopass.app/ru/voprosy/ureteral-injury-during-uterine-artery-ligation-at/
 https://playtopass.app/ru/voprosy/vaccination-before-elective-splenectomy-pneumococcal/
