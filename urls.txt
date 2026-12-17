@@ -29,6 +29,7 @@ https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-bet
 https://playtopass.app/questions/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
 https://playtopass.app/questions/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/questions/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
+https://playtopass.app/questions/a-hemoglobin-of-6-8-on-the-second-hospital-day-in-a/
 https://playtopass.app/questions/a-liver-full-of-iron-in-a-pale-young-man-who-has-never-been/
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/questions/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
@@ -38,6 +39,7 @@ https://playtopass.app/questions/a-regulator-that-falls-by-90-when-a-two-faced-l
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/questions/a-student-is-told-to-practice-an-examination-on-an/
+https://playtopass.app/questions/a-wound-isolate-reported-as-susceptible-to-one-drug-that/
 https://playtopass.app/questions/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
 https://playtopass.app/questions/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
 https://playtopass.app/questions/acute-bacterial-prostatitis-in-a-young-man-who-can-take-oral/
@@ -449,6 +451,7 @@ https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-be
 https://playtopass.app/ru/voprosy/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
 https://playtopass.app/ru/voprosy/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/ru/voprosy/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
+https://playtopass.app/ru/voprosy/a-hemoglobin-of-6-8-on-the-second-hospital-day-in-a/
 https://playtopass.app/ru/voprosy/a-liver-full-of-iron-in-a-pale-young-man-who-has-never-been/
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/ru/voprosy/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
@@ -458,6 +461,7 @@ https://playtopass.app/ru/voprosy/a-regulator-that-falls-by-90-when-a-two-faced-
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/ru/voprosy/a-student-is-told-to-practice-an-examination-on-an/
+https://playtopass.app/ru/voprosy/a-wound-isolate-reported-as-susceptible-to-one-drug-that/
 https://playtopass.app/ru/voprosy/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
 https://playtopass.app/ru/voprosy/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
 https://playtopass.app/ru/voprosy/acute-bacterial-prostatitis-in-a-young-man-who-can-take-oral/
