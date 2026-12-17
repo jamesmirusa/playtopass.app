@@ -20,6 +20,7 @@ https://playtopass.app/pathway/pathways/
 https://playtopass.app/pathway/start/
 https://playtopass.app/questions/
 https://playtopass.app/questions/a-10-year-implant-report-built-on-the-patients-who-came-back/
+https://playtopass.app/questions/a-14-month-old-who-ignores-the-mother-on-reunion-and-is/
 https://playtopass.app/questions/a-15-year-old-cleared-for-basketball-who-has-never-fainted/
 https://playtopass.app/questions/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/questions/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
@@ -77,6 +78,7 @@ https://playtopass.app/questions/a-resuscitation-trial-in-patients-who-cannot-be
 https://playtopass.app/questions/a-rhythm-that-twists-after-a-second-drug-is-added-to-the/
 https://playtopass.app/questions/a-significant-1-8-point-gain-on-a-scale-whose-users-cannot/
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
+https://playtopass.app/questions/a-smoker-who-attacks-the-study-and-cites-a-grandfather-who/
 https://playtopass.app/questions/a-smoker-with-bronchitis-booked-for-an-operation-high-in-the/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/questions/a-student-is-told-to-practice-an-examination-on-an/
@@ -112,6 +114,7 @@ https://playtopass.app/questions/an-incapacitated-man-with-no-relative-no-friend
 https://playtopass.app/questions/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/questions/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/questions/an-intervention-given-at-admission-for-variceal-bleeding/
+https://playtopass.app/questions/an-observed-power-of-23-computed-after-a-null-result-in-240/
 https://playtopass.app/questions/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/questions/analysing-a-trial-that-randomized-clinics-as-though-it-had/
 https://playtopass.app/questions/anasarca-that-does-not-budge-on-80-mg-of-furosemide-twice-a/
@@ -219,6 +222,7 @@ https://playtopass.app/questions/follicular-lymphoma-t-14-18-bcl-2-blocks-intrin
 https://playtopass.app/questions/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
 https://playtopass.app/questions/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/questions/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
+https://playtopass.app/questions/garlic-odor-white-transverse-nail-lines-and-a-raised-lactate/
 https://playtopass.app/questions/giant-cell-arteritis-with-transient-monocular-vision-loss-iv/
 https://playtopass.app/questions/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/
 https://playtopass.app/questions/glucose-titration-curve-splay-glucosuria-begins-below-the/
@@ -395,6 +399,7 @@ https://playtopass.app/questions/secondary-hyperparathyroidism-in-chronic-kidney
 https://playtopass.app/questions/seizure-visual-loss-with-normal-pupils-and-very-high/
 https://playtopass.app/questions/selenium-deficiency-on-long-term-parenteral-nutrition/
 https://playtopass.app/questions/separation-anxiety-disorder-in-a-school-age-child-cognitive/
+https://playtopass.app/questions/septic-shock-from-a-gram-positive-organism-with-no-endotoxin/
 https://playtopass.app/questions/sertoli-cell-injury-after-alkylating-chemotherapy-low/
 https://playtopass.app/questions/severe-alcohol-associated-hepatitis-maddrey-score-32-or/
 https://playtopass.app/questions/severe-asthma-exacerbation-not-responding-to-initial-saba/
@@ -525,6 +530,7 @@ https://playtopass.app/ru/pathway/pathways/
 https://playtopass.app/ru/pathway/start/
 https://playtopass.app/ru/voprosy/
 https://playtopass.app/ru/voprosy/a-10-year-implant-report-built-on-the-patients-who-came-back/
+https://playtopass.app/ru/voprosy/a-14-month-old-who-ignores-the-mother-on-reunion-and-is/
 https://playtopass.app/ru/voprosy/a-15-year-old-cleared-for-basketball-who-has-never-fainted/
 https://playtopass.app/ru/voprosy/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/ru/voprosy/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
@@ -582,6 +588,7 @@ https://playtopass.app/ru/voprosy/a-resuscitation-trial-in-patients-who-cannot-b
 https://playtopass.app/ru/voprosy/a-rhythm-that-twists-after-a-second-drug-is-added-to-the/
 https://playtopass.app/ru/voprosy/a-significant-1-8-point-gain-on-a-scale-whose-users-cannot/
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
+https://playtopass.app/ru/voprosy/a-smoker-who-attacks-the-study-and-cites-a-grandfather-who/
 https://playtopass.app/ru/voprosy/a-smoker-with-bronchitis-booked-for-an-operation-high-in-the/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/ru/voprosy/a-student-is-told-to-practice-an-examination-on-an/
@@ -617,6 +624,7 @@ https://playtopass.app/ru/voprosy/an-incapacitated-man-with-no-relative-no-frien
 https://playtopass.app/ru/voprosy/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/ru/voprosy/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/ru/voprosy/an-intervention-given-at-admission-for-variceal-bleeding/
+https://playtopass.app/ru/voprosy/an-observed-power-of-23-computed-after-a-null-result-in-240/
 https://playtopass.app/ru/voprosy/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/ru/voprosy/analysing-a-trial-that-randomized-clinics-as-though-it-had/
 https://playtopass.app/ru/voprosy/anasarca-that-does-not-budge-on-80-mg-of-furosemide-twice-a/
@@ -724,6 +732,7 @@ https://playtopass.app/ru/voprosy/follicular-lymphoma-t-14-18-bcl-2-blocks-intri
 https://playtopass.app/ru/voprosy/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
 https://playtopass.app/ru/voprosy/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/ru/voprosy/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
+https://playtopass.app/ru/voprosy/garlic-odor-white-transverse-nail-lines-and-a-raised-lactate/
 https://playtopass.app/ru/voprosy/giant-cell-arteritis-with-transient-monocular-vision-loss-iv/
 https://playtopass.app/ru/voprosy/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/
 https://playtopass.app/ru/voprosy/glucose-titration-curve-splay-glucosuria-begins-below-the/
@@ -900,6 +909,7 @@ https://playtopass.app/ru/voprosy/secondary-hyperparathyroidism-in-chronic-kidne
 https://playtopass.app/ru/voprosy/seizure-visual-loss-with-normal-pupils-and-very-high/
 https://playtopass.app/ru/voprosy/selenium-deficiency-on-long-term-parenteral-nutrition/
 https://playtopass.app/ru/voprosy/separation-anxiety-disorder-in-a-school-age-child-cognitive/
+https://playtopass.app/ru/voprosy/septic-shock-from-a-gram-positive-organism-with-no-endotoxin/
 https://playtopass.app/ru/voprosy/sertoli-cell-injury-after-alkylating-chemotherapy-low/
 https://playtopass.app/ru/voprosy/severe-alcohol-associated-hepatitis-maddrey-score-32-or/
 https://playtopass.app/ru/voprosy/severe-asthma-exacerbation-not-responding-to-initial-saba/
