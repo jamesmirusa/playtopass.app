@@ -22,6 +22,7 @@ https://playtopass.app/questions/
 https://playtopass.app/questions/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/questions/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
+https://playtopass.app/questions/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-chart-review-of-4000-records-that-the-board-allows-without/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
@@ -42,10 +43,12 @@ https://playtopass.app/questions/a-liver-full-of-iron-in-a-pale-young-man-who-ha
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/questions/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/questions/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
 https://playtopass.app/questions/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
 https://playtopass.app/questions/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
 https://playtopass.app/questions/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/questions/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
+https://playtopass.app/questions/a-resident-who-writes-1-prescription-a-month-in-his-own-name/
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/questions/a-student-is-told-to-practice-an-examination-on-an/
@@ -140,6 +143,7 @@ https://playtopass.app/questions/crossover-trial-each-participant-receives-both-
 https://playtopass.app/questions/cryptococcal-meningitis-flucytosine-mechanism-conversion-to/
 https://playtopass.app/questions/cyclophosphamide-hemorrhagic-cystitis-from-acrolein/
 https://playtopass.app/questions/dark-adherent-scales-in-a-boy-whose-mother-never-went-into/
+https://playtopass.app/questions/dark-urine-and-a-low-binding-protein-2-days-after-a-valve/
 https://playtopass.app/questions/day-3-of-antifungal-induction-worse-headache-double-vision/
 https://playtopass.app/questions/delayed-urticaria-after-red-meat-with-tick-exposure-serum/
 https://playtopass.app/questions/developmental-milestones-at-9-months-pulling-to-stand/
@@ -467,6 +471,7 @@ https://playtopass.app/ru/voprosy/
 https://playtopass.app/ru/voprosy/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/ru/voprosy/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
+https://playtopass.app/ru/voprosy/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-chart-review-of-4000-records-that-the-board-allows-without/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
@@ -487,10 +492,12 @@ https://playtopass.app/ru/voprosy/a-liver-full-of-iron-in-a-pale-young-man-who-h
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/ru/voprosy/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/ru/voprosy/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
 https://playtopass.app/ru/voprosy/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
 https://playtopass.app/ru/voprosy/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
 https://playtopass.app/ru/voprosy/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/ru/voprosy/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
+https://playtopass.app/ru/voprosy/a-resident-who-writes-1-prescription-a-month-in-his-own-name/
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/ru/voprosy/a-student-is-told-to-practice-an-examination-on-an/
@@ -585,6 +592,7 @@ https://playtopass.app/ru/voprosy/crossover-trial-each-participant-receives-both
 https://playtopass.app/ru/voprosy/cryptococcal-meningitis-flucytosine-mechanism-conversion-to/
 https://playtopass.app/ru/voprosy/cyclophosphamide-hemorrhagic-cystitis-from-acrolein/
 https://playtopass.app/ru/voprosy/dark-adherent-scales-in-a-boy-whose-mother-never-went-into/
+https://playtopass.app/ru/voprosy/dark-urine-and-a-low-binding-protein-2-days-after-a-valve/
 https://playtopass.app/ru/voprosy/day-3-of-antifungal-induction-worse-headache-double-vision/
 https://playtopass.app/ru/voprosy/delayed-urticaria-after-red-meat-with-tick-exposure-serum/
 https://playtopass.app/ru/voprosy/developmental-milestones-at-9-months-pulling-to-stand/
