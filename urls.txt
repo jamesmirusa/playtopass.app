@@ -22,9 +22,11 @@ https://playtopass.app/questions/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/questions/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/questions/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/questions/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/questions/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
@@ -46,6 +48,7 @@ https://playtopass.app/questions/allergic-contact-dermatitis-to-nickel-hapten-sp
 https://playtopass.app/questions/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/questions/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/questions/an-intervention-given-at-admission-for-variceal-bleeding/
+https://playtopass.app/questions/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/questions/analysing-a-trial-that-randomized-clinics-as-though-it-had/
 https://playtopass.app/questions/anterior-epistaxis-that-persists-after-correct-compression/
 https://playtopass.app/questions/anterior-spinal-artery-syndrome-after-thoracoabdominal/
@@ -191,6 +194,7 @@ https://playtopass.app/questions/life-threatening-digoxin-toxicity-after-amiodar
 https://playtopass.app/questions/limited-plaque-psoriasis-under-about-5-of-body-surface-area/
 https://playtopass.app/questions/liquefactive-necrosis-in-brain-infarction-hydrolytic/
 https://playtopass.app/questions/listeria-monocytogenes-in-pregnancy-actin-based-cell-to-cell/
+https://playtopass.app/questions/low-libido-with-a-low-morning-androgen-level-and-pituitary/
 https://playtopass.app/questions/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
 https://playtopass.app/questions/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
 https://playtopass.app/questions/lynch-syndrome-defective-dna-mismatch-repair-and/
@@ -407,9 +411,11 @@ https://playtopass.app/ru/voprosy/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/ru/voprosy/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/ru/voprosy/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/ru/voprosy/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/ru/voprosy/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
@@ -431,6 +437,7 @@ https://playtopass.app/ru/voprosy/allergic-contact-dermatitis-to-nickel-hapten-s
 https://playtopass.app/ru/voprosy/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/ru/voprosy/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/ru/voprosy/an-intervention-given-at-admission-for-variceal-bleeding/
+https://playtopass.app/ru/voprosy/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/ru/voprosy/analysing-a-trial-that-randomized-clinics-as-though-it-had/
 https://playtopass.app/ru/voprosy/anterior-epistaxis-that-persists-after-correct-compression/
 https://playtopass.app/ru/voprosy/anterior-spinal-artery-syndrome-after-thoracoabdominal/
@@ -576,6 +583,7 @@ https://playtopass.app/ru/voprosy/life-threatening-digoxin-toxicity-after-amioda
 https://playtopass.app/ru/voprosy/limited-plaque-psoriasis-under-about-5-of-body-surface-area/
 https://playtopass.app/ru/voprosy/liquefactive-necrosis-in-brain-infarction-hydrolytic/
 https://playtopass.app/ru/voprosy/listeria-monocytogenes-in-pregnancy-actin-based-cell-to-cell/
+https://playtopass.app/ru/voprosy/low-libido-with-a-low-morning-androgen-level-and-pituitary/
 https://playtopass.app/ru/voprosy/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
 https://playtopass.app/ru/voprosy/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
 https://playtopass.app/ru/voprosy/lynch-syndrome-defective-dna-mismatch-repair-and/
