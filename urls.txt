@@ -24,6 +24,7 @@ https://playtopass.app/questions/a-14-month-old-who-ignores-the-mother-on-reunio
 https://playtopass.app/questions/a-15-year-old-cleared-for-basketball-who-has-never-fainted/
 https://playtopass.app/questions/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/questions/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
+https://playtopass.app/questions/a-3-month-old-found-dead-on-a-soft-quilt/
 https://playtopass.app/questions/a-44-year-old-whose-father-had-a-myocardial-infarction-at-46/
 https://playtopass.app/questions/a-5-minute-occlusion-before-a-40-minute-one-leaves-a-smaller/
 https://playtopass.app/questions/a-70-narrowing-found-incidentally-while-the-pressure-is/
@@ -42,6 +43,7 @@ https://playtopass.app/questions/a-county-with-1150-deaths-per-100-000-that-has-
 https://playtopass.app/questions/a-culture-that-stays-harmless-until-it-becomes-crowded/
 https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/questions/a-declaration-by-neurologic-criteria-and-a-question-about/
+https://playtopass.app/questions/a-displaced-femoral-neck-fracture-10-hours-after-a-fall-at/
 https://playtopass.app/questions/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
 https://playtopass.app/questions/a-drowsy-woman-6-hours-after-swallowing-her-mood-stabilizer/
 https://playtopass.app/questions/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-whose-action/
@@ -64,6 +66,7 @@ https://playtopass.app/questions/a-maximum-urine-osmolality-of-520-mosm-kg-in-a-
 https://playtopass.app/questions/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/questions/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/questions/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
+https://playtopass.app/questions/a-neutral-trial-with-one-positive-subgroup-out-of-14/
 https://playtopass.app/questions/a-newborn-with-2-karyotypes-and-4-parental-haplotypes/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/questions/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
@@ -92,6 +95,8 @@ https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disea
 https://playtopass.app/questions/a-student-is-told-to-practice-an-examination-on-an/
 https://playtopass.app/questions/a-swollen-brain-in-a-man-whose-ammonia-is-118-and-whose/
 https://playtopass.app/questions/a-swollen-man-with-heavy-protein-loss-and-an-albumin-below-2/
+https://playtopass.app/questions/a-systolic-murmur-at-the-base-with-a-hemoglobin-of-6-2/
+https://playtopass.app/questions/a-toddler-who-swallowed-prenatal-tablets-and-then-became/
 https://playtopass.app/questions/a-trial-in-mild-disease-whose-scale-starts-at-9-4-out-of-10/
 https://playtopass.app/questions/a-tumor-line-that-loses-class-i-molecules-and-is-killed-by/
 https://playtopass.app/questions/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
@@ -269,6 +274,7 @@ https://playtopass.app/questions/incidental-solid-pulmonary-nodule-6-to-8-mm-in-
 https://playtopass.app/questions/incretin-effect-oral-glucose-releases-gip-and-glp-1-so-it/
 https://playtopass.app/questions/infant-of-a-diabetic-mother-neonatal-hypoglycemia-from-fetal/
 https://playtopass.app/questions/infantile-osteopetrosis-defective-osteoclast-acid-secretion/
+https://playtopass.app/questions/inferior-infarction-with-a-pulse-of-42-and-wenckebach/
 https://playtopass.app/questions/inferior-stemi-with-right-ventricular-infarction-and/
 https://playtopass.app/questions/inflating-the-chest-stops-inspiration-until-the-vagus-nerves/
 https://playtopass.app/questions/influenza-a-antigenic-shift-reassortment-of-segmented-rna/
@@ -509,6 +515,7 @@ https://playtopass.app/questions/two-hours-of-paralysis-after-a-drug-meant-to-la
 https://playtopass.app/questions/two-hundred-forty-b-cell-clones-each-secreting-one-of-two/
 https://playtopass.app/questions/two-screening-tests-in-a-row-and-what-happens-to-the/
 https://playtopass.app/questions/two-skins-of-very-different-color-whose-pigment-cells-are/
+https://playtopass.app/questions/two-travellers-with-the-same-exposure-and-only-one-infection/
 https://playtopass.app/questions/uncomplicated-urogenital-gonorrhea-with-chlamydia-excluded/
 https://playtopass.app/questions/ureteral-injury-during-uterine-artery-ligation-at/
 https://playtopass.app/questions/vaccination-before-elective-splenectomy-pneumococcal/
@@ -521,6 +528,7 @@ https://playtopass.app/questions/vitamin-b12-deficiency-from-long-term-metformin
 https://playtopass.app/questions/vitiligo-autoimmune-cd8-t-cell-destruction-of-melanocytes/
 https://playtopass.app/questions/vocal-cord-dysfunction-exercise-induced-laryngeal/
 https://playtopass.app/questions/vomiting-10-hours-after-a-foraged-mushroom-meal-then-a-quiet/
+https://playtopass.app/questions/vomiting-90-minutes-after-reheated-rice-at-a-buffet/
 https://playtopass.app/questions/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/questions/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/questions/warfarin-induced-skin-necrosis-early-protein-c-depletion/
@@ -556,6 +564,7 @@ https://playtopass.app/ru/voprosy/a-14-month-old-who-ignores-the-mother-on-reuni
 https://playtopass.app/ru/voprosy/a-15-year-old-cleared-for-basketball-who-has-never-fainted/
 https://playtopass.app/ru/voprosy/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/ru/voprosy/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
+https://playtopass.app/ru/voprosy/a-3-month-old-found-dead-on-a-soft-quilt/
 https://playtopass.app/ru/voprosy/a-44-year-old-whose-father-had-a-myocardial-infarction-at-46/
 https://playtopass.app/ru/voprosy/a-5-minute-occlusion-before-a-40-minute-one-leaves-a-smaller/
 https://playtopass.app/ru/voprosy/a-70-narrowing-found-incidentally-while-the-pressure-is/
@@ -574,6 +583,7 @@ https://playtopass.app/ru/voprosy/a-county-with-1150-deaths-per-100-000-that-has
 https://playtopass.app/ru/voprosy/a-culture-that-stays-harmless-until-it-becomes-crowded/
 https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/ru/voprosy/a-declaration-by-neurologic-criteria-and-a-question-about/
+https://playtopass.app/ru/voprosy/a-displaced-femoral-neck-fracture-10-hours-after-a-fall-at/
 https://playtopass.app/ru/voprosy/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
 https://playtopass.app/ru/voprosy/a-drowsy-woman-6-hours-after-swallowing-her-mood-stabilizer/
 https://playtopass.app/ru/voprosy/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-whose-action/
@@ -596,6 +606,7 @@ https://playtopass.app/ru/voprosy/a-maximum-urine-osmolality-of-520-mosm-kg-in-a
 https://playtopass.app/ru/voprosy/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/ru/voprosy/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/ru/voprosy/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
+https://playtopass.app/ru/voprosy/a-neutral-trial-with-one-positive-subgroup-out-of-14/
 https://playtopass.app/ru/voprosy/a-newborn-with-2-karyotypes-and-4-parental-haplotypes/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/ru/voprosy/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
@@ -624,6 +635,8 @@ https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-dise
 https://playtopass.app/ru/voprosy/a-student-is-told-to-practice-an-examination-on-an/
 https://playtopass.app/ru/voprosy/a-swollen-brain-in-a-man-whose-ammonia-is-118-and-whose/
 https://playtopass.app/ru/voprosy/a-swollen-man-with-heavy-protein-loss-and-an-albumin-below-2/
+https://playtopass.app/ru/voprosy/a-systolic-murmur-at-the-base-with-a-hemoglobin-of-6-2/
+https://playtopass.app/ru/voprosy/a-toddler-who-swallowed-prenatal-tablets-and-then-became/
 https://playtopass.app/ru/voprosy/a-trial-in-mild-disease-whose-scale-starts-at-9-4-out-of-10/
 https://playtopass.app/ru/voprosy/a-tumor-line-that-loses-class-i-molecules-and-is-killed-by/
 https://playtopass.app/ru/voprosy/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
@@ -801,6 +814,7 @@ https://playtopass.app/ru/voprosy/incidental-solid-pulmonary-nodule-6-to-8-mm-in
 https://playtopass.app/ru/voprosy/incretin-effect-oral-glucose-releases-gip-and-glp-1-so-it/
 https://playtopass.app/ru/voprosy/infant-of-a-diabetic-mother-neonatal-hypoglycemia-from-fetal/
 https://playtopass.app/ru/voprosy/infantile-osteopetrosis-defective-osteoclast-acid-secretion/
+https://playtopass.app/ru/voprosy/inferior-infarction-with-a-pulse-of-42-and-wenckebach/
 https://playtopass.app/ru/voprosy/inferior-stemi-with-right-ventricular-infarction-and/
 https://playtopass.app/ru/voprosy/inflating-the-chest-stops-inspiration-until-the-vagus-nerves/
 https://playtopass.app/ru/voprosy/influenza-a-antigenic-shift-reassortment-of-segmented-rna/
@@ -1041,6 +1055,7 @@ https://playtopass.app/ru/voprosy/two-hours-of-paralysis-after-a-drug-meant-to-l
 https://playtopass.app/ru/voprosy/two-hundred-forty-b-cell-clones-each-secreting-one-of-two/
 https://playtopass.app/ru/voprosy/two-screening-tests-in-a-row-and-what-happens-to-the/
 https://playtopass.app/ru/voprosy/two-skins-of-very-different-color-whose-pigment-cells-are/
+https://playtopass.app/ru/voprosy/two-travellers-with-the-same-exposure-and-only-one-infection/
 https://playtopass.app/ru/voprosy/uncomplicated-urogenital-gonorrhea-with-chlamydia-excluded/
 https://playtopass.app/ru/voprosy/ureteral-injury-during-uterine-artery-ligation-at/
 https://playtopass.app/ru/voprosy/vaccination-before-elective-splenectomy-pneumococcal/
@@ -1053,6 +1068,7 @@ https://playtopass.app/ru/voprosy/vitamin-b12-deficiency-from-long-term-metformi
 https://playtopass.app/ru/voprosy/vitiligo-autoimmune-cd8-t-cell-destruction-of-melanocytes/
 https://playtopass.app/ru/voprosy/vocal-cord-dysfunction-exercise-induced-laryngeal/
 https://playtopass.app/ru/voprosy/vomiting-10-hours-after-a-foraged-mushroom-meal-then-a-quiet/
+https://playtopass.app/ru/voprosy/vomiting-90-minutes-after-reheated-rice-at-a-buffet/
 https://playtopass.app/ru/voprosy/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/ru/voprosy/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/ru/voprosy/warfarin-induced-skin-necrosis-early-protein-c-depletion/
