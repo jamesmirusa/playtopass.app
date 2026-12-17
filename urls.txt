@@ -22,9 +22,12 @@ https://playtopass.app/questions/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/questions/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
+https://playtopass.app/questions/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
 https://playtopass.app/questions/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
 https://playtopass.app/questions/acute-bacterial-prostatitis-in-a-young-man-who-can-take-oral/
 https://playtopass.app/questions/acute-calcium-pyrophosphate-arthritis-of-the-knee-once/
@@ -219,6 +222,7 @@ https://playtopass.app/questions/neuroleptic-malignant-syndrome-dopamine-d2-bloc
 https://playtopass.app/questions/new-breathlessness-and-hypoxemia-weeks-after-starting-a/
 https://playtopass.app/questions/new-hiv-diagnosis-with-refusal-to-inform-a-partner-public/
 https://playtopass.app/questions/new-unexplained-unilateral-pleural-effusion-diagnostic/
+https://playtopass.app/questions/night-pain-in-a-warm-bowed-thigh-a-larger-hat-size-and-one/
 https://playtopass.app/questions/nocardiosis-in-a-transplant-recipient-weakly-acid-fast/
 https://playtopass.app/questions/nonpurulent-cellulitis-in-an-outpatient-oral-lactam-active/
 https://playtopass.app/questions/nonthyroidal-illness-euthyroid-sick-syndrome-in-critical/
@@ -277,6 +281,7 @@ https://playtopass.app/questions/redistribution-not-elimination-ends-the-effect-
 https://playtopass.app/questions/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/questions/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
 https://playtopass.app/questions/regression-to-the-mean-apparent-improvement-after-selecting/
+https://playtopass.app/questions/relapsed-hyperthyroidism-in-a-smoker-whose-eyes-are-red/
 https://playtopass.app/questions/renal-plasma-and-blood-flow-from-pah-clearance-renal-blood/
 https://playtopass.app/questions/request-to-treat-a-close-relative-routine-care-for-family/
 https://playtopass.app/questions/research-participant-who-wants-to-leave-a-trial-may/
@@ -287,6 +292,7 @@ https://playtopass.app/questions/romantic-invitation-from-a-current-patient-decl
 https://playtopass.app/questions/sarcoidosis-hypercalcemia-from-macrophage-1-alpha/
 https://playtopass.app/questions/scarlet-fever-with-positive-rapid-strep-test-oral/
 https://playtopass.app/questions/secondary-hyperparathyroidism-in-chronic-kidney-disease/
+https://playtopass.app/questions/seizure-visual-loss-with-normal-pupils-and-very-high/
 https://playtopass.app/questions/selenium-deficiency-on-long-term-parenteral-nutrition/
 https://playtopass.app/questions/separation-anxiety-disorder-in-a-school-age-child-cognitive/
 https://playtopass.app/questions/sertoli-cell-injury-after-alkylating-chemotherapy-low/
@@ -294,6 +300,7 @@ https://playtopass.app/questions/severe-alcohol-associated-hepatitis-maddrey-sco
 https://playtopass.app/questions/severe-asthma-exacerbation-not-responding-to-initial-saba/
 https://playtopass.app/questions/severe-obstructive-sleep-apnea-continuous-positive-airway/
 https://playtopass.app/questions/severe-plasmodium-falciparum-malaria-intravenous-artesunate/
+https://playtopass.app/questions/sheets-of-skin-shearing-off-twelve-days-after-a-new-drug-for/
 https://playtopass.app/questions/simple-febrile-seizure-in-a-well-appearing-toddler/
 https://playtopass.app/questions/simpson-paradox-a-hospital-comparison-reverses-after/
 https://playtopass.app/questions/simvastatin-rhabdomyolysis-after-clarithromycin-cyp3a4/
@@ -303,6 +310,7 @@ https://playtopass.app/questions/slipped-capital-femoral-epiphysis-in-an-obese-a
 https://playtopass.app/questions/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/questions/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/questions/starting-allopurinol-in-a-patient-of-han-chinese-descent/
+https://playtopass.app/questions/stiff-limbs-six-hours-after-death-and-a-skinned-fiber-that/
 https://playtopass.app/questions/stopping-a-trial-early-at-an-interim-look-exaggerates-the/
 https://playtopass.app/questions/substituting-a-trainee-for-the-named-surgeon-without-telling/
 https://playtopass.app/questions/succinylcholine-induced-hyperkalemia-after-a-major-burn/
@@ -375,6 +383,7 @@ https://playtopass.app/questions/vocal-cord-dysfunction-exercise-induced-larynge
 https://playtopass.app/questions/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/questions/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/questions/warfarin-induced-skin-necrosis-early-protein-c-depletion/
+https://playtopass.app/questions/weakness-found-on-waking-with-a-lesion-visible-on-one-mri/
 https://playtopass.app/questions/what-a-newborn-screening-panel-actually-measures-when-it/
 https://playtopass.app/questions/when-inherited-thrombophilia-testing-gives-a-result-that/
 https://playtopass.app/questions/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
@@ -398,9 +407,12 @@ https://playtopass.app/ru/voprosy/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/ru/voprosy/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
+https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
+https://playtopass.app/ru/voprosy/a-young-man-who-wakes-unable-to-move-after-a-match-and-a/
 https://playtopass.app/ru/voprosy/acute-acetaminophen-overdose-rumack-matthew-nomogram-and-n/
 https://playtopass.app/ru/voprosy/acute-bacterial-prostatitis-in-a-young-man-who-can-take-oral/
 https://playtopass.app/ru/voprosy/acute-calcium-pyrophosphate-arthritis-of-the-knee-once/
@@ -595,6 +607,7 @@ https://playtopass.app/ru/voprosy/neuroleptic-malignant-syndrome-dopamine-d2-blo
 https://playtopass.app/ru/voprosy/new-breathlessness-and-hypoxemia-weeks-after-starting-a/
 https://playtopass.app/ru/voprosy/new-hiv-diagnosis-with-refusal-to-inform-a-partner-public/
 https://playtopass.app/ru/voprosy/new-unexplained-unilateral-pleural-effusion-diagnostic/
+https://playtopass.app/ru/voprosy/night-pain-in-a-warm-bowed-thigh-a-larger-hat-size-and-one/
 https://playtopass.app/ru/voprosy/nocardiosis-in-a-transplant-recipient-weakly-acid-fast/
 https://playtopass.app/ru/voprosy/nonpurulent-cellulitis-in-an-outpatient-oral-lactam-active/
 https://playtopass.app/ru/voprosy/nonthyroidal-illness-euthyroid-sick-syndrome-in-critical/
@@ -653,6 +666,7 @@ https://playtopass.app/ru/voprosy/redistribution-not-elimination-ends-the-effect
 https://playtopass.app/ru/voprosy/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/ru/voprosy/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
 https://playtopass.app/ru/voprosy/regression-to-the-mean-apparent-improvement-after-selecting/
+https://playtopass.app/ru/voprosy/relapsed-hyperthyroidism-in-a-smoker-whose-eyes-are-red/
 https://playtopass.app/ru/voprosy/renal-plasma-and-blood-flow-from-pah-clearance-renal-blood/
 https://playtopass.app/ru/voprosy/request-to-treat-a-close-relative-routine-care-for-family/
 https://playtopass.app/ru/voprosy/research-participant-who-wants-to-leave-a-trial-may/
@@ -663,6 +677,7 @@ https://playtopass.app/ru/voprosy/romantic-invitation-from-a-current-patient-dec
 https://playtopass.app/ru/voprosy/sarcoidosis-hypercalcemia-from-macrophage-1-alpha/
 https://playtopass.app/ru/voprosy/scarlet-fever-with-positive-rapid-strep-test-oral/
 https://playtopass.app/ru/voprosy/secondary-hyperparathyroidism-in-chronic-kidney-disease/
+https://playtopass.app/ru/voprosy/seizure-visual-loss-with-normal-pupils-and-very-high/
 https://playtopass.app/ru/voprosy/selenium-deficiency-on-long-term-parenteral-nutrition/
 https://playtopass.app/ru/voprosy/separation-anxiety-disorder-in-a-school-age-child-cognitive/
 https://playtopass.app/ru/voprosy/sertoli-cell-injury-after-alkylating-chemotherapy-low/
@@ -670,6 +685,7 @@ https://playtopass.app/ru/voprosy/severe-alcohol-associated-hepatitis-maddrey-sc
 https://playtopass.app/ru/voprosy/severe-asthma-exacerbation-not-responding-to-initial-saba/
 https://playtopass.app/ru/voprosy/severe-obstructive-sleep-apnea-continuous-positive-airway/
 https://playtopass.app/ru/voprosy/severe-plasmodium-falciparum-malaria-intravenous-artesunate/
+https://playtopass.app/ru/voprosy/sheets-of-skin-shearing-off-twelve-days-after-a-new-drug-for/
 https://playtopass.app/ru/voprosy/simple-febrile-seizure-in-a-well-appearing-toddler/
 https://playtopass.app/ru/voprosy/simpson-paradox-a-hospital-comparison-reverses-after/
 https://playtopass.app/ru/voprosy/simvastatin-rhabdomyolysis-after-clarithromycin-cyp3a4/
@@ -679,6 +695,7 @@ https://playtopass.app/ru/voprosy/slipped-capital-femoral-epiphysis-in-an-obese-
 https://playtopass.app/ru/voprosy/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/ru/voprosy/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/ru/voprosy/starting-allopurinol-in-a-patient-of-han-chinese-descent/
+https://playtopass.app/ru/voprosy/stiff-limbs-six-hours-after-death-and-a-skinned-fiber-that/
 https://playtopass.app/ru/voprosy/stopping-a-trial-early-at-an-interim-look-exaggerates-the/
 https://playtopass.app/ru/voprosy/substituting-a-trainee-for-the-named-surgeon-without-telling/
 https://playtopass.app/ru/voprosy/succinylcholine-induced-hyperkalemia-after-a-major-burn/
@@ -751,6 +768,7 @@ https://playtopass.app/ru/voprosy/vocal-cord-dysfunction-exercise-induced-laryng
 https://playtopass.app/ru/voprosy/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/ru/voprosy/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/ru/voprosy/warfarin-induced-skin-necrosis-early-protein-c-depletion/
+https://playtopass.app/ru/voprosy/weakness-found-on-waking-with-a-lesion-visible-on-one-mri/
 https://playtopass.app/ru/voprosy/what-a-newborn-screening-panel-actually-measures-when-it/
 https://playtopass.app/ru/voprosy/when-inherited-thrombophilia-testing-gives-a-result-that/
 https://playtopass.app/ru/voprosy/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
