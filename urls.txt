@@ -64,12 +64,15 @@ https://playtopass.app/questions/a-maximum-urine-osmolality-of-520-mosm-kg-in-a-
 https://playtopass.app/questions/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/questions/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/questions/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
+https://playtopass.app/questions/a-newborn-with-2-karyotypes-and-4-parental-haplotypes/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/questions/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
+https://playtopass.app/questions/a-patient-who-asks-her-resident-out-while-still-under-his/
 https://playtopass.app/questions/a-patient-who-takes-out-her-phone-to-record-the-consultation/
 https://playtopass.app/questions/a-photosensitive-rash-and-episodic-ataxia-in-a-well-fed/
 https://playtopass.app/questions/a-positive-home-test-at-5-weeks-in-a-woman-stable-on-100/
 https://playtopass.app/questions/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
+https://playtopass.app/questions/a-radial-tear-in-the-middle-of-the-meniscus-that-does-not/
 https://playtopass.app/questions/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
 https://playtopass.app/questions/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/questions/a-regular-narrow-complex-tachycardia-at-186-in-a-woman-who/
@@ -225,6 +228,7 @@ https://playtopass.app/questions/five-year-survival-that-doubles-while-deaths-pe
 https://playtopass.app/questions/floaters-and-a-painful-red-eye-2-months-after-a-rash-on-the/
 https://playtopass.app/questions/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/questions/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
+https://playtopass.app/questions/four-months-of-dry-cough-in-a-man-taking-the-same-drug-for-2/
 https://playtopass.app/questions/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/questions/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
 https://playtopass.app/questions/garlic-odor-white-transverse-nail-lines-and-a-raised-lactate/
@@ -263,6 +267,7 @@ https://playtopass.app/questions/incretin-effect-oral-glucose-releases-gip-and-g
 https://playtopass.app/questions/infant-of-a-diabetic-mother-neonatal-hypoglycemia-from-fetal/
 https://playtopass.app/questions/infantile-osteopetrosis-defective-osteoclast-acid-secretion/
 https://playtopass.app/questions/inferior-stemi-with-right-ventricular-infarction-and/
+https://playtopass.app/questions/inflating-the-chest-stops-inspiration-until-the-vagus-nerves/
 https://playtopass.app/questions/influenza-a-antigenic-shift-reassortment-of-segmented-rna/
 https://playtopass.app/questions/initial-nonsevere-clostridioides-difficile-infection/
 https://playtopass.app/questions/injury-that-appears-when-blood-flow-is-restored-to-ischemic/
@@ -326,6 +331,7 @@ https://playtopass.app/questions/new-hiv-diagnosis-with-refusal-to-inform-a-part
 https://playtopass.app/questions/new-unexplained-unilateral-pleural-effusion-diagnostic/
 https://playtopass.app/questions/night-back-pain-for-6-weeks-a-sedimentation-rate-of-92-and-a/
 https://playtopass.app/questions/night-pain-in-a-warm-bowed-thigh-a-larger-hat-size-and-one/
+https://playtopass.app/questions/night-sweats-and-sleep-loss-2-years-after-the-last-period/
 https://playtopass.app/questions/nocardiosis-in-a-transplant-recipient-weakly-acid-fast/
 https://playtopass.app/questions/nonpurulent-cellulitis-in-an-outpatient-oral-lactam-active/
 https://playtopass.app/questions/nonthyroidal-illness-euthyroid-sick-syndrome-in-critical/
@@ -385,6 +391,7 @@ https://playtopass.app/questions/rash-on-the-palms-1400-ml-of-diarrhea-a-day-and
 https://playtopass.app/questions/recurrence-of-a-de-novo-dominant-disorder-in-siblings-of/
 https://playtopass.app/questions/recurrent-meningococcal-infection-suggesting-terminal/
 https://playtopass.app/questions/recurrent-unexplained-illness-in-a-child-that-resolves-when/
+https://playtopass.app/questions/red-cells-that-react-with-both-reagents-in-a-man-whose-serum/
 https://playtopass.app/questions/redistribution-not-elimination-ends-the-effect-of-a-single/
 https://playtopass.app/questions/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/questions/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
@@ -453,8 +460,10 @@ https://playtopass.app/questions/testicular-choriocarcinoma-markedly-elevated-hc
 https://playtopass.app/questions/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
 https://playtopass.app/questions/therapeutic-misconception-in-a-phase-i-trial-the-participant/
+https://playtopass.app/questions/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
 https://playtopass.app/questions/three-days-of-more-breathlessness-and-thicker-green-sputum/
 https://playtopass.app/questions/three-early-losses-with-one-fundus-and-a-midline-band/
+https://playtopass.app/questions/three-small-brain-lesions-in-a-man-who-walks-a-mile-without/
 https://playtopass.app/questions/three-springs-of-maximal-medication-and-a-positive-test-to/
 https://playtopass.app/questions/thrombosed-external-hemorrhoid-presenting-within-72-hours-of/
 https://playtopass.app/questions/thyroid-tissue-that-concentrates-a-tracer-30-fold-until-an/
@@ -581,12 +590,15 @@ https://playtopass.app/ru/voprosy/a-maximum-urine-osmolality-of-520-mosm-kg-in-a
 https://playtopass.app/ru/voprosy/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/ru/voprosy/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/ru/voprosy/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
+https://playtopass.app/ru/voprosy/a-newborn-with-2-karyotypes-and-4-parental-haplotypes/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/ru/voprosy/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
+https://playtopass.app/ru/voprosy/a-patient-who-asks-her-resident-out-while-still-under-his/
 https://playtopass.app/ru/voprosy/a-patient-who-takes-out-her-phone-to-record-the-consultation/
 https://playtopass.app/ru/voprosy/a-photosensitive-rash-and-episodic-ataxia-in-a-well-fed/
 https://playtopass.app/ru/voprosy/a-positive-home-test-at-5-weeks-in-a-woman-stable-on-100/
 https://playtopass.app/ru/voprosy/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
+https://playtopass.app/ru/voprosy/a-radial-tear-in-the-middle-of-the-meniscus-that-does-not/
 https://playtopass.app/ru/voprosy/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
 https://playtopass.app/ru/voprosy/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/ru/voprosy/a-regular-narrow-complex-tachycardia-at-186-in-a-woman-who/
@@ -742,6 +754,7 @@ https://playtopass.app/ru/voprosy/five-year-survival-that-doubles-while-deaths-p
 https://playtopass.app/ru/voprosy/floaters-and-a-painful-red-eye-2-months-after-a-rash-on-the/
 https://playtopass.app/ru/voprosy/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/ru/voprosy/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
+https://playtopass.app/ru/voprosy/four-months-of-dry-cough-in-a-man-taking-the-same-drug-for-2/
 https://playtopass.app/ru/voprosy/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/ru/voprosy/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
 https://playtopass.app/ru/voprosy/garlic-odor-white-transverse-nail-lines-and-a-raised-lactate/
@@ -780,6 +793,7 @@ https://playtopass.app/ru/voprosy/incretin-effect-oral-glucose-releases-gip-and-
 https://playtopass.app/ru/voprosy/infant-of-a-diabetic-mother-neonatal-hypoglycemia-from-fetal/
 https://playtopass.app/ru/voprosy/infantile-osteopetrosis-defective-osteoclast-acid-secretion/
 https://playtopass.app/ru/voprosy/inferior-stemi-with-right-ventricular-infarction-and/
+https://playtopass.app/ru/voprosy/inflating-the-chest-stops-inspiration-until-the-vagus-nerves/
 https://playtopass.app/ru/voprosy/influenza-a-antigenic-shift-reassortment-of-segmented-rna/
 https://playtopass.app/ru/voprosy/initial-nonsevere-clostridioides-difficile-infection/
 https://playtopass.app/ru/voprosy/injury-that-appears-when-blood-flow-is-restored-to-ischemic/
@@ -843,6 +857,7 @@ https://playtopass.app/ru/voprosy/new-hiv-diagnosis-with-refusal-to-inform-a-par
 https://playtopass.app/ru/voprosy/new-unexplained-unilateral-pleural-effusion-diagnostic/
 https://playtopass.app/ru/voprosy/night-back-pain-for-6-weeks-a-sedimentation-rate-of-92-and-a/
 https://playtopass.app/ru/voprosy/night-pain-in-a-warm-bowed-thigh-a-larger-hat-size-and-one/
+https://playtopass.app/ru/voprosy/night-sweats-and-sleep-loss-2-years-after-the-last-period/
 https://playtopass.app/ru/voprosy/nocardiosis-in-a-transplant-recipient-weakly-acid-fast/
 https://playtopass.app/ru/voprosy/nonpurulent-cellulitis-in-an-outpatient-oral-lactam-active/
 https://playtopass.app/ru/voprosy/nonthyroidal-illness-euthyroid-sick-syndrome-in-critical/
@@ -902,6 +917,7 @@ https://playtopass.app/ru/voprosy/rash-on-the-palms-1400-ml-of-diarrhea-a-day-an
 https://playtopass.app/ru/voprosy/recurrence-of-a-de-novo-dominant-disorder-in-siblings-of/
 https://playtopass.app/ru/voprosy/recurrent-meningococcal-infection-suggesting-terminal/
 https://playtopass.app/ru/voprosy/recurrent-unexplained-illness-in-a-child-that-resolves-when/
+https://playtopass.app/ru/voprosy/red-cells-that-react-with-both-reagents-in-a-man-whose-serum/
 https://playtopass.app/ru/voprosy/redistribution-not-elimination-ends-the-effect-of-a-single/
 https://playtopass.app/ru/voprosy/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/ru/voprosy/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
@@ -992,8 +1008,10 @@ https://playtopass.app/ru/voprosy/testicular-choriocarcinoma-markedly-elevated-h
 https://playtopass.app/ru/voprosy/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
 https://playtopass.app/ru/voprosy/therapeutic-misconception-in-a-phase-i-trial-the-participant/
+https://playtopass.app/ru/voprosy/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
 https://playtopass.app/ru/voprosy/three-days-of-more-breathlessness-and-thicker-green-sputum/
 https://playtopass.app/ru/voprosy/three-early-losses-with-one-fundus-and-a-midline-band/
+https://playtopass.app/ru/voprosy/three-small-brain-lesions-in-a-man-who-walks-a-mile-without/
 https://playtopass.app/ru/voprosy/three-springs-of-maximal-medication-and-a-positive-test-to/
 https://playtopass.app/ru/voprosy/thrombosed-external-hemorrhoid-presenting-within-72-hours-of/
 https://playtopass.app/ru/voprosy/thyroid-tissue-that-concentrates-a-tracer-30-fold-until-an/
