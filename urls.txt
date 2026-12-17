@@ -74,6 +74,7 @@ https://playtopass.app/questions/a-positive-home-test-at-5-weeks-in-a-woman-stab
 https://playtopass.app/questions/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
 https://playtopass.app/questions/a-radial-tear-in-the-middle-of-the-meniscus-that-does-not/
 https://playtopass.app/questions/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
+https://playtopass.app/questions/a-rash-on-palms-and-soles-diarrhoea-and-jaundice-on-day-28/
 https://playtopass.app/questions/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/questions/a-regular-narrow-complex-tachycardia-at-186-in-a-woman-who/
 https://playtopass.app/questions/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
@@ -85,6 +86,7 @@ https://playtopass.app/questions/a-significant-1-8-point-gain-on-a-scale-whose-u
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/questions/a-smoker-who-attacks-the-study-and-cites-a-grandfather-who/
 https://playtopass.app/questions/a-smoker-with-bronchitis-booked-for-an-operation-high-in-the/
+https://playtopass.app/questions/a-smoothly-enlarged-gland-pressing-on-the-urethra-and-a/
 https://playtopass.app/questions/a-stab-wound-to-the-right-back-with-weakness-on-one-side-and/
 https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/questions/a-student-is-told-to-practice-an-examination-on-an/
@@ -178,6 +180,7 @@ https://playtopass.app/questions/clinical-equipoise-randomization-is-justified-w
 https://playtopass.app/questions/clostridioides-difficile-colitis-after-clindamycin-toxins-a/
 https://playtopass.app/questions/common-variable-immunodeficiency-low-igg-and-iga-with-poor/
 https://playtopass.app/questions/competent-patient-with-als-requests-withdrawal-of-mechanical/
+https://playtopass.app/questions/complete-heart-block-in-a-patient-with-pulmonary-sarcoidosis/
 https://playtopass.app/questions/complete-hydatidiform-mole-androgenetic-46-xx-and-very-high/
 https://playtopass.app/questions/conduction-aphasia-arcuate-fasciculus-lesion-with-fluent/
 https://playtopass.app/questions/confusion-after-the-pressure-is-brought-down-to-a-normal/
@@ -303,6 +306,7 @@ https://playtopass.app/questions/major-burns-modified-parkland-formula-fluid-res
 https://playtopass.app/questions/maple-syrup-urine-disease-branched-chain-alpha-ketoacid/
 https://playtopass.app/questions/matching-controls-to-cases-in-a-case-control-study-controls/
 https://playtopass.app/questions/mcardle-disease-muscle-glycogen-phosphorylase-deficiency-and/
+https://playtopass.app/questions/measured-osmolality-38-units-above-the-calculated-value/
 https://playtopass.app/questions/melanoma-1-4-mm-thick-without-ulceration-wide-local-excision/
 https://playtopass.app/questions/men-2a-ret-proto-oncogene-medullary-thyroid-carcinoma/
 https://playtopass.app/questions/men1-menin-mutation-with-parathyroid-hyperplasia-pituitary/
@@ -458,7 +462,9 @@ https://playtopass.app/questions/takotsubo-stress-cardiomyopathy-catecholamine-s
 https://playtopass.app/questions/teach-back-to-confirm-understanding-of-a-new-inhaler-regimen/
 https://playtopass.app/questions/testicular-choriocarcinoma-markedly-elevated-hcg-with/
 https://playtopass.app/questions/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
+https://playtopass.app/questions/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/questions/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/questions/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/questions/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
 https://playtopass.app/questions/three-days-of-more-breathlessness-and-thicker-green-sputum/
@@ -600,6 +606,7 @@ https://playtopass.app/ru/voprosy/a-positive-home-test-at-5-weeks-in-a-woman-sta
 https://playtopass.app/ru/voprosy/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
 https://playtopass.app/ru/voprosy/a-radial-tear-in-the-middle-of-the-meniscus-that-does-not/
 https://playtopass.app/ru/voprosy/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
+https://playtopass.app/ru/voprosy/a-rash-on-palms-and-soles-diarrhoea-and-jaundice-on-day-28/
 https://playtopass.app/ru/voprosy/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
 https://playtopass.app/ru/voprosy/a-regular-narrow-complex-tachycardia-at-186-in-a-woman-who/
 https://playtopass.app/ru/voprosy/a-regulator-that-falls-by-90-when-a-two-faced-liver-enzyme/
@@ -611,6 +618,7 @@ https://playtopass.app/ru/voprosy/a-significant-1-8-point-gain-on-a-scale-whose-
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
 https://playtopass.app/ru/voprosy/a-smoker-who-attacks-the-study-and-cites-a-grandfather-who/
 https://playtopass.app/ru/voprosy/a-smoker-with-bronchitis-booked-for-an-operation-high-in-the/
+https://playtopass.app/ru/voprosy/a-smoothly-enlarged-gland-pressing-on-the-urethra-and-a/
 https://playtopass.app/ru/voprosy/a-stab-wound-to-the-right-back-with-weakness-on-one-side-and/
 https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-disease-with-only/
 https://playtopass.app/ru/voprosy/a-student-is-told-to-practice-an-examination-on-an/
@@ -704,6 +712,7 @@ https://playtopass.app/ru/voprosy/clinical-equipoise-randomization-is-justified-
 https://playtopass.app/ru/voprosy/clostridioides-difficile-colitis-after-clindamycin-toxins-a/
 https://playtopass.app/ru/voprosy/common-variable-immunodeficiency-low-igg-and-iga-with-poor/
 https://playtopass.app/ru/voprosy/competent-patient-with-als-requests-withdrawal-of-mechanical/
+https://playtopass.app/ru/voprosy/complete-heart-block-in-a-patient-with-pulmonary-sarcoidosis/
 https://playtopass.app/ru/voprosy/complete-hydatidiform-mole-androgenetic-46-xx-and-very-high/
 https://playtopass.app/ru/voprosy/conduction-aphasia-arcuate-fasciculus-lesion-with-fluent/
 https://playtopass.app/ru/voprosy/confusion-after-the-pressure-is-brought-down-to-a-normal/
@@ -829,6 +838,7 @@ https://playtopass.app/ru/voprosy/major-burns-modified-parkland-formula-fluid-re
 https://playtopass.app/ru/voprosy/maple-syrup-urine-disease-branched-chain-alpha-ketoacid/
 https://playtopass.app/ru/voprosy/matching-controls-to-cases-in-a-case-control-study-controls/
 https://playtopass.app/ru/voprosy/mcardle-disease-muscle-glycogen-phosphorylase-deficiency-and/
+https://playtopass.app/ru/voprosy/measured-osmolality-38-units-above-the-calculated-value/
 https://playtopass.app/ru/voprosy/melanoma-1-4-mm-thick-without-ulceration-wide-local-excision/
 https://playtopass.app/ru/voprosy/men-2a-ret-proto-oncogene-medullary-thyroid-carcinoma/
 https://playtopass.app/ru/voprosy/men1-menin-mutation-with-parathyroid-hyperplasia-pituitary/
@@ -1006,7 +1016,9 @@ https://playtopass.app/ru/voprosy/temy/reproductive/
 https://playtopass.app/ru/voprosy/temy/respiratory/
 https://playtopass.app/ru/voprosy/testicular-choriocarcinoma-markedly-elevated-hcg-with/
 https://playtopass.app/ru/voprosy/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
+https://playtopass.app/ru/voprosy/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/ru/voprosy/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/ru/voprosy/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/ru/voprosy/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
 https://playtopass.app/ru/voprosy/three-days-of-more-breathlessness-and-thicker-green-sputum/
