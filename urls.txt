@@ -22,8 +22,10 @@ https://playtopass.app/questions/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/questions/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/questions/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
+https://playtopass.app/questions/a-liver-full-of-iron-in-a-pale-young-man-who-has-never-been/
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/questions/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
@@ -285,6 +287,7 @@ https://playtopass.app/questions/redistribution-not-elimination-ends-the-effect-
 https://playtopass.app/questions/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/questions/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
 https://playtopass.app/questions/regression-to-the-mean-apparent-improvement-after-selecting/
+https://playtopass.app/questions/relapse-at-30-months-on-a-daily-kinase-inhibitor-with-a/
 https://playtopass.app/questions/relapsed-hyperthyroidism-in-a-smoker-whose-eyes-are-red/
 https://playtopass.app/questions/renal-plasma-and-blood-flow-from-pah-clearance-renal-blood/
 https://playtopass.app/questions/request-to-treat-a-close-relative-routine-care-for-family/
@@ -387,11 +390,14 @@ https://playtopass.app/questions/vocal-cord-dysfunction-exercise-induced-larynge
 https://playtopass.app/questions/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/questions/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/questions/warfarin-induced-skin-necrosis-early-protein-c-depletion/
+https://playtopass.app/questions/warm-hands-a-high-cardiac-output-and-a-high-venous-oxygen/
 https://playtopass.app/questions/weakness-found-on-waking-with-a-lesion-visible-on-one-mri/
 https://playtopass.app/questions/what-a-newborn-screening-panel-actually-measures-when-it/
 https://playtopass.app/questions/when-inherited-thrombophilia-testing-gives-a-result-that/
 https://playtopass.app/questions/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/questions/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
+https://playtopass.app/questions/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
+https://playtopass.app/questions/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/questions/why-several-unrelated-glands-are-attacked-in-one-young/
 https://playtopass.app/ru/
 https://playtopass.app/ru/gajdy/
@@ -411,8 +417,10 @@ https://playtopass.app/ru/voprosy/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/ru/voprosy/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
 https://playtopass.app/ru/voprosy/a-healed-burn-that-pulls-the-elbow-into-flexion-and-the/
+https://playtopass.app/ru/voprosy/a-liver-full-of-iron-in-a-pale-young-man-who-has-never-been/
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/ru/voprosy/a-reduced-drug-dose-that-seems-to-double-mortality-in-health/
@@ -674,6 +682,7 @@ https://playtopass.app/ru/voprosy/redistribution-not-elimination-ends-the-effect
 https://playtopass.app/ru/voprosy/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/ru/voprosy/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
 https://playtopass.app/ru/voprosy/regression-to-the-mean-apparent-improvement-after-selecting/
+https://playtopass.app/ru/voprosy/relapse-at-30-months-on-a-daily-kinase-inhibitor-with-a/
 https://playtopass.app/ru/voprosy/relapsed-hyperthyroidism-in-a-smoker-whose-eyes-are-red/
 https://playtopass.app/ru/voprosy/renal-plasma-and-blood-flow-from-pah-clearance-renal-blood/
 https://playtopass.app/ru/voprosy/request-to-treat-a-close-relative-routine-care-for-family/
@@ -776,9 +785,12 @@ https://playtopass.app/ru/voprosy/vocal-cord-dysfunction-exercise-induced-laryng
 https://playtopass.app/ru/voprosy/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/ru/voprosy/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/ru/voprosy/warfarin-induced-skin-necrosis-early-protein-c-depletion/
+https://playtopass.app/ru/voprosy/warm-hands-a-high-cardiac-output-and-a-high-venous-oxygen/
 https://playtopass.app/ru/voprosy/weakness-found-on-waking-with-a-lesion-visible-on-one-mri/
 https://playtopass.app/ru/voprosy/what-a-newborn-screening-panel-actually-measures-when-it/
 https://playtopass.app/ru/voprosy/when-inherited-thrombophilia-testing-gives-a-result-that/
 https://playtopass.app/ru/voprosy/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/ru/voprosy/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
+https://playtopass.app/ru/voprosy/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
+https://playtopass.app/ru/voprosy/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/ru/voprosy/why-several-unrelated-glands-are-attacked-in-one-young/
