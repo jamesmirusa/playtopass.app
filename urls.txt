@@ -19,9 +19,11 @@ https://playtopass.app/pathway/match/
 https://playtopass.app/pathway/pathways/
 https://playtopass.app/pathway/start/
 https://playtopass.app/questions/
+https://playtopass.app/questions/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/questions/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
 https://playtopass.app/questions/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/questions/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
@@ -55,6 +57,7 @@ https://playtopass.app/questions/allergic-contact-dermatitis-to-nickel-hapten-sp
 https://playtopass.app/questions/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/questions/an-antibody-against-c5-is-planned-in-3-weeks-for-a-woman/
 https://playtopass.app/questions/an-infant-with-eczema-and-a-family-worried-about-food-early/
+https://playtopass.app/questions/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/questions/an-intervention-given-at-admission-for-variceal-bleeding/
 https://playtopass.app/questions/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/questions/analysing-a-trial-that-randomized-clinics-as-though-it-had/
@@ -82,11 +85,14 @@ https://playtopass.app/questions/biliary-atresia-in-a-6-week-old-with-conjugated
 https://playtopass.app/questions/biotin-deficiency-from-raw-egg-whites-avidin-impaired/
 https://playtopass.app/questions/blisters-wherever-a-newborn-is-handled-healing-with-scars/
 https://playtopass.app/questions/blood-gas-partition-coefficient-determines-how-fast-the/
+https://playtopass.app/questions/both-twins-affected-in-40-of-identical-pairs-and-8-of/
 https://playtopass.app/questions/burkitt-lymphoma-t-8-14-places-myc-next-to-the/
 https://playtopass.app/questions/burnout-in-a-fellow-resident-without-impairment-or-risk-to/
 https://playtopass.app/questions/carbon-monoxide-poisoning-oxygen-content-and-dissociation/
+https://playtopass.app/questions/carrier-testing-after-a-child-is-diagnosed-shows-that-the/
 https://playtopass.app/questions/case-control-study-calculating-the-odds-ratio/
 https://playtopass.app/questions/cat-scratch-disease-bartonella-henselae-with-a-large-tender/
+https://playtopass.app/questions/cells-that-swell-and-burst-after-tnf-although-every-caspase/
 https://playtopass.app/questions/central-retinal-artery-occlusion-a-stroke-equivalent-needing/
 https://playtopass.app/questions/child-after-a-first-episode-of-peanut-anaphylaxis-strict/
 https://playtopass.app/questions/choosing-a-statistical-test-one-way-anova-to-compare-means/
@@ -276,6 +282,7 @@ https://playtopass.app/questions/phencyclidine-pcp-intoxication-nmda-receptor-an
 https://playtopass.app/questions/phenylephrine-1-agonist-raises-blood-pressure-and-causes/
 https://playtopass.app/questions/phenytoin-zero-order-michaelis-menten-elimination-kinetics/
 https://playtopass.app/questions/pheochromocytoma-before-adrenalectomy-adrenergic-blockade/
+https://playtopass.app/questions/photographs-of-a-face-taken-for-the-chart-and-a-plan-to/
 https://playtopass.app/questions/pityriasis-rosea-herald-patch-and-christmas-tree-eruption/
 https://playtopass.app/questions/plaque-psoriasis-parakeratosis-munro-microabscesses-and-the/
 https://playtopass.app/questions/positive-predictive-value-and-the-effect-of-prevalence-2-2/
@@ -328,6 +335,7 @@ https://playtopass.app/questions/simvastatin-rhabdomyolysis-after-clarithromycin
 https://playtopass.app/questions/sinoatrial-node-pacemaker-physiology-ivabradine-slows-phase/
 https://playtopass.app/questions/sleep-terrors-nrem-stage-n3-delta-wave-parasomnia/
 https://playtopass.app/questions/slipped-capital-femoral-epiphysis-in-an-obese-adolescent/
+https://playtopass.app/questions/small-potentials-appear-first-large-ones-join-as-force-rises/
 https://playtopass.app/questions/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/questions/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/questions/starting-allopurinol-in-a-patient-of-han-chinese-descent/
@@ -396,6 +404,7 @@ https://playtopass.app/questions/uncomplicated-urogenital-gonorrhea-with-chlamyd
 https://playtopass.app/questions/ureteral-injury-during-uterine-artery-ligation-at/
 https://playtopass.app/questions/vaccination-before-elective-splenectomy-pneumococcal/
 https://playtopass.app/questions/variable-ratio-reinforcement-slot-machines-unpredictable/
+https://playtopass.app/questions/velvety-dark-plaques-on-the-neck-of-a-15-year-old-with-a/
 https://playtopass.app/questions/velvety-hyperpigmented-neck-and-axillary-plaques-in-an-obese/
 https://playtopass.app/questions/verification-bias-only-participants-with-a-positive-index/
 https://playtopass.app/questions/vitamin-b12-deficiency-from-long-term-metformin-replace-b12/
@@ -430,9 +439,11 @@ https://playtopass.app/ru/pathway/match/
 https://playtopass.app/ru/pathway/pathways/
 https://playtopass.app/ru/pathway/start/
 https://playtopass.app/ru/voprosy/
+https://playtopass.app/ru/voprosy/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
+https://playtopass.app/ru/voprosy/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
 https://playtopass.app/ru/voprosy/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/ru/voprosy/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
@@ -466,6 +477,7 @@ https://playtopass.app/ru/voprosy/allergic-contact-dermatitis-to-nickel-hapten-s
 https://playtopass.app/ru/voprosy/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/ru/voprosy/an-antibody-against-c5-is-planned-in-3-weeks-for-a-woman/
 https://playtopass.app/ru/voprosy/an-infant-with-eczema-and-a-family-worried-about-food-early/
+https://playtopass.app/ru/voprosy/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/ru/voprosy/an-intervention-given-at-admission-for-variceal-bleeding/
 https://playtopass.app/ru/voprosy/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/ru/voprosy/analysing-a-trial-that-randomized-clinics-as-though-it-had/
@@ -493,11 +505,14 @@ https://playtopass.app/ru/voprosy/biliary-atresia-in-a-6-week-old-with-conjugate
 https://playtopass.app/ru/voprosy/biotin-deficiency-from-raw-egg-whites-avidin-impaired/
 https://playtopass.app/ru/voprosy/blisters-wherever-a-newborn-is-handled-healing-with-scars/
 https://playtopass.app/ru/voprosy/blood-gas-partition-coefficient-determines-how-fast-the/
+https://playtopass.app/ru/voprosy/both-twins-affected-in-40-of-identical-pairs-and-8-of/
 https://playtopass.app/ru/voprosy/burkitt-lymphoma-t-8-14-places-myc-next-to-the/
 https://playtopass.app/ru/voprosy/burnout-in-a-fellow-resident-without-impairment-or-risk-to/
 https://playtopass.app/ru/voprosy/carbon-monoxide-poisoning-oxygen-content-and-dissociation/
+https://playtopass.app/ru/voprosy/carrier-testing-after-a-child-is-diagnosed-shows-that-the/
 https://playtopass.app/ru/voprosy/case-control-study-calculating-the-odds-ratio/
 https://playtopass.app/ru/voprosy/cat-scratch-disease-bartonella-henselae-with-a-large-tender/
+https://playtopass.app/ru/voprosy/cells-that-swell-and-burst-after-tnf-although-every-caspase/
 https://playtopass.app/ru/voprosy/central-retinal-artery-occlusion-a-stroke-equivalent-needing/
 https://playtopass.app/ru/voprosy/child-after-a-first-episode-of-peanut-anaphylaxis-strict/
 https://playtopass.app/ru/voprosy/choosing-a-statistical-test-one-way-anova-to-compare-means/
@@ -687,6 +702,7 @@ https://playtopass.app/ru/voprosy/phencyclidine-pcp-intoxication-nmda-receptor-a
 https://playtopass.app/ru/voprosy/phenylephrine-1-agonist-raises-blood-pressure-and-causes/
 https://playtopass.app/ru/voprosy/phenytoin-zero-order-michaelis-menten-elimination-kinetics/
 https://playtopass.app/ru/voprosy/pheochromocytoma-before-adrenalectomy-adrenergic-blockade/
+https://playtopass.app/ru/voprosy/photographs-of-a-face-taken-for-the-chart-and-a-plan-to/
 https://playtopass.app/ru/voprosy/pityriasis-rosea-herald-patch-and-christmas-tree-eruption/
 https://playtopass.app/ru/voprosy/plaque-psoriasis-parakeratosis-munro-microabscesses-and-the/
 https://playtopass.app/ru/voprosy/positive-predictive-value-and-the-effect-of-prevalence-2-2/
@@ -739,6 +755,7 @@ https://playtopass.app/ru/voprosy/simvastatin-rhabdomyolysis-after-clarithromyci
 https://playtopass.app/ru/voprosy/sinoatrial-node-pacemaker-physiology-ivabradine-slows-phase/
 https://playtopass.app/ru/voprosy/sleep-terrors-nrem-stage-n3-delta-wave-parasomnia/
 https://playtopass.app/ru/voprosy/slipped-capital-femoral-epiphysis-in-an-obese-adolescent/
+https://playtopass.app/ru/voprosy/small-potentials-appear-first-large-ones-join-as-force-rises/
 https://playtopass.app/ru/voprosy/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/ru/voprosy/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/ru/voprosy/starting-allopurinol-in-a-patient-of-han-chinese-descent/
@@ -807,6 +824,7 @@ https://playtopass.app/ru/voprosy/uncomplicated-urogenital-gonorrhea-with-chlamy
 https://playtopass.app/ru/voprosy/ureteral-injury-during-uterine-artery-ligation-at/
 https://playtopass.app/ru/voprosy/vaccination-before-elective-splenectomy-pneumococcal/
 https://playtopass.app/ru/voprosy/variable-ratio-reinforcement-slot-machines-unpredictable/
+https://playtopass.app/ru/voprosy/velvety-dark-plaques-on-the-neck-of-a-15-year-old-with-a/
 https://playtopass.app/ru/voprosy/velvety-hyperpigmented-neck-and-axillary-plaques-in-an-obese/
 https://playtopass.app/ru/voprosy/verification-bias-only-participants-with-a-positive-index/
 https://playtopass.app/ru/voprosy/vitamin-b12-deficiency-from-long-term-metformin-replace-b12/
