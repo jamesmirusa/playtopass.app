@@ -21,6 +21,7 @@ https://playtopass.app/pathway/start/
 https://playtopass.app/questions/
 https://playtopass.app/questions/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/questions/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
+https://playtopass.app/questions/a-5-minute-occlusion-before-a-40-minute-one-leaves-a-smaller/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/questions/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
@@ -32,6 +33,7 @@ https://playtopass.app/questions/a-composite-outcome-falls-from-14-0-to-12-0-but
 https://playtopass.app/questions/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
 https://playtopass.app/questions/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-better/
+https://playtopass.app/questions/a-declaration-by-neurologic-criteria-and-a-question-about/
 https://playtopass.app/questions/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
 https://playtopass.app/questions/a-drowsy-woman-6-hours-after-swallowing-her-mood-stabilizer/
 https://playtopass.app/questions/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-whose-action/
@@ -53,6 +55,7 @@ https://playtopass.app/questions/a-mutation-that-stops-a-cell-from-answering-its
 https://playtopass.app/questions/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/questions/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
+https://playtopass.app/questions/a-patient-who-takes-out-her-phone-to-record-the-consultation/
 https://playtopass.app/questions/a-photosensitive-rash-and-episodic-ataxia-in-a-well-fed/
 https://playtopass.app/questions/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
 https://playtopass.app/questions/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
@@ -93,11 +96,13 @@ https://playtopass.app/questions/allergic-contact-dermatitis-to-nickel-hapten-sp
 https://playtopass.app/questions/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/questions/an-antibody-against-c5-is-planned-in-3-weeks-for-a-woman/
 https://playtopass.app/questions/an-arm-and-leg-that-fling-outward-on-1-side-after-a-small/
+https://playtopass.app/questions/an-incapacitated-man-with-no-relative-no-friend-and-no/
 https://playtopass.app/questions/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/questions/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/questions/an-intervention-given-at-admission-for-variceal-bleeding/
 https://playtopass.app/questions/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/questions/analysing-a-trial-that-randomized-clinics-as-though-it-had/
+https://playtopass.app/questions/anasarca-that-does-not-budge-on-80-mg-of-furosemide-twice-a/
 https://playtopass.app/questions/anterior-epistaxis-that-persists-after-correct-compression/
 https://playtopass.app/questions/anterior-spinal-artery-syndrome-after-thoracoabdominal/
 https://playtopass.app/questions/anthracycline-cardiomyopathy-cumulative-dose-free-radical/
@@ -110,6 +115,7 @@ https://playtopass.app/questions/aspirin-exacerbated-respiratory-disease-cox-inh
 https://playtopass.app/questions/asymptomatic-early-stage-chronic-lymphocytic-leukemia/
 https://playtopass.app/questions/ataxia-telangiectasia-atm-defect-in-dna-double-strand-break/
 https://playtopass.app/questions/atopic-dermatitis-a-loss-of-function-filaggrin-variant/
+https://playtopass.app/questions/atypical-squamous-cells-with-a-positive-high-risk-hpv-result/
 https://playtopass.app/questions/autoimmune-atrophic-gastritis-achlorhydria-removes-acid/
 https://playtopass.app/questions/autoimmune-lymphoproliferative-syndrome-defective-fas/
 https://playtopass.app/questions/autosomal-dominant-polycystic-kidney-disease-flank-pain/
@@ -123,6 +129,7 @@ https://playtopass.app/questions/biliary-atresia-in-a-6-week-old-with-conjugated
 https://playtopass.app/questions/biotin-deficiency-from-raw-egg-whites-avidin-impaired/
 https://playtopass.app/questions/blisters-wherever-a-newborn-is-handled-healing-with-scars/
 https://playtopass.app/questions/blood-gas-partition-coefficient-determines-how-fast-the/
+https://playtopass.app/questions/blunt-abdominal-trauma-at-22-weeks-in-a-woman-whose-blood/
 https://playtopass.app/questions/both-twins-affected-in-40-of-identical-pairs-and-8-of/
 https://playtopass.app/questions/burkitt-lymphoma-t-8-14-places-myc-next-to-the/
 https://playtopass.app/questions/burnout-in-a-fellow-resident-without-impairment-or-risk-to/
@@ -499,6 +506,7 @@ https://playtopass.app/ru/pathway/start/
 https://playtopass.app/ru/voprosy/
 https://playtopass.app/ru/voprosy/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/ru/voprosy/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
+https://playtopass.app/ru/voprosy/a-5-minute-occlusion-before-a-40-minute-one-leaves-a-smaller/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
 https://playtopass.app/ru/voprosy/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
@@ -510,6 +518,7 @@ https://playtopass.app/ru/voprosy/a-composite-outcome-falls-from-14-0-to-12-0-bu
 https://playtopass.app/ru/voprosy/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
 https://playtopass.app/ru/voprosy/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-better/
+https://playtopass.app/ru/voprosy/a-declaration-by-neurologic-criteria-and-a-question-about/
 https://playtopass.app/ru/voprosy/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
 https://playtopass.app/ru/voprosy/a-drowsy-woman-6-hours-after-swallowing-her-mood-stabilizer/
 https://playtopass.app/ru/voprosy/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-whose-action/
@@ -531,6 +540,7 @@ https://playtopass.app/ru/voprosy/a-mutation-that-stops-a-cell-from-answering-it
 https://playtopass.app/ru/voprosy/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/ru/voprosy/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
+https://playtopass.app/ru/voprosy/a-patient-who-takes-out-her-phone-to-record-the-consultation/
 https://playtopass.app/ru/voprosy/a-photosensitive-rash-and-episodic-ataxia-in-a-well-fed/
 https://playtopass.app/ru/voprosy/a-pressure-of-146-over-92-at-35-weeks-with-clean-urine-and/
 https://playtopass.app/ru/voprosy/a-rash-around-the-mouth-and-buttocks-of-an-infant-3-weeks/
@@ -571,11 +581,13 @@ https://playtopass.app/ru/voprosy/allergic-contact-dermatitis-to-nickel-hapten-s
 https://playtopass.app/ru/voprosy/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/ru/voprosy/an-antibody-against-c5-is-planned-in-3-weeks-for-a-woman/
 https://playtopass.app/ru/voprosy/an-arm-and-leg-that-fling-outward-on-1-side-after-a-small/
+https://playtopass.app/ru/voprosy/an-incapacitated-man-with-no-relative-no-friend-and-no/
 https://playtopass.app/ru/voprosy/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/ru/voprosy/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/ru/voprosy/an-intervention-given-at-admission-for-variceal-bleeding/
 https://playtopass.app/ru/voprosy/an-unchanged-infusion-after-the-kidneys-fail-and-where-the/
 https://playtopass.app/ru/voprosy/analysing-a-trial-that-randomized-clinics-as-though-it-had/
+https://playtopass.app/ru/voprosy/anasarca-that-does-not-budge-on-80-mg-of-furosemide-twice-a/
 https://playtopass.app/ru/voprosy/anterior-epistaxis-that-persists-after-correct-compression/
 https://playtopass.app/ru/voprosy/anterior-spinal-artery-syndrome-after-thoracoabdominal/
 https://playtopass.app/ru/voprosy/anthracycline-cardiomyopathy-cumulative-dose-free-radical/
@@ -588,6 +600,7 @@ https://playtopass.app/ru/voprosy/aspirin-exacerbated-respiratory-disease-cox-in
 https://playtopass.app/ru/voprosy/asymptomatic-early-stage-chronic-lymphocytic-leukemia/
 https://playtopass.app/ru/voprosy/ataxia-telangiectasia-atm-defect-in-dna-double-strand-break/
 https://playtopass.app/ru/voprosy/atopic-dermatitis-a-loss-of-function-filaggrin-variant/
+https://playtopass.app/ru/voprosy/atypical-squamous-cells-with-a-positive-high-risk-hpv-result/
 https://playtopass.app/ru/voprosy/autoimmune-atrophic-gastritis-achlorhydria-removes-acid/
 https://playtopass.app/ru/voprosy/autoimmune-lymphoproliferative-syndrome-defective-fas/
 https://playtopass.app/ru/voprosy/autosomal-dominant-polycystic-kidney-disease-flank-pain/
@@ -601,6 +614,7 @@ https://playtopass.app/ru/voprosy/biliary-atresia-in-a-6-week-old-with-conjugate
 https://playtopass.app/ru/voprosy/biotin-deficiency-from-raw-egg-whites-avidin-impaired/
 https://playtopass.app/ru/voprosy/blisters-wherever-a-newborn-is-handled-healing-with-scars/
 https://playtopass.app/ru/voprosy/blood-gas-partition-coefficient-determines-how-fast-the/
+https://playtopass.app/ru/voprosy/blunt-abdominal-trauma-at-22-weeks-in-a-woman-whose-blood/
 https://playtopass.app/ru/voprosy/both-twins-affected-in-40-of-identical-pairs-and-8-of/
 https://playtopass.app/ru/voprosy/burkitt-lymphoma-t-8-14-places-myc-next-to-the/
 https://playtopass.app/ru/voprosy/burnout-in-a-fellow-resident-without-impairment-or-risk-to/
