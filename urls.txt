@@ -19,6 +19,7 @@ https://playtopass.app/pathway/match/
 https://playtopass.app/pathway/pathways/
 https://playtopass.app/pathway/start/
 https://playtopass.app/questions/
+https://playtopass.app/questions/a-15-year-old-cleared-for-basketball-who-has-never-fainted/
 https://playtopass.app/questions/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/questions/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/questions/a-5-minute-occlusion-before-a-40-minute-one-leaves-a-smaller/
@@ -26,12 +27,14 @@ https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but
 https://playtopass.app/questions/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-boy-whose-repeat-is-30-units-longer-than-his-father-s/
+https://playtopass.app/questions/a-carbon-dioxide-tension-that-climbs-after-the-feeding-rate/
 https://playtopass.app/questions/a-chart-review-of-4000-records-that-the-board-allows-without/
 https://playtopass.app/questions/a-child-with-a-small-jaw-a-hole-in-the-palate-and-a-faint/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
 https://playtopass.app/questions/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
 https://playtopass.app/questions/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
 https://playtopass.app/questions/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
+https://playtopass.app/questions/a-culture-that-stays-harmless-until-it-becomes-crowded/
 https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/questions/a-declaration-by-neurologic-criteria-and-a-question-about/
 https://playtopass.app/questions/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
@@ -138,6 +141,7 @@ https://playtopass.app/questions/carrier-testing-after-a-child-is-diagnosed-show
 https://playtopass.app/questions/case-control-study-calculating-the-odds-ratio/
 https://playtopass.app/questions/cat-scratch-disease-bartonella-henselae-with-a-large-tender/
 https://playtopass.app/questions/cells-that-die-with-swollen-oxidized-membranes-while-every/
+https://playtopass.app/questions/cells-that-reach-every-organ-but-grow-in-only-two-of-them/
 https://playtopass.app/questions/cells-that-stop-entering-s-phase-after-irradiation-unless-1/
 https://playtopass.app/questions/cells-that-swell-and-burst-after-tnf-although-every-caspase/
 https://playtopass.app/questions/cells-with-tennis-racket-granules-leave-the-skin-and-appear/
@@ -200,6 +204,7 @@ https://playtopass.app/questions/fibromyalgia-with-widespread-pain-and-normal-la
 https://playtopass.app/questions/fibular-neck-fracture-common-fibular-peroneal-nerve-injury/
 https://playtopass.app/questions/fick-principle-cardiac-output-equals-oxygen-consumption/
 https://playtopass.app/questions/finasteride-lowers-psa-by-about-half-double-the-measured/
+https://playtopass.app/questions/five-year-survival-that-doubles-while-deaths-per-1000-do-not/
 https://playtopass.app/questions/floaters-and-a-painful-red-eye-2-months-after-a-rash-on-the/
 https://playtopass.app/questions/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/questions/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
@@ -287,6 +292,7 @@ https://playtopass.app/questions/milk-ejection-let-down-reflex-suckling-triggers
 https://playtopass.app/questions/mitochondrial-inheritance-affected-men-do-not-transmit-mtdna/
 https://playtopass.app/questions/molluscum-contagiosum-in-a-child-firm-dome-shaped/
 https://playtopass.app/questions/motivational-interviewing-in-the-contemplation-stage-an-open/
+https://playtopass.app/questions/mucus-that-stretches-9-cm-on-day-13-and-is-thick-and-scant/
 https://playtopass.app/questions/multiple-myeloma-with-hypercalcemia-kidney-injury-anemia-and/
 https://playtopass.app/questions/myasthenia-gravis-autoantibodies-against-postsynaptic/
 https://playtopass.app/questions/myasthenic-crisis-elective-intubation-for-falling-vital/
@@ -474,6 +480,7 @@ https://playtopass.app/questions/viral-dna-returns-to-millions-8-weeks-after-a-w
 https://playtopass.app/questions/vitamin-b12-deficiency-from-long-term-metformin-replace-b12/
 https://playtopass.app/questions/vitiligo-autoimmune-cd8-t-cell-destruction-of-melanocytes/
 https://playtopass.app/questions/vocal-cord-dysfunction-exercise-induced-laryngeal/
+https://playtopass.app/questions/vomiting-10-hours-after-a-foraged-mushroom-meal-then-a-quiet/
 https://playtopass.app/questions/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/questions/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/questions/warfarin-induced-skin-necrosis-early-protein-c-depletion/
@@ -504,6 +511,7 @@ https://playtopass.app/ru/pathway/match/
 https://playtopass.app/ru/pathway/pathways/
 https://playtopass.app/ru/pathway/start/
 https://playtopass.app/ru/voprosy/
+https://playtopass.app/ru/voprosy/a-15-year-old-cleared-for-basketball-who-has-never-fainted/
 https://playtopass.app/ru/voprosy/a-19-year-old-whose-thigh-pain-wakes-him-at-2-am-and/
 https://playtopass.app/ru/voprosy/a-2-8-cm-sellar-mass-milk-from-the-breasts-and-a-prolactin/
 https://playtopass.app/ru/voprosy/a-5-minute-occlusion-before-a-40-minute-one-leaves-a-smaller/
@@ -511,12 +519,14 @@ https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-bu
 https://playtopass.app/ru/voprosy/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-boy-whose-repeat-is-30-units-longer-than-his-father-s/
+https://playtopass.app/ru/voprosy/a-carbon-dioxide-tension-that-climbs-after-the-feeding-rate/
 https://playtopass.app/ru/voprosy/a-chart-review-of-4000-records-that-the-board-allows-without/
 https://playtopass.app/ru/voprosy/a-child-with-a-small-jaw-a-hole-in-the-palate-and-a-faint/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
 https://playtopass.app/ru/voprosy/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
 https://playtopass.app/ru/voprosy/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
 https://playtopass.app/ru/voprosy/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
+https://playtopass.app/ru/voprosy/a-culture-that-stays-harmless-until-it-becomes-crowded/
 https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/ru/voprosy/a-declaration-by-neurologic-criteria-and-a-question-about/
 https://playtopass.app/ru/voprosy/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
@@ -623,6 +633,7 @@ https://playtopass.app/ru/voprosy/carrier-testing-after-a-child-is-diagnosed-sho
 https://playtopass.app/ru/voprosy/case-control-study-calculating-the-odds-ratio/
 https://playtopass.app/ru/voprosy/cat-scratch-disease-bartonella-henselae-with-a-large-tender/
 https://playtopass.app/ru/voprosy/cells-that-die-with-swollen-oxidized-membranes-while-every/
+https://playtopass.app/ru/voprosy/cells-that-reach-every-organ-but-grow-in-only-two-of-them/
 https://playtopass.app/ru/voprosy/cells-that-stop-entering-s-phase-after-irradiation-unless-1/
 https://playtopass.app/ru/voprosy/cells-that-swell-and-burst-after-tnf-although-every-caspase/
 https://playtopass.app/ru/voprosy/cells-with-tennis-racket-granules-leave-the-skin-and-appear/
@@ -685,6 +696,7 @@ https://playtopass.app/ru/voprosy/fibromyalgia-with-widespread-pain-and-normal-l
 https://playtopass.app/ru/voprosy/fibular-neck-fracture-common-fibular-peroneal-nerve-injury/
 https://playtopass.app/ru/voprosy/fick-principle-cardiac-output-equals-oxygen-consumption/
 https://playtopass.app/ru/voprosy/finasteride-lowers-psa-by-about-half-double-the-measured/
+https://playtopass.app/ru/voprosy/five-year-survival-that-doubles-while-deaths-per-1000-do-not/
 https://playtopass.app/ru/voprosy/floaters-and-a-painful-red-eye-2-months-after-a-rash-on-the/
 https://playtopass.app/ru/voprosy/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/ru/voprosy/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
@@ -772,6 +784,7 @@ https://playtopass.app/ru/voprosy/milk-ejection-let-down-reflex-suckling-trigger
 https://playtopass.app/ru/voprosy/mitochondrial-inheritance-affected-men-do-not-transmit-mtdna/
 https://playtopass.app/ru/voprosy/molluscum-contagiosum-in-a-child-firm-dome-shaped/
 https://playtopass.app/ru/voprosy/motivational-interviewing-in-the-contemplation-stage-an-open/
+https://playtopass.app/ru/voprosy/mucus-that-stretches-9-cm-on-day-13-and-is-thick-and-scant/
 https://playtopass.app/ru/voprosy/multiple-myeloma-with-hypercalcemia-kidney-injury-anemia-and/
 https://playtopass.app/ru/voprosy/myasthenia-gravis-autoantibodies-against-postsynaptic/
 https://playtopass.app/ru/voprosy/myasthenic-crisis-elective-intubation-for-falling-vital/
@@ -959,6 +972,7 @@ https://playtopass.app/ru/voprosy/viral-dna-returns-to-millions-8-weeks-after-a-
 https://playtopass.app/ru/voprosy/vitamin-b12-deficiency-from-long-term-metformin-replace-b12/
 https://playtopass.app/ru/voprosy/vitiligo-autoimmune-cd8-t-cell-destruction-of-melanocytes/
 https://playtopass.app/ru/voprosy/vocal-cord-dysfunction-exercise-induced-laryngeal/
+https://playtopass.app/ru/voprosy/vomiting-10-hours-after-a-foraged-mushroom-meal-then-a-quiet/
 https://playtopass.app/ru/voprosy/von-hippel-lindau-disease-loss-of-vhl-mediated-degradation/
 https://playtopass.app/ru/voprosy/von-willebrand-disease-type-1-desmopressin-releases-von/
 https://playtopass.app/ru/voprosy/warfarin-induced-skin-necrosis-early-protein-c-depletion/
