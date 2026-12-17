@@ -26,6 +26,7 @@ https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-fir
 https://playtopass.app/questions/a-chart-review-of-4000-records-that-the-board-allows-without/
 https://playtopass.app/questions/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
 https://playtopass.app/questions/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
+https://playtopass.app/questions/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
 https://playtopass.app/questions/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/questions/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/questions/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
@@ -50,6 +51,7 @@ https://playtopass.app/questions/a-strong-family-history-of-early-vascular-disea
 https://playtopass.app/questions/a-student-is-told-to-practice-an-examination-on-an/
 https://playtopass.app/questions/a-swollen-brain-in-a-man-whose-ammonia-is-118-and-whose/
 https://playtopass.app/questions/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
+https://playtopass.app/questions/a-violaceous-rash-on-the-eyelids-and-knuckles-with-weakness/
 https://playtopass.app/questions/a-vitamin-that-stays-unabsorbed-although-the-stomach/
 https://playtopass.app/questions/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
 https://playtopass.app/questions/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
@@ -72,6 +74,7 @@ https://playtopass.app/questions/adult-granulosa-cell-tumor-estrogen-secreting-o
 https://playtopass.app/questions/allergic-contact-dermatitis-to-nickel-hapten-specific-t/
 https://playtopass.app/questions/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/questions/an-antibody-against-c5-is-planned-in-3-weeks-for-a-woman/
+https://playtopass.app/questions/an-arm-and-leg-that-fling-outward-on-1-side-after-a-small/
 https://playtopass.app/questions/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/questions/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/questions/an-intervention-given-at-admission-for-variceal-bleeding/
@@ -468,6 +471,7 @@ https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-fi
 https://playtopass.app/ru/voprosy/a-chart-review-of-4000-records-that-the-board-allows-without/
 https://playtopass.app/ru/voprosy/a-competent-patient-with-terminal-cancer-asks-for-a-lethal/
 https://playtopass.app/ru/voprosy/a-composite-outcome-falls-from-14-0-to-12-0-but-deaths-and/
+https://playtopass.app/ru/voprosy/a-cough-for-5-weeks-in-an-infant-whose-leukocyte-count-is-48/
 https://playtopass.app/ru/voprosy/a-county-with-1150-deaths-per-100-000-that-has-lower-death/
 https://playtopass.app/ru/voprosy/a-cyanotic-newborn-whose-right-hand-is-much-better/
 https://playtopass.app/ru/voprosy/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
@@ -492,6 +496,7 @@ https://playtopass.app/ru/voprosy/a-strong-family-history-of-early-vascular-dise
 https://playtopass.app/ru/voprosy/a-student-is-told-to-practice-an-examination-on-an/
 https://playtopass.app/ru/voprosy/a-swollen-brain-in-a-man-whose-ammonia-is-118-and-whose/
 https://playtopass.app/ru/voprosy/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
+https://playtopass.app/ru/voprosy/a-violaceous-rash-on-the-eyelids-and-knuckles-with-weakness/
 https://playtopass.app/ru/voprosy/a-vitamin-that-stays-unabsorbed-although-the-stomach/
 https://playtopass.app/ru/voprosy/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
 https://playtopass.app/ru/voprosy/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
@@ -514,6 +519,7 @@ https://playtopass.app/ru/voprosy/adult-granulosa-cell-tumor-estrogen-secreting-
 https://playtopass.app/ru/voprosy/allergic-contact-dermatitis-to-nickel-hapten-specific-t/
 https://playtopass.app/ru/voprosy/amyotrophic-lateral-sclerosis-combined-degeneration-of/
 https://playtopass.app/ru/voprosy/an-antibody-against-c5-is-planned-in-3-weeks-for-a-woman/
+https://playtopass.app/ru/voprosy/an-arm-and-leg-that-fling-outward-on-1-side-after-a-small/
 https://playtopass.app/ru/voprosy/an-infant-with-eczema-and-a-family-worried-about-food-early/
 https://playtopass.app/ru/voprosy/an-intern-who-has-watched-2-central-lines-is-told-to-place/
 https://playtopass.app/ru/voprosy/an-intervention-given-at-admission-for-variceal-bleeding/
