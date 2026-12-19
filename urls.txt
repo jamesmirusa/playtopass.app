@@ -91,6 +91,7 @@ https://playtopass.app/questions/a-resident-who-does-not-want-to-enter-the-room-
 https://playtopass.app/questions/a-resident-who-writes-1-prescription-a-month-in-his-own-name/
 https://playtopass.app/questions/a-resistance-that-is-lowest-in-the-middle-of-a-breath/
 https://playtopass.app/questions/a-resuscitation-trial-in-patients-who-cannot-be-asked-and/
+https://playtopass.app/questions/a-reticulocyte-percentage-that-looks-raised-in-a-woman-with/
 https://playtopass.app/questions/a-rhythm-that-twists-after-a-second-drug-is-added-to-the/
 https://playtopass.app/questions/a-significant-1-8-point-gain-on-a-scale-whose-users-cannot/
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
@@ -415,6 +416,7 @@ https://playtopass.app/questions/recurrent-pancreatitis-with-most-of-the-gland-d
 https://playtopass.app/questions/recurrent-radiolucent-stones-with-a-urine-ph-of-5-1/
 https://playtopass.app/questions/recurrent-unexplained-illness-in-a-child-that-resolves-when/
 https://playtopass.app/questions/red-cells-that-react-with-both-reagents-in-a-man-whose-serum/
+https://playtopass.app/questions/red-cells-with-a-central-dark-spot-inside-a-pale-ring-in/
 https://playtopass.app/questions/redistribution-not-elimination-ends-the-effect-of-a-single/
 https://playtopass.app/questions/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/questions/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
@@ -646,6 +648,7 @@ https://playtopass.app/ru/voprosy/a-resident-who-does-not-want-to-enter-the-room
 https://playtopass.app/ru/voprosy/a-resident-who-writes-1-prescription-a-month-in-his-own-name/
 https://playtopass.app/ru/voprosy/a-resistance-that-is-lowest-in-the-middle-of-a-breath/
 https://playtopass.app/ru/voprosy/a-resuscitation-trial-in-patients-who-cannot-be-asked-and/
+https://playtopass.app/ru/voprosy/a-reticulocyte-percentage-that-looks-raised-in-a-woman-with/
 https://playtopass.app/ru/voprosy/a-rhythm-that-twists-after-a-second-drug-is-added-to-the/
 https://playtopass.app/ru/voprosy/a-significant-1-8-point-gain-on-a-scale-whose-users-cannot/
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
@@ -970,6 +973,7 @@ https://playtopass.app/ru/voprosy/recurrent-pancreatitis-with-most-of-the-gland-
 https://playtopass.app/ru/voprosy/recurrent-radiolucent-stones-with-a-urine-ph-of-5-1/
 https://playtopass.app/ru/voprosy/recurrent-unexplained-illness-in-a-child-that-resolves-when/
 https://playtopass.app/ru/voprosy/red-cells-that-react-with-both-reagents-in-a-man-whose-serum/
+https://playtopass.app/ru/voprosy/red-cells-with-a-central-dark-spot-inside-a-pale-ring-in/
 https://playtopass.app/ru/voprosy/redistribution-not-elimination-ends-the-effect-of-a-single/
 https://playtopass.app/ru/voprosy/reducing-central-line-associated-bloodstream-infection-in-an/
 https://playtopass.app/ru/voprosy/reflex-tachycardia-from-a-direct-arteriolar-dilator-is/
