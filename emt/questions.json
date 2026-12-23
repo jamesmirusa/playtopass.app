@@ -1,0 +1,1191 @@
+{
+ "course": "NREMT Prep (EMT)",
+ "count": 84,
+ "modules": {
+  "Preparatory": 11,
+  "Airway": 12,
+  "Assessment": 11,
+  "Medical": 15,
+  "Trauma": 15,
+  "Special Populations": 10,
+  "Operations": 10
+ },
+ "questions": [
+  {
+   "id": "NREMT-001",
+   "module": "Preparatory",
+   "question": "Your crew arrives at a crash with leaking fuel and a bystander smoking nearby. First action?",
+   "options": [
+    "Start extrication",
+    "Make the scene safe and keep people back",
+    "Load the patient immediately",
+    "Check blood pressure"
+   ],
+   "correct": 1,
+   "explanation": "Scene safety comes before patient contact; fuel plus ignition source is an immediate hazard.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-002",
+   "module": "Preparatory",
+   "question": "A conscious adult refuses transport after a minor fall. Best practice?",
+   "options": [
+    "Force transport",
+    "Document assessment, risks explained, and refusal per protocol",
+    "Leave without paperwork",
+    "Call police to arrest them"
+   ],
+   "correct": 1,
+   "explanation": "Competent adults may refuse; assess, explain risks, involve medical control per protocol, document.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-003",
+   "module": "Preparatory",
+   "question": "Which finding suggests inadequate breathing in an adult?",
+   "options": [
+    "Rate 14, clear speech",
+    "Rate 6 with shallow chest rise",
+    "SpO2 98% on room air",
+    "Warm pink skin"
+   ],
+   "correct": 1,
+   "explanation": "Very slow, shallow breathing cannot maintain ventilation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-004",
+   "module": "Preparatory",
+   "question": "Standard precautions are used:",
+   "options": [
+    "Only with visible blood",
+    "On every patient contact",
+    "Only in hospitals",
+    "Only for infectious patients"
+   ],
+   "correct": 1,
+   "explanation": "Treat all body fluids as potentially infectious on every call.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-005",
+   "module": "Preparatory",
+   "question": "A patient is unresponsive and not breathing normally. You should:",
+   "options": [
+    "Check glucose first",
+    "Begin CPR and apply AED",
+    "Give oral glucose",
+    "Wait for ALS before acting"
+   ],
+   "correct": 1,
+   "explanation": "CPR and early defibrillation are the priorities in cardiac arrest.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-006",
+   "module": "Preparatory",
+   "question": "Scope of practice for an EMT is defined by:",
+   "options": [
+    "The patient",
+    "State law, protocols and medical direction",
+    "The ambulance manufacturer",
+    "Social media guidance"
+   ],
+   "correct": 1,
+   "explanation": "EMTs practice under state rules and physician medical direction.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-007",
+   "module": "Airway",
+   "question": "Snoring respirations in an unresponsive patient most often mean:",
+   "options": [
+    "Bronchospasm",
+    "Tongue obstructing the airway",
+    "Pneumothorax",
+    "Stroke"
+   ],
+   "correct": 1,
+   "explanation": "Snoring is a classic sign of upper airway obstruction by the tongue.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-008",
+   "module": "Airway",
+   "question": "Best initial airway maneuver without suspected spine injury?",
+   "options": [
+    "Head tilt\u2013chin lift",
+    "Abdominal thrusts",
+    "Chest compressions",
+    "Suction for 30 seconds"
+   ],
+   "correct": 0,
+   "explanation": "Head tilt\u2013chin lift opens the airway when trauma is not suspected.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-009",
+   "module": "Airway",
+   "question": "You suction an adult airway. Each attempt should generally last no more than:",
+   "options": [
+    "5 seconds",
+    "15 seconds",
+    "60 seconds",
+    "2 minutes"
+   ],
+   "correct": 1,
+   "explanation": "Limit suctioning to about 15 seconds to avoid hypoxia.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-010",
+   "module": "Airway",
+   "question": "A nasal cannula typically delivers oxygen at:",
+   "options": [
+    "1\u20136 L/min",
+    "10\u201315 L/min",
+    "25 L/min",
+    "0.5 L/min only"
+   ],
+   "correct": 0,
+   "explanation": "Nasal cannula range is 1\u20136 L/min.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-011",
+   "module": "Airway",
+   "question": "Signs of adequate bag-valve-mask ventilation include:",
+   "options": [
+    "Chest rise with each breath",
+    "No chest movement",
+    "Gastric distention only",
+    "Cyanosis worsening"
+   ],
+   "correct": 0,
+   "explanation": "Visible chest rise shows air is entering the lungs.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-012",
+   "module": "Airway",
+   "question": "An oropharyngeal airway is appropriate when the patient:",
+   "options": [
+    "Is conscious with gag reflex",
+    "Is unresponsive without a gag reflex",
+    "Has facial fractures only",
+    "Is talking normally"
+   ],
+   "correct": 1,
+   "explanation": "OPA is for unresponsive patients without a gag reflex.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-013",
+   "module": "Assessment",
+   "question": "Primary assessment order is:",
+   "options": [
+    "History, vitals, airway",
+    "Airway, breathing, circulation, disability, exposure",
+    "Circulation only",
+    "Pain scale first"
+   ],
+   "correct": 1,
+   "explanation": "ABCDE finds and treats life threats first.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-014",
+   "module": "Assessment",
+   "question": "A rapid trauma assessment is indicated for:",
+   "options": [
+    "Isolated ankle sprain",
+    "Significant mechanism of injury",
+    "A stubbed toe",
+    "Chronic back pain"
+   ],
+   "correct": 1,
+   "explanation": "Significant mechanism warrants rapid head-to-toe assessment.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-015",
+   "module": "Assessment",
+   "question": "Capillary refill is most reliable in:",
+   "options": [
+    "Cold environments",
+    "Children and young adults",
+    "Elderly with poor circulation",
+    "Dark skin only"
+   ],
+   "correct": 1,
+   "explanation": "It is less reliable with cold, age and poor perfusion.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-016",
+   "module": "Assessment",
+   "question": "SAMPLE history: the 'A' stands for:",
+   "options": [
+    "Age",
+    "Allergies",
+    "Airway",
+    "Assessment"
+   ],
+   "correct": 1,
+   "explanation": "Signs/symptoms, Allergies, Medications, Past history, Last oral intake, Events.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-017",
+   "module": "Assessment",
+   "question": "A blood pressure of 80/50 with pale clammy skin suggests:",
+   "options": [
+    "Hypertension",
+    "Shock",
+    "Normal sleep",
+    "Fever"
+   ],
+   "correct": 1,
+   "explanation": "Hypotension with poor skin signs indicates shock.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-018",
+   "module": "Assessment",
+   "question": "Reassess an unstable patient at least every:",
+   "options": [
+    "30 minutes",
+    "15 minutes",
+    "5 minutes",
+    "Hour"
+   ],
+   "correct": 2,
+   "explanation": "Unstable patients need reassessment about every 5 minutes.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-019",
+   "module": "Medical",
+   "question": "Crushing chest pain radiating to the jaw: first medication EMTs commonly assist with per protocol?",
+   "options": [
+    "Insulin",
+    "Aspirin if no allergy/contraindication",
+    "Oral glucose",
+    "Activated charcoal"
+   ],
+   "correct": 1,
+   "explanation": "Aspirin is standard for suspected cardiac chest pain when protocol allows.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-020",
+   "module": "Medical",
+   "question": "A patient with stroke signs: most important information for the hospital?",
+   "options": [
+    "Last known well time",
+    "Favorite food",
+    "Insurance",
+    "Blood type"
+   ],
+   "correct": 0,
+   "explanation": "Last known well drives time-sensitive stroke treatment.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-021",
+   "module": "Medical",
+   "question": "Hypoglycemia signs include:",
+   "options": [
+    "Hot dry skin",
+    "Cool clammy skin, confusion",
+    "Slow deep breathing only",
+    "Jaundice"
+   ],
+   "correct": 1,
+   "explanation": "Low glucose often causes clammy skin and altered mentation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-022",
+   "module": "Medical",
+   "question": "Oral glucose is given only if the patient:",
+   "options": [
+    "Is unresponsive",
+    "Can swallow and protect the airway",
+    "Is seizing",
+    "Has no gag reflex"
+   ],
+   "correct": 1,
+   "explanation": "Never give oral glucose to someone who cannot swallow safely.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-023",
+   "module": "Medical",
+   "question": "Anaphylaxis first-line treatment is:",
+   "options": [
+    "Antihistamine alone",
+    "Epinephrine",
+    "Aspirin",
+    "Nitroglycerin"
+   ],
+   "correct": 1,
+   "explanation": "Epinephrine is the life-saving drug in anaphylaxis.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-024",
+   "module": "Medical",
+   "question": "Wheezing, prolonged expiration and accessory muscle use suggest:",
+   "options": [
+    "Asthma/COPD exacerbation",
+    "Stroke",
+    "Hypoglycemia",
+    "Fracture"
+   ],
+   "correct": 0,
+   "explanation": "Obstructive airway disease causes wheeze and prolonged exhalation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-025",
+   "module": "Trauma",
+   "question": "Severe external bleeding: first control method?",
+   "options": [
+    "Tourniquet for all wounds",
+    "Direct pressure",
+    "Elevation only",
+    "Ice"
+   ],
+   "correct": 1,
+   "explanation": "Direct pressure first; tourniquet for life-threatening limb bleeding not controlled.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-026",
+   "module": "Trauma",
+   "question": "A tourniquet should be placed:",
+   "options": [
+    "Over a joint",
+    "2\u20133 inches above the wound, not over a joint",
+    "Below the wound",
+    "Loosely"
+   ],
+   "correct": 1,
+   "explanation": "Place above the bleeding, avoid joints, tighten until bleeding stops.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-027",
+   "module": "Trauma",
+   "question": "Signs of internal bleeding include:",
+   "options": [
+    "Warm flushed skin",
+    "Rapid weak pulse, pale clammy skin",
+    "Slow pulse and hypertension only",
+    "Clear urine"
+   ],
+   "correct": 1,
+   "explanation": "Shock signs suggest internal blood loss.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-028",
+   "module": "Trauma",
+   "question": "An open chest wound should be covered with:",
+   "options": [
+    "Dry gauze only",
+    "Occlusive dressing per protocol",
+    "Tourniquet",
+    "Splint"
+   ],
+   "correct": 1,
+   "explanation": "Seal open chest wounds to prevent air entry.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-029",
+   "module": "Trauma",
+   "question": "Suspected pelvic fracture with hypotension: priority?",
+   "options": [
+    "Walk test",
+    "Pelvic binder per protocol and rapid transport",
+    "Oral fluids",
+    "Remove clothing fully"
+   ],
+   "correct": 1,
+   "explanation": "Pelvic bleeding can be fatal; stabilize and transport rapidly.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-030",
+   "module": "Trauma",
+   "question": "Burn covering the entire arm is approximately what % TBSA in an adult (rule of nines)?",
+   "options": [
+    "4.5%",
+    "9%",
+    "18%",
+    "36%"
+   ],
+   "correct": 1,
+   "explanation": "Each arm is about 9% in the rule of nines.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-031",
+   "module": "Special Populations",
+   "question": "Normal respiratory rate for a newborn is roughly:",
+   "options": [
+    "12\u201320",
+    "30\u201360",
+    "80\u2013100",
+    "8\u201310"
+   ],
+   "correct": 1,
+   "explanation": "Newborns breathe 30\u201360 times per minute.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-032",
+   "module": "Special Populations",
+   "question": "A febrile infant under 3 months should generally be:",
+   "options": [
+    "Left at home",
+    "Transported for evaluation",
+    "Given aspirin",
+    "Cooled in ice water"
+   ],
+   "correct": 1,
+   "explanation": "Young febrile infants need prompt medical evaluation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-033",
+   "module": "Special Populations",
+   "question": "Croup typically presents with:",
+   "options": [
+    "Barking cough and stridor",
+    "Silent chest",
+    "Drooling and tripod only",
+    "Wheezing after exercise"
+   ],
+   "correct": 0,
+   "explanation": "Croup causes barking cough and inspiratory stridor.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-034",
+   "module": "Special Populations",
+   "question": "In pregnancy, transport a hypotensive patient:",
+   "options": [
+    "Flat on back",
+    "Left lateral tilt to relieve vena cava compression",
+    "Sitting upright only",
+    "Prone"
+   ],
+   "correct": 1,
+   "explanation": "Left tilt improves venous return in late pregnancy.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-035",
+   "module": "Special Populations",
+   "question": "Older adults in shock may not show tachycardia because of:",
+   "options": [
+    "Beta blockers",
+    "Youth",
+    "Fever",
+    "Exercise"
+   ],
+   "correct": 0,
+   "explanation": "Beta blockers blunt heart-rate response.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-036",
+   "module": "Special Populations",
+   "question": "A child with severe respiratory distress and drooling, sitting tripod: you should:",
+   "options": [
+    "Look in throat with tongue depressor",
+    "Keep calm, do not agitate, transport",
+    "Give oral glucose",
+    "Force supine"
+   ],
+   "correct": 1,
+   "explanation": "Possible epiglottitis; avoid agitating or instrumenting the airway.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-037",
+   "module": "Operations",
+   "question": "Before moving a patient down stairs, you should:",
+   "options": [
+    "Rush",
+    "Plan, communicate, secure patient",
+    "Remove straps",
+    "Turn off radio"
+   ],
+   "correct": 1,
+   "explanation": "Safe lifting requires planning and communication.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-038",
+   "module": "Operations",
+   "question": "Helicopter landing zone should be:",
+   "options": [
+    "Sloped and dusty",
+    "Flat, clear, secured area",
+    "Under power lines",
+    "In traffic"
+   ],
+   "correct": 1,
+   "explanation": "LZ must be flat, clear of hazards and secured.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-039",
+   "module": "Operations",
+   "question": "In a mass-casualty incident, first priority is:",
+   "options": [
+    "Treat the loudest patient",
+    "Establish command and triage",
+    "Transport everyone at once",
+    "Document billing"
+   ],
+   "correct": 1,
+   "explanation": "Command structure and triage organize scarce resources.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-040",
+   "module": "Operations",
+   "question": "A patient with chest pain refuses aspirin due to allergy. You should:",
+   "options": [
+    "Give it anyway",
+    "Withhold and document allergy",
+    "Give double nitroglycerin",
+    "Delay transport"
+   ],
+   "correct": 1,
+   "explanation": "Never give a drug the patient is allergic to.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-041",
+   "module": "Operations",
+   "question": "Decontamination is needed when:",
+   "options": [
+    "Patient has a cold",
+    "Hazardous material exposure is suspected",
+    "Every trauma call",
+    "Patient is elderly"
+   ],
+   "correct": 1,
+   "explanation": "HazMat exposure requires decontamination before transport when possible.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-042",
+   "module": "Operations",
+   "question": "Radio report to hospital should include:",
+   "options": [
+    "Only patient name",
+    "Age, chief complaint, vitals, treatment, ETA",
+    "Billing code",
+    "Crew lunch order"
+   ],
+   "correct": 1,
+   "explanation": "Concise structured report helps hospital prepare.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-043",
+   "module": "Preparatory",
+   "question": "Quality improvement in EMS means:",
+   "options": [
+    "Punishing mistakes",
+    "Reviewing care to improve the system",
+    "Faster driving",
+    "More paperwork only"
+   ],
+   "correct": 1,
+   "explanation": "QI reviews care to find system improvements.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-044",
+   "module": "Preparatory",
+   "question": "Implied consent applies when a patient:",
+   "options": [
+    "Is conscious and refusing",
+    "Is unresponsive with life threat",
+    "Is a minor with parent present",
+    "Asks for transport"
+   ],
+   "correct": 1,
+   "explanation": "Unresponsive patients with life threats are treated under implied consent.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-045",
+   "module": "Airway",
+   "question": "Cyanosis around lips indicates:",
+   "options": [
+    "Good oxygenation",
+    "Hypoxia",
+    "Fever",
+    "Dehydration only"
+   ],
+   "correct": 1,
+   "explanation": "Blue discoloration signals inadequate oxygenation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-046",
+   "module": "Airway",
+   "question": "A nonrebreather mask is used for:",
+   "options": [
+    "Mild discomfort",
+    "Severe hypoxia needing high-flow oxygen",
+    "Nasal congestion",
+    "Sleep apnea at home"
+   ],
+   "correct": 1,
+   "explanation": "NRB delivers high-concentration oxygen at 10\u201315 L/min.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-047",
+   "module": "Assessment",
+   "question": "Pupils unequal after head injury may indicate:",
+   "options": [
+    "Normal aging only",
+    "Brain injury",
+    "Hypoglycemia",
+    "Allergy"
+   ],
+   "correct": 1,
+   "explanation": "Unequal pupils can signal increased intracranial pressure.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-048",
+   "module": "Assessment",
+   "question": "OPQRST: 'P' means:",
+   "options": [
+    "Pain",
+    "Provocation/palliation",
+    "Pulse",
+    "Past history"
+   ],
+   "correct": 1,
+   "explanation": "Onset, Provocation, Quality, Radiation, Severity, Time.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-049",
+   "module": "Medical",
+   "question": "Nitroglycerin is contraindicated if patient recently took:",
+   "options": [
+    "Aspirin",
+    "Erectile dysfunction medication",
+    "Insulin",
+    "Albuterol"
+   ],
+   "correct": 1,
+   "explanation": "Combining nitrates with PDE5 inhibitors can cause severe hypotension.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-050",
+   "module": "Medical",
+   "question": "Seizure lasting over 5 minutes is:",
+   "options": [
+    "Normal",
+    "Status epilepticus, emergency",
+    "Syncope",
+    "Migraine"
+   ],
+   "correct": 1,
+   "explanation": "Prolonged seizure is a life threat.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-051",
+   "module": "Trauma",
+   "question": "Crepitus and deformity suggest:",
+   "options": [
+    "Sprain",
+    "Fracture",
+    "Bruise",
+    "Infection"
+   ],
+   "correct": 1,
+   "explanation": "Grating and deformity point to fracture.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-052",
+   "module": "Trauma",
+   "question": "Splinting should immobilize:",
+   "options": [
+    "Only the wound",
+    "Joints above and below injury",
+    "Nothing",
+    "Whole body always"
+   ],
+   "correct": 1,
+   "explanation": "Immobilize joints above and below.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-053",
+   "module": "Special Populations",
+   "question": "Apgar is assessed at:",
+   "options": [
+    "1 and 5 minutes after birth",
+    "Only at birth",
+    "1 hour",
+    "Discharge"
+   ],
+   "correct": 0,
+   "explanation": "Apgar at 1 and 5 minutes.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-054",
+   "module": "Operations",
+   "question": "Triage category red means:",
+   "options": [
+    "Minor",
+    "Immediate life threat",
+    "Delayed",
+    "Deceased"
+   ],
+   "correct": 1,
+   "explanation": "Red = immediate.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-055",
+   "module": "Airway",
+   "question": "Stridor indicates obstruction at the:",
+   "options": [
+    "Alveoli",
+    "Upper airway",
+    "Bronchioles",
+    "Pleura"
+   ],
+   "correct": 1,
+   "explanation": "Stridor is an upper-airway sound.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-056",
+   "module": "Medical",
+   "question": "Fruity breath, deep rapid breathing, high glucose suggest:",
+   "options": [
+    "Hypoglycemia",
+    "Diabetic ketoacidosis",
+    "Stroke",
+    "Asthma"
+   ],
+   "correct": 1,
+   "explanation": "Kussmaul breathing and fruity odor fit DKA.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-057",
+   "module": "Trauma",
+   "question": "Battle sign behind ear suggests:",
+   "options": [
+    "Skull base fracture",
+    "Sinusitis",
+    "Ear infection",
+    "Allergy"
+   ],
+   "correct": 0,
+   "explanation": "Mastoid bruising suggests basilar skull fracture.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-058",
+   "module": "Assessment",
+   "question": "GCS eye opening to pain scores:",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "correct": 2,
+   "explanation": "Eye: spontaneous 4, voice 3, pain 2, none 1.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-059",
+   "module": "Medical",
+   "question": "Albuterol primarily:",
+   "options": [
+    "Constricts bronchi",
+    "Dilates bronchi",
+    "Lowers glucose",
+    "Thins blood"
+   ],
+   "correct": 1,
+   "explanation": "Albuterol is a bronchodilator.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-060",
+   "module": "Trauma",
+   "question": "Evisceration care: cover organs with:",
+   "options": [
+    "Dry towel",
+    "Moist sterile dressing, do not push back",
+    "Ice",
+    "Tourniquet"
+   ],
+   "correct": 1,
+   "explanation": "Keep organs moist and covered; never replace them.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-061",
+   "module": "Preparatory",
+   "question": "Negligence requires:",
+   "options": [
+    "Duty, breach, harm, causation",
+    "Only harm",
+    "Only duty",
+    "Intent"
+   ],
+   "correct": 0,
+   "explanation": "All four elements are required.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-062",
+   "module": "Operations",
+   "question": "START triage: walking wounded are:",
+   "options": [
+    "Red",
+    "Yellow",
+    "Green",
+    "Black"
+   ],
+   "correct": 2,
+   "explanation": "Walking = green/minor.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-063",
+   "module": "Special Populations",
+   "question": "Fontanelle bulging in infant may indicate:",
+   "options": [
+    "Dehydration",
+    "Increased intracranial pressure",
+    "Normal sleep",
+    "Hunger"
+   ],
+   "correct": 1,
+   "explanation": "Bulging fontanelle can signal raised ICP.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-064",
+   "module": "Medical",
+   "question": "Cincinnati stroke scale checks:",
+   "options": [
+    "Face, arm, speech",
+    "Pulse, BP, glucose",
+    "Eyes, ears, nose",
+    "Pain, fever, rash"
+   ],
+   "correct": 0,
+   "explanation": "Facial droop, arm drift, speech.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-065",
+   "module": "Airway",
+   "question": "Gurgling respirations need:",
+   "options": [
+    "Suction",
+    "OPA only",
+    "CPR",
+    "Glucose"
+   ],
+   "correct": 0,
+   "explanation": "Gurgling means fluid in airway; suction.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-066",
+   "module": "Trauma",
+   "question": "Flail chest is:",
+   "options": [
+    "One rib broken",
+    "Segment moving paradoxically",
+    "Chest pain only",
+    "Pneumonia"
+   ],
+   "correct": 1,
+   "explanation": "Paradoxical movement defines flail segment.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-067",
+   "module": "Assessment",
+   "question": "Normal adult respiratory rate:",
+   "options": [
+    "8\u201310",
+    "12\u201320",
+    "24\u201330",
+    "30\u201340"
+   ],
+   "correct": 1,
+   "explanation": "Adult normal is 12\u201320/min.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-068",
+   "module": "Medical",
+   "question": "Opioid overdose triad includes:",
+   "options": [
+    "Pinpoint pupils, respiratory depression, decreased consciousness",
+    "Dilated pupils, fever, rash",
+    "Wheeze, cough, fever",
+    "Pain, swelling, redness"
+   ],
+   "correct": 0,
+   "explanation": "Classic opioid toxidrome.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-069",
+   "module": "Trauma",
+   "question": "Sign of tension pneumothorax:",
+   "options": [
+    "Tracheal deviation, severe distress, hypotension",
+    "Mild cough",
+    "Equal breath sounds",
+    "Hypertension only"
+   ],
+   "correct": 0,
+   "explanation": "Tension physiology obstructs venous return.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-070",
+   "module": "Preparatory",
+   "question": "EMT well-being: critical incident stress is best handled by:",
+   "options": [
+    "Ignoring it",
+    "Peer support/debriefing resources",
+    "Alcohol",
+    "Working extra shifts"
+   ],
+   "correct": 1,
+   "explanation": "Use support resources early.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-071",
+   "module": "Operations",
+   "question": "Ambulance driving: lights/sirens do not guarantee:",
+   "options": [
+    "Right of way safety; drive with due regard",
+    "Speed",
+    "Arrival",
+    "Fuel"
+   ],
+   "correct": 0,
+   "explanation": "Due regard is always required.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-072",
+   "module": "Special Populations",
+   "question": "Child abuse red flag:",
+   "options": [
+    "Injury inconsistent with story",
+    "Single bruise on shin",
+    "Fever",
+    "Crying"
+   ],
+   "correct": 0,
+   "explanation": "Inconsistent history is a warning sign.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-073",
+   "module": "Medical",
+   "question": "Heat stroke hallmark:",
+   "options": [
+    "Cool clammy skin",
+    "Hot skin, altered mentation, high temperature",
+    "Shivering",
+    "Bradycardia"
+   ],
+   "correct": 1,
+   "explanation": "Heat stroke is a life threat needing rapid cooling/transport.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-074",
+   "module": "Trauma",
+   "question": "Hypothermia patient handling:",
+   "options": [
+    "Rough movement",
+    "Gentle handling, prevent heat loss",
+    "Hot shower",
+    "Exercise"
+   ],
+   "correct": 1,
+   "explanation": "Rough handling can trigger arrhythmia.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-075",
+   "module": "Airway",
+   "question": "Ventilate adult with pulse but inadequate breathing every:",
+   "options": [
+    "1 second",
+    "About 6 seconds (10/min)",
+    "30 seconds",
+    "2 minutes"
+   ],
+   "correct": 1,
+   "explanation": "Adult ventilation about 10/min.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-076",
+   "module": "Assessment",
+   "question": "Chief complaint is:",
+   "options": [
+    "Diagnosis",
+    "Patient's main problem in their words",
+    "Vital sign",
+    "Treatment"
+   ],
+   "correct": 1,
+   "explanation": "Record what patient reports.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-077",
+   "module": "Medical",
+   "question": "Syncope with chest pain should be treated as:",
+   "options": [
+    "Benign",
+    "Potentially cardiac, transport",
+    "Dehydration only",
+    "Anxiety"
+   ],
+   "correct": 1,
+   "explanation": "Cardiac syncope can be lethal.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-078",
+   "module": "Trauma",
+   "question": "Amputated part care:",
+   "options": [
+    "Freeze directly on ice",
+    "Wrap moist, bag, keep cool not frozen",
+    "Discard",
+    "Tourniquet the part"
+   ],
+   "correct": 1,
+   "explanation": "Preserve part cool and moist, transport with patient.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-079",
+   "module": "Operations",
+   "question": "Patient handoff should be:",
+   "options": [
+    "Vague",
+    "Structured and complete",
+    "Only written",
+    "Skipped if busy"
+   ],
+   "correct": 1,
+   "explanation": "Complete handoff prevents errors.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-080",
+   "module": "Special Populations",
+   "question": "Newborn not breathing after drying/stimulation:",
+   "options": [
+    "Wait 5 minutes",
+    "Begin positive pressure ventilation",
+    "Give oral glucose",
+    "Slap hard"
+   ],
+   "correct": 1,
+   "explanation": "Ventilation is key in newborn resuscitation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-081",
+   "module": "Medical",
+   "question": "Allergic reaction with airway swelling is:",
+   "options": [
+    "Mild",
+    "Anaphylaxis until proven otherwise",
+    "Cold",
+    "Asthma only"
+   ],
+   "correct": 1,
+   "explanation": "Airway involvement = emergency.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-082",
+   "module": "Trauma",
+   "question": "Seat belt sign across abdomen raises concern for:",
+   "options": [
+    "Internal injury",
+    "Sunburn",
+    "Allergy",
+    "Fracture of arm"
+   ],
+   "correct": 0,
+   "explanation": "Belt sign can hide bowel/mesenteric injury.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-083",
+   "module": "Preparatory",
+   "question": "Advance directive/DNR: EMTs should:",
+   "options": [
+    "Ignore always",
+    "Follow valid orders per protocol",
+    "Ask family to decide only",
+    "Start CPR regardless always"
+   ],
+   "correct": 1,
+   "explanation": "Honor valid DNR per protocol/medical control.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-084",
+   "module": "Airway",
+   "question": "Pulse oximetry can be falsely normal in:",
+   "options": [
+    "Carbon monoxide poisoning",
+    "Asthma",
+    "Pneumonia",
+    "Shock"
+   ],
+   "correct": 0,
+   "explanation": "CO binds hemoglobin and fools pulse oximeters.",
+   "source": "Play to Pass NREMT Prep"
+  }
+ ]
+}
