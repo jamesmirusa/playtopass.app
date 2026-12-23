@@ -1,14 +1,14 @@
 {
  "course": "NREMT Prep (EMT)",
- "count": 504,
+ "count": 522,
  "modules": {
-  "Preparatory": 72,
-  "Airway": 72,
-  "Assessment": 72,
-  "Medical": 72,
-  "Trauma": 72,
-  "Special Populations": 72,
-  "Operations": 72
+  "Preparatory": 75,
+  "Airway": 73,
+  "Assessment": 73,
+  "Medical": 75,
+  "Trauma": 77,
+  "Special Populations": 75,
+  "Operations": 74
  },
  "questions": [
   {
@@ -7066,6 +7066,258 @@
    "question": "A patient with a suspected pelvic fracture is hypotensive. In addition to rapid transport, which intervention is most appropriate at the EMT level?",
    "source": "Play to Pass NREMT Prep",
    "id": "NREMT-504"
+  },
+  {
+   "id": "NREMT-505",
+   "module": "Operations",
+   "question": "You are called to a greenhouse for a 38-year-old worker who collapsed while mixing concentrate for a sprayer. A coworker has already carried him outside. He is drooling and tearing heavily, has vomited, and his muscles are twitching. His shirt and trousers are soaked and give off a strong garlic-like smell. The coworker now says his own eyes are burning. What should you do before touching the patient?",
+   "options": [
+    "Suction his mouth and give high-flow oxygen",
+    "Load him quickly and open the cab windows",
+    "Don chemical-proof gear and set up decon",
+    "Drape a clean sheet over his wet clothing"
+   ],
+   "correct": 2,
+   "explanation": "Drooling, tearing, vomiting and muscle twitching in someone soaked with pesticide point to organophosphate poisoning. The liquid is absorbed through skin and its vapor can affect rescuers, as the coworker's burning eyes show. Put on protective equipment suited to the chemical, call for hazardous materials support, and have his clothing removed and his skin washed. Airway suctioning, ventilation and a nerve agent antidote, if your protocol allows it, follow as soon as contact is safe.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-506",
+   "module": "Operations",
+   "question": "A grandstand has partly collapsed at a county fair. You are the first trained responder to begin START triage. About thirty people are scattered over the lawn. Some are sitting up and crying, some are wandering, and several lie still among the boards. The structure has been declared stable, command is established and more units are on the way. What is your first triage action?",
+   "options": [
+    "Call those able to move to one spot",
+    "Open the airway of the nearest silent person",
+    "Check capillary refill on each person in turn",
+    "Bandage the bleeding wounds that you can see"
+   ],
+   "correct": 0,
+   "explanation": "START begins by clearing out the people with minor injuries. Ask everyone who can walk to go to one named place; they are provisionally tagged green and reassessed later. This takes seconds and shows you who is left. Then go to those who did not move, starting where you stand, and check respirations, perfusion and mental status, giving only quick lifesaving care such as opening an airway or stopping major bleeding.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-507",
+   "module": "Trauma",
+   "question": "A 57-year-old man was pinned against a loading dock by a reversing truck. He is drowsy and answers in single words. His breathing is shallow at 36/min. A section of ribs on the right sinks inward as he inhales and bulges out as he exhales. Breath sounds are present on both sides. SpO2 is 83% on a nonrebreather mask at 15 L/min, and pulse is 122/min. What is the most appropriate treatment?",
+   "options": [
+    "Tape bulky dressings tightly around his chest",
+    "Lay a heavy sandbag on the loose rib section",
+    "Keep the mask on and recheck in five minutes",
+    "Assist his breaths with a bag-valve mask now"
+   ],
+   "correct": 3,
+   "explanation": "A segment that moves opposite to the rest of the chest is a flail segment: neighboring ribs are each broken in two or more places. The bruised lung underneath is what makes him hypoxic. Fast shallow breaths, drowsiness and an SpO2 of 83% on high-flow oxygen mean that his own breathing is inadequate, so he needs assisted ventilation with oxygen. Squeeze gently and watch for tension pneumothorax, because pressure can push air through a torn lung.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-508",
+   "module": "Special Populations",
+   "question": "A full-term girl is born in the back seat of a car with your help. The mother is stable. You dry the baby, keep her warm, position her airway and rub her back. Nearly one minute after birth she is limp and takes only occasional gasps. You count a heart rate of 80/min. What should you do next?",
+   "options": [
+    "Begin chest compressions at 3:1",
+    "Ventilate her with a small bag and mask",
+    "Hold oxygen tubing close to her nose",
+    "Go on rubbing her back for a minute more"
+   ],
+   "correct": 1,
+   "explanation": "Most newborns who struggle have a breathing problem, not a heart problem. If a newborn is apneic, gasping or has a heart rate below 100/min after drying, warming and stimulation, start positive-pressure ventilation within the first minute, at 30–60 breaths per minute. A rising heart rate is the best sign that it works. Compressions are added only if the rate stays below 60/min despite effective ventilation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-509",
+   "module": "Medical",
+   "question": "Lifeguards pull a 19-year-old man from the bottom of a hotel pool as you arrive. He was under water for about four minutes. He lies on the deck, unresponsive and not breathing, and you feel no pulse. Foam is coming from his mouth. Your partner is opening the AED, and a bag-valve mask with oxygen is in your hand. How should you begin resuscitation?",
+   "options": [
+    "Two breaths, then cycles of 30:2",
+    "Compressions alone for two minutes",
+    "Abdominal thrusts to clear the water",
+    "Wait for the AED to check the rhythm"
+   ],
+   "correct": 0,
+   "explanation": "Drowning stops the heart by starving it of oxygen, so ventilation matters more than in a sudden cardiac collapse. CPR must include breaths, and trained rescuers may begin with rescue breaths followed by compressions. Give oxygen if you have it. Attach the AED when it is ready, but do not delay CPR for it, because most drowning arrests are not shockable. Do not try to drain water or wipe away all the foam; ventilate through it.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-510",
+   "module": "Airway",
+   "question": "A 64-year-old man who has had a tracheostomy since throat cancer surgery is struggling to breathe at home. He is awake, sweaty and restless. You hear bubbling at the tube with each breath and see thick yellow mucus in its opening. His wife says the machine she uses to clear it broke yesterday. SpO2 is 86%, and the respiratory rate is 32/min. What should you do first?",
+   "options": [
+    "Seal the neck opening and bag via the mouth",
+    "Put a nonrebreather mask over nose and lips",
+    "Pass a soft suction catheter into the stoma",
+    "Pull the tube out and tape gauze over the hole"
+   ],
+   "correct": 2,
+   "explanation": "A person with a tracheostomy breathes through the neck, and the most common emergency is a plug of mucus in the tube. Bubbling, visible secretions and a broken home suction unit tell you the cause. Remove and clean the inner cannula if there is one, then suction with a soft catheter for no more than about 10 seconds, applying suction only while withdrawing. Then give oxygen over the tube, and ventilate through it if his breathing stays inadequate.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-511",
+   "module": "Medical",
+   "question": "A 70-year-old woman collapses in a supermarket. She is pulseless, and your partner is doing compressions. You bare her chest to attach the AED and see a hard, matchbox-sized lump under the skin just below her right collarbone, with a healed scar above it. The upper pad in the diagram would sit exactly on top of the lump. What should you do?",
+   "options": [
+    "Leave the AED off and continue CPR only",
+    "Stick the pad beside the lump, not on it",
+    "Press a strong magnet on it before shocking",
+    "Place the pad on it just as in the drawing"
+   ],
+   "correct": 1,
+   "explanation": "The lump is an implanted pacemaker or defibrillator. It is not a reason to withhold a shock. A pad directly over the metal case can block current from reaching the heart and damage the device, so move the pad to clear skin next to it, or use front-and-back placement. Do this without pausing compressions, and let the AED analyze as usual.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-512",
+   "module": "Special Populations",
+   "question": "A 59-year-old woman with kidney failure feels weak after missing her last dialysis session. She is alert. On her left forearm you see a thick, winding vessel under the skin, and when you rest your fingers on it, you feel a steady buzzing. The right arm looks normal. You are ready to take her blood pressure. Where should you place the cuff?",
+   "options": [
+    "Left forearm, below the vessel",
+    "Left upper arm, above the vessel",
+    "Either side, if inflated slowly",
+    "Right upper arm, the usual site"
+   ],
+   "correct": 3,
+   "explanation": "The buzzing vessel is an arteriovenous fistula, the surgical connection that dialysis needles go into. Squeezing that arm with a cuff or tourniquet can slow the flow, clot the fistula and leave her without access. Use the other arm. The buzz, called a thrill, is normal; its absence suggests a clot and is worth reporting. A tourniquet on that arm is justified only for life-threatening bleeding that direct pressure cannot stop.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-513",
+   "module": "Assessment",
+   "question": "You are transporting a 45-year-old man who fell from a ladder. He is pale and sweaty, his pulse is 128/min and his blood pressure is 88/56 mm Hg. You have finished the primary assessment, controlled the bleeding, given oxygen and covered him with blankets. The trauma center is 25 minutes away. How often should you repeat his assessment and vital signs?",
+   "options": [
+    "At least every 5 minutes",
+    "Every 15 minutes or so",
+    "Once, just before arrival",
+    "Only if he feels worse"
+   ],
+   "correct": 0,
+   "explanation": "Reassessment shows trends that a single set of numbers cannot. Repeat the primary assessment, vital signs, the main complaint and a check of your treatments at least every 5 minutes in an unstable patient and every 15 minutes in a stable one. Low blood pressure, a fast pulse and pale, sweaty skin make this man unstable. Write down each set with its time so that the trauma team can see the direction he is heading.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-514",
+   "module": "Trauma",
+   "question": "A 26-year-old man was slashed across the belly with a broken bottle. The scene is secure. He is alert, his pulse is 104/min and his blood pressure is 118/74 mm Hg. A loop of bowel the size of a fist sticks out of the wound. It is pink and is not bleeding. How should you care for the exposed bowel?",
+   "options": [
+    "Rinse it and gently push it back inside",
+    "Pack dry gauze firmly around and over it",
+    "Cover with wet gauze, then plastic wrap",
+    "Leave it open to the air and watch it closely"
+   ],
+   "correct": 2,
+   "explanation": "Exposed bowel dries out, cools and becomes infected quickly. Cover it with a sterile dressing moistened with sterile saline, then an airtight layer such as plastic wrap to hold in moisture and warmth. Do not push it back, because that can injure it and carry dirt into the abdomen. If no leg or spinal injury prevents it, bend his knees to relax the abdominal muscles, keep him warm, give nothing by mouth and transport to a trauma center.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-515",
+   "module": "Trauma",
+   "question": "A 33-year-old roofer slipped and landed on a stack of materials. A steel rod about 30 cm long is stuck in the middle of his right thigh. Blood oozes slowly around it. The foot is warm with a strong pulse, and he can wiggle his toes. The rod is loose at its outer end and moves when he shifts. What is the best way to manage the rod?",
+   "options": [
+    "Draw it out slowly, then press on the wound",
+    "Brace it with thick padding as it is",
+    "Push it farther in until it stops wobbling",
+    "Put a tourniquet on, then work the rod free"
+   ],
+   "correct": 1,
+   "explanation": "An impaled object may be plugging the vessel it has cut, so removing it can start severe bleeding, and movement tears more tissue. Leave it in, expose the wound, control bleeding with pressure around the object rather than on it, and build up bulky dressings that hold it still. Then immobilize the leg and recheck the distal pulse. Removal in the field is considered only when the object blocks the airway or prevents CPR or necessary transport.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-516",
+   "module": "Special Populations",
+   "question": "A 30-year-old woman at 38 weeks felt a gush of fluid and called 911. When you look, a glistening, pulsating loop of cord hangs from the vagina, and no part of the baby is visible. She has contractions every four minutes. The nearest hospital with an obstetric unit is 12 minutes away. What is the most important action?",
+   "options": [
+    "Lift the baby's head off the loop by hand",
+    "Tuck the loop back up into the birth canal",
+    "Clamp the loop twice and cut in between",
+    "Ask her to bear down with every contraction"
+   ],
+   "correct": 0,
+   "explanation": "With a prolapsed cord, the baby's head presses the cord against the pelvis and cuts off its own oxygen. Insert two gloved fingers and push the presenting part up, away from the cord, and hold it there until the hospital takes over. Place the mother with her hips raised or in the knee-chest position, give oxygen, cover the exposed cord with a moist sterile dressing, handle it as little as possible, and transport rapidly with early notification.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-517",
+   "module": "Trauma",
+   "question": "A 22-year-old skier hit a tree with his left thigh. The middle of the thigh is swollen, bent and very painful. The skin is intact. His hip, knee, lower leg and ankle are not tender, and the foot is warm with a good pulse. He is alert, his pulse is 98/min and his blood pressure is 124/78 mm Hg. You find no other injuries. Which device is most appropriate for this injury?",
+   "options": [
+    "Pelvic binder at hip level",
+    "Pillow wrapped at the ankle",
+    "Short board behind the knee",
+    "Traction splint on leg"
+   ],
+   "correct": 3,
+   "explanation": "A swollen, bent middle thigh with a painless hip and knee suggests an isolated fracture of the femoral shaft. The large thigh muscles go into spasm and pull the bone ends past each other, causing pain and bleeding into the thigh. A traction splint pulls steadily along the limb, realigns the bone and limits both. Check pulse, movement and sensation before and after. Do not use it if the hip, pelvis, knee, lower leg or ankle is injured.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-518",
+   "module": "Medical",
+   "question": "A 71-year-old man with emphysema has had worsening shortness of breath for two days, with more cough and green sputum. He sits upright, purses his lips and speaks in short phrases. He is alert. Respirations are 26/min with wheezes on both sides, and SpO2 is 81% on room air. His daughter warns you, \"Don't give him oxygen, it will stop his breathing.\" What is the best approach to oxygen for this patient?",
+   "options": [
+    "None, since it may stop his breathing",
+    "Enough to reach an SpO2 of 88–92%",
+    "Full flow until the SpO2 reads 100%",
+    "Only if he loses consciousness on the way"
+   ],
+   "correct": 1,
+   "explanation": "Severe hypoxia kills faster than extra carbon dioxide, so a hypoxic patient with COPD always gets oxygen. Too much can raise his carbon dioxide level, so titrate: start low, adjust to an SpO2 of 88–92%, and watch his alertness and breathing. If he tires or becomes drowsy, assist ventilation. Help with his prescribed bronchodilator, or use CPAP if your protocol allows and he meets the criteria.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-519",
+   "module": "Trauma",
+   "question": "A 40-year-old motorcyclist was thrown into a guardrail. He is confused, his skin is cold and his pulse is 134/min and weak. His abdomen is rigid. He also has a bent forearm and many scrapes. You have opened his airway, given oxygen and stopped the bleeding from his leg. He is not trapped, and a trauma center is 15 minutes away. What is the best plan now?",
+   "options": [
+    "Splint the arm and clean every scrape here",
+    "Record two full sets of vital signs on site",
+    "Leave quickly and do the rest on the road",
+    "Stay and wait for a paramedic to reach you"
+   ],
+   "correct": 2,
+   "explanation": "Cold skin, confusion, a weak fast pulse and a rigid abdomen point to internal bleeding, which only surgery can stop. On scene, do only what keeps him alive: airway, breathing, major bleeding and spinal motion restriction if indicated. The usual goal is to leave within about 10 minutes of arrival. The secondary assessment, vital signs, warming and splinting continue on the way. If advanced life support would help, meet it en route instead of waiting.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-520",
+   "module": "Preparatory",
+   "question": "While cleaning up after a call, you are stuck in the thumb by a used lancet that someone left in the blankets. It went through your glove and there is a small drop of blood. The patient has already been handed over at the emergency department. Your partner says it is probably nothing and wants to clear for the next call. What should you do first?",
+   "options": [
+    "Rinse the thumb well with soap and water",
+    "Squeeze the thumb hard to force blood out",
+    "Soak the thumb in bleach for ten minutes",
+    "Bandage it and tell someone after the shift"
+   ],
+   "correct": 0,
+   "explanation": "Take off the glove and wash the puncture with soap and water right away. Then report the exposure immediately, following your agency's exposure control plan, and get a medical evaluation without waiting for the end of the shift. HIV prophylaxis works best when started within hours, and hepatitis B protection may also be needed. You are still at the hospital, so testing of the source patient can be arranged. Put sharps straight into a puncture-proof container to prevent this.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-521",
+   "module": "Preparatory",
+   "question": "Joggers find a man of about 50 lying beside a park path. He does not respond to voice or pain, and his breathing is slow and noisy. He carries no identification, medical bracelet or papers, and nobody nearby knows him. A bystander asks whether you are allowed to treat him \"without his permission.\" On what basis may you treat him?",
+   "options": [
+    "Expressed consent given by the bystander",
+    "A court order that you request by phone",
+    "Written approval from his closest relative",
+    "Implied consent, as in any such emergency"
+   ],
+   "correct": 3,
+   "explanation": "When an adult cannot decide for himself and faces a threat to life or health, the law assumes that a reasonable person would want help. This is implied consent. It lets you assess, treat and transport him without delay. It ends if he wakes with decision-making capacity: then you need his expressed consent, and he may refuse. It does not apply if you know of a valid refusal or a do-not-resuscitate order that covers the situation.",
+   "source": "Play to Pass NREMT Prep"
+  },
+  {
+   "id": "NREMT-522",
+   "module": "Preparatory",
+   "question": "A 76-year-old woman with heart failure lives on the third floor of a building with no elevator. She is alert and mildly short of breath, which gets worse when she lies down. Her vital signs are stable. The stairwell is narrow with tight turns. She has no injuries, and you have a full set of equipment and enough help. Which device is best for bringing her down?",
+   "options": [
+    "Long backboard with straps",
+    "Stair chair with a track",
+    "Scoop stretcher, laid flat",
+    "Blanket drag on the steps"
+   ],
+   "correct": 1,
+   "explanation": "A stair chair keeps her upright, which eases breathing in heart failure, fits through tight turns and lets the crew lift with their legs while the track carries part of the weight. Secure all straps, warn her not to grab the rail, face her as you go down and have a spotter behind the lower rescuer. Use another device if she needs CPR, has a suspected spinal injury or cannot sit up. Do not let her walk down, because exertion strains the heart.",
+   "source": "Play to Pass NREMT Prep"
   }
  ]
 }
