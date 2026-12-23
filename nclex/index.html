@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NCLEX-RN Prep — Play to Pass Academy</title>
+<meta name="description" content="NCLEX-RN prep in the Play to Pass Academy: original NGN-style questions, clinical case quests, rating and titles. Start free, no sign-up.">
+<link rel="canonical" href="https://playtopass.app/nclex/">
+<link rel="stylesheet" href="/academy.css">
+<style>
+body{margin:0;color:#f3f5ff;font:400 17px/1.6 system-ui,sans-serif;background:radial-gradient(1000px 500px at 50% -10%,#16296b,#050b24 60%)}
+.wrap{max-width:880px;margin:auto;padding:28px 18px 60px}
+.crest{text-align:center;color:#f3d27a;letter-spacing:.35em;font-size:11px;font-weight:700}
+h1{text-align:center;font-size:clamp(28px,6vw,46px);margin:.3em 0;color:#fff}
+.sub{text-align:center;color:#aab3dd;max-width:640px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:26px 0}
+.mod{border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:14px;background:rgba(10,23,63,.7)}
+.mod b{color:#f3d27a;display:block}
+.card{border:1px solid rgba(212,175,55,.45);border-radius:18px;padding:22px;background:linear-gradient(180deg,rgba(16,32,84,.92),rgba(5,11,36,.96));box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.hud{display:flex;justify-content:space-between;color:#f3d27a;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:#fff;font:inherit;cursor:pointer}
+.opt.ok{border-color:#2fd3c0;background:rgba(47,211,192,.15)}.opt.bad{border-color:#ff6b6b;background:rgba(255,107,107,.14)}
+.btn{background:linear-gradient(180deg,#f3d27a,#c9971f);color:#1a1200;border:0;border-radius:12px;padding:14px 22px;font-weight:800;cursor:pointer}
+a{color:#f3d27a}.exp{color:#cdd6ff}
+</style></head><body><div class="wrap">
+<div class="crest">PLAY TO PASS ACADEMY · HOSPITAL &amp; MEDICAL TRAINING HALL</div>
+<h1>NCLEX Prep <small>(RN)</small></h1>
+<p class="sub">Clinical case quests for the NCLEX-RN exam, built the way subscribers asked: safe and effective care, health promotion, psychosocial integrity and physiological integrity, in Next Generation NCLEX clinical-judgment style. Original Play to Pass questions with a rationale for every answer. One Pro opens every course.</p>
+<div class="grid" id="mods"></div>
+<div class="card"><div class="hud"><span>Clinical Case Quest</span><span id="prog"></span><span id="score"></span></div>
+<h2 id="q">Loading quest…</h2><div id="opts"></div><p class="exp" id="exp"></p>
+<button class="btn" id="next" hidden>Next case →</button>
+<p><a href="/app/?course=nclex">Open the full course in the app →</a> · <a href="/">All courses</a></p></div>
+<p class="sub" style="margin-top:22px">Rating starts at 1000. Titles: Nursing Student → Clinical Trainee → Safe Nurse → Charge Nurse → Clinical Expert → Master Clinician. Mock exam in the app mirrors NCLEX length and timing.</p>
+</div><script>
+let Q=[],i=0,score=0,answered=0;
+fetch('/nclex/questions.json').then(r=>r.json()).then(d=>{Q=d.questions.sort(()=>Math.random()-.5);
+document.getElementById('mods').innerHTML=Object.entries(d.modules).map(([m,n])=>`<div class="mod"><b>${m}</b>${n} questions</div>`).join('');show();});
+function show(){const q=Q[i];document.getElementById('prog').textContent=`Case ${i+1} / ${Q.length} · ${q.module}`;
+document.getElementById('score').textContent=`Rating ${1000+score*16}`;
+document.getElementById('q').textContent=q.question;document.getElementById('exp').textContent='';
+document.getElementById('next').hidden=true;
+document.getElementById('opts').innerHTML=q.options.map((o,j)=>`<button class="opt" data-j="${j}">${'ABCD'[j]}. ${o}</button>`).join('');
+document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;answered++;
+document.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===q.correct)x.classList.add('ok');else if(k===j)x.classList.add('bad')});
+if(j===q.correct)score++;document.getElementById('exp').textContent=q.explanation;
+document.getElementById('score').textContent=`Rating ${1000+score*16} · ${score}/${answered} correct`;
+document.getElementById('next').hidden=false;});}
+document.getElementById('next').onclick=()=>{i=(i+1)%Q.length;show()};
+</script></body></html>
