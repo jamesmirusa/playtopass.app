@@ -1,14 +1,14 @@
 {
   "course": "NREMT Prep (EMT)",
-  "count": 1362,
+  "count": 1599,
   "modules": {
-    "Preparatory": 195,
-    "Airway": 193,
-    "Assessment": 193,
-    "Medical": 195,
-    "Trauma": 197,
-    "Special Populations": 195,
-    "Operations": 194
+    "Preparatory": 238,
+    "Airway": 214,
+    "Assessment": 231,
+    "Medical": 227,
+    "Trauma": 228,
+    "Special Populations": 223,
+    "Operations": 238
   },
   "questions": [
     {
@@ -19077,6 +19077,3324 @@
         "Move to fresh air, remove the vehicle from service, and seek evaluation for possible carbon monoxide exposure"
       ],
       "question": "Both crew members develop headache and nausea while idling in the ambulance with a suspected exhaust leak. What is the best action?",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1363",
+      "module": "Preparatory",
+      "question": "A man collapses outside an ambulance station. His family later sues the on-duty crew for negligence. Which fact best supports the element called duty to act?",
+      "options": [
+        "The man's condition worsened after the call",
+        "The crew was on duty and was asked to help",
+        "The crew skipped a step required by protocol",
+        "Earlier care would have prevented the harm"
+      ],
+      "correct": 1,
+      "explanation": "Duty to act is the legal obligation to respond and give care, and an on-duty crew that is asked for help normally has it. A skipped protocol step shows breach of duty, which is a separate element.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1365",
+      "module": "Preparatory",
+      "question": "An EMT applies a splint too tightly and does not recheck the hand. The patient is left with permanent numbness in the fingers. In a negligence claim, the permanent numbness represents which element?",
+      "options": [
+        "Causation",
+        "Breach of duty",
+        "Duty to act",
+        "Damages"
+      ],
+      "correct": 3,
+      "explanation": "Damages are the actual injury or loss that the patient suffered, here the permanent numbness. The tight splint and the missed recheck are the breach of duty. Causation is the link between that breach and the injury.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1366",
+      "module": "Preparatory",
+      "question": "An EMT delays oxygen that the protocol calls for in a severely hypoxic patient, who then goes into cardiac arrest. An expert testifies that the delay led to the arrest. This testimony addresses which element of negligence?",
+      "options": [
+        "Causation",
+        "Damages",
+        "Duty to act",
+        "Breach of duty"
+      ],
+      "correct": 0,
+      "explanation": "Causation is the link between the breach of duty and the harm. The delay itself is the breach, and the cardiac arrest is the harm. The expert is connecting the two.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1369",
+      "module": "Preparatory",
+      "question": "A 6-year-old girl has a painful, deformed forearm after a fall. She is alert and her vital signs are stable. Her mother is standing beside her. Whose permission do you need before you splint the arm?",
+      "options": [
+        "The child's, because she is alert",
+        "No one's, because she is a minor",
+        "The mother's, as the child's parent",
+        "The medical director's, by phone"
+      ],
+      "correct": 2,
+      "explanation": "A parent or legal guardian who is present gives consent for a young child. Implied consent for a minor applies when the child needs emergency care and no parent or guardian can be reached.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1370",
+      "module": "Preparatory",
+      "question": "A court has ordered a psychiatric evaluation for a 40-year-old man. He is alert and calm but says that he does not want to go. Police are on scene with the signed order. What gives your crew the authority to transport him?",
+      "options": [
+        "Implied consent",
+        "Expressed consent",
+        "His family's request",
+        "The court order"
+      ],
+      "correct": 3,
+      "explanation": "A valid court order allows transport even though the patient objects. Some textbooks call this involuntary consent. Implied consent does not fit, because he is awake, able to answer and openly refusing. Follow local protocol and work with the police.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1374",
+      "module": "Preparatory",
+      "question": "A CT image shows a slice taken parallel to the body's midline but about 5 cm to the left of it. Which plane is this?",
+      "options": [
+        "Parasagittal plane",
+        "Midsagittal plane",
+        "Transverse plane",
+        "Frontal (coronal) plane"
+      ],
+      "correct": 0,
+      "explanation": "A parasagittal plane runs parallel to the midline but off to one side, so it divides the body into unequal left and right parts. The midsagittal plane lies exactly on the midline.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1375",
+      "module": "Preparatory",
+      "question": "A patient has two cuts on the left arm, one just below the shoulder and one at the wrist. In relation to the cut at the wrist, the cut near the shoulder is:",
+      "options": [
+        "Distal",
+        "Proximal",
+        "Inferior",
+        "Deep"
+      ],
+      "correct": 1,
+      "explanation": "Proximal means closer to the trunk or to the point where the limb attaches. The wrist cut is distal to the one near the shoulder.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1378",
+      "module": "Preparatory",
+      "question": "You find a puncture wound in the center of a patient's calf. In your report, the wound is on which surface of the lower leg?",
+      "options": [
+        "Anterior",
+        "Plantar",
+        "Posterior",
+        "Lateral"
+      ],
+      "correct": 2,
+      "explanation": "The calf is on the back of the lower leg, and posterior means toward the back of the body. The shin is on the anterior surface, and plantar refers to the sole of the foot.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1380",
+      "module": "Preparatory",
+      "question": "You feel a patient's radial pulse. Contraction of which heart chamber produces that pulse wave?",
+      "options": [
+        "Right ventricle",
+        "Left atrium",
+        "Right atrium",
+        "Left ventricle"
+      ],
+      "correct": 3,
+      "explanation": "The left ventricle pumps oxygen-rich blood into the aorta, and the pressure wave travels to the arteries of the arm. The right ventricle pumps only to the lungs.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1381",
+      "module": "Preparatory",
+      "question": "Blood that has delivered its oxygen to the body returns through the superior and inferior venae cavae. Which heart chamber does it enter first?",
+      "options": [
+        "Right ventricle",
+        "Right atrium",
+        "Left atrium",
+        "Left ventricle"
+      ],
+      "correct": 1,
+      "explanation": "The venae cavae empty into the right atrium. The blood then passes through the tricuspid valve into the right ventricle, which pumps it to the lungs.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1382",
+      "module": "Preparatory",
+      "question": "A large blood clot lodges in the pulmonary arteries. Which heart chamber must now pump against the blockage?",
+      "options": [
+        "Right ventricle",
+        "Right atrium",
+        "Left ventricle",
+        "Left atrium"
+      ],
+      "correct": 0,
+      "explanation": "The right ventricle pumps blood through the pulmonary arteries to the lungs, so a large pulmonary embolism puts a sudden strain on it. The left ventricle pumps into the aorta.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1383",
+      "module": "Preparatory",
+      "question": "During normal inhalation, air passes through the larynx. Which structure does it enter next?",
+      "options": [
+        "Pharynx",
+        "Esophagus",
+        "Trachea",
+        "Bronchioles"
+      ],
+      "correct": 2,
+      "explanation": "The trachea starts just below the larynx and carries air to the mainstem bronchi. The pharynx lies above the larynx, and the esophagus carries food and liquid to the stomach.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1389",
+      "module": "Preparatory",
+      "question": "A frightened patient has a fast pulse, wide pupils and sweaty skin, partly because of epinephrine released into the blood. Which endocrine organ released it?",
+      "options": [
+        "The thyroid gland",
+        "The pituitary gland",
+        "The pancreas",
+        "The adrenal glands"
+      ],
+      "correct": 3,
+      "explanation": "The adrenal glands sit on top of the kidneys. Their inner part, the medulla, releases epinephrine and norepinephrine during stress. Thyroid hormone also affects metabolism, but it is not the rapid stress hormone.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1390",
+      "module": "Preparatory",
+      "question": "Which small gland at the base of the brain releases hormones that control the thyroid and adrenal glands?",
+      "options": [
+        "Pineal gland",
+        "Pituitary gland",
+        "Parathyroid gland",
+        "Thymus gland"
+      ],
+      "correct": 1,
+      "explanation": "The pituitary gland releases hormones that act on several other glands, including the thyroid and the adrenal glands. The pineal gland is also in the brain, but it releases melatonin.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1392",
+      "module": "Preparatory",
+      "question": "A nurse places a tablet between a patient's cheek and gum and leaves it there to dissolve. Which route of administration is this?",
+      "options": [
+        "Buccal",
+        "Sublingual",
+        "Transdermal",
+        "Intranasal"
+      ],
+      "correct": 0,
+      "explanation": "Buccal medication is absorbed through the lining of the cheek. Sublingual medication also dissolves in the mouth, but it is placed under the tongue.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1393",
+      "module": "Preparatory",
+      "question": "A needle passes through the skin and the fat beneath it, and the drug is deposited in the vastus lateralis of the thigh. Which route of administration is this?",
+      "options": [
+        "Subcutaneous",
+        "Intradermal",
+        "Intramuscular",
+        "Intravenous"
+      ],
+      "correct": 2,
+      "explanation": "The vastus lateralis is a large thigh muscle, so the injection is intramuscular. A subcutaneous injection stops in the fatty tissue under the skin.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1394",
+      "module": "Preparatory",
+      "question": "A wheezing patient breathes in albuterol as a fine mist from a small-volume nebulizer. By which route is the drug given?",
+      "options": [
+        "Intranasal",
+        "Buccal",
+        "Sublingual",
+        "Inhalation"
+      ],
+      "correct": 3,
+      "explanation": "A nebulizer turns liquid medication into a mist that is inhaled into the lungs, so the route is inhalation. An intranasal drug is sprayed into the nose and absorbed through its lining.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1395",
+      "module": "Preparatory",
+      "question": "Two brothers each have a prescribed inhaler on the kitchen table. Before you assist one of them, you compare the patient name on the pharmacy label with the name he gives you. Which right of medication administration are you checking?",
+      "options": [
+        "Right medication",
+        "Right patient",
+        "Right dose",
+        "Right time"
+      ],
+      "correct": 1,
+      "explanation": "Matching the patient name on the label to the person in front of you confirms that the drug was prescribed for him. Reading the name of the drug is a separate check, the right medication.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1396",
+      "module": "Preparatory",
+      "question": "Medical direction orders 324 mg of chewable aspirin. You read that each tablet is 81 mg and count out four tablets. Which right of medication administration are you checking?",
+      "options": [
+        "Right dose",
+        "Right route",
+        "Right patient",
+        "Right medication"
+      ],
+      "correct": 0,
+      "explanation": "Comparing the tablet strength and the number of tablets with the order confirms the right dose: four tablets of 81 mg make 324 mg. The right medication check is reading the label to be sure that it is aspirin.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1397",
+      "module": "Preparatory",
+      "question": "You are asked to assist a patient with prescribed nitroglycerin. Several pill bottles are on the table, and you read the drug name on each label until you find it. Which right of medication administration are you checking?",
+      "options": [
+        "Right patient",
+        "Right dose",
+        "Right medication",
+        "Right time"
+      ],
+      "correct": 2,
+      "explanation": "Reading the drug name on the label confirms the right medication. You must still check that the bottle belongs to this patient, that it is not expired, and that the dose and timing are correct.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1398",
+      "module": "Preparatory",
+      "question": "Your protocol allows a repeat dose of nitroglycerin every 5 minutes if chest pain continues and blood pressure stays adequate. Your partner reaches for the next dose, but you see that only 2 minutes have passed. Which right of medication administration does this protect?",
+      "options": [
+        "Right dose",
+        "Right route",
+        "Right patient",
+        "Right time"
+      ],
+      "correct": 3,
+      "explanation": "The right time includes the interval between repeat doses. Giving the next dose early could drop the blood pressure even though the amount in each dose is correct.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1400",
+      "module": "Preparatory",
+      "question": "A patient has a large abscess on the thigh. Pus is soaking through the dressing and cannot be contained. In addition to standard precautions, which precautions apply?",
+      "options": [
+        "Droplet precautions",
+        "Contact precautions",
+        "Airborne precautions",
+        "Protective isolation"
+      ],
+      "correct": 1,
+      "explanation": "The CDC recommends contact precautions, with gown and gloves, while a wound has drainage that a dressing cannot contain. Droplet precautions are for infections spread by respiratory droplets, such as meningococcal disease.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1406",
+      "module": "Preparatory",
+      "question": "A woman returned 4 days ago from a tropical region where she had many mosquito bites. She has a high fever, pain behind the eyes, severe muscle and joint aches, and a rash. Which illness fits best?",
+      "options": [
+        "Dengue fever",
+        "Lyme disease",
+        "Influenza",
+        "Hepatitis A"
+      ],
+      "correct": 0,
+      "explanation": "Dengue is spread by mosquitoes and causes fever, headache, pain behind the eyes, muscle and joint pain, and often a rash. Influenza also causes fever and aches, but it is not spread by mosquitoes and rarely causes a rash. Malaria can look similar, so the hospital needs to know her travel history.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1407",
+      "module": "Preparatory",
+      "question": "Your ambulance is the first unit at a house fire. Smoke is pushing from the eaves, and a neighbor says that a man may still be inside. No firefighters have arrived yet. What should you do?",
+      "options": [
+        "Go in low with a flashlight and search the rooms closest to the front door",
+        "Put on an N95 respirator and go in while your partner waits at the door",
+        "Stay at a safe distance and report the possible victim to the fire crews",
+        "Open the doors and windows to let the smoke out before you go in"
+      ],
+      "correct": 2,
+      "explanation": "Only firefighters with proper training, protective gear and breathing apparatus should enter. Tell them at once that someone may be inside. An N95 does not protect against toxic gases or low oxygen, and opening doors and windows can make the fire grow quickly.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1419",
+      "module": "Preparatory",
+      "question": "Which entry in a patient care report is subjective information?",
+      "options": [
+        "Blood pressure of 96/60",
+        "Swelling of the left ankle",
+        "Skin pale and moist",
+        "Pain rated 8 out of 10"
+      ],
+      "correct": 3,
+      "explanation": "Subjective information is what the patient feels and tells you, such as a pain rating. Blood pressure, swelling and skin signs are objective, because you can measure or observe them.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1424",
+      "module": "Preparatory",
+      "question": "A 58-year-old man with diabetes is sweaty and confused, with slurred speech. His glucose is 40 mg/dL. He is awake and can swallow, but he mumbles that he wants you to leave. What is the best next step?",
+      "options": [
+        "Have him sign a refusal form and leave him with his family",
+        "Give oral glucose per protocol, then reassess his capacity",
+        "Accept the refusal, because he is an adult who can speak",
+        "Wait outside for the police before you start any treatment"
+      ],
+      "correct": 1,
+      "explanation": "Low blood glucose is causing his confusion, so he does not have the capacity to refuse right now. Treat the cause and then reassess. If he cannot or will not take glucose safely, request ALS and contact medical direction. Being an adult who can speak does not prove capacity.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1430",
+      "module": "Preparatory",
+      "question": "An EMT holds a current National Registry certification and a license in one state. She moves to another state and wants to work for an ambulance service there. What does she need before she treats patients?",
+      "options": [
+        "Legal authorization to practice in the new state",
+        "A letter from her previous medical director",
+        "A complete new EMT course in the new state",
+        "Nothing more, because national certification is enough"
+      ],
+      "correct": 0,
+      "explanation": "Each state decides who may practice there, usually by issuing its own license. National Registry certification shows that she met a national standard, but by itself it does not give legal permission to work. Many states accept it as part of the application.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1433",
+      "module": "Preparatory",
+      "question": "At the start of a shift, your partner smells of alcohol and has slurred speech. A call comes in. What should you do?",
+      "options": [
+        "Drive yourself and let your partner provide the patient care",
+        "Take the call and talk with your partner privately afterward",
+        "Keep your partner off the call and notify a supervisor now",
+        "Say nothing this time and watch for a second episode"
+      ],
+      "correct": 2,
+      "explanation": "A provider who may be impaired must not drive or treat patients, so the supervisor has to know before the call is taken. Letting your partner give care still puts the patient at risk. Slurred speech can also come from a medical problem, so your partner should be checked.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1435",
+      "module": "Preparatory",
+      "question": "An EMS agency visits older residents who have never fallen. Crews remove loose rugs and suggest grab bars in the bathroom. This work is an example of:",
+      "options": [
+        "Secondary prevention",
+        "Tertiary prevention",
+        "Quality improvement",
+        "Primary prevention"
+      ],
+      "correct": 3,
+      "explanation": "Primary prevention acts before an injury or illness happens. Secondary prevention finds and treats a problem early, and tertiary prevention limits disability after it has occurred.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1436",
+      "module": "Preparatory",
+      "question": "A study of a new treatment was done in a large city where transport takes less than 10 minutes. Your rural service often transports for 50 minutes. What is the main concern before your service relies on the results?",
+      "options": [
+        "The patients were not chosen at random",
+        "The results may not apply to your setting",
+        "The study must have been retrospective",
+        "The results were probably due to chance"
+      ],
+      "correct": 1,
+      "explanation": "Generalizability, also called external validity, is how well results apply to other places and patients. A short city transport is very different from a 50-minute rural one. Nothing in the description tells you how patients were chosen or whether the results were due to chance.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1437",
+      "module": "Preparatory",
+      "question": "Researchers enroll stroke patients on the day of their emergency and follow them for the next 12 months, recording outcomes as they happen. What type of study is this?",
+      "options": [
+        "Prospective study",
+        "Retrospective study",
+        "Cross-sectional study",
+        "Case report"
+      ],
+      "correct": 0,
+      "explanation": "A prospective study enrolls people first and then collects data going forward in time. A retrospective study looks back at records of events that have already happened.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1438",
+      "module": "Preparatory",
+      "question": "In a study of two leg splints, a computer assigns each patient by chance to one of the splints. Outcomes in the two groups are then compared. What type of study is this?",
+      "options": [
+        "Prospective cohort study",
+        "Retrospective medical chart review",
+        "Randomized controlled trial",
+        "Case series"
+      ],
+      "correct": 2,
+      "explanation": "Assigning patients by chance is what defines a randomized controlled trial. A cohort study also follows and compares groups, but the researchers do not assign the treatment.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1439",
+      "module": "Preparatory",
+      "question": "A patient's chart says that she had bradypnea after surgery. The prefix tells you that her breathing was:",
+      "options": [
+        "Fast",
+        "Painful",
+        "Absent",
+        "Slow"
+      ],
+      "correct": 3,
+      "explanation": "Brady- means slow, so bradypnea is an abnormally slow breathing rate. Tachy- means fast, and a- in apnea means absent.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1443",
+      "module": "Preparatory",
+      "question": "On a cold day, blood vessels in the skin narrow and the muscles shiver, which keeps core temperature close to normal. This ability to keep internal conditions stable is called:",
+      "options": [
+        "Metabolism",
+        "Homeostasis",
+        "Diffusion",
+        "Osmosis"
+      ],
+      "correct": 1,
+      "explanation": "Homeostasis is the way the body keeps conditions such as temperature, pH and glucose within a narrow range. Metabolism is the sum of the chemical reactions in the body. It produces heat but is not the control process itself.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1444",
+      "module": "Preparatory",
+      "question": "After blood loss, pressure sensors in the aorta and carotid arteries detect a falling blood pressure. Which response helps keep blood flowing to the heart and brain?",
+      "options": [
+        "Faster heart rate and narrowed blood vessels",
+        "Faster heart rate and widened blood vessels",
+        "Slower heart rate and narrowed blood vessels",
+        "Slower heart rate and widened blood vessels"
+      ],
+      "correct": 0,
+      "explanation": "The sensors, called baroreceptors, trigger a sympathetic response. The heart beats faster and the blood vessels narrow, which supports blood pressure. This is why early shock causes a fast pulse and pale, cool skin. Widened vessels would lower the pressure further.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1445",
+      "module": "Preparatory",
+      "question": "In shock, cells that do not get enough oxygen switch to anaerobic metabolism. Which substance builds up and makes the blood more acidic?",
+      "options": [
+        "Bicarbonate",
+        "Hemoglobin",
+        "Lactic acid",
+        "Glucose"
+      ],
+      "correct": 2,
+      "explanation": "Anaerobic metabolism produces lactic acid, which contributes to the acidosis of shock. Bicarbonate does the opposite: it buffers acid in the blood.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1446",
+      "module": "Preparatory",
+      "question": "Which term describes the flow of blood through the capillaries that brings oxygen to the tissues and removes waste?",
+      "options": [
+        "Ventilation",
+        "Oxygenation",
+        "Inhalation",
+        "Perfusion"
+      ],
+      "correct": 3,
+      "explanation": "Perfusion is the circulation of blood through the tissues in amounts that meet their needs. Oxygenation is the loading of oxygen into the blood. Blood can be well oxygenated while perfusion is poor, as in shock.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1448",
+      "module": "Preparatory",
+      "question": "A patient receiving chemotherapy has a very low count of one blood component and is at high risk of serious infection. Which component is low?",
+      "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Plasma"
+      ],
+      "correct": 1,
+      "explanation": "White blood cells defend the body against infection. A low red cell count reduces oxygen delivery, and a low platelet count causes bleeding.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1449",
+      "module": "Preparatory",
+      "question": "A patient bleeds for a long time after a minor cut. Which blood component normally gathers at the injured vessel first and forms a plug?",
+      "options": [
+        "Hemoglobin",
+        "Red blood cells",
+        "Platelets",
+        "White blood cells"
+      ],
+      "correct": 2,
+      "explanation": "Platelets stick to the damaged vessel wall and to each other to form a plug. Clotting proteins in the plasma then strengthen it. Red blood cells become trapped in the clot, but they do not start it.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1450",
+      "module": "Preparatory",
+      "question": "Which part of the blood makes up slightly more than half of its volume and carries proteins, hormones and nutrients?",
+      "options": [
+        "Plasma",
+        "Platelets",
+        "Red blood cells",
+        "White blood cells"
+      ],
+      "correct": 0,
+      "explanation": "Plasma is the liquid part of the blood, about 55 percent of its volume, and consists mostly of water. Red blood cells make up most of the rest and carry oxygen.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1452",
+      "module": "Preparatory",
+      "question": "A child in respiratory distress has retractions between the ribs. Which muscles lie in these spaces and help lift the rib cage during inhalation?",
+      "options": [
+        "Abdominal muscles",
+        "Trapezius muscles",
+        "Pectoral muscles",
+        "Intercostal muscles"
+      ],
+      "correct": 3,
+      "explanation": "The intercostal muscles lie between the ribs. They work with the diaphragm to expand the chest during inhalation. The abdominal muscles mainly help with forced exhalation.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1453",
+      "module": "Preparatory",
+      "question": "After a fall, a man has pain and swelling at the front of the thigh and cannot straighten his knee. Which muscle group normally straightens the knee?",
+      "options": [
+        "Hamstrings",
+        "Quadriceps",
+        "Gluteal muscles",
+        "Calf muscles"
+      ],
+      "correct": 1,
+      "explanation": "The quadriceps are at the front of the thigh and extend the knee. The hamstrings are at the back of the thigh and bend it.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1454",
+      "module": "Preparatory",
+      "question": "Which muscle at the front of the upper arm helps bend the elbow and turn the palm upward?",
+      "options": [
+        "Triceps brachii",
+        "Deltoid",
+        "Biceps brachii",
+        "Trapezius"
+      ],
+      "correct": 2,
+      "explanation": "The biceps brachii flexes the elbow and supinates the forearm. The triceps brachii is at the back of the upper arm and straightens the elbow.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1456",
+      "module": "Airway",
+      "question": "A 3-year-old with a fever and sore throat sits upright and looks frightened. Each time she breathes in, you hear a harsh, high-pitched sound without using a stethoscope. What is this sound called?",
+      "options": [
+        "Wheezing",
+        "Stridor",
+        "Rhonchi",
+        "Crackles"
+      ],
+      "correct": 1,
+      "explanation": "Stridor is a harsh, high-pitched sound, usually on inhalation, caused by narrowing of the upper airway. Wheezing is also high-pitched, but it comes from narrowed lower airways and is heard mainly on exhalation.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1458",
+      "module": "Airway",
+      "question": "A 24-year-old is short of breath after exercising. With your stethoscope you hear musical, whistling sounds over both lungs, loudest as he breathes out. What is the most likely cause of these sounds?",
+      "options": [
+        "Swelling around the vocal cords",
+        "Fluid filling the alveoli",
+        "The tongue blocking the pharynx",
+        "Narrowing of the lower airways"
+      ],
+      "correct": 3,
+      "explanation": "Wheezes are musical sounds made by air moving through narrowed bronchi and bronchioles, and they are usually loudest on exhalation. Swelling around the vocal cords causes stridor, and fluid in the alveoli causes crackles.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1462",
+      "module": "Airway",
+      "question": "A 52-year-old with a severe sore throat has a muffled voice and is drooling because he cannot swallow. He is alert, is sitting up and is breathing without help. How should you position him for transport?",
+      "options": [
+        "Sitting up and leaning forward",
+        "Lying flat with the head tilted back",
+        "Lying flat with the legs raised",
+        "Reclined with the head on a pillow"
+      ],
+      "correct": 0,
+      "explanation": "An alert patient who cannot swallow keeps his own airway open best by sitting up and leaning forward, which lets secretions drain out of the mouth. Lying flat or reclining lets secretions and swollen tissue fall back toward the airway.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1467",
+      "module": "Airway",
+      "question": "You place a patient with mild hypoxia on a nasal cannula at 2 L/min. About what oxygen concentration does this deliver?",
+      "options": [
+        "About 21%",
+        "About 36%",
+        "About 28%",
+        "About 50%"
+      ],
+      "correct": 2,
+      "explanation": "Room air is about 21% oxygen, and a nasal cannula adds roughly 4% for each liter per minute, so 2 L/min gives about 28%. The true value varies with how fast and deeply the patient breathes. A concentration of 36% would need about 4 L/min.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1468",
+      "module": "Airway",
+      "question": "A severely hypoxic patient is wearing a well-fitted nonrebreather mask at 15 L/min, and the reservoir bag stays full. The mask can deliver an oxygen concentration as high as about:",
+      "options": [
+        "60%",
+        "44%",
+        "90%",
+        "28%"
+      ],
+      "correct": 2,
+      "explanation": "With a good seal, a full reservoir bag and 10 to 15 L/min of flow, a nonrebreather mask can deliver up to about 90% oxygen. A poor seal lowers this figure. A nasal cannula reaches only about 44%, at 6 L/min.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1471",
+      "module": "Airway",
+      "question": "A man at a restaurant is clutching his throat. He is awake but cannot speak, and his cough is weak and silent. According to the 2025 AHA and Red Cross guidelines, what should you do?",
+      "options": [
+        "Repeat 5 back blows, then 5 abdominal thrusts",
+        "Give abdominal thrusts only, without back blows",
+        "Repeat 5 back blows, then 5 chest thrusts",
+        "Encourage him to cough and watch him closely"
+      ],
+      "correct": 0,
+      "explanation": "For a responsive adult with severe obstruction, the 2025 guidelines call for repeated cycles of 5 back blows followed by 5 abdominal thrusts until the object comes out or the person becomes unresponsive. Chest thrusts replace abdominal thrusts in infants, in late pregnancy, and when you cannot reach around the abdomen. Coughing is encouraged only while the cough is effective.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1481",
+      "module": "Airway",
+      "question": "After a seizure, an unresponsive patient has clenched teeth and thin secretions pooling in the mouth. A rigid suction tip will not pass between the teeth. What is the best way to clear the secretions?",
+      "options": [
+        "Pry the teeth apart with the rigid suction tip",
+        "Insert an oral airway to hold the teeth apart",
+        "Wait for the jaw to relax before suctioning",
+        "Slide a soft catheter along the inside of the cheek"
+      ],
+      "correct": 3,
+      "explanation": "A soft, flexible catheter can pass between the cheek and the teeth when the jaw is clenched, and it handles thin secretions well. Forcing a rigid tip or an oral airway can break teeth and cause bleeding, and waiting leaves the patient at risk of aspiration.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1496",
+      "module": "Airway",
+      "question": "A patient with a cuffed tracheostomy tube has a pulse but is not breathing. The tube is in place and clear, and it has a standard 15 mm connector. How should you ventilate?",
+      "options": [
+        "Seal an adult mask over the mouth and nose",
+        "Attach the bag-valve device directly to the tube",
+        "Seal a pediatric mask on the neck around the tube",
+        "Remove the tube and seal a mask over the stoma"
+      ],
+      "correct": 1,
+      "explanation": "The connector on a tracheostomy tube fits a bag-valve device once the face mask is taken off, so you can ventilate the lungs directly through the tube. A mask over the stoma is used when there is no tube in place. Do not remove a tube that is clear and working.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1501",
+      "module": "Airway",
+      "question": "In January, a 5-month-old has had a runny nose for three days. Today she is feeding poorly, breathing 66 times a minute with retractions, and wheezing in both lungs. Which condition is most likely?",
+      "options": [
+        "Bronchiolitis",
+        "Croup",
+        "Epiglottitis",
+        "Foreign body aspiration"
+      ],
+      "correct": 0,
+      "explanation": "Bronchiolitis is a viral infection of the small airways, often caused by RSV, that affects infants in the colder months. It usually starts as a cold and progresses to wheezing, fast breathing and poor feeding. Croup causes a barking cough and stridor, and foreign body aspiration starts suddenly without several days of cold symptoms.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1502",
+      "module": "Airway",
+      "question": "A healthy 2-year-old suddenly choked and coughed while eating peanuts. He now looks comfortable and has no hives or fever, but you hear wheezing over the right lung only. What should you suspect?",
+      "options": [
+        "Asthma attack",
+        "Bronchiolitis",
+        "Aspirated foreign body",
+        "Croup"
+      ],
+      "correct": 2,
+      "explanation": "Sudden choking while eating, followed by wheezing on one side, suggests that an object has lodged in a bronchus. The child can look better for a while and still needs transport. Asthma and bronchiolitis usually cause wheezing on both sides.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1512",
+      "module": "Airway",
+      "question": "A 30-year-old is breathing 28 times a minute with good chest rise. She speaks in full sentences, her skin is pink and her SpO2 is 97% on room air. What is the best action now?",
+      "options": [
+        "Assist each breath with a bag-valve mask",
+        "Look for the cause and keep monitoring her",
+        "Apply CPAP to slow down her breathing",
+        "Have her breathe in and out of a paper bag"
+      ],
+      "correct": 1,
+      "explanation": "Her rate is fast, but full sentences, good chest rise and normal saturation show that she is moving enough air. She needs assessment for the cause, such as pain, fever, a pulmonary embolism or acidosis, and close monitoring. Breathing into a paper bag is unsafe because it can worsen hypoxia if the cause is serious.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1513",
+      "module": "Airway",
+      "question": "An adult collapses and is unresponsive. You see an occasional gasp, and you feel no definite pulse after checking for 10 seconds. What should you do next?",
+      "options": [
+        "Give one bag-valve breath every 6 seconds",
+        "Apply a nonrebreather mask at 15 L/min",
+        "Turn the patient on the side and suction",
+        "Start chest compressions and get an AED on"
+      ],
+      "correct": 3,
+      "explanation": "Occasional gasps are agonal and are not normal breathing. An unresponsive patient who is only gasping and has no definite pulse is in cardiac arrest and needs CPR and an AED right away. One breath every 6 seconds without compressions is for an adult who still has a pulse.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1515",
+      "module": "Airway",
+      "question": "You are helping a paramedic who chooses a supraglottic airway instead of an endotracheal tube for a patient in cardiac arrest. What is one advantage of the supraglottic device?",
+      "options": [
+        "It seals the trachea below the vocal cords",
+        "It is safe in patients who still have a gag reflex",
+        "It removes any risk of vomiting and aspiration",
+        "It is placed without viewing the vocal cords"
+      ],
+      "correct": 3,
+      "explanation": "A supraglottic airway is inserted blindly and sits above the glottis, so it can be placed quickly and without stopping compressions for long. An endotracheal tube is the device that seals inside the trachea. Supraglottic devices can trigger vomiting if a gag reflex is present, and they do not fully prevent aspiration.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1516",
+      "module": "Airway",
+      "question": "A paramedic has just placed an endotracheal tube, and you are about to move the patient to the ambulance. Which method is the most reliable way to confirm continuously that the tube stays in place?",
+      "options": [
+        "Finger pulse oximetry",
+        "Waveform capnography",
+        "Repeated lung auscultation",
+        "Watching for tube condensation"
+      ],
+      "correct": 1,
+      "explanation": "Waveform capnography shows exhaled carbon dioxide with every breath, so a displaced tube is noticed almost at once. Pulse oximetry can stay normal for minutes after a tube is dislodged, and breath sounds and condensation can be misleading.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1522",
+      "module": "Airway",
+      "question": "A boiler worker breathed in superheated steam when a pipe burst. His face is red and blistered, but he is still speaking clearly. Which complication should worry you most over the next minutes to hours?",
+      "options": [
+        "Carbon monoxide building up in the blood",
+        "Air collecting between lung and chest wall",
+        "Swelling that blocks the upper airway",
+        "A chemical change that stops red cells carrying oxygen"
+      ],
+      "correct": 2,
+      "explanation": "Heat injures the lining of the mouth, throat and larynx, and the swelling can progress to complete obstruction within minutes to hours, even if the patient sounds normal at first. Watch for hoarseness and stridor and transport promptly. Carbon monoxide comes from burning fuel, not from steam.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1523",
+      "module": "Airway",
+      "question": "A patient is breathing 14 times a minute and moves about 500 mL with each breath. What is the minute ventilation?",
+      "options": [
+        "7.0 L/min",
+        "4.9 L/min",
+        "2.8 L/min",
+        "10.0 L/min"
+      ],
+      "correct": 0,
+      "explanation": "Minute ventilation is the respiratory rate multiplied by the tidal volume: 14 x 500 mL = 7,000 mL, or 7.0 L/min. The figure of 4.9 L/min is what is left after about 150 mL of dead space is subtracted from each breath, which is alveolar ventilation.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1524",
+      "module": "Airway",
+      "question": "What is the name for the amount of air that moves in or out of the lungs during one normal, quiet breath?",
+      "options": [
+        "Residual volume",
+        "Tidal volume",
+        "Vital capacity",
+        "Dead space"
+      ],
+      "correct": 1,
+      "explanation": "Tidal volume is the air moved in one normal breath, about 500 mL in an average adult. Residual volume is the air left in the lungs after a full exhalation, and vital capacity is the most air a person can breathe out after the deepest breath in.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1529",
+      "module": "Airway",
+      "question": "A patient with heart failure becomes short of breath as soon as he lies flat and feels better when he sits up. He sleeps on three pillows. What is this finding called?",
+      "options": [
+        "Orthopnea",
+        "Tachypnea",
+        "Apnea",
+        "Paroxysmal nocturnal dyspnea"
+      ],
+      "correct": 0,
+      "explanation": "Orthopnea is shortness of breath that comes on when lying flat and eases when sitting up, and it is common in heart failure. Paroxysmal nocturnal dyspnea is different: it wakes the patient from sleep, usually after an hour or more.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1533",
+      "module": "Airway",
+      "question": "A 26-year-old with asthma is wheezing, and her family hands you an albuterol inhaler. Your protocol lets you assist patients with their own prescribed inhaler. Which finding means you should not use this one?",
+      "options": [
+        "Wheezing is heard in both lungs",
+        "Her heart rate is 112 beats a minute",
+        "She took one puff two hours ago",
+        "The label shows her brother's name"
+      ],
+      "correct": 3,
+      "explanation": "You may assist only with medication that is prescribed to this patient, is the right drug and is not expired. If the inhaler belongs to someone else, follow protocol for albuterol carried by your service or contact medical direction. Wheezing in both lungs is a reason to treat, and a mildly fast heart rate is common in an asthma attack.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1537",
+      "module": "Airway",
+      "question": "You are ventilating a 3-month-old with a bag-valve mask, and the chest does not rise. The mask seal is good, but the head is tilted very far back. What should you do first?",
+      "options": [
+        "Tilt the head back farther to open the airway",
+        "Bring the chin down toward the chest",
+        "Return the head to a neutral, sniffing position",
+        "Squeeze the bag harder with each breath"
+      ],
+      "correct": 2,
+      "explanation": "Tilting an infant's head too far back can close off the airway, so return it to a neutral, slightly extended (sniffing) position and try again. Flexing the chin toward the chest also blocks the airway, and squeezing harder pushes air into the stomach.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1545",
+      "module": "Airway",
+      "question": "During bag-valve-mask ventilation of an adult in cardiac arrest, a partner offers to press on the cricoid cartilage to keep air out of the stomach. What do the 2025 AHA guidelines say about doing this routinely?",
+      "options": [
+        "It is not recommended",
+        "It should be done with every breath",
+        "It is preferred when one rescuer ventilates",
+        "It should be done until suction is ready"
+      ],
+      "correct": 0,
+      "explanation": "The AHA advises against routine cricoid pressure in adult cardiac arrest because it has not been shown to help, and it can make ventilation harder. To limit air entering the stomach, give each breath over about 1 second with just enough volume to see the chest rise.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1548",
+      "module": "Assessment",
+      "question": "The scene is safe and you approach a man lying motionless on his living room floor. What should you do first?",
+      "options": [
+        "Measure his blood pressure",
+        "Check whether he responds to you",
+        "Ask his roommate about past illnesses",
+        "Place a pulse oximeter on his finger"
+      ],
+      "correct": 1,
+      "explanation": "The primary assessment starts with the general impression and level of responsiveness, because an unresponsive patient may need airway care or CPR at once. Vital signs and history come after life threats have been checked.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1551",
+      "module": "Assessment",
+      "question": "A 70-year-old woman follows you with her eyes as you walk in, greets you and answers your questions correctly without any prompting. How is she classified on the AVPU scale?",
+      "options": [
+        "Unresponsive",
+        "Responsive to verbal stimulus",
+        "Alert",
+        "Responsive to painful stimulus"
+      ],
+      "correct": 2,
+      "explanation": "She is awake and interacts without needing a stimulus, so she is A, alert. V is for a patient who responds only when you speak to them.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1554",
+      "module": "Assessment",
+      "question": "A patient who does not respond to voice or pain is classified on AVPU as:",
+      "options": [
+        "Responsive to verbal stimulus",
+        "Responsive to painful stimulus",
+        "Unresponsive",
+        "Alert"
+      ],
+      "correct": 2,
+      "explanation": "No response to any stimulus is unresponsive.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1555",
+      "module": "Assessment",
+      "question": "You are recording the S in SAMPLE for a man with chest discomfort. Which of these findings is a sign rather than a symptom?",
+      "options": [
+        "Dizziness that he feels on standing",
+        "Pressure in the middle of his chest",
+        "Nausea that began after breakfast",
+        "Sweat that you see on his forehead"
+      ],
+      "correct": 3,
+      "explanation": "A sign is something you can see, hear, feel or measure, such as visible sweating. Nausea, pressure and dizziness are symptoms, because only the patient can feel and report them.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1556",
+      "module": "Assessment",
+      "question": "While taking a SAMPLE history, you ask a woman about allergies. Which reaction to a past medicine most suggests a true allergy?",
+      "options": [
+        "Shaky hands after an albuterol inhaler",
+        "Hives and lip swelling after penicillin",
+        "Loose stools after an antibiotic",
+        "Sleepiness after a cold medicine"
+      ],
+      "correct": 1,
+      "explanation": "Hives and swelling of the lips point to an allergic reaction that could become anaphylaxis if the drug is given again. Tremor, sleepiness and loose stools are common side effects, although you should still record them.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1557",
+      "module": "Assessment",
+      "question": "A 63-year-old woman hands you a list of her prescription drugs. Which question best completes the M in her SAMPLE history?",
+      "options": [
+        "When did you last have something to eat or drink?",
+        "What were you doing when you began to feel sick?",
+        "Has a doctor ever told you that you have heart disease?",
+        "Do you take any over-the-counter or herbal products?"
+      ],
+      "correct": 3,
+      "explanation": "Medications include nonprescription drugs and supplements, which can cause symptoms or interact with prescriptions and are often left off a list. The other questions cover past history, events and last oral intake.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1564",
+      "module": "Assessment",
+      "question": "Which range is considered normal for the resting pulse of a healthy adult?",
+      "options": [
+        "40 to 60 beats per minute",
+        "60 to 100 beats per minute",
+        "100 to 120 beats per minute",
+        "120 to 160 beats per minute"
+      ],
+      "correct": 1,
+      "explanation": "A normal resting adult pulse is 60 to 100 beats per minute. A rate of 120 to 160 is typical of a newborn, and an adult rate over 100 is tachycardia.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1565",
+      "module": "Assessment",
+      "question": "Under the 2025 AHA/ACC guideline, which of these adult blood pressures falls in the normal category?",
+      "options": [
+        "116/74 mm Hg",
+        "126/76 mm Hg",
+        "134/84 mm Hg",
+        "142/92 mm Hg"
+      ],
+      "correct": 0,
+      "explanation": "Normal is a systolic pressure below 120 and a diastolic pressure below 80 mm Hg. A reading of 126/76 is already elevated, and the two higher readings are in the stage 1 and stage 2 hypertension ranges.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1566",
+      "module": "Assessment",
+      "question": "Which oral temperature is closest to the average for a healthy adult?",
+      "options": [
+        "94.6°F (34.8°C)",
+        "98.6°F (37.0°C)",
+        "101.3°F (38.5°C)",
+        "104.0°F (40.0°C)"
+      ],
+      "correct": 1,
+      "explanation": "Average adult body temperature is about 98.6°F (37°C). A core temperature below 95°F (35°C) is hypothermia, and 101.3°F is a fever.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1570",
+      "module": "Assessment",
+      "question": "A 27-year-old man is agitated and sweating. His pulse is 138/min, his blood pressure is 188/106 mm Hg and his pupils are widely dilated. Which substance best explains these findings?",
+      "options": [
+        "Fentanyl",
+        "Heroin",
+        "Lorazepam",
+        "Cocaine"
+      ],
+      "correct": 3,
+      "explanation": "Cocaine is a stimulant. It drives the sympathetic nervous system, which raises pulse and blood pressure and dilates the pupils. Heroin and fentanyl usually cause sleepiness, slow breathing and pinpoint pupils, and lorazepam is a sedative.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1573",
+      "module": "Assessment",
+      "question": "The skin and the whites of a patient's eyes look yellow. How should you document this finding?",
+      "options": [
+        "Cyanosis",
+        "Jaundice",
+        "Mottling",
+        "Pallor"
+      ],
+      "correct": 1,
+      "explanation": "Yellow skin and eyes are called jaundice, which is caused by a buildup of bilirubin and often points to liver or bile duct disease. Cyanosis is blue, pallor is pale, and mottling is a blotchy pattern.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1575",
+      "module": "Assessment",
+      "question": "You press on the fingernail of a calm 4-year-old in a warm room and then let go. What is the upper limit of normal for the color to return?",
+      "options": [
+        "About 2 seconds",
+        "About 5 seconds",
+        "About 8 seconds",
+        "About 10 seconds"
+      ],
+      "correct": 0,
+      "explanation": "In a warm child, color should return within about 2 seconds. A refill time of 5 seconds in a warm room is delayed and suggests poor perfusion, so check pulse, skin and mental status as well.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1577",
+      "module": "Assessment",
+      "question": "A woman has a fever and an infected foot wound. Her skin is warm and flushed, and her pulse is fast and bounding with a wide pulse pressure. What best explains the strong pulse and warm skin?",
+      "options": [
+        "Blood vessels widening because of infection",
+        "Blood loss from slow internal bleeding",
+        "Weak pumping after a large heart attack",
+        "Fluid around the heart limiting its filling"
+      ],
+      "correct": 0,
+      "explanation": "In early sepsis, blood vessels dilate, so the skin can be warm and the pulse bounding even though the patient is seriously ill. Bleeding, pump failure and fluid around the heart usually cause a weak pulse and cool, pale skin.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1578",
+      "module": "Assessment",
+      "question": "You feel a radial pulse that skips beats at random. How should you count the rate?",
+      "options": [
+        "For 6 seconds, then multiply by 10",
+        "For 15 seconds, then multiply by 4",
+        "For 30 seconds, then multiply by 2",
+        "For a full 60 seconds"
+      ],
+      "correct": 3,
+      "explanation": "Beats are unevenly spaced in an irregular pulse, so a short count multiplied up can be far off. Count for a full minute and record that the rhythm is irregular.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1583",
+      "module": "Assessment",
+      "question": "Which three responses are scored on the Glasgow Coma Scale?",
+      "options": [
+        "Pupil reaction, verbal and motor",
+        "Breathing, eye opening and motor",
+        "Eye opening, verbal and motor",
+        "Eye opening, orientation and pain"
+      ],
+      "correct": 2,
+      "explanation": "The scale adds the scores for eye opening, verbal response and motor response. Pupil reaction is an important part of the neurologic exam, but it is not one of the three scored responses.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1585",
+      "module": "Assessment",
+      "question": "A trauma patient opens his eyes only when you apply painful pressure, moans without forming words and pulls his arm away from the pressure. What is his Glasgow Coma Scale score?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correct": 2,
+      "explanation": "Eye opening to pain scores 2, incomprehensible sounds score 2 and withdrawal from pain scores 4, for a total of 8. A score of 7 would fit if he showed abnormal flexion, which scores 3, instead of withdrawal.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1586",
+      "module": "Assessment",
+      "question": "What is the lowest possible total score on the Glasgow Coma Scale?",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "5"
+      ],
+      "correct": 2,
+      "explanation": "Each of the three parts has a minimum score of 1, so the lowest total is 3, even in a patient with no response at all. The highest total is 15.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1589",
+      "module": "Assessment",
+      "question": "Which patient most needs a blood glucose check, if your protocol allows EMTs to do one?",
+      "options": [
+        "A woman with a sprained ankle and normal vitals",
+        "A man with an itchy rash after gardening",
+        "A man with new confusion and slurred speech",
+        "A woman with a nosebleed that has now stopped"
+      ],
+      "correct": 2,
+      "explanation": "Low blood glucose can cause confusion and slurred speech that look just like a stroke, and it can be treated quickly. The other patients have clear, isolated problems and no change in mental status.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1590",
+      "module": "Assessment",
+      "question": "You test a patient's blood glucose and the meter shows HI instead of a number. What does this mean?",
+      "options": [
+        "The meter has warmed up and is ready for a sample",
+        "Glucose is above the range the meter can measure",
+        "Glucose is in the upper part of the normal range",
+        "The blood drop was too small for the test strip"
+      ],
+      "correct": 1,
+      "explanation": "HI means that the glucose is higher than the meter can measure, often above 600 mg/dL. Treat it as very high glucose, assess the patient and report the reading as HI. A sample that is too small gives an error message instead.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1595",
+      "module": "Assessment",
+      "question": "Under the 2021 National Guideline for the Field Triage of Injured Patients, a fall from more than what height is a mechanism of injury criterion at any age?",
+      "options": [
+        "6 feet",
+        "10 feet",
+        "20 feet",
+        "30 feet"
+      ],
+      "correct": 1,
+      "explanation": "The 2021 guideline lists a fall from more than 10 feet, at any age, as a criterion for moderate risk of serious injury. Older guidance used 20 feet for adults, so a patient who fell 12 feet can now meet the criterion even with only minor complaints.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1598",
+      "module": "Assessment",
+      "question": "A 28-year-old was thrown from his motorcycle in a high-speed crash. He is alert with normal vital signs and has only scraped forearms. A trauma center is within your regional transport limits. Where should he go?",
+      "options": [
+        "Home, if he has no neck pain and prefers not to go",
+        "Any hospital, because his vital signs are normal",
+        "A trauma center, because of the mechanism of injury",
+        "An urgent care clinic, because his wounds are minor"
+      ],
+      "correct": 2,
+      "explanation": "A rider separated from the vehicle with significant impact meets a national field triage criterion, so a trauma center is preferred when one is available in the region. Normal early vital signs do not rule out internal injury.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1600",
+      "module": "Assessment",
+      "question": "A woman with palpitations tells you when they started. You then ask, \"Have you ever felt this before?\" What does this question mainly help you learn?",
+      "options": [
+        "Whether the feeling spreads to another area",
+        "Whether this is a new or a recurring problem",
+        "Whether she is allergic to any of her medicines",
+        "Whether something specific brings the feeling on"
+      ],
+      "correct": 1,
+      "explanation": "Asking about earlier episodes shows whether the problem is new or recurring and may reveal a known diagnosis. Spread is covered by radiation, and triggers are covered by provocation.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1604",
+      "module": "Assessment",
+      "question": "A 74-year-old woman is short of breath and feels worse when she lies flat. Both legs are swollen, and you hear crackles at the bases of both lungs. What is the most likely cause?",
+      "options": [
+        "A narrowed lower airway from asthma",
+        "A foreign body in the upper airway",
+        "A collapsed lung on one side",
+        "Fluid backing up from heart failure"
+      ],
+      "correct": 3,
+      "explanation": "Crackles at both bases with swollen legs and trouble lying flat suggest that a failing heart is letting fluid back up into the lungs. Asthma usually causes wheezing, a collapsed lung reduces sounds on one side, and an upper airway blockage causes stridor.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1610",
+      "module": "Assessment",
+      "question": "An hour after falling hard against a stair rail, a man has a swollen, firm abdomen. He is pale, his pulse is 126/min and his blood pressure is 92/60 mm Hg. Breath sounds are equal, and he moves all limbs. What best explains this?",
+      "options": [
+        "Tension pneumothorax",
+        "Bruised abdominal muscle",
+        "Bleeding inside the abdomen",
+        "Neurogenic shock"
+      ],
+      "correct": 2,
+      "explanation": "A swelling, firm abdomen with a fast pulse and low blood pressure after blunt trauma points to internal bleeding. Equal breath sounds argue against a tension pneumothorax, and normal movement with a fast pulse argues against neurogenic shock.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1611",
+      "module": "Assessment",
+      "question": "After a fall from a roof, a man moves both arms with normal strength but cannot move or feel his legs. Where is the injury most likely to be?",
+      "options": [
+        "Cervical spinal cord",
+        "Left side of the brain",
+        "Thoracic spinal cord",
+        "Sciatic nerve on one side"
+      ],
+      "correct": 2,
+      "explanation": "Normal arms with loss of movement and feeling in both legs point to cord damage below the neck, such as in the thoracic spine. A cervical cord injury would usually affect the arms too, and a brain injury on one side affects the opposite side of the body.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1612",
+      "module": "Assessment",
+      "question": "After diving into shallow water, a teenager has neck pain and numbness and tingling in both hands. Which structure is most likely injured?",
+      "options": [
+        "Lumbar spinal cord",
+        "Sciatic nerve",
+        "Nerve in one wrist",
+        "Cervical spinal cord"
+      ],
+      "correct": 3,
+      "explanation": "Nerves to the hands leave the spinal cord in the neck, so symptoms in both hands after neck trauma suggest a cervical cord injury. The lumbar cord and the sciatic nerve serve the legs, and a wrist nerve injury would affect one hand only.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1613",
+      "module": "Assessment",
+      "question": "After a lower leg fracture, a patient's foot is pale and cool, and you cannot feel a pulse in it. What is the most likely cause?",
+      "options": [
+        "An injured or compressed artery",
+        "A clot in a deep vein of the leg",
+        "A bruised nerve with normal blood flow",
+        "A sprained ankle below the fracture"
+      ],
+      "correct": 0,
+      "explanation": "A pale, cool foot with no pulse means that arterial blood is not reaching it, which threatens the limb and calls for prompt transport. A deep vein clot usually makes the leg swollen, warm and red or bluish, and a nerve or ankle injury alone would leave the pulse present.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1615",
+      "module": "Assessment",
+      "question": "You have been treating a woman with a severe asthma attack for ten minutes. Which change best shows that she is truly improving?",
+      "options": [
+        "Respirations fall from 32 to 8, and she becomes very sleepy",
+        "Her wheezing fades until you can barely hear any breath sounds",
+        "Her SpO2 stays at 89 percent while she leans forward on her arms",
+        "Respirations fall from 32 to 20, and she speaks in sentences"
+      ],
+      "correct": 3,
+      "explanation": "Easier speech with a rate moving toward normal shows real improvement. A slowing rate with sleepiness means that she is tiring, and wheezing that fades to near silence means that very little air is moving.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1617",
+      "module": "Assessment",
+      "question": "You take two sets of vital signs ten minutes apart in a patient with internal bleeding. Which change warns that shock is getting worse?",
+      "options": [
+        "Pulse 104 to 132, blood pressure 118/76 to 94/60",
+        "Pulse 96 to 94, blood pressure 116/72 to 118/74",
+        "Pulse 120 to 98, blood pressure 96/60 to 112/70",
+        "Pulse 88 to 56, blood pressure 134/80 to 186/94"
+      ],
+      "correct": 0,
+      "explanation": "A rising pulse with a falling blood pressure means that the body can no longer make up for the blood loss. A falling pulse with a rising blood pressure is the pattern of rising pressure inside the skull.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1619",
+      "module": "Assessment",
+      "question": "You have treated the life threats found after a rollover crash, and your patient is now stable enough for a detailed head-to-toe exam. When is it usually best to do it?",
+      "options": [
+        "During transport to the hospital",
+        "On scene, before you leave",
+        "Before the primary assessment",
+        "After handoff at the hospital"
+      ],
+      "correct": 0,
+      "explanation": "The detailed exam is usually done on the way to the hospital so that it does not delay transport. If the patient gets worse, stop the exam and repeat the primary assessment.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1621",
+      "module": "Assessment",
+      "question": "A man lying on his back after a fall may have a spinal injury. You need to check his back for wounds. What is the best way to do it?",
+      "options": [
+        "Roll him as a unit while one EMT holds his head in line",
+        "Sit him up slowly while he holds his own neck still",
+        "Lift his shoulders first, then lift his hips separately",
+        "Ask him to turn onto his side while you steady his hips"
+      ],
+      "correct": 0,
+      "explanation": "A log roll keeps the head, neck and trunk moving together, so you can inspect the back while limiting movement of the spine. Letting him sit, turn or be lifted in parts lets the spine bend or twist.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1629",
+      "module": "Assessment",
+      "question": "A man with a pacemaker feels faint. His radial and carotid pulses are both 36/min. What should you suspect?",
+      "options": [
+        "The pacemaker has just delivered a strong shock",
+        "The pacemaker is not pacing the heart properly",
+        "The rate is normal for a heart with a pacemaker",
+        "The pacemaker is making the heart beat too fast"
+      ],
+      "correct": 1,
+      "explanation": "A pacemaker is set to keep the heart from beating too slowly, so a pulse of 36 with faintness suggests that it is failing to pace. Request ALS and transport for cardiac evaluation. A standard pacemaker does not deliver shocks; that is the job of a defibrillator.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1630",
+      "module": "Assessment",
+      "question": "A man says his implanted defibrillator shocked him four times in the last 15 minutes. He is awake but light-headed. What is the best action?",
+      "options": [
+        "Wait on scene to see whether the device fires again",
+        "Tell him to call his cardiologist in the morning",
+        "Avoid touching him until the device is turned off",
+        "Transport him now and request ALS for cardiac monitoring"
+      ],
+      "correct": 3,
+      "explanation": "Several shocks in a short time mean a dangerous heart rhythm or a faulty device, and both need emergency care. The chance of feeling a device shock is not a reason to delay his care.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1632",
+      "module": "Assessment",
+      "question": "You are writing a report on a man with abdominal pain. Which statement belongs in the history of the present illness?",
+      "options": [
+        "His father had surgery for an aortic aneurysm",
+        "He takes lisinopril for high blood pressure",
+        "The pain began at noon and has moved to his back",
+        "His gallbladder was removed several years ago"
+      ],
+      "correct": 2,
+      "explanation": "The history of the present illness tells how the current problem began and has changed since then. An earlier operation is past history, lisinopril is a medication, and the aneurysm is family history.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1633",
+      "module": "Assessment",
+      "question": "You are documenting a patient with chest pain. Which entry is a pertinent negative?",
+      "options": [
+        "Denies shortness of breath",
+        "Reports nausea and sweating",
+        "Had a stent placed in 2021",
+        "Takes metoprolol every day"
+      ],
+      "correct": 0,
+      "explanation": "A pertinent negative is a symptom that you would expect with the complaint but that the patient does not have. Nausea and sweating are present, so they are pertinent positives.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1634",
+      "module": "Assessment",
+      "question": "While you assess a woman with sudden shortness of breath, your partner mentions the differential diagnosis. What does this term mean?",
+      "options": [
+        "The possible causes that are still being considered",
+        "The changes between two sets of vital signs",
+        "The final diagnosis that the hospital has confirmed",
+        "The illnesses that the patient has had before"
+      ],
+      "correct": 0,
+      "explanation": "A differential diagnosis is the list of conditions that could explain the findings, which you narrow as you learn more. It is a working list and not a confirmed diagnosis.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1636",
+      "module": "Assessment",
+      "question": "An unresponsive woman is alone on a park bench. Which item is most likely to tell you about her medical conditions and allergies?",
+      "options": [
+        "A driver's license",
+        "A health insurance card",
+        "A workplace ID badge",
+        "A medical ID bracelet"
+      ],
+      "correct": 3,
+      "explanation": "Medical identification jewelry lists conditions, allergies and key medicines, so look for it at the wrists and neck when a patient cannot speak. The other cards help to identify her but rarely give clinical details.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1638",
+      "module": "Assessment",
+      "question": "A confused man cannot give a history. In his kitchen you find insulin glargine and metformin with his name on them. Which condition does he most likely have?",
+      "options": [
+        "Diabetes",
+        "Hypothyroidism",
+        "Asthma",
+        "Epilepsy"
+      ],
+      "correct": 0,
+      "explanation": "Insulin and metformin are used to lower blood glucose in diabetes. In a confused patient who takes insulin, check for low blood glucose early if your protocol allows it.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1639",
+      "module": "Medical",
+      "question": "A 61-year-old man has crushing chest pressure, sweating, and nausea. His blood pressure is 142/86 mmHg and SpO2 is 97%. He has no allergies or bleeding history. He took tadalafil last night. Which treatment should you give now, per protocol?",
+      "options": [
+        "Sublingual nitroglycerin",
+        "High-flow oxygen",
+        "Inhaled albuterol",
+        "Chewed aspirin"
+      ],
+      "correct": 3,
+      "explanation": "Aspirin is given early for a suspected heart attack when there is no allergy or active bleeding. Nitroglycerin is unsafe because nitrates should be avoided within 48 hours of tadalafil, as blood pressure can fall sharply. Oxygen is not needed at 97% without breathing distress.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1644",
+      "module": "Medical",
+      "question": "A 58-year-old woman with diabetes suddenly develops right arm weakness. She is awake, speaks clearly, follows commands, and swallows normally. Her blood glucose is 38 mg/dL. What should you do first, per protocol?",
+      "options": [
+        "Give chewable aspirin and transport",
+        "Give oral glucose and recheck her",
+        "Give high-flow oxygen and recheck her",
+        "Leave the glucose for the hospital to treat"
+      ],
+      "correct": 1,
+      "explanation": "Low blood glucose can imitate a stroke and can harm the brain, so it is corrected right away in a patient who can swallow safely. Repeat the glucose and stroke exam, and transport as a possible stroke if the weakness remains. Aspirin is not given in the field for suspected stroke because bleeding has not been ruled out.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1654",
+      "module": "Medical",
+      "question": "After one epinephrine auto-injector dose, a patient with anaphylaxis is breathing easily and his hives have faded. He says he feels fine and wants to stay home. What is the main reason to urge transport?",
+      "options": [
+        "Symptoms can return hours later",
+        "Epinephrine often causes low blood glucose",
+        "A second dose is always needed within an hour",
+        "The injection site needs a surgical check"
+      ],
+      "correct": 0,
+      "explanation": "Some patients have a biphasic reaction, in which anaphylaxis returns hours after it seemed to resolve, so they need observation. A second dose is given only if symptoms persist or come back, not automatically.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1655",
+      "module": "Medical",
+      "question": "A 24-year-old with severe asthma is now drowsy. Respirations are 8/min and shallow, you hear almost no air movement, and SpO2 is 82% on a nonrebreather mask. What should you do now?",
+      "options": [
+        "Apply CPAP and coach slow breathing",
+        "Assist with another inhaler treatment",
+        "Assist breaths with a bag-valve mask",
+        "Continue the nonrebreather and recheck soon"
+      ],
+      "correct": 2,
+      "explanation": "Drowsiness with slow, shallow breaths means respiratory failure, so the patient needs assisted ventilation and rapid transport. Allow enough time for each exhalation. CPAP and inhalers depend on the patient breathing well enough and staying alert.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1661",
+      "module": "Medical",
+      "question": "A 35-year-old man smells of alcohol, has slurred speech, and is unsteady. He has vomited twice, so you have placed him on his side with suction ready. Which quick check can reveal a treatable problem that looks like drunkenness?",
+      "options": [
+        "Orthostatic vital signs",
+        "Blood glucose reading",
+        "Peak flow measurement",
+        "Oral temperature"
+      ],
+      "correct": 1,
+      "explanation": "Hypoglycemia can cause slurred speech, unsteadiness, and confusion, and alcohol itself can lower blood glucose. Never assume that altered behavior is only from drinking. The other checks do not detect low glucose.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1666",
+      "module": "Medical",
+      "question": "A 34-year-old had a two-minute generalized seizure, the first of her life. She is now awake and oriented and asks to stay home. Which statement best explains why she should be transported?",
+      "options": [
+        "Another seizure will always follow within hours",
+        "One seizure confirms that she has epilepsy",
+        "The seizure may have a serious underlying cause",
+        "Seizure drugs must be started within an hour"
+      ],
+      "correct": 2,
+      "explanation": "A first seizure can come from low glucose, bleeding, infection, a tumor, drugs, or withdrawal, so it needs medical evaluation. Many people never have a second seizure, and a single seizure does not by itself prove epilepsy.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1667",
+      "module": "Medical",
+      "question": "A 60-year-old with a history of stomach ulcers had sudden, severe upper abdominal pain this morning. Now he has a fever, lies very still, and his whole abdomen is rigid like a board. What is the most likely cause?",
+      "options": [
+        "Kidney stone with renal colic",
+        "Gastroenteritis with dehydration",
+        "Gallstone with biliary colic",
+        "Perforated ulcer with peritonitis"
+      ],
+      "correct": 3,
+      "explanation": "A board-like abdomen, fever, and pain that worsens with movement point to peritonitis, here from an ulcer that has perforated. A patient with a kidney stone usually cannot stay still, and the abdomen is not rigid.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1668",
+      "module": "Medical",
+      "question": "A 52-year-old with cirrhosis and a swollen abdomen suddenly vomits a large amount of bright red blood. He had no pain and no retching beforehand. What is the most likely source?",
+      "options": [
+        "Ruptured esophageal varices",
+        "Bleeding colon diverticula",
+        "Inflamed pancreas",
+        "Bowel obstruction"
+      ],
+      "correct": 0,
+      "explanation": "Cirrhosis raises pressure in the veins of the esophagus, and these varices can rupture and bleed heavily. Diverticula bleed from the colon, so the blood passes through the rectum instead of being vomited.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1676",
+      "module": "Medical",
+      "question": "A roofer has painful calf and abdominal wall spasms after four hours of heavy work in the heat. He is alert and sweating, his temperature is 99.0°F (37.2°C), and he has no nausea, headache, or dizziness. What condition is most likely?",
+      "options": [
+        "Heat exhaustion",
+        "Heat cramps",
+        "Heat stroke",
+        "Heat syncope"
+      ],
+      "correct": 1,
+      "explanation": "Muscle spasms after exertion and heavy sweating, with normal mental status and near-normal temperature, are heat cramps. Heat exhaustion adds symptoms such as nausea, headache, weakness, or dizziness, and heat stroke adds altered mental status.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1677",
+      "module": "Medical",
+      "question": "A fisherman pulled from cold water is shivering hard and fumbles with his buttons. He is alert and answers every question correctly. His core temperature is 93.6°F (34.2°C). How should you classify his condition?",
+      "options": [
+        "Mild hypothermia",
+        "Moderate hypothermia",
+        "Severe hypothermia",
+        "Superficial frostbite"
+      ],
+      "correct": 0,
+      "explanation": "Mild hypothermia is a core temperature of about 90 to 95°F (32 to 35°C) in a patient who is still shivering and conscious. In moderate hypothermia the shivering slows or stops and alertness drops.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1681",
+      "module": "Medical",
+      "question": "A hiker has a tick attached to her calf. Protocol allows you to remove it. Which technique is correct?",
+      "options": [
+        "Twist it out quickly with gloved fingers",
+        "Coat it with petroleum jelly and wait for it to let go",
+        "Touch it with a heated match head",
+        "Pull it straight up with fine-tipped tweezers"
+      ],
+      "correct": 3,
+      "explanation": "Grasp the tick close to the skin and pull upward with steady, even pressure, then clean the bite. Twisting can break off the mouthparts, and jelly or heat can agitate the tick and push infected fluid into the skin.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1682",
+      "module": "Medical",
+      "question": "A man felt a pinprick on his hand while moving firewood. An hour later he has severe muscle cramps, sweating, a rigid abdomen, and a blood pressure of 168/98 mmHg. The bite mark is tiny. What is the most likely cause?",
+      "options": [
+        "Brown recluse envenomation",
+        "Tetanus from a puncture",
+        "Black widow envenomation",
+        "Anaphylaxis from a sting"
+      ],
+      "correct": 2,
+      "explanation": "Black widow venom acts on nerves and causes painful cramps, abdominal rigidity, sweating, and high blood pressure. A brown recluse bite mainly damages the skin around it, and tetanus takes days to develop.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1685",
+      "module": "Medical",
+      "question": "A 72-year-old with atrial fibrillation suddenly develops severe pain in the left lower leg. The foot is pale, cold, and numb, and you cannot feel a pedal pulse. What is the most likely cause?",
+      "options": [
+        "Deep vein thrombosis",
+        "Spreading cellulitis",
+        "Sciatic nerve compression",
+        "Acute arterial occlusion"
+      ],
+      "correct": 3,
+      "explanation": "Sudden pain with a pale, cold, numb, pulseless foot means that arterial flow is blocked, often by a clot from the heart. The limb is in danger, so transport rapidly. A deep vein thrombosis usually makes the leg warm and swollen.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1692",
+      "module": "Medical",
+      "question": "A 52-year-old has chest pain and is pale and confused. His pulse is 210/min and regular, and his blood pressure is 78/50 mmHg. What does he need most?",
+      "options": [
+        "An AED shock while he still has a pulse",
+        "Assisted nitroglycerin for chest pain before transport",
+        "ALS intercept and rapid transport for cardioversion",
+        "Quiet rest on scene until his pulse slows"
+      ],
+      "correct": 2,
+      "explanation": "A very fast pulse with hypotension, confusion, and chest pain is unstable, and the treatment is synchronized cardioversion by advanced providers. An AED is used only when there is no pulse, and nitroglycerin would lower his blood pressure further.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1693",
+      "module": "Medical",
+      "question": "A 48-year-old on a new blood pressure medicine fainted for a few seconds when she got out of a chair. Lying down, she is 124/78 mmHg with a pulse of 72. Standing, she is 96/60 mmHg with a pulse of 102 and feels lightheaded. What most likely caused the faint?",
+      "options": [
+        "Orthostatic hypotension",
+        "Vasovagal response",
+        "Absence seizure",
+        "Transient ischemic attack"
+      ],
+      "correct": 0,
+      "explanation": "A systolic drop of at least 20 mmHg on standing, with symptoms, is orthostatic hypotension, and blood pressure medicines are a common cause. A vasovagal faint usually follows a trigger such as pain or the sight of blood. She still needs evaluation for other causes.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1695",
+      "module": "Medical",
+      "question": "A 20-year-old college student has had a worsening headache and a fever of 103°F (39.4°C) since yesterday. His neck is stiff and light hurts his eyes. What condition should you suspect first?",
+      "options": [
+        "Migraine",
+        "Meningitis",
+        "Tension headache",
+        "Subarachnoid hemorrhage"
+      ],
+      "correct": 1,
+      "explanation": "Fever, headache, stiff neck, and light sensitivity suggest meningitis. Wear a mask, place one on the patient if tolerated, and alert the hospital. Migraine does not explain the fever, and the headache of a subarachnoid hemorrhage peaks suddenly.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1698",
+      "module": "Medical",
+      "question": "Eight days after stepping on a nail, a 66-year-old who has never been vaccinated cannot open his jaw. Loud noises set off painful spasms of his neck and back. He is alert. What is the most likely cause?",
+      "options": [
+        "Botulism",
+        "Bell palsy",
+        "Tetanus",
+        "Heat cramps"
+      ],
+      "correct": 2,
+      "explanation": "Lockjaw and painful spasms set off by noise or touch are typical of tetanus after a dirty puncture wound. Botulism causes the opposite pattern, limp weakness that moves downward. Keep the patient calm in a quiet space and watch his breathing.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1699",
+      "module": "Medical",
+      "question": "A 24-year-old swallowed about 40 extra-strength acetaminophen tablets three hours ago and feels well. Which organ is most at risk of failing over the next few days?",
+      "options": [
+        "Liver",
+        "Lungs",
+        "Pancreas",
+        "Heart"
+      ],
+      "correct": 0,
+      "explanation": "Too much acetaminophen produces a toxic by-product that destroys liver cells, and serious damage may not show for one to three days. Feeling well early is not reassuring, because the antidote works best when it is started soon after the overdose.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1702",
+      "module": "Medical",
+      "question": "Medical control is considering activated charcoal for a patient who swallowed a drug overdose. Which finding makes charcoal unsafe?",
+      "options": [
+        "He swallowed the tablets about 40 minutes ago",
+        "He is becoming too drowsy to protect his airway",
+        "He feels anxious and has a pulse of 104/min",
+        "He says that he took no other substances"
+      ],
+      "correct": 1,
+      "explanation": "Charcoal can be vomited and inhaled, so it is not given by mouth to a patient who cannot protect the airway. A recent ingestion is when charcoal is most likely to help, and mild anxiety with a slightly fast pulse is not a reason to withhold it.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1705",
+      "module": "Medical",
+      "question": "A patient who missed two dialysis treatments is very weak. His clinic calls to say that his potassium is dangerously high. Which sudden complication should you be most ready for?",
+      "options": [
+        "Severe bronchospasm",
+        "Rapid fall in blood glucose",
+        "Spontaneous pneumothorax",
+        "Life-threatening dysrhythmia"
+      ],
+      "correct": 3,
+      "explanation": "High potassium disturbs the electrical activity of the heart and can cause cardiac arrest with little warning. Request ALS, monitor closely, and keep the AED at hand.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1707",
+      "module": "Medical",
+      "question": "A 19-year-old with sickle cell disease has severe pain in both thighs and his lower back that feels like past episodes. He has no injury, fever, chest pain, or shortness of breath. What is causing the pain?",
+      "options": [
+        "Bleeding into the joints and muscles",
+        "Bacterial infection in the bones",
+        "Sickled cells blocking small blood vessels",
+        "Muscle breakdown from overexertion"
+      ],
+      "correct": 2,
+      "explanation": "In a vaso-occlusive crisis, rigid sickled cells block small vessels and starve tissue of oxygen, which causes severe pain. Joint bleeding is typical of hemophilia. Without fever, bone infection is less likely, but fever or chest symptoms would make this an even greater emergency.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1710",
+      "module": "Medical",
+      "question": "A 57-year-old woman had chemotherapy 10 days ago. She now has chills and a temperature of 101.3°F (38.5°C) but feels only a little tired. What is the best plan?",
+      "options": [
+        "Give fever medicine at home and recheck in one hour",
+        "Treat it as a routine effect of chemotherapy",
+        "Have her call the cancer clinic in the morning",
+        "Transport promptly for possible serious infection"
+      ],
+      "correct": 3,
+      "explanation": "Chemotherapy can lower white blood cells so far that fever is the only sign of a life-threatening infection. She needs prompt hospital care even if she looks well. Waiting, or hiding the fever with medicine, delays antibiotics.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1711",
+      "module": "Medical",
+      "question": "A 69-year-old man suddenly loses vision in his right eye, without pain. At the same moment his left arm becomes weak. What should you suspect?",
+      "options": [
+        "Acute stroke",
+        "Detached retina",
+        "Acute glaucoma",
+        "Migraine aura"
+      ],
+      "correct": 0,
+      "explanation": "Blocked flow from the right carotid artery can affect the right eye and the right side of the brain, which controls the left arm. A detached retina or glaucoma can take vision but does not cause arm weakness. Note the last known well time and transport to a stroke center.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1714",
+      "module": "Medical",
+      "question": "A 64-year-old man woke with a droop of the lower left side of his face. Which finding points to a stroke more than to Bell palsy?",
+      "options": [
+        "He cannot close his left eye tightly",
+        "He can raise both eyebrows equally",
+        "His left forehead does not wrinkle",
+        "His left eyelid and brow both sag"
+      ],
+      "correct": 1,
+      "explanation": "Each side of the forehead gets signals from both sides of the brain, so a stroke usually spares it while the lower face droops. Bell palsy damages the facial nerve itself and weakens the whole side, including the forehead and eyelid. Treat any new facial droop as a possible stroke.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1717",
+      "module": "Medical",
+      "question": "A 45-year-old has had vomiting and diarrhea for two days. Her mouth is dry and her pulse is 112/min. Her blood pressure falls from 122/78 to 98/64 mmHg when she stands, and she feels dizzy. What best explains these findings?",
+      "options": [
+        "Fluid overload from heart failure",
+        "Low blood volume from fluid loss",
+        "Widened vessels from an allergy",
+        "Blocked blood flow from a lung clot"
+      ],
+      "correct": 1,
+      "explanation": "Two days of fluid loss reduces the blood volume, so the pulse rises and the pressure drops on standing. Nothing here suggests an allergic reaction, and heart failure would cause signs of extra fluid such as crackles or swelling.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1718",
+      "module": "Medical",
+      "question": "A 55-year-old who takes furosemide has been vomiting for three days. He has weak, cramping legs and an irregular pulse. His blood glucose is 104 mg/dL. Which electrolyte problem is most likely?",
+      "options": [
+        "High potassium",
+        "High calcium",
+        "High sodium",
+        "Low potassium"
+      ],
+      "correct": 3,
+      "explanation": "Both vomiting and diuretics such as furosemide make the body lose potassium. Low potassium causes weakness, cramps, and abnormal heart rhythms. High potassium is typical of kidney failure or missed dialysis instead.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1721",
+      "module": "Medical",
+      "question": "A 67-year-old who has smoked for 45 years has a daily cough with sputum, a barrel-shaped chest, and a long exhalation through pursed lips. Which chronic condition do these findings suggest?",
+      "options": [
+        "Congestive heart failure",
+        "Pulmonary tuberculosis",
+        "Chronic obstructive pulmonary disease",
+        "Chronic pulmonary embolism"
+      ],
+      "correct": 2,
+      "explanation": "Long-term smoking, a daily productive cough, a barrel chest from trapped air, and pursed-lip breathing are typical of COPD. Tuberculosis is more likely with fever, night sweats, and weight loss.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1723",
+      "module": "Medical",
+      "question": "After bad news, a 22-year-old is breathing 32 times a minute. Her lungs are clear, SpO2 is 99%, and glucose is 96 mg/dL. Her lips tingle and her fingers are cramping. What is causing the tingling and cramping?",
+      "options": [
+        "Loss of too much carbon dioxide",
+        "Too little oxygen in the blood",
+        "Buildup of carbon dioxide",
+        "Falling blood glucose"
+      ],
+      "correct": 0,
+      "explanation": "Fast, deep breathing blows off carbon dioxide, which changes the acid level of the blood and causes tingling and finger spasms. Coach slow breathing, but do not have her breathe into a bag, and keep looking for a medical cause.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1726",
+      "module": "Medical",
+      "question": "You are interviewing a man in his living room when he starts shouting threats and picks up a heavy lamp. The front door is right behind you. What should you do first?",
+      "options": [
+        "Step closer and speak to him firmly",
+        "Take the lamp with help from your partner",
+        "Stay in the doorway and keep asking questions",
+        "Leave the room and call for police"
+      ],
+      "correct": 3,
+      "explanation": "When a scene turns dangerous, get out first and return only after police have made it safe. Moving closer or grabbing for the object can get you hurt, and a hurt EMT cannot help the patient.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1728",
+      "module": "Medical",
+      "question": "A 58-year-old with lung cancer is coughing up large amounts of bright red blood. He is awake, his breathing gurgles, and his SpO2 is 88%. What should you do first?",
+      "options": [
+        "Suction the blood from his airway",
+        "Lay him flat and raise his legs",
+        "Insert an oropharyngeal airway",
+        "Give him water to rinse his mouth"
+      ],
+      "correct": 0,
+      "explanation": "Gurgling means liquid in the airway, so clear it first, then give oxygen and transport rapidly. Heavy coughing of blood kills mainly by blocking breathing. An oropharyngeal airway makes an awake patient gag, and lying flat makes it harder to clear the blood.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1729",
+      "module": "Medical",
+      "question": "A 19-year-old has had a sore throat for four days, now much worse on the left. His voice is muffled, he drools, and he can barely open his jaw. You see a bulge beside the left tonsil that pushes the uvula to the right. What is the most likely cause?",
+      "options": [
+        "Viral pharyngitis",
+        "Epiglottitis",
+        "Peritonsillar abscess",
+        "Oral thrush"
+      ],
+      "correct": 2,
+      "explanation": "A one-sided bulge that pushes the uvula away, with a muffled voice and trouble opening the jaw, is typical of a peritonsillar abscess. Epiglottitis also causes drooling, but the throat often looks normal. Keep him upright, have suction ready, and do not probe the swelling.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1730",
+      "module": "Medical",
+      "question": "A healthy 50-year-old woke with almost no hearing in his right ear and loud ringing. He has no pain, injury, or dizziness, and his stroke exam is normal. What is the best advice?",
+      "options": [
+        "Wait two weeks, because hearing returns on its own",
+        "Be evaluated today, because early treatment matters",
+        "Flush the ear with warm water to clear any wax",
+        "Use leftover antibiotic ear drops for a few days"
+      ],
+      "correct": 1,
+      "explanation": "Sudden hearing loss in one ear is urgent, because steroid treatment may be offered within the first two weeks and early evaluation is advised. It can also, less often, come from a stroke, so offer transport and recheck for neurologic signs. Do not assume that it is wax.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1732",
+      "module": "Trauma",
+      "question": "A construction worker has a saw wound on the calf, about 1 inch below the knee joint. Blood is spurting and firm direct pressure is not controlling it. Where should you place the tourniquet?",
+      "options": [
+        "Around the knee, directly over the joint",
+        "Around the calf, right on top of the wound",
+        "Around the lower thigh, just above the knee",
+        "Around the ankle, well below the wound"
+      ],
+      "correct": 2,
+      "explanation": "A tourniquet normally goes 2 to 3 inches above the wound but never over a joint, because the bones shield the arteries from pressure. Here that distance falls on the knee, so move up to the lower thigh. A band placed below the wound does not stop arterial flow into it.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1745",
+      "module": "Trauma",
+      "question": "Twenty minutes after a fall onto the side of the head, a patient has clear fluid draining from one ear. There is no bruising behind the ear. What does the missing bruise tell you?",
+      "options": [
+        "It may appear later, so a skull fracture is still possible",
+        "A fracture of the skull base has been ruled out",
+        "The fluid must be coming from an ear infection",
+        "The injury is limited to the scalp and the soft outer ear"
+      ],
+      "correct": 0,
+      "explanation": "Bruising behind the ear, called Battle sign, usually takes many hours to days to appear, so its absence on scene does not exclude a basilar skull fracture. Clear fluid from the ear after head trauma may be cerebrospinal fluid and should be treated as a sign of that fracture.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1748",
+      "module": "Trauma",
+      "question": "A motorcyclist with neck pain after a crash is awake and breathing normally with a helmet on. Which finding is a reason to remove the helmet before transport?",
+      "options": [
+        "The outer shell is scratched and cracked",
+        "The face shield lifts up and out of the way",
+        "The padding holds the head snugly in line",
+        "The head moves around inside the helmet"
+      ],
+      "correct": 3,
+      "explanation": "A loose helmet lets the head move, so the neck cannot be kept still; remove it with two trained rescuers while the head and neck are held in line. Scratches or cracks in the shell do not by themselves harm the patient. Helmets are also removed when they block airway care or assessment, and local protocol may call for removal in more cases.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1750",
+      "module": "Trauma",
+      "question": "After a diving accident, a patient cannot move the arms or legs. The chest and abdomen barely move and breathing is weak and shallow. An injury at which level of the spinal cord best explains the failing diaphragm?",
+      "options": [
+        "T4 to T6",
+        "C3 to C5",
+        "T10 to T12",
+        "L1 to L3"
+      ],
+      "correct": 1,
+      "explanation": "The phrenic nerves that drive the diaphragm arise from C3 to C5, so an injury at or above this level can stop effective breathing. Thoracic and lumbar injuries can weaken the chest wall, abdomen or legs but leave the diaphragm working. Be ready to assist ventilations.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1751",
+      "module": "Trauma",
+      "question": "Impaled objects are normally stabilized in place. Which situation is a recognized reason for an EMT to remove one?",
+      "options": [
+        "It is causing severe pain each time the patient takes a breath",
+        "It is short, smooth and looks likely to slide out cleanly",
+        "It prevents chest compressions in a patient in cardiac arrest",
+        "It has blood oozing around it that soaks the first dressing"
+      ],
+      "correct": 2,
+      "explanation": "An object that makes CPR impossible, or that blocks an airway you cannot otherwise open, may be removed because the patient will die without that care. Pain and oozing are managed with the object left in place, since pulling it out can release a vessel it is compressing.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1757",
+      "module": "Trauma",
+      "question": "A patient's fractured lower leg had a strong foot pulse before splinting. Two minutes after you secure the splint, the foot is pale and numb and you cannot feel the pulse. What should you do first?",
+      "options": [
+        "Loosen the splint and check the pulse again",
+        "Tighten the straps to limit movement",
+        "Raise the leg and recheck the pulse in 15 minutes",
+        "Place a cold pack over the top of the foot"
+      ],
+      "correct": 0,
+      "explanation": "A pulse that disappears right after splinting suggests that the splint is too tight or has shifted the limb, so loosen or adjust it and reassess pulse, movement and sensation. Tightening the straps or waiting prolongs the loss of blood flow. If the pulse does not return, transport promptly and tell the hospital.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1760",
+      "module": "Trauma",
+      "question": "A basketball player rolls an ankle and the bones of the joint are briefly forced beyond their normal range. The hospital later diagnoses a sprain. Which tissue is injured in a sprain?",
+      "options": [
+        "Tendon",
+        "Muscle",
+        "Cartilage",
+        "Ligament"
+      ],
+      "correct": 3,
+      "explanation": "A sprain is stretching or tearing of a ligament, the tissue that joins bone to bone. Injury to a muscle or its tendon is a strain. In the field a sprain can look like a fracture, so splint it and check circulation, sensation and movement.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1761",
+      "module": "Trauma",
+      "question": "A sprinter feels a sudden pull in the back of the thigh in mid-stride. The muscle is tender and hurts when it contracts, but no joint is deformed or unstable. What is the most likely injury?",
+      "options": [
+        "Sprain",
+        "Strain",
+        "Dislocation",
+        "Subluxation"
+      ],
+      "correct": 1,
+      "explanation": "A strain is a stretched or torn muscle or tendon and typically hurts when that muscle contracts. A sprain injures the ligaments at a joint, and dislocation or subluxation means that the joint surfaces have separated fully or partly.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1762",
+      "module": "Trauma",
+      "question": "A patient fell onto an outstretched arm and has a painful, swollen elbow. Which finding points most strongly to a dislocation rather than a sprain?",
+      "options": [
+        "The skin over the joint is starting to bruise",
+        "The pain gets worse when you press on the joint",
+        "The joint is deformed and locked in one position",
+        "The swelling has increased since the fall"
+      ],
+      "correct": 2,
+      "explanation": "A dislocated joint is visibly out of shape and usually cannot be moved, because the bone ends are no longer in line. Bruising, tenderness and swelling occur with sprains, fractures and dislocations alike. Splint it as found and check the distal pulse, because a fracture may also be present.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1763",
+      "module": "Trauma",
+      "question": "Drain cleaner splashed into a worker's left eye only. As you flush it with water, how should you position the head?",
+      "options": [
+        "Turned so the left eye is lower than the right",
+        "Turned so the right eye is lower than the left",
+        "Tilted forward with the chin on the chest",
+        "Level and facing straight up the whole time"
+      ],
+      "correct": 0,
+      "explanation": "Keeping the affected eye lower lets the contaminated water run off the side of the face instead of into the healthy eye. If the healthy eye is lower, the chemical can drain into it. Start flushing at once and continue during transport.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1765",
+      "module": "Trauma",
+      "question": "An hour after being punched in the eye, a boxer sees flashes of light and a shower of dark specks. A shadow like a curtain now covers part of the view. The eye has little pain. What injury should you suspect?",
+      "options": [
+        "Corneal abrasion",
+        "Conjunctivitis",
+        "Orbital fracture",
+        "Retinal detachment"
+      ],
+      "correct": 3,
+      "explanation": "Flashes, new floaters and a curtain-like loss of vision with little pain are typical of retinal detachment, which needs prompt eye care to save sight. A corneal abrasion causes sharp pain, tearing and a gritty feeling. Avoid pressure on the eye and transport.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1767",
+      "module": "Trauma",
+      "question": "A campfire flare-up burned an adult. The whole right arm is red, moist and blistered. The front of both legs is red and dry with no blisters. Using the rule of nines, what total burn area should you report?",
+      "options": [
+        "9 percent",
+        "18 percent",
+        "27 percent",
+        "36 percent"
+      ],
+      "correct": 0,
+      "explanation": "Only partial-thickness and full-thickness burns count toward total body surface area. The blistered arm is about 9 percent. The dry, red skin on the legs is a superficial burn, so adding 18 percent for it would overstate the injury.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1768",
+      "module": "Trauma",
+      "question": "Hot oil caused blistering burns over an adult's entire chest and abdomen and the front half of the right arm. Using the rule of nines, about how much of the body surface is burned?",
+      "options": [
+        "13.5 percent",
+        "22.5 percent",
+        "27 percent",
+        "31.5 percent"
+      ],
+      "correct": 1,
+      "explanation": "In an adult the front of the trunk is about 18 percent and a whole arm is about 9 percent, so the front half of one arm is about 4.5 percent. Together they make 22.5 percent. Counting the whole arm would give 27 percent.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1784",
+      "module": "Trauma",
+      "question": "After a factory explosion, a worker who was not thrown or hit by debris has flash burns on the face and wheezing from toxic smoke. Which category of blast injury is this?",
+      "options": [
+        "Primary",
+        "Quaternary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "correct": 1,
+      "explanation": "Quaternary blast injuries are all explosion-related harms not caused by the pressure wave, flying fragments or being thrown. They include burns, crush injuries and breathing problems from smoke or fumes. Fragments cause secondary injury, and being thrown causes tertiary injury.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1785",
+      "module": "Trauma",
+      "question": "A painter falls 15 feet from a ladder and lands upright on both feet. The heels are swollen and very painful. Which additional injury does this mechanism make you look for most carefully?",
+      "options": [
+        "Rupture of the eardrum from pressure",
+        "Dislocation of the front of the shoulder",
+        "Compression fracture of the lower spine",
+        "Fracture of the bones of the forearm"
+      ],
+      "correct": 2,
+      "explanation": "Landing on the feet sends force up through the heels, legs and pelvis into the spine, so heel fractures often come with compression fractures of the lower back. Shoulder and forearm injuries are more typical of landing on an outstretched hand. A fall of more than 10 feet is also a trauma-center criterion.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1786",
+      "module": "Trauma",
+      "question": "In a frontal crash, an unrestrained driver slid down and forward under the steering wheel. Both knees dented the lower dashboard. Which injuries does this path of travel most directly predict?",
+      "options": [
+        "Knee, femur and hip injuries",
+        "Skull and cervical spine injuries",
+        "Shoulder and collarbone injuries",
+        "Forearm and wrist injuries"
+      ],
+      "correct": 0,
+      "explanation": "When the body travels down and under, the knees hit first and the force passes along the femur to the hip, so check for fractures and posterior hip dislocation. Head and neck injuries are more typical of the up-and-over path, in which the head strikes the windshield. The chest and abdomen can still be hurt when they hit the wheel.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1788",
+      "module": "Trauma",
+      "question": "A 6-year-old crossing the street was struck by a car, lifted onto the hood and thrown to the pavement. Which pattern of injury should you look for?",
+      "options": [
+        "Wrist, elbow and shoulder",
+        "Ankle, foot and lower back",
+        "Face, neck and both hands",
+        "Thigh, torso and head"
+      ],
+      "correct": 3,
+      "explanation": "In a child, the bumper typically hits the thigh, the hood hits the chest or abdomen, and the head strikes the ground. This is known as Waddell triad. Any body part can be hurt, but these three areas carry the most serious injuries, so check them even when only the leg looks injured.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1789",
+      "module": "Trauma",
+      "question": "A 76-year-old tripped on a rug and struck the head hard on a table. The patient is alert with normal vital signs, takes no blood thinner and wants to stay home. Under the 2021 national field triage guideline, which fact is a risk factor that supports trauma-center evaluation?",
+      "options": [
+        "Any fall inside the home, whatever the age or injury",
+        "A low-level fall with a significant head impact at age 65 or older",
+        "A normal set of vital signs in an adult older than 60 years",
+        "The refusal of care by a patient who appears to be alert"
+      ],
+      "correct": 1,
+      "explanation": "The guideline lists low-level falls with significant head impact in adults 65 and older as a risk factor, because serious brain bleeding can follow a minor fall and appear late. Blood thinners add to the risk but are not required. Normal early vital signs do not rule out bleeding.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1793",
+      "module": "Trauma",
+      "question": "A paramedic treating a patient with a gunshot wound to the abdomen gives only small amounts of IV fluid and accepts a systolic pressure of about 90 mm Hg until surgery. What is the main reason for this approach?",
+      "options": [
+        "Large fluid volumes can quickly correct the lack of oxygen in blood",
+        "A lower pressure lets the kidneys clear toxins from the injured tissue",
+        "Large fluid volumes can dislodge clots and dilute clotting factors",
+        "A lower pressure stops internal bleeding completely before surgery"
+      ],
+      "correct": 2,
+      "explanation": "Raising the pressure to normal before the bleeding is controlled can push off forming clots, and large volumes of fluid dilute clotting factors and cool the blood. Saline does not carry oxygen. This approach is avoided in patients with a suspected brain injury, who are harmed by low blood pressure.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1796",
+      "module": "Trauma",
+      "question": "A driver's face struck the steering wheel. The middle of the face looks flattened, the teeth no longer meet normally, and the upper jaw shifts as you suction the mouth. Which injury do these findings suggest?",
+      "options": [
+        "Le Fort fracture",
+        "Mandible fracture",
+        "Orbital blowout fracture",
+        "Nasal bone fracture"
+      ],
+      "correct": 0,
+      "explanation": "Le Fort fractures separate part of the upper jaw or midface from the skull, so the upper teeth and jaw can move abnormally. A mandible fracture affects the lower jaw. Watch the airway closely and avoid a nasopharyngeal airway, because the skull base may also be broken.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1798",
+      "module": "Trauma",
+      "question": "A patient hit in the mouth is missing two front teeth. You look in the mouth, on the clothing and on the ground but cannot find them. The patient is coughing. What should you assume until the hospital proves otherwise?",
+      "options": [
+        "The teeth were lost before this injury happened",
+        "The teeth have dissolved in the pooled blood",
+        "The teeth are not important once bleeding stops",
+        "The teeth may have been inhaled into the airway"
+      ],
+      "correct": 3,
+      "explanation": "Teeth that cannot be found may have been inhaled and can block a lower airway, and coughing makes this more likely. Watch breathing closely, keep suction ready and tell the hospital that the teeth are unaccounted for so that they can look for them on an X-ray.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1804",
+      "module": "Trauma",
+      "question": "A high-velocity rifle bullet passes through a patient's thigh. The entry wound is small, yet muscle well away from the bullet's path is badly damaged. What best explains this?",
+      "options": [
+        "The bullet's heat burned the muscle around the path",
+        "A temporary cavity stretched the tissue around the path",
+        "Lead from the bullet poisoned the nearby muscle cells",
+        "Bacteria on the bullet destroyed the muscle on impact"
+      ],
+      "correct": 1,
+      "explanation": "A fast bullet pushes tissue outward for an instant, forming a temporary cavity that stretches and tears structures beyond the track. This is why the damage inside can be far greater than the skin wound suggests. Heat from the bullet is not the main cause.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1805",
+      "module": "Trauma",
+      "question": "Two patients were shot with the same type of birdshot shell, one from about 3 feet and one from about 40 yards. Why is the wound from 3 feet likely to be far more destructive?",
+      "options": [
+        "The pellets speed up after they enter the skin",
+        "The pellets spread widely before reaching the body",
+        "The pellets strike together as a single mass",
+        "The pellets stay hot enough to burn deep tissue"
+      ],
+      "correct": 2,
+      "explanation": "At a few feet the pellets have not yet spread, so they hit almost as one large projectile with most of their energy, causing massive tissue loss. With distance they separate and slow down, and each small pellet does less damage. Even scattered pellets can still injure the eyes, vessels or organs.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1806",
+      "module": "Trauma",
+      "question": "You need to expose the chest of a shooting victim whose shirt has a bullet hole on the left side. How should you remove the shirt?",
+      "options": [
+        "Cut the shirt well away from the bullet hole",
+        "Cut straight through the bullet hole for speed",
+        "Leave the shirt on and assess through the fabric",
+        "Wait for a detective before removing the shirt"
+      ],
+      "correct": 0,
+      "explanation": "Holes, powder marks and stains around them are evidence, so cut around them when you can and keep the shirt for law enforcement. Patient care still comes first: the chest must be exposed right away, so do not wait for a detective or assess through clothing.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1807",
+      "module": "Trauma",
+      "question": "A swimmer is pulled from a pool after several minutes under water. The swimmer is unresponsive and not breathing but has a strong carotid pulse. Foam is at the mouth. What should you do first?",
+      "options": [
+        "Give abdominal thrusts to clear the water",
+        "Begin chest compressions at 100 to 120 a minute",
+        "Apply a nonrebreather mask at 15 L/min",
+        "Give breaths with a bag-valve mask and oxygen"
+      ],
+      "correct": 3,
+      "explanation": "Drowning harms by lack of oxygen, so a patient with a pulse who is not breathing needs assisted ventilation right away. A nonrebreather mask works only if the patient is breathing. Abdominal thrusts delay breaths and can cause vomiting, and compressions are for a patient without a pulse.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1809",
+      "module": "Trauma",
+      "question": "All four patients were rescued from the water and are now breathing. Which one most needs spinal motion restriction?",
+      "options": [
+        "A swimmer who was tired out by a rip current far from the shore",
+        "A teenager with neck pain who dove headfirst into shallow water",
+        "An adult who had a seizure while floating in a calm hotel pool",
+        "A toddler found face down in a bathtub after a brief absence"
+      ],
+      "correct": 1,
+      "explanation": "Diving into shallow water loads the neck when the head hits the bottom, and neck pain makes a spinal injury more likely. Routine spinal immobilization is not recommended for drowning patients without signs of injury or such a mechanism, because it can delay airway care and breaths.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1810",
+      "module": "Trauma",
+      "question": "A child is pulled from an icy pond after about 20 minutes under water, cold and in cardiac arrest. Why can resuscitation still succeed after such a long time?",
+      "options": [
+        "Cold water carries oxygen into the lungs",
+        "Cold blood delivers extra oxygen straight to the brain",
+        "Rapid cooling lowers the brain's need for oxygen",
+        "Ice water keeps the heart beating normally"
+      ],
+      "correct": 2,
+      "explanation": "When the body cools quickly, the brain and other organs use less oxygen and can tolerate a longer time without circulation. Water in the lungs does not supply oxygen. Start CPR with breaths, prevent further heat loss and transport, because survival has been reported after prolonged cold-water submersion.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1815",
+      "module": "Trauma",
+      "question": "A rattlesnake bite on the forearm is swelling, and the hospital is 40 minutes away. You want to show the hospital how fast the swelling is spreading. What should you mark on the skin?",
+      "options": [
+        "The edge of the swelling, with the time",
+        "The two fang marks, with an arrow",
+        "The pulse point at the wrist, with a cross",
+        "The spot for a tourniquet, with a line"
+      ],
+      "correct": 0,
+      "explanation": "Marking the leading edge of the swelling with the time, and marking again about every 15 to 30 minutes, shows how quickly the venom effect is advancing. Circling the fang marks shows only where the bite is. Do not apply a tourniquet, ice or suction to a pit viper bite.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1818",
+      "module": "Trauma",
+      "question": "A parent wakes to find a bat flying in the bedroom where a toddler was asleep. The toddler has no visible wound and seems well. The bat has been trapped in a box. What is the best advice?",
+      "options": [
+        "Watch the skin for a week and seek care if a bite appears",
+        "Release the bat outdoors, since no wound can be seen",
+        "Wait for fever or confusion before going to the hospital",
+        "Seek medical evaluation today for possible rabies exposure"
+      ],
+      "correct": 3,
+      "explanation": "Bat bites can be too small to see, and a sleeping toddler cannot say whether one happened, so this is treated as a possible exposure. Keep the bat contained for testing through the health department. Rabies is almost always fatal once symptoms start, so waiting for signs is dangerous.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1820",
+      "module": "Trauma",
+      "question": "A patient with a stab wound to the chest is developing a tension pneumothorax. Under the 2019 National EMS Scope of Practice Model, which treatment requires a paramedic rather than an EMT?",
+      "options": [
+        "Oxygen by nonrebreather mask",
+        "Needle decompression of the chest",
+        "Bag-valve-mask ventilation",
+        "Lifting the edge of a chest seal"
+      ],
+      "correct": 1,
+      "explanation": "The national model lists needle chest decompression as a paramedic skill, so an EMT should request advanced life support or meet it on the way to the hospital. Giving oxygen, assisting breaths and lifting a chest seal to let air out are within EMT care. State or local rules may differ.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1821",
+      "module": "Trauma",
+      "question": "You are assisting ventilations for a patient with broken ribs on the right. The bag becomes steadily harder to squeeze, breath sounds disappear on the right, the neck veins bulge and the blood pressure falls. What is the most likely cause?",
+      "options": [
+        "Massive hemothorax",
+        "Pulmonary contusion",
+        "Tension pneumothorax",
+        "Cardiac tamponade"
+      ],
+      "correct": 2,
+      "explanation": "Positive pressure can force air through a torn lung into the chest, turning a small pneumothorax into a tension pneumothorax that resists ventilation and blocks blood return to the heart. A massive hemothorax usually leaves the neck veins flat, and tamponade does not remove breath sounds on one side. Call for advanced life support and transport at once.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1827",
+      "module": "Special Populations",
+      "question": "A 6-week-old infant looks well and is feeding normally, but her parents say she feels warm. What is the lowest rectal temperature that counts as a fever and calls for prompt hospital evaluation at this age?",
+      "options": [
+        "99.0°F (37.2°C)",
+        "100.4°F (38.0°C)",
+        "101.5°F (38.6°C)",
+        "102.2°F (39.0°C)"
+      ],
+      "correct": 1,
+      "explanation": "In very young infants a rectal temperature of 100.4°F (38.0°C) or higher is a fever. They can have a serious bacterial infection while still looking well, so do not wait for a higher reading. A temperature of 99.0°F is within the normal range.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1841",
+      "module": "Special Populations",
+      "question": "During a breech birth the baby's body has delivered, but the head is still inside after two minutes and another contraction. What should you do while transport begins?",
+      "options": [
+        "Use gloved fingers to keep space around the baby's face",
+        "Pull steadily on the baby's legs with each contraction",
+        "Press firmly on the top of the uterus until the head comes",
+        "Ease the baby's body back inside until you reach the hospital"
+      ],
+      "correct": 0,
+      "explanation": "When the head is trapped, the cord is compressed and the baby may try to breathe. A gloved hand in the vagina, with fingers on either side of the nose and mouth, holds the vaginal wall away from the face during rapid transport. Pulling on the body can injure the neck and trap the head more tightly.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1843",
+      "module": "Special Populations",
+      "question": "A full-term newborn is crying, pink, and has good muscle tone. You have dried her, and the mother is stable. While you are still on scene, which placement best keeps the baby warm?",
+      "options": [
+        "Beside the mother, wrapped in the towel used for drying",
+        "On the stretcher, with chemical heat packs against her skin",
+        "On the mother's bare chest, both under a dry blanket",
+        "In a dry blanket on the bench, with her head left uncovered"
+      ],
+      "correct": 2,
+      "explanation": "Skin-to-skin contact under a dry blanket helps a vigorous newborn keep a normal temperature. A wet towel and an uncovered head both lose heat, and heat packs placed on the skin can burn. Once the ambulance moves, secure mother and baby as your protocol directs.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1844",
+      "module": "Special Populations",
+      "question": "A full-term newborn cries right away and does not need resuscitation. When should the umbilical cord be clamped?",
+      "options": [
+        "Within the first 15 seconds",
+        "Only after the placenta delivers",
+        "As soon as the shoulders are out",
+        "After waiting at least 60 seconds"
+      ],
+      "correct": 3,
+      "explanation": "For newborns who do not need immediate resuscitation, waiting at least 60 seconds before clamping lets more blood pass from the placenta to the baby. Immediate clamping gives up that benefit. There is no need to wait for the placenta, which can take 30 minutes.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1846",
+      "module": "Special Populations",
+      "question": "Thirty minutes after a home birth, the placenta has not delivered. The mother is bleeding heavily, her pulse is 122/min, and she is pale. What should you do?",
+      "options": [
+        "Pull gently on the cord with each contraction",
+        "Wait on scene until the placenta has delivered",
+        "Begin transport now and treat her for shock",
+        "Reach into the birth canal to free the placenta"
+      ],
+      "correct": 2,
+      "explanation": "A placenta that has not delivered in 30 minutes, or heavy bleeding before it delivers, needs hospital care without delay. Pulling on the cord can tear it or turn the uterus inside out. Waiting on scene only adds to the blood loss.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1852",
+      "module": "Special Populations",
+      "question": "A 3-month-old with Down syndrome tires and sweats during feedings, breathes rapidly, and has gained little weight. Which condition commonly associated with Down syndrome best explains these findings?",
+      "options": [
+        "Cystic fibrosis",
+        "Congenital heart defect",
+        "Muscular dystrophy",
+        "Sickle cell disease"
+      ],
+      "correct": 1,
+      "explanation": "At least half of babies with Down syndrome are born with a heart defect. Sweating and tiring with feeds, fast breathing, and poor weight gain suggest heart failure. Cystic fibrosis can also slow weight gain, but it is not associated with Down syndrome.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1853",
+      "module": "Special Populations",
+      "question": "A 35-year-old woman with paraplegia has a fever and needs transport. She is alert, stable, and sitting in her wheelchair. How should you begin the transfer to the stretcher?",
+      "options": [
+        "Ask her how she prefers to be moved",
+        "Ask her aide to choose the best lift",
+        "Lift her at once under the arms and knees",
+        "Have her stand and pivot while you steady her"
+      ],
+      "correct": 0,
+      "explanation": "An alert patient knows which transfer method is safe and what to avoid, such as pressure on a painful joint or a catheter, so ask her first. The aide can add details but should not be asked in place of the patient. She cannot stand and pivot with paralyzed legs.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1860",
+      "module": "Special Populations",
+      "question": "You are transferring a 4-month-old from an urgent care clinic. The x-ray shows a spiral fracture of the femur. The father says the baby twisted her leg while kicking in the crib. How should you interpret this?",
+      "options": [
+        "This is a toddler's fracture, which is a common accidental injury",
+        "Infant bones are soft, so normal kicking can cause this fracture",
+        "Every spiral fracture is inflicted, so this x-ray proves abuse",
+        "The explanation does not fit her age, so inflicted injury is a concern"
+      ],
+      "correct": 3,
+      "explanation": "A 4-month-old cannot walk, and kicking in a crib does not break a healthy femur. An injury that does not match the child's development must be documented objectively and reported. Spiral fractures alone do not prove abuse: a toddler's fracture is a tibia fracture in a child who is already walking.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1862",
+      "module": "Special Populations",
+      "question": "In the ambulance, away from her partner, a woman with a bruised arm quietly tells you that he hit her. She is alert and stable. What is the best response?",
+      "options": [
+        "Tell her partner what she said so that you can record his side",
+        "Listen without judging and offer transport and support resources",
+        "Ask why she has stayed and write your opinion in the report",
+        "Insist that she promise to leave him before you treat her arm"
+      ],
+      "correct": 1,
+      "explanation": "A private, believing, nonjudgmental response makes it more likely that she will accept care and help. Telling the partner could put her in danger. Document her own words and objective findings, and follow your state's reporting law.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1863",
+      "module": "Special Populations",
+      "question": "A 2-year-old with a fever had her first seizure. It lasted two minutes, and she is now waking up and crying. Her parents ask whether they can skip the hospital. What should you recommend?",
+      "options": [
+        "Home care, because febrile seizures are harmless",
+        "A cold bath and a repeat temperature in one hour",
+        "Transport to look for the cause of the fever",
+        "Thirty minutes on scene, then release if she stays awake"
+      ],
+      "correct": 2,
+      "explanation": "Most short febrile seizures leave no lasting harm, but the fever still needs a cause, and an infection such as meningitis has to be considered. She could also seize again. Cold baths cause shivering and are not recommended.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1867",
+      "module": "Special Populations",
+      "question": "A woman who is 30 weeks pregnant was a belted passenger in a moderate-speed crash. She has mild, steady abdominal pain. Her vital signs are normal, and she has no vaginal bleeding. Where should she go?",
+      "options": [
+        "To a trauma center that has obstetric care",
+        "To her obstetrician's office for an ultrasound",
+        "To the nearest urgent care clinic for a check",
+        "Home, if no bleeding starts within 20 minutes"
+      ],
+      "correct": 0,
+      "explanation": "Abdominal pain after a crash may be a placental abruption, even with normal vital signs and no visible bleeding. National field triage guidance lists pregnancy beyond 20 weeks as a reason to consider a trauma center. An office or clinic cannot provide surgery or prolonged fetal monitoring.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1869",
+      "module": "Special Populations",
+      "question": "A woman who is 34 weeks pregnant fell down several stairs and has abdominal pain and vaginal bleeding. Your partner wants to stay on scene to listen for the baby's heartbeat with a stethoscope. What is the best plan?",
+      "options": [
+        "Listen for five minutes before you load her",
+        "Stay on scene until a fetal heartbeat is found",
+        "Transport urgently only if no heartbeat is heard",
+        "Treat the mother and transport without delay"
+      ],
+      "correct": 3,
+      "explanation": "Good care for the mother is the best care the EMT can give the baby. Fetal heart tones are hard to hear with a stethoscope, and neither hearing nor missing them changes the need for rapid transport. The hospital will monitor the baby.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1870",
+      "module": "Special Populations",
+      "question": "A woman who is 35 weeks pregnant calls because her baby has moved much less since yesterday. She has no pain or bleeding, and her vital signs are normal. What should you advise?",
+      "options": [
+        "A cold drink at home and a new kick count tomorrow",
+        "Transport now to a hospital with obstetric care",
+        "Waiting for her regular prenatal visit in three days",
+        "Staying home, because babies normally slow near term"
+      ],
+      "correct": 1,
+      "explanation": "A clear drop in fetal movement can be an early sign that the baby is in trouble, so it calls for prompt fetal monitoring even when the mother feels well. It is a myth that babies normally stop moving much near term.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1871",
+      "module": "Special Populations",
+      "question": "A 28-year-old man with cerebral palsy has stiff limbs and slurred speech that his mother says are normal for him. Which fact about cerebral palsy should guide how you speak with him?",
+      "options": [
+        "It affects movement, and his understanding may be normal",
+        "It always causes severe intellectual disability",
+        "It is a muscle disease that spares swallowing",
+        "It worsens steadily, so his baseline tells you little"
+      ],
+      "correct": 0,
+      "explanation": "Cerebral palsy is a disorder of movement and posture caused by abnormal development of the brain or damage to it. Many people with it have normal intelligence, so speak to the patient directly and allow time for answers. The brain injury does not progress, so a new change from baseline suggests another illness.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1883",
+      "module": "Special Populations",
+      "question": "A 10-year-old has fever, severe headache, vomiting, and a stiff neck. His mother says it cannot be meningitis because he has no rash. What is the best interpretation?",
+      "options": [
+        "No rash means a viral stomach illness is likely",
+        "No rash rules out bacterial, not viral, meningitis",
+        "Meningitis is still possible without a rash",
+        "A rash must appear before you need to wear a mask"
+      ],
+      "correct": 2,
+      "explanation": "Fever, headache, and a stiff neck are warning signs of meningitis with or without a rash. A nonblanching rash points to meningococcal infection, but many patients with bacterial meningitis never have one. Wear a mask, use droplet precautions, and transport promptly.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1887",
+      "module": "Special Populations",
+      "question": "A man with a left ventricular assist device is unresponsive and not breathing normally. His skin is gray and cool, capillary refill is 5 seconds, and you hear no hum from the pump. What should you do?",
+      "options": [
+        "Withhold compressions because they could dislodge the pump",
+        "Fix the device first, and compress only if the repair fails",
+        "Look for a pulse for a full minute before you do anything else",
+        "Start chest compressions while your partner checks the device"
+      ],
+      "correct": 3,
+      "explanation": "An unresponsive patient with an LVAD and poor perfusion needs chest compressions, while a second rescuer checks the power, driveline, and alarms. Fear of dislodging the pump is not a reason to withhold them. Many LVAD patients have no palpable pulse even when well, so judge perfusion by skin color, temperature, and capillary refill.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1888",
+      "module": "Special Populations",
+      "question": "A woman who had a kidney transplant takes tacrolimus and prednisone. She has had chills and weakness for two days. Her temperature is 99.9°F and her pulse is 112/min. What should concern you most?",
+      "options": [
+        "A mild viral illness, because she has no high fever",
+        "Serious infection, even with a low temperature",
+        "An expected side effect of her transplant medicines",
+        "Organ rejection, which makes an infection unlikely"
+      ],
+      "correct": 1,
+      "explanation": "Drugs that prevent rejection weaken the immune system and can hide fever, so a dangerous infection may look mild. Chills, weakness, and a fast pulse call for prompt transport. Rejection is possible too, but it does not rule out infection.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1889",
+      "module": "Special Populations",
+      "question": "A woman with COPD who uses oxygen at home ran out an hour ago. She is short of breath, and her SpO2 is 82%. What should you do first?",
+      "options": [
+        "Give oxygen from your own supply and watch her response",
+        "Withhold oxygen, because it could make her stop breathing",
+        "Call the oxygen company and wait for a new cylinder",
+        "Give oral fluids and coach her to breathe more slowly"
+      ],
+      "correct": 0,
+      "explanation": "She is hypoxic, and the first step is to restore her oxygen, usually to an SpO2 of 88% to 92% in COPD or to her own target. Fear of slowing her breathing is never a reason to withhold oxygen from a hypoxic patient. Then look for another cause of her distress and transport her.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1890",
+      "module": "Special Populations",
+      "question": "A man with a colostomy has severe cramping, a swollen abdomen, and repeated vomiting. Nothing, not even gas, has entered his ostomy bag since yesterday. Which problem should you suspect?",
+      "options": [
+        "Gastroenteritis",
+        "Skin irritation at the stoma",
+        "Bowel obstruction",
+        "Upper gastrointestinal bleeding"
+      ],
+      "correct": 2,
+      "explanation": "Cramping, distension, and vomiting with no stool or gas from the stoma suggest a blocked bowel. Gastroenteritis usually increases the output. Give him nothing by mouth, prepare for more vomiting, and transport promptly.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1893",
+      "module": "Special Populations",
+      "question": "A 44-year-old woman with uterine fibroids has soaked a pad every 30 minutes for several hours. She is not pregnant. She is pale, her pulse is 124/min, and her blood pressure is 92/58 mmHg. While you treat her for shock, how should you manage the bleeding?",
+      "options": [
+        "Pack the vagina with rolls of sterile gauze",
+        "Have her insert a tampon to slow the flow",
+        "Reach in and remove any clots that you see",
+        "Place pads externally and count those she soaks"
+      ],
+      "correct": 3,
+      "explanation": "EMTs control vaginal bleeding with external pads only, and counting soaked pads helps the hospital estimate blood loss. Packing or a tampon can hide continued bleeding and introduce infection. She has signs of shock, so transport her rapidly.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1896",
+      "module": "Special Populations",
+      "question": "A 79-year-old man with Alzheimer disease is found outdoors after being missing for five hours on a 40°F night. He wears thin pajamas, his knees are muddy, and he says that he is fine. What is the best plan?",
+      "options": [
+        "Take him home now, because this confusion is his normal state",
+        "Check for cold exposure, injury, and illness, and transport him",
+        "Ask police to drive him home once they identify him",
+        "Have his family take him to a clinic in the morning"
+      ],
+      "correct": 1,
+      "explanation": "He may have hypothermia, injuries from a fall, dehydration, or an acute illness that made him wander. Dementia makes his own report that he is fine unreliable. Confusion should not be assumed to be his baseline until other causes have been checked.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1899",
+      "module": "Special Populations",
+      "question": "A 2-year-old may have swallowed two of his grandfather's extended-release nifedipine tablets an hour ago. He is playful, and his vital signs are normal. What should you do?",
+      "options": [
+        "Contact poison control, monitor him, and transport now",
+        "Watch him at home and transport him if he becomes sleepy",
+        "Make him vomit, then transport him if you see tablets",
+        "Reassure the family that two adult doses are safe for him"
+      ],
+      "correct": 0,
+      "explanation": "One or two tablets of a calcium channel blocker can cause severe low blood pressure and death in a toddler. With extended-release tablets the effects may be delayed for hours, so a normal exam now is not reassuring. Do not induce vomiting.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1900",
+      "module": "Special Populations",
+      "question": "Four hours ago a 2-year-old swallowed many of her mother's prenatal iron tablets and then vomited several times. She now looks better, and her mother wants to cancel the call. What should guide your decision?",
+      "options": [
+        "Vomiting has emptied her stomach, so the danger is over",
+        "Prenatal tablets contain too little iron to harm a child",
+        "Early symptoms can ease before severe poisoning develops",
+        "Activated charcoal binds iron, so a dose at home is enough"
+      ],
+      "correct": 2,
+      "explanation": "Iron poisoning often causes vomiting in the first hours, then a quiet period, and later shock and liver failure. Looking better is therefore not a reason to stay home. Activated charcoal does not bind iron.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1901",
+      "module": "Special Populations",
+      "question": "An hour ago a 6-year-old swallowed two small, powerful magnets from a desk toy. She has no pain and is not vomiting. What should you do?",
+      "options": [
+        "Have the family check her stools for the magnets",
+        "Give her bread to help carry the magnets through",
+        "Transport her only if pain or vomiting develops",
+        "Transport her now, even though she feels well"
+      ],
+      "correct": 3,
+      "explanation": "Two or more strong magnets can attract each other through separate loops of bowel and cause a perforation. Early on, a child may have no symptoms at all, so she needs an urgent x-ray. Give nothing by mouth, because the magnets may have to be removed.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1904",
+      "module": "Special Populations",
+      "question": "A stable woman with abdominal pain says that, for religious reasons, she would like a female provider to examine her. Your partner is a woman. What is the best response?",
+      "options": [
+        "Explain that beliefs cannot affect medical care and proceed",
+        "Have your partner do the exam and keep the patient covered",
+        "Skip the abdominal exam and note that she refused all care",
+        "Ask her husband to decide which provider should examine her"
+      ],
+      "correct": 1,
+      "explanation": "She is stable, and a female EMT is available, so you can respect her request without delaying care. Skipping the exam could miss a serious problem, and she did not refuse care. An adult patient speaks for herself.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1906",
+      "module": "Special Populations",
+      "question": "A man with a badly bleeding leg is alert and calm. He says that he is a Jehovah's Witness, shows you a signed card, and refuses any blood transfusion. What should you do?",
+      "options": [
+        "Control the bleeding as usual and tell the hospital his wishes",
+        "Withhold all treatment until the hospital reviews the card",
+        "Leave the card out of your report because he may change his mind",
+        "Tell him that EMS can override the card in an emergency"
+      ],
+      "correct": 0,
+      "explanation": "He is refusing blood products, not bleeding control, oxygen, or transport, so give all the usual EMT care. An adult with decision-making capacity may refuse a specific treatment for religious reasons. Early notice lets the hospital plan alternatives to transfusion.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1910",
+      "module": "Special Populations",
+      "question": "A woman with advanced cancer receives palliative care and is also having chemotherapy. She is short of breath. Which statement about palliative care should guide you?",
+      "options": [
+        "It means that a do-not-resuscitate order is already in effect",
+        "It begins only when a patient is in the last six months of life",
+        "It relieves symptoms and can go along with active treatment",
+        "It means that she should not be taken to a hospital for care"
+      ],
+      "correct": 2,
+      "explanation": "Palliative care aims at comfort and quality of life at any stage of a serious illness, together with treatment of the disease. Hospice is the form of care for people expected to live about six months or less. Neither one is a DNR order, so ask about her wishes and any valid orders.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1914",
+      "module": "Special Populations",
+      "question": "Your protocol bases a child's drug dose on weight in kilograms. The mother says that her son weighs 44 pounds. About how many kilograms is that?",
+      "options": [
+        "22 kg",
+        "88 kg",
+        "97 kg",
+        "20 kg"
+      ],
+      "correct": 3,
+      "explanation": "One kilogram is about 2.2 pounds, so 44 divided by 2.2 is 20 kg. Multiplying by 2.2 instead gives 97 kg, a mistake that would lead to a dangerous overdose. Halving the pounds gives 22 kg, which is only a rough estimate.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1915",
+      "module": "Operations",
+      "question": "You start your shift, and the off-going crew says the ambulance is ready because they checked it 12 hours ago. What should you do before going in service?",
+      "options": [
+        "Complete your own full check of the vehicle and its equipment",
+        "Review their signed checklist and add your initials to it",
+        "Accept their report and check only the items they used last",
+        "Check the medications now and inspect the vehicle after the first call"
+      ],
+      "correct": 0,
+      "explanation": "Each crew inspects the vehicle and patient care equipment at the start of its own shift, because fuel, oxygen, supplies and mechanical condition can change after the last check. A verbal report or an earlier checklist does not show that the unit is ready now.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1917",
+      "module": "Operations",
+      "question": "During the morning check you find that the only epinephrine auto-injector on the ambulance expired last month. The solution still looks clear. What should you do?",
+      "options": [
+        "Leave it in place and mark the date on the checklist",
+        "Remove it from stock and replace it before going in service",
+        "Keep it in the kit because the solution is still clear",
+        "Move it to the back of the kit as a spare for emergencies"
+      ],
+      "correct": 1,
+      "explanation": "An expired drug may have lost strength, so it comes off the unit and is replaced and documented by agency procedure. A clear appearance does not prove that the dose is still reliable, and leaving the injector in the kit invites someone to use it.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1918",
+      "module": "Operations",
+      "question": "During the equipment check, the undercarriage of the cot fails to lock on two of five tries. What should you do?",
+      "options": [
+        "Use the cot and have a partner hold the frame on each lift",
+        "Take the cot out of service and get a replacement",
+        "Use the cot, but keep it in the lowest position",
+        "Oil the mechanism and report it when the shift ends"
+      ],
+      "correct": 1,
+      "explanation": "A cot that does not lock every time can drop with a patient on it, so it is removed from use, tagged and reported right away. Working around the fault by holding the frame or keeping the cot low still exposes the patient and crew to a collapse.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1921",
+      "module": "Operations",
+      "question": "You are driving with lights and sirens on a dry road. The car ahead has not noticed you and does not pull over. What is the safest action?",
+      "options": [
+        "Pass on the right as soon as the shoulder opens up",
+        "Close to one car length so the driver sees you",
+        "Flash the high beams while closing the gap",
+        "Keep a safe gap and wait for a clear chance to pass"
+      ],
+      "correct": 3,
+      "explanation": "A startled driver may brake hard, so you need enough room to stop. Following closely removes that room, and passing on the right is dangerous because drivers are taught to pull to the right for emergency vehicles.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1923",
+      "module": "Operations",
+      "question": "At a warehouse fire with injured workers, several agencies are working under one incident command system. Who has overall responsibility for setting the incident objectives?",
+      "options": [
+        "Incident commander",
+        "Operations section chief",
+        "Planning section chief",
+        "Safety officer"
+      ],
+      "correct": 0,
+      "explanation": "The incident commander is responsible for the whole incident, including its objectives and strategy. The operations section chief directs the tactics that carry out those objectives.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1924",
+      "module": "Operations",
+      "question": "At a large apartment collapse, one ICS section directs the tactical work, including rescue, triage and patient treatment. Which section is it?",
+      "options": [
+        "Planning",
+        "Finance and administration",
+        "Operations",
+        "Logistics"
+      ],
+      "correct": 2,
+      "explanation": "Operations carries out the tactical work that meets the incident objectives. Planning tracks resources and prepares the action plan, and logistics supplies equipment and services.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1927",
+      "module": "Operations",
+      "question": "Your two-ambulance rural service responds to a van crash with seven injured people. What makes this a mass-casualty incident for your service?",
+      "options": [
+        "More than five people were hurt in one event",
+        "At least one of the injured is likely to die",
+        "The patients' needs exceed the resources on hand",
+        "More than one agency has been sent to the scene"
+      ],
+      "correct": 2,
+      "explanation": "A mass-casualty incident is defined by the mismatch between patients and available resources, not by a fixed number. The same crash might be routine for a large city system with many ambulances nearby.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1930",
+      "module": "Operations",
+      "question": "At a train crash, patients have been triaged and tagged, but ambulances will not be available for 20 minutes. Where should red- and yellow-tagged patients receive care while they wait?",
+      "options": [
+        "Staging area",
+        "Command post",
+        "Rehabilitation area",
+        "Treatment area"
+      ],
+      "correct": 3,
+      "explanation": "In the treatment area patients are reassessed, treated and prepared for transport by priority. Staging holds crews and vehicles waiting for assignment, and rehabilitation is for responders.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1932",
+      "module": "Operations",
+      "question": "A tanker is leaking a toxic liquid. What is the name of the area right around the leak, where only responders with the proper training and protective equipment may enter?",
+      "options": [
+        "Hot zone",
+        "Cold zone",
+        "Staging area",
+        "Warm zone"
+      ],
+      "correct": 0,
+      "explanation": "The hot zone is the contaminated area around the release. Decontamination takes place in the warm zone, and EMS treatment and command are set up in the cold zone.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1938",
+      "module": "Operations",
+      "question": "Rescuers strip the plastic trim from the inside of a roof post before they cut it. What is the main reason?",
+      "options": [
+        "To find airbag inflators and seat belt pretensioners",
+        "To let the window glass drop out in one piece",
+        "To keep the plastic from dulling the cutting blades",
+        "To reach the cables that shut off the engine"
+      ],
+      "correct": 0,
+      "explanation": "Roof posts can hide pressurized airbag inflators and seat belt pretensioners, and cutting into one can injure rescuers and the patient. Exposing the post first lets the crew cut around these parts.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1942",
+      "module": "Operations",
+      "question": "A climber with a broken leg is lying on a narrow ledge halfway down a steep cliff. Which specialized team should you request?",
+      "options": [
+        "Confined space team",
+        "Rope rescue team",
+        "Structural collapse team",
+        "Swiftwater rescue team"
+      ],
+      "correct": 1,
+      "explanation": "Reaching and moving a patient on a cliff takes rope systems, anchors and people trained in high-angle rescue. The other teams are trained for moving water, damaged buildings and enclosed spaces.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1945",
+      "module": "Operations",
+      "question": "You are giving a radio report to the receiving hospital on a channel that the public can hear. Which detail should you leave out?",
+      "options": [
+        "The patient's age and sex",
+        "The chief complaint",
+        "The patient's full name",
+        "The estimated time of arrival"
+      ],
+      "correct": 2,
+      "explanation": "Radio channels can be monitored by the public, so do not identify the patient by name. The hospital needs the age, sex, complaint and arrival time in order to prepare.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1946",
+      "module": "Operations",
+      "question": "You are treating a patient in a basement and dispatch cannot hear your portable radio. You need a second ambulance now. What is the best action?",
+      "options": [
+        "Repeat the request until dispatch answers",
+        "Use a phone or send your partner up to call",
+        "Ask a relative to drive to the nearest station",
+        "Wait to call until the patient is upstairs"
+      ],
+      "correct": 1,
+      "explanation": "When one method fails, move to a better location or switch to another method at once. Repeating a call that is not getting out, or waiting until the patient has been moved, delays help that you already know you need.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1949",
+      "module": "Operations",
+      "question": "After a call, the reusable cot sheets have blood on them and will go to the hospital laundry. How should you handle them?",
+      "options": [
+        "Carry them unbagged to the laundry room and sort them",
+        "Bag them where they were used, with little handling",
+        "Rinse out the blood in a sink before bagging them",
+        "Shake them out and fold them before bagging them"
+      ],
+      "correct": 1,
+      "explanation": "OSHA requires contaminated laundry to be bagged where it was used, in a labeled or color-coded bag, with as little handling as possible. Rinsing, shaking or sorting it can spread blood to you and to surfaces.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1952",
+      "module": "Operations",
+      "question": "You are stuck by a used needle at 9 a.m., and your shift ends at 7 p.m. Why should you be evaluated right away instead of after the shift?",
+      "options": [
+        "Hepatitis B vaccine has no value after the first hour",
+        "A blood test within an hour shows whether you are infected",
+        "HIV preventive medicine works best when started early",
+        "The needlestick can be reported only on the same day"
+      ],
+      "correct": 2,
+      "explanation": "HIV postexposure prophylaxis should be started as soon as possible and within 72 hours, and it becomes less effective with delay. An early blood test is only a baseline and cannot show whether this exposure infected you.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1961",
+      "module": "Operations",
+      "question": "Your EMT crew arrives to transfer a patient to another hospital. The patient is receiving a heparin infusion, which you are not authorized to manage. What should you do?",
+      "options": [
+        "Take the patient if a relative agrees to ride along",
+        "Stop the infusion and restart it at the other hospital",
+        "Hold the transfer until a qualified crew is arranged",
+        "Take the patient and leave the pump settings alone"
+      ],
+      "correct": 2,
+      "explanation": "The transferring crew must be able to manage the care the patient needs on the way. Tell the sending staff and your supervisor so that a properly qualified crew can be provided. Watching a pump that you cannot manage, or stopping the drug yourself, puts the patient at risk.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1962",
+      "module": "Operations",
+      "question": "You are 30 minutes from the trauma center when your patient's airway fills with blood and you can no longer ventilate effectively. An emergency department is 4 minutes away, and no advanced crew can meet you sooner. What is the best action?",
+      "options": [
+        "Return to the scene to meet a helicopter",
+        "Stop and wait at the roadside for an advanced crew",
+        "Continue to the trauma center and alert it early",
+        "Divert to the nearby emergency department"
+      ],
+      "correct": 3,
+      "explanation": "An airway that you cannot control will kill within minutes, so the patient needs the closest place that can secure it. A trauma center remains the right destination for serious injury only while the airway and breathing can be supported on the way.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1964",
+      "module": "Operations",
+      "question": "An EMS agency uses the Joint Commission definition of a sentinel event. Which event meets it?",
+      "options": [
+        "A patient dies after being dropped from a cot",
+        "A care report is filed without a signature",
+        "A drug error is caught before the dose is given",
+        "A crew reaches a call two minutes late with no harm"
+      ],
+      "correct": 0,
+      "explanation": "A sentinel event is a patient safety event that results in death, permanent harm or severe harm. An error caught in time is a near miss, which should be reported but is not a sentinel event.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1965",
+      "module": "Operations",
+      "question": "An EMS agency compares its aspirin rate for chest pain with the rates of similar agencies and with a national measure. What is this process called?",
+      "options": [
+        "Peer support",
+        "Benchmarking",
+        "Credentialing",
+        "Medical direction"
+      ],
+      "correct": 1,
+      "explanation": "Benchmarking compares your own performance with a standard or with similar organizations to show where to improve. Credentialing confirms that a person is qualified to practice.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1966",
+      "module": "Operations",
+      "question": "Your agency wants to know whether its cardiac arrest care helps patients. Which measure is a patient outcome?",
+      "options": [
+        "Average response time",
+        "Survival to hospital discharge",
+        "Number of crews trained in CPR",
+        "Percentage of complete reports"
+      ],
+      "correct": 1,
+      "explanation": "An outcome measure shows what happened to the patient. Response time, training and report completion describe the process or resources, and they can improve without more patients surviving.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1968",
+      "module": "Operations",
+      "question": "An EMT on a run of night shifts sleeps poorly during the day. Which change is most likely to help?",
+      "options": [
+        "Drinking coffee near the end of each shift",
+        "Sleeping in a dark, cool, quiet room",
+        "Getting bright sunlight right before bed",
+        "Having alcohol just before going to bed"
+      ],
+      "correct": 1,
+      "explanation": "Darkness, quiet and a cool room support daytime sleep. Late caffeine and bright light keep the body alert, and alcohol may bring on sleep but makes it lighter and more broken.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1970",
+      "module": "Operations",
+      "question": "Over several months, an EMT has become exhausted, cynical about patients and convinced that the work makes no difference. What does this pattern best describe?",
+      "options": [
+        "Acute stress reaction",
+        "Panic disorder",
+        "Burnout",
+        "Fatigue from one long shift"
+      ],
+      "correct": 2,
+      "explanation": "Burnout develops with long-term work stress and combines exhaustion, cynicism or distance from the job, and a sense of being ineffective. An acute stress reaction follows a specific event, and tiredness after one shift improves with rest.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1971",
+      "module": "Operations",
+      "question": "Police have secured an apartment where a man was stabbed and ask you to treat him. How can you best limit damage to evidence while giving care?",
+      "options": [
+        "Move the furniture aside to make a wide work area",
+        "Wait to treat him until evidence photos are finished",
+        "Clean up blood and wrappers before you leave the room",
+        "Use the same path in and out and touch only what you must"
+      ],
+      "correct": 3,
+      "explanation": "One path and as little contact as possible protect footprints, blood patterns and objects while you treat the patient. Care is not held back for photographs, and cleaning or moving items destroys evidence.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1972",
+      "module": "Operations",
+      "question": "You must remove the shirt of a patient shot in the chest. How should you handle the shirt?",
+      "options": [
+        "Pull it over his head and leave it on the ambulance floor",
+        "Cut it off anywhere and put it in the biohazard waste",
+        "Cut through the bullet hole and place it in a plastic bag",
+        "Cut around the bullet hole and place it in a paper bag"
+      ],
+      "correct": 3,
+      "explanation": "Cutting around the hole keeps gunshot evidence intact. Paper lets the fabric dry, while sealed plastic traps moisture and can ruin evidence. Give the bag to police and document who received it.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1973",
+      "module": "Operations",
+      "question": "A man under arrest is in police handcuffs and needs transport for chest pain. What should you arrange?",
+      "options": [
+        "Removal of the cuffs, with no officer needed",
+        "Prone positioning so that the cuffs do not hurt",
+        "An officer who goes along and can remove the cuffs",
+        "Transport to the jail first, then to the hospital"
+      ],
+      "correct": 2,
+      "explanation": "A person in custody gets the same care as anyone else, and an officer should be present or immediately available so that the cuffs can come off if his condition changes. Prone transport can impair breathing.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1978",
+      "module": "Operations",
+      "question": "A bus crash is winding down and your ambulance crew is told it is no longer needed. What should you do before leaving?",
+      "options": [
+        "Check out through the demobilization process",
+        "Drive to another agency's area to offer help",
+        "Leave quietly to keep the radio channel clear",
+        "Return to the scene and look for more patients"
+      ],
+      "correct": 0,
+      "explanation": "Demobilization is the orderly and safe release of resources. Checking out lets command account for your crew and equipment and lets dispatch return you to service. Leaving without notice makes command search for you.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1979",
+      "module": "Operations",
+      "question": "While you are assessing a man in his kitchen, he picks up a knife and shouts at you to get away. What should you do first?",
+      "options": [
+        "Leave with your partner and call for police",
+        "Move behind the table and wait for him to calm down",
+        "Try to take the knife while your partner distracts him",
+        "Keep talking to him while you finish the assessment"
+      ],
+      "correct": 0,
+      "explanation": "Once a weapon appears the scene is no longer safe, so both crew members leave at once and ask for police. Trying to disarm him or staying in the room can get you or your partner killed. Return when police have secured the scene.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1980",
+      "module": "Operations",
+      "question": "Which patient meets the usual criteria for physical restraint during EMS care?",
+      "options": [
+        "An alert woman who swears at the crew and refuses transport",
+        "A quiet man who smells of alcohol and answers slowly",
+        "An anxious teenager who keeps asking to call a parent",
+        "A confused man hitting the crew after calming efforts fail"
+      ],
+      "correct": 3,
+      "explanation": "Restraint is for patients who are a danger to themselves or others when less restrictive methods, such as talking calmly, have not worked. Rudeness, intoxication or anxiety alone does not justify it, and an adult with capacity may refuse care.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1988",
+      "module": "Operations",
+      "question": "You enter a house for a sick person and notice a strong smell of natural gas. The hallway is dark. What should you do first?",
+      "options": [
+        "Turn on the lights so you can find the patient",
+        "Call the gas company from the kitchen telephone",
+        "Open the windows and look for the leaking appliance",
+        "Get everyone out without touching any switches"
+      ],
+      "correct": 3,
+      "explanation": "Gas can ignite from a small spark, including one from a light switch or telephone. Get people out, move a safe distance away, and then call the fire department and gas company. Searching for the leak keeps you in the danger area.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1989",
+      "module": "Operations",
+      "question": "Part of a parking garage has collapsed and you hear someone calling from under the concrete. Your ambulance is first to arrive. What should you do?",
+      "options": [
+        "Stay out and request a structural collapse rescue team",
+        "Crawl in to reach the caller before the rubble shifts",
+        "Ask bystanders to help lift the smaller concrete slabs",
+        "Drive the ambulance closer to light up the opening"
+      ],
+      "correct": 0,
+      "explanation": "A damaged structure can fall again without warning, so searching the rubble takes trained teams with shoring and monitoring equipment. You can report the location of the voice, keep people back and treat those who are already out.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1990",
+      "module": "Operations",
+      "question": "Several tank cars have derailed. You are staged upwind at a safe distance, and no placards can be read. Who is most likely to have the list of what each car carries?",
+      "options": [
+        "The train crew",
+        "The highway department",
+        "The local gas company",
+        "The nearest station agent"
+      ],
+      "correct": 0,
+      "explanation": "The train crew carries the consist, a list of the cars, their positions and any hazardous materials. If the crew cannot be found, the railroad's emergency number can supply it. Do not walk up to the cars to read them.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1991",
+      "module": "Operations",
+      "question": "A patient with a minor complaint does not want to go to the hospital. Your protocol allows a telemedicine visit. What does this add to your assessment on scene?",
+      "options": [
+        "A way to skip the patient care report",
+        "Permission to perform skills outside your scope",
+        "A live video consultation with a physician",
+        "A replacement for taking a set of vital signs"
+      ],
+      "correct": 2,
+      "explanation": "Telemedicine lets a physician see and question the patient and help decide on care and destination. It does not widen the EMT scope of practice, and you still assess the patient and document the call.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1992",
+      "module": "Operations",
+      "question": "A state EMS office wants to compare how agencies across the state treat stroke. What feature of electronic patient care reports makes this possible?",
+      "options": [
+        "Signatures collected on a touch screen",
+        "Automatic correction of clinical errors",
+        "Longer narratives than on paper forms",
+        "Standard data fields that can be combined"
+      ],
+      "correct": 3,
+      "explanation": "Electronic reports record care in standard fields, such as the NEMSIS data elements, so many calls can be combined and compared. They do not correct a wrong entry, so accuracy still depends on the person who writes the report.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1993",
+      "module": "Operations",
+      "question": "A man has crushing chest pain. Your protocol has you acquire a 12-lead ECG and transmit it before you reach the hospital. How does early transmission help him most?",
+      "options": [
+        "The emergency department can skip its own ECG",
+        "The heart catheterization team can be called in sooner",
+        "The hospital can rule out a heart attack before he arrives",
+        "The crew can stop checking his vital signs on the way"
+      ],
+      "correct": 1,
+      "explanation": "If the ECG shows an ST-elevation heart attack, the hospital can activate the catheterization team while you are still on the road, which shortens the time to opening the artery. A normal first ECG does not rule out a heart attack.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1994",
+      "module": "Operations",
+      "question": "A dispatcher must send the closest available ambulance to a cardiac arrest. Which system shows the current position of each unit?",
+      "options": [
+        "An electronic patient care report",
+        "Automatic vehicle location using GPS",
+        "A radio repeater network",
+        "Enhanced 911 caller location"
+      ],
+      "correct": 1,
+      "explanation": "Automatic vehicle location sends each ambulance's GPS position to the dispatch computer, which can then suggest the closest unit. Enhanced 911 gives the location of the caller, not of the ambulances.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1996",
+      "module": "Operations",
+      "question": "You find an elderly man in bed who is not breathing and has no pulse. Which additional finding is an obvious sign of death?",
+      "options": [
+        "Stiff limbs and jaw with fixed purple discoloration of the back",
+        "Widely dilated pupils that do not react when you shine a light",
+        "Vomit in the mouth and loss of control of the bladder and bowels",
+        "Pale, cool skin with a bluish color around the lips and nail beds"
+      ],
+      "correct": 0,
+      "explanation": "Rigor mortis (stiffening) and dependent lividity (blood settling in the lowest parts) show that death occurred some time ago, and most protocols then allow resuscitation to be withheld. Pale or blue skin, dilated pupils and incontinence also occur in a recent cardiac arrest that may respond to CPR.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1997",
+      "module": "Operations",
+      "question": "Resuscitation has been stopped at home as medical direction ordered. The patient's wife asks how he is. What is the best thing to say?",
+      "options": [
+        "\"I am very sorry. Your husband has died.\"",
+        "\"I am very sorry. We have lost him, and he is at peace.\"",
+        "\"We did all we could, so please try to stay calm.\"",
+        "\"The doctor at the hospital will explain his condition.\""
+      ],
+      "correct": 0,
+      "explanation": "Say clearly that the person has died, then pause and stay with the family. Phrases such as \"lost\" can be misunderstood, and sending her to a hospital doctor or telling her to be calm avoids her question.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1998",
+      "module": "Operations",
+      "question": "A healthy 30-year-old is found dead on the floor at home with obvious signs of death. The family wants to move the body to the bed. What should you do?",
+      "options": [
+        "Let the family call a funeral home to come",
+        "Help the family move the body to the bed",
+        "Remove the body to the ambulance for privacy",
+        "Leave the body in place and notify police"
+      ],
+      "correct": 3,
+      "explanation": "An unexpected death is reported to law enforcement and the medical examiner or coroner, who decide when the body may be moved. Moving it can destroy information about the cause of death. Explain this to the family and give them support.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-1999",
+      "module": "Operations",
+      "question": "Your agency is planning EMS coverage for a city marathon on a warm day. Streets along the course will be closed. Which need is most specific to this event?",
+      "options": [
+        "Cots for every runner at the finish line",
+        "Rope rescue teams posted at each water station",
+        "Cooling equipment and planned routes across the course",
+        "Decontamination showers at the start and finish lines"
+      ],
+      "correct": 2,
+      "explanation": "Warm-weather races bring exertional heat stroke, which must be cooled at once, and closed streets block normal ambulance access. Both must be planned ahead. The other resources do not match the likely problems.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-2000",
+      "module": "Operations",
+      "question": "Your ambulance is assigned to stand by at a house fire with no reported victims. What is your main job?",
+      "options": [
+        "Help the engine crew stretch and advance the hose",
+        "Leave for other calls until a patient is reported",
+        "Be ready to treat injured firefighters or residents",
+        "Search the upper floor in case someone is still inside"
+      ],
+      "correct": 2,
+      "explanation": "A standby crew stays available with its equipment for firefighters and any victims who are found. EMTs without fire training and gear do not enter or fight the fire, and leaving without being released removes the coverage command counts on.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-2002",
+      "module": "Operations",
+      "question": "During an active shooter response, police escort a trained rescue task force of EMS personnel to treat victims. In which zone does this team normally work?",
+      "options": [
+        "The landing zone, where the helicopter arrives",
+        "The cold zone, where there is no real threat",
+        "The hot zone, where the direct threat is active",
+        "The warm zone, where an indirect threat remains"
+      ],
+      "correct": 3,
+      "explanation": "A rescue task force works in the warm zone under police protection to control bleeding and move victims out. The hot zone has a direct threat and is for law enforcement, and the cold zone holds command, staging and the main treatment area.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-2004",
+      "module": "Operations",
+      "question": "You are treating a gunshot victim in shock on a street that is calm. The shooter has fled, and police are still 10 minutes away. The patient is ready for transport. What should you do?",
+      "options": [
+        "Wait for police so that the scene is not left alone",
+        "Have your partner stay behind to guard the scene",
+        "Start transport and tell dispatch what you saw",
+        "Pick up the shell casings and take them with you"
+      ],
+      "correct": 2,
+      "explanation": "A patient in shock needs surgery, so transport is not delayed to protect evidence. Tell dispatch that you are leaving and what you noticed, and document it. Leaving your partner alone at a shooting scene is unsafe, and handling casings damages evidence.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-2005",
+      "module": "Operations",
+      "question": "In a motel room you find glass jars joined by tubing, camp fuel and stripped batteries, and a strong chemical odor. Your patient can walk. What should you do?",
+      "options": [
+        "Unplug the heating plates before you go outside",
+        "Open the jars to see what the patient breathed in",
+        "Treat the patient in the room with the door open",
+        "Walk everyone out and touch nothing on the way"
+      ],
+      "correct": 3,
+      "explanation": "This looks like a drug lab, with toxic, flammable and possibly booby-trapped materials. Leave at once, keep others out, and call police and hazmat. Do not touch switches, plugs or containers. The patient may need decontamination before transport.",
+      "source": "Play to Pass NREMT Prep"
+    },
+    {
+      "id": "NREMT-2006",
+      "module": "Operations",
+      "question": "You are sent to a fall at a street address. No one answers the door and no patient is in sight. What should you do before clearing the call?",
+      "options": [
+        "Clear the call at once and return to service",
+        "Have dispatch confirm the address and call back",
+        "Leave a note on the door with your unit number",
+        "Force the door open without calling anyone"
+      ],
+      "correct": 1,
+      "explanation": "The address may be wrong, or the patient may be inside and unable to answer. Ask dispatch to check the address and call back, look around the building, and ask for police or fire if you suspect that someone is inside. Then document what you did.",
       "source": "Play to Pass NREMT Prep"
     }
   ]
