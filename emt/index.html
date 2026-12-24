@@ -1,47 +1,25 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NREMT Prep (EMT) — Play to Pass Academy</title>
-<meta name="description" content="NREMT EMT prep in the Play to Pass Academy: original questions, clinical case quests, rating and titles. Start free, no sign-up.">
+<title>NREMT Prep (EMT) — Play to Pass Academy</title><meta name="description" content="NREMT EMT full course: 942 original questions, FSRS, timed exam, duels, leagues, weak areas.">
 <link rel="canonical" href="https://playtopass.app/emt/">
-<link rel="stylesheet" href="/academy.css">
-<style>
-body{margin:0;color:#f3f5ff;font:400 17px/1.6 system-ui,sans-serif;background:radial-gradient(1000px 500px at 50% -10%,#16296b,#050b24 60%)}
-.wrap{max-width:880px;margin:auto;padding:28px 18px 60px}
-.crest{text-align:center;color:#f3d27a;letter-spacing:.35em;font-size:11px;font-weight:700}
-h1{text-align:center;font-size:clamp(28px,6vw,46px);margin:.3em 0;color:#fff}
-.sub{text-align:center;color:#aab3dd;max-width:640px;margin:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:26px 0}
-.mod{border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:14px;background:rgba(10,23,63,.7)}
-.mod b{color:#f3d27a;display:block}
-.card{border:1px solid rgba(212,175,55,.45);border-radius:18px;padding:22px;background:linear-gradient(180deg,rgba(16,32,84,.92),rgba(5,11,36,.96));box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.hud{display:flex;justify-content:space-between;color:#f3d27a;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:#fff;font:inherit;cursor:pointer}
-.opt.ok{border-color:#2fd3c0;background:rgba(47,211,192,.15)}.opt.bad{border-color:#ff6b6b;background:rgba(255,107,107,.14)}
-.btn{background:linear-gradient(180deg,#f3d27a,#c9971f);color:#1a1200;border:0;border-radius:12px;padding:14px 22px;font-weight:800;cursor:pointer}
-a{color:#f3d27a}.exp{color:#cdd6ff}
-</style></head><body><div class="wrap">
+<link rel="stylesheet" href="/academy.css"><link rel="stylesheet" href="/course.css"></head><body><div class="wrap">
 <div class="crest">PLAY TO PASS ACADEMY · HOSPITAL &amp; MEDICAL TRAINING HALL</div>
-<h1>NREMT Prep <small>(EMT)</small></h1>
-<p class="sub">Clinical case quests for the National Registry EMT exam: scene safety, airway, assessment, medical, trauma, special populations and operations. Original Play to Pass questions with an explanation for every answer. One Pro opens every course.</p>
+<h1>NREMT Prep <small>(EMT)</small></h1><p class="sub">Full separate course: 942 original EMT questions across 7 modules with every Academy method — FSRS review, timed exam, duels, streaks, XP, leagues, weak-area analytics and bookmarks.</p>
 <div class="grid" id="mods"></div>
-<div class="card"><div class="hud"><span>Clinical Case Quest</span><span id="prog"></span><span id="score"></span></div>
-<h2 id="q">Loading quest…</h2><div id="opts"></div><p class="exp" id="exp"></p>
-<button class="btn" id="next" hidden>Next case →</button>
-<p><a href="/app/?course=emt">Open the full course in the app →</a> · <a href="/">All courses</a></p></div>
-<p class="sub" style="margin-top:22px">Rating starts at 1000. Titles: Rookie Responder → EMT Trainee → Field Ready → Certified EMT → Advanced Provider → Master Clinician. Mock exam: 120 questions / 2 hours in the app.</p>
-</div><script>
-let Q=[],i=0,score=0,answered=0;
-fetch('/emt/questions.json').then(r=>r.json()).then(d=>{Q=d.questions.sort(()=>Math.random()-.5);
-document.getElementById('mods').innerHTML=Object.entries(d.modules).map(([m,n])=>`<div class="mod"><b>${m}</b>${n} questions</div>`).join('');show();});
-function show(){const q=Q[i];document.getElementById('prog').textContent=`Case ${i+1} / ${Q.length} · ${q.module}`;
-document.getElementById('score').textContent=`Rating ${1000+score*16}`;
-document.getElementById('q').textContent=q.question;document.getElementById('exp').textContent='';
-document.getElementById('next').hidden=true;
-document.getElementById('opts').innerHTML=q.options.map((o,j)=>`<button class="opt" data-j="${j}">${'ABCD'[j]}. ${o}</button>`).join('');
-document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;answered++;
-document.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===q.correct)x.classList.add('ok');else if(k===j)x.classList.add('bad')});
-if(j===q.correct)score++;document.getElementById('exp').textContent=q.explanation;
-document.getElementById('score').textContent=`Rating ${1000+score*16} · ${score}/${answered} correct`;
-document.getElementById('next').hidden=false;});}
-document.getElementById('next').onclick=()=>{i=(i+1)%Q.length;show()};
-</script></body></html>
+<div class="modes">
+<button class="mode" data-mode="practice"><b>📚 Practice</b><span>Questions + explanations, FSRS grading</span></button>
+<button class="mode" data-mode="review"><b>🧠 FSRS Review</b><span>Spaced repetition, due cards first</span></button>
+<button class="mode" data-mode="exam"><b>⏱ Timed Exam</b><span>120 questions · 2 hours (NREMT pace)</span></button>
+<button class="mode" data-mode="duel"><b>⚔️ Duel</b><span>10 rounds vs Academy Bot, speed scores</span></button>
+<button class="mode" data-mode="weak"><b>🎯 Weak Areas</b><span>Your 3 weakest modules</span></button>
+<button class="mode" data-mode="bookmarks"><b>🔖 Bookmarks</b><span>Saved questions</span></button>
+</div><div class="stats" id="stats"></div>
+<div class="filters" id="filters"></div>
+<div class="card"><div class="hud"><span id="kind">Clinical Case Quest</span><span id="prog"></span><span id="score"></span><span id="hud2"></span></div>
+<div class="bar"><i id="barfill" style="width:0%"></i></div>
+<div id="body">Loading quest…</div><div id="exp" class="exp"></div>
+<button class="btn" id="check">Check answer</button><button class="btn" id="next" hidden>Next →</button>
+<button class="btn ghost" id="analytics">📊 Analytics &amp; League</button>
+<p><a href="/">All courses</a> · One Pro opens every course · Progress saves on this device</p></div>
+<p class="sub" style="margin-top:22px">Full course methods: FSRS spaced repetition, timed exam, duels, streaks, XP, leagues, rating &amp; titles, weak-area analytics and bookmarks — same as USMLE.</p>
+</div><script>window.COURSE={id:'emt',examCount:120,examMinutes:120,botName:'Field Medic Bot',titles:['Rookie Responder','EMT Trainee','Field Ready','Certified EMT','Advanced Provider','Master Clinician'],sources:[{url:'/emt/questions.json',kind:'classic'}],kinds:[['all','All modules'],['Preparatory','Preparatory'],['Airway','Airway'],['Assessment','Assessment'],['Medical','Medical'],['Trauma','Trauma'],['Special Populations','Special Populations'],['Operations','Operations']]};</script><script src="/course-engine.js"></script></body></html>
