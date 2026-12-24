@@ -1,100 +1,25 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NCLEX-RN Prep — Play to Pass Academy</title>
-<meta name="description" content="NCLEX-RN prep in the Play to Pass Academy: original NGN case studies, bow-tie, matrix, SATA and highlight items with rich rationales. Start free.">
+<title>NCLEX-RN Prep — Play to Pass Academy</title><meta name="description" content="NCLEX-RN full course: NGN cases, bow-tie, matrix, SATA, FSRS, timed exam, duels, leagues. 648 original questions.">
 <link rel="canonical" href="https://playtopass.app/nclex/">
-<link rel="stylesheet" href="/academy.css">
-<style>
-*{box-sizing:border-box}body{margin:0;color:#f3f5ff;font:400 17px/1.6 system-ui,sans-serif;background:radial-gradient(1100px 560px at 50% -10%,#1a3175,#050b24 60%) fixed,#050b24}
-.wrap{max-width:920px;margin:auto;padding:28px 18px 64px}
-.crest{text-align:center;color:#f3d27a;letter-spacing:.35em;font-size:11px;font-weight:700}
-h1{text-align:center;font-size:clamp(30px,6vw,50px);margin:.25em 0;color:#fff;text-shadow:0 4px 30px rgba(212,175,55,.35)}
-.sub{text-align:center;color:#aab3dd;max-width:680px;margin:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:24px 0}
-.mod{border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:14px;background:rgba(10,23,63,.7)}
-.mod b{color:#f3d27a;display:block}
-.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0}
-.fbtn{border:1px solid rgba(212,175,55,.5);background:rgba(10,23,63,.8);color:#f3d27a;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
-.fbtn.on{background:linear-gradient(180deg,#f3d27a,#c9971f);color:#1a1200}
-.card{border:1px solid rgba(212,175,55,.5);border-radius:20px;padding:24px;background:linear-gradient(180deg,rgba(18,36,92,.94),rgba(5,11,36,.97));box-shadow:0 24px 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(243,210,122,.3)}
-.hud{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#f3d27a;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.12);margin:14px 0;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#c9971f,#f3d27a,#2fd3c0);transition:width .4s}
-.scen{border-left:3px solid #d4af37;background:rgba(212,175,55,.08);border-radius:0 12px 12px 0;padding:14px 16px;color:#e8ecff;white-space:pre-wrap}
-.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:#fff;font:inherit;cursor:pointer}
-.opt.sel{border-color:#f3d27a;background:rgba(243,210,122,.14)}
-.opt.ok{border-color:#2fd3c0;background:rgba(47,211,192,.16)}.opt.bad{border-color:#ff6b6b;background:rgba(255,107,107,.15)}
-.btn{background:linear-gradient(180deg,#f3d27a,#c9971f);color:#1a1200;border:0;border-radius:12px;padding:14px 22px;font-weight:800;cursor:pointer;margin:8px 8px 0 0}
-a{color:#f3d27a}.exp{color:#cdd6ff}.exp li{margin:6px 0}
-table{width:100%;border-collapse:collapse;margin:14px 0}th,td{border:1px solid rgba(255,255,255,.16);padding:10px;text-align:left}th{color:#f3d27a}
-td button{width:100%;background:rgba(255,255,255,.05);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px;cursor:pointer}
-td button.sel{border-color:#f3d27a;background:rgba(243,210,122,.18)}td button.ok{border-color:#2fd3c0}td button.bad{border-color:#ff6b6b}
-.bow{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start}@media(max-width:700px){.bow{grid-template-columns:1fr}}
-.bow h3{color:#f3d27a;margin:.4em 0}.center{align-self:center;text-align:center;border:1px solid rgba(212,175,55,.6);border-radius:16px;padding:18px;color:#f3d27a;font-weight:800}
-</style></head><body><div class="wrap">
+<link rel="stylesheet" href="/academy.css"><link rel="stylesheet" href="/course.css"></head><body><div class="wrap">
 <div class="crest">PLAY TO PASS ACADEMY · HOSPITAL &amp; MEDICAL TRAINING HALL</div>
-<h1>NCLEX Prep <small>(RN)</small></h1>
-<p class="sub">Next Generation NCLEX clinical-judgment quests, built because subscribers asked: unfolding case studies, bow-tie, matrix, select-all-that-apply and highlight items — plus prioritization, delegation, pharmacology safety and lab interpretation. Every answer explains why each option is right or wrong. Original Play to Pass questions. One Pro opens every course.</p>
-<div class="grid" id="mods"></div>
+<h1>NCLEX Prep <small>(RN)</small></h1><p class="sub">Full separate course, built because subscribers asked: 648 original questions — unfolding NGN case studies, bow-tie, matrix, SATA and highlight — with every Academy method: FSRS review, timed exam, duels, streaks, XP, leagues, weak-area analytics and bookmarks.</p>
+<div id="profile"></div><div class="grid" id="mods"></div>
+<div class="modes">
+<button class="mode" data-mode="practice"><b>📚 Practice</b><span>Questions + explanations, FSRS grading</span></button>
+<button class="mode" data-mode="review"><b>🧠 FSRS Review</b><span>Spaced repetition, due cards first</span></button>
+<button class="mode" data-mode="exam"><b>⏱ Timed Exam</b><span>85 questions · 5 hours (exam pace)</span></button>
+<button class="mode" data-mode="duel"><b>⚔️ Duel</b><span>10 rounds vs Academy Bot, speed scores</span></button>
+<button class="mode" data-mode="weak"><b>🎯 Weak Areas</b><span>Your 3 weakest modules</span></button>
+<button class="mode" data-mode="bookmarks"><b>🔖 Bookmarks</b><span>Saved questions</span></button>
+</div><div class="stats" id="stats"></div>
 <div class="filters" id="filters"></div>
-<div class="card"><div class="hud"><span id="kind">Clinical Case Quest</span><span id="prog"></span><span id="score"></span></div>
+<div class="card"><div class="hud"><span id="kind">Clinical Case Quest</span><span id="prog"></span><span id="score"></span><span id="hud2"></span></div>
 <div class="bar"><i id="barfill" style="width:0%"></i></div>
-<div id="body">Loading quest…</div>
-<div id="exp" class="exp"></div>
-<button class="btn" id="check">Check answer</button><button class="btn" id="next" hidden>Next case →</button>
-<p><a href="/app/?course=nclex">Open the full course in the app →</a> · <a href="/">All courses</a></p></div>
-<p class="sub" style="margin-top:22px">Rating starts at 1000 and grows with every correct judgment. Titles: Nursing Student → Clinical Trainee → Safe Nurse → Charge Nurse → Clinical Expert → Master Clinician.</p>
-</div><script>
-let ALL=[],Q=[],i=0,score=0,answered=0,sel=new Set(),matrixSel={},bowSel={a:new Set(),p:new Set(),c:null},checked=false;
-const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-Promise.all([fetch('/nclex/questions.json').then(r=>r.json()),fetch('/nclex/ngn.json').then(r=>r.json()).catch(()=>({items:[]}))]).then(([d,n])=>{
- const classic=d.questions.map(q=>({type:'classic',module:q.module,question:q.question,options:q.options,correct:[q.correct],rationale:q.explanation}));
- ALL=[...n.items,...classic];
- $('mods').innerHTML=Object.entries(d.modules).map(([m,c])=>`<div class="mod"><b>${esc(m)}</b>${c} classic questions</div>`).join('')+`<div class="mod"><b>NGN Clinical Judgment</b>${n.items.length} case / bow-tie / matrix / SATA / highlight items</div>`;
- const kinds=[['all','All quests'],['case','Case studies'],['bowtie','Bow-tie'],['matrix','Matrix'],['sata','SATA'],['highlight','Highlight'],['cloze','Cloze'],['classic','Classic']];
- $('filters').innerHTML=kinds.map(([k,l])=>`<button class="fbtn${k==='all'?' on':''}" data-k="${k}">${l}</button>`).join('');
- document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('on'));b.classList.add('on');setQ(b.dataset.k)});
- setQ('all');});
-function setQ(k){Q=ALL.filter(q=>k==='all'||q.type===k);if(k!=='case'&&k!=='all')Q.sort(()=>Math.random()-.5);i=0;show()}
-function title(s){return s>=40?'Master Clinician':s>=28?'Clinical Expert':s>=18?'Charge Nurse':s>=10?'Safe Nurse':s>=4?'Clinical Trainee':'Nursing Student'}
-function hud(q){$('kind').textContent=(q.type==='classic'?'Clinical Case Quest':q.type.toUpperCase())+' · '+(q.module||'');$('prog').textContent=`Case ${i+1} / ${Q.length}`;$('score').textContent=`Rating ${1000+score*16} · ${title(score)} · ${score}/${answered}`;$('barfill').style.width=(Q.length?100*i/Q.length:0)+'%'}
-function optsHTML(options,multi,cls=''){return options.map((o,j)=>`<button class="opt ${cls}" data-j="${j}">${multi?'☐':'○'} ${esc(o)}</button>`).join('')}
-function show(){const q=Q[i];if(!q)return;sel=new Set();matrixSel={};bowSel={a:new Set(),p:new Set(),c:null};checked=false;$('exp').innerHTML='';$('next').hidden=true;$('check').hidden=false;hud(q);
- let h='';
- if(q.case_title)h+=`<h2>${esc(q.case_title)}</h2>`;
- if(q.scenario)h+=`<div class="scen">${esc(q.scenario)}</div>`;
- if(q.type==='bowtie'){
-  h+=`<div class="bow"><div><h3>Actions to take (choose 2)</h3>${optsHTML(q.actions_options,true,'bow-a')}</div><div class="center">Most likely condition${q.condition_options.map((o,j)=>`<button class="opt bow-c" data-j="${j}">${esc(o)}</button>`).join('')}</div><div><h3>Parameters to monitor (choose 2)</h3>${optsHTML(q.parameters_options,true,'bow-p')}</div></div>`;
- }else if(q.type==='matrix'){
-  h+=`<h2>${esc(q.question||'Classify each row')}</h2><table><tr><th>Finding / intervention</th>${q.columns.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>`+q.rows.map((r,ri)=>`<tr><td>${esc(r.text)}</td>${q.columns.map((c,ci)=>`<td><button data-r="${ri}" data-c="${ci}">${esc(c)}</button></td>`).join('')}</tr>`).join('')+'</table>';
- }else{
-  h+=`<h2>${esc(q.question)}</h2>`+(q.correct.length>1?'<p class="exp">Select all that apply.</p>':'')+optsHTML(q.options,q.correct.length>1);
- }
- $('body').innerHTML=h;
- document.querySelectorAll('.opt:not(.bow-a):not(.bow-p):not(.bow-c)').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;if(q.correct.length>1){sel.has(j)?sel.delete(j):sel.add(j)}else{sel=new Set([j])}paint()});
- document.querySelectorAll('.bow-a').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;bowSel.a.has(j)?bowSel.a.delete(j):bowSel.a.size<2&&bowSel.a.add(j);paint()});
- document.querySelectorAll('.bow-p').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;bowSel.p.has(j)?bowSel.p.delete(j):bowSel.p.size<2&&bowSel.p.add(j);paint()});
- document.querySelectorAll('.bow-c').forEach(b=>b.onclick=()=>{bowSel.c=+b.dataset.j;paint()});
- document.querySelectorAll('td button').forEach(b=>b.onclick=()=>{matrixSel[b.dataset.r]=+b.dataset.c;paint()});
-}
-function paint(){document.querySelectorAll('.opt:not(.bow-a):not(.bow-p):not(.bow-c)').forEach(b=>b.classList.toggle('sel',sel.has(+b.dataset.j)));
- document.querySelectorAll('.bow-a').forEach(b=>b.classList.toggle('sel',bowSel.a.has(+b.dataset.j)));
- document.querySelectorAll('.bow-p').forEach(b=>b.classList.toggle('sel',bowSel.p.has(+b.dataset.j)));
- document.querySelectorAll('.bow-c').forEach(b=>b.classList.toggle('sel',bowSel.c===+b.dataset.j));
- document.querySelectorAll('td button').forEach(b=>b.classList.toggle('sel',matrixSel[b.dataset.r]===+b.dataset.c));}
-const eq=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
-$('check').onclick=()=>{if(checked)return;const q=Q[i];let ok=false,detail='';
- if(q.type==='bowtie'){ok=bowSel.c===q.condition_correct&&eq([...bowSel.a],q.actions_correct)&&eq([...bowSel.p],q.parameters_correct);
-  document.querySelectorAll('.bow-c').forEach(b=>{if(+b.dataset.j===q.condition_correct)b.classList.add('ok');else if(bowSel.c===+b.dataset.j)b.classList.add('bad')});
-  document.querySelectorAll('.bow-a').forEach(b=>{if(q.actions_correct.includes(+b.dataset.j))b.classList.add('ok');else if(bowSel.a.has(+b.dataset.j))b.classList.add('bad')});
-  document.querySelectorAll('.bow-p').forEach(b=>{if(q.parameters_correct.includes(+b.dataset.j))b.classList.add('ok');else if(bowSel.p.has(+b.dataset.j))b.classList.add('bad')});}
- else if(q.type==='matrix'){ok=q.rows.every((r,ri)=>matrixSel[ri]===r.correct);
-  document.querySelectorAll('td button').forEach(b=>{const r=q.rows[+b.dataset.r];if(+b.dataset.c===r.correct)b.classList.add('ok');else if(matrixSel[b.dataset.r]===+b.dataset.c)b.classList.add('bad')});
-  detail='<ul>'+q.rows.map(r=>`<li><b>${esc(r.text)}</b> → ${esc(q.columns[r.correct])}. ${esc(r.rationale||'')}</li>`).join('')+'</ul>';}
- else{ok=eq([...sel],q.correct);
-  document.querySelectorAll('.opt').forEach(b=>{const j=+b.dataset.j;if(q.correct.includes(j))b.classList.add('ok');else if(sel.has(j))b.classList.add('bad')});
-  if(q.option_rationales)detail='<ul>'+q.options.map((o,j)=>`<li>${q.correct.includes(j)?'✓':'✗'} <b>${esc(o)}</b> — ${esc(q.option_rationales[j]||'')}</li>`).join('')+'</ul>';}
- checked=true;answered++;if(ok)score++;
- $('exp').innerHTML=`<p><b>${ok?'Correct judgment.':'Not quite — study the rationale.'}</b> ${esc(q.rationale||q.explanation||'')}</p>${detail}`;
- hud(q);$('check').hidden=true;$('next').hidden=false;};
-$('next').onclick=()=>{i=(i+1)%Q.length;show()};
-</script></body></html>
+<div id="body">Loading quest…</div><div id="exp" class="exp"></div>
+<button class="btn" id="check">Check answer</button><button class="btn" id="next" hidden>Next →</button>
+<button class="btn ghost" id="analytics">📊 Analytics &amp; League</button>
+<p><a href="/">All courses</a> · One Pro opens every course · Progress saves on this device</p></div>
+<h2 style="text-align:center;color:#f3d27a">Rank badges — merit ornaments</h2><p class="sub">Your badge sticks to your avatar corner and upgrades with rating. Earn the next material:</p><div class="ranks" id="ranks"></div><p class="sub" style="margin-top:22px">Full course methods: FSRS spaced repetition, timed exam, duels, streaks, XP, leagues, rating &amp; titles, weak-area analytics and bookmarks — same as USMLE.</p>
+</div><script>window.COURSE={id:'nclex',examCount:85,examMinutes:300,botName:'Charge Nurse Bot',titles:['Nursing Student','Clinical Trainee','Safe Nurse','Charge Nurse','Clinical Expert','Master Clinician'],sources:[{url:'/nclex/ngn.json',kind:'ngn'},{url:'/nclex/questions.json',kind:'classic'}],kinds:[['all','All quests'],['case','Case studies'],['bowtie','Bow-tie'],['matrix','Matrix'],['sata','SATA'],['highlight','Highlight'],['cloze','Cloze'],['classic','Classic']]};</script><script src="/course-engine.js"></script></body></html>
