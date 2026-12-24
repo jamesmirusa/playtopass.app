@@ -65,7 +65,7 @@ function shuffle(a){a=[...a];for(let j=a.length-1;j>0;j--){const k=Math.floor(Ma
 function normalizeClassic(q,idx){return Object.assign({},q,{type:'classic',uid:q.id||(C.id+'-c'+idx),correct:[q.correct],rationale:q.explanation})}
 async function boot(){
  const parts=await Promise.all(C.sources.map(async s=>{const d=await fetch(s.url).then(r=>r.json());
-   const items=(d.questions||d.items||[]).map((q,idx)=>s.kind==='classic'?normalizeClassic(q,idx):Object.assign({},q,{uid:C.id+'-'+q.type+'-'+idx}));
+   const items=(d.questions||d.items||[]).map((q,idx)=>s.kind==='classic'?normalizeClassic(q,idx):Object.assign({},q,{uid:q.uid||C.id+'-'+q.type+'-'+idx}));
    return {d,items}}));
  ALL=parts.flatMap(p=>p.items);
  const mods={};ALL.forEach(q=>{mods[q.module]=(mods[q.module]||0)+1});
