@@ -1,0 +1,26 @@
+Whole-body 3D atlas of Play to Pass: licence and credits
+=========================================================
+
+Files: body_index.json, body_bones.bin, body_joints.bin, body_muscles.bin, body_arteries.bin, body_veins.bin, body_nerves.bin, body_brain.bin, body_lymph.bin, body_organs.bin
+
+Licence of these files: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/
+You may copy, change and share them, also commercially, if you credit the authors below, say what you changed and keep the same licence. The files are served without any access control.
+
+Built from
+- Z-Anatomy, the open source atlas of anatomy, by Gauthier Kervyn, Marcin Zielinski and contributors, https://www.z-anatomy.com, https://github.com/Z-Anatomy (CC BY-SA 4.0)
+- Live Anatomy Atlas, the corrected edition of the Z-Anatomy models used here, https://github.com/musi27/live-anatomy-atlas (models CC BY-SA 4.0)
+- BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution 4.0 International, https://lifesciencedb.jp/bp3d/, including the kidneys
+- OpenEar library, inner ear, ossicles and eardrum: Sieber D., Erfurt P., John S. et al., Scientific Data 6, 180297 (2019), https://doi.org/10.1038/sdata.2018.297 (CC BY 4.0)
+- Brain for Blender, cerebral cortex and white matter, Anderson M. Winkler, https://brainder.org/research/brain-for-blender/ (CC BY-SA 3.0, shared here under CC BY-SA 4.0 as its section 4(b) allows)
+- Cranial Nerves and Foramina, University of Dundee, Centre for Anatomy and Human Identification (CC BY 4.0)
+The full list of the edits that the Live Anatomy Atlas made to Z-Anatomy is in that project's LICENSES/CREDITS.md.
+
+Changes made for Play to Pass
+Structures sorted into nine systems, duplicate and stray meshes removed, meshes welded and simplified, face directions corrected, colours assigned by tissue, geometry quantised and compressed (meshoptimizer), names corrected in English and translated into Russian, each structure given a side, a region and a depth rank.
+
+File format
+body_index.json lists systems, names [ , English, Russian, grammatical gender ] and parts [system, name, side (0 midline, 1 left, 2 right), region bit mask, colour, centre x y z, radius, depth].
+body_<system>.bin = meshopt vertex buffer (12 bytes per vertex: uint16 x y z, uint16 part, int8 normal x y z, int8 tendon) followed by a meshopt index buffer (uint32). Position in metres = value / 65535 * extx + minx.
+
+Not covered by this licence: the Play to Pass program code, exam cards (body_cards.json), questions, texts, brand and pictures.
+The atlas is a teaching model of an adult male. It is not for diagnosis or treatment.
