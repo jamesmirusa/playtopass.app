@@ -1263,12 +1263,12 @@
       "question": "Which situation is an example of negligence by an EMT?",
       "options": [
         "Transporting a stable patient to the closest appropriate hospital",
-        "Failing to reassess a deteriorating patient and missing worsening breathing",
+        "Failing to reassess a deteriorating patient, who is harmed because worsening breathing was missed",
         "Asking medical control for advice on an unclear presentation",
         "Documenting that a patient refused a blood pressure check"
       ],
       "correct": 1,
-      "explanation": "Negligence is failure to meet the standard of care causing harm or risk; omitting reassessment of a deteriorating patient fits.",
+      "explanation": "Negligence requires a duty to act, a breach of the standard of care, actual harm, and proof that the breach caused the harm.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1823,12 +1823,12 @@
       "question": "A newborn is limp, blue, and not breathing after drying and stimulation. What is next?",
       "options": [
         "Wait several minutes without intervention",
-        "Begin positive-pressure ventilations with BVM at 40-60 per minute per newborn resuscitation protocol",
+        "Begin positive-pressure ventilations with BVM at 30-60 per minute per newborn resuscitation protocol",
         "Give oral glucose",
         "Place the newborn prone"
       ],
       "correct": 1,
-      "explanation": "Apneic newborns need ventilation promptly; rate is 40-60/min with appropriate mask seal and chest rise.",
+      "explanation": "Apneic newborns need ventilation promptly, at 30-60/min (2025 AHA and AAP), with a good mask seal and visible chest rise.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -2323,13 +2323,13 @@
     },
     {
       "correct": 1,
-      "explanation": "Newborn positive-pressure ventilation is delivered at 40-60 breaths per minute.",
+      "explanation": "Newborn positive-pressure ventilation is given at 30-60 breaths per minute (2025 AHA and AAP).",
       "module": "Airway",
       "options": [
         "10-12/min",
-        "40-60/min",
-        "20/min",
-        "100/min"
+        "30-60/min",
+        "About 5/min",
+        "100-120/min"
       ],
       "question": "A newborn remains apneic after drying, warming, and stimulation, with a heart rate of 90. At what rate should positive-pressure ventilations be given?",
       "source": "Play to Pass NREMT Prep",
@@ -2533,12 +2533,12 @@
     },
     {
       "correct": 0,
-      "explanation": "Severe foreign-body obstruction in a conscious adult is treated with abdominal thrusts.",
+      "explanation": "This is a severe obstruction. Since the 2025 AHA guidelines, a responsive adult gets repeated cycles of 5 back blows followed by 5 abdominal thrusts until the object comes out or the patient becomes unresponsive.",
       "module": "Airway",
       "options": [
-        "Perform abdominal thrusts",
+        "Give cycles of 5 back blows and 5 abdominal thrusts",
         "Encourage coughing and observe",
-        "Give back blows only",
+        "Give abdominal thrusts only after the patient becomes unresponsive",
         "Insert an OPA"
       ],
       "question": "A conscious adult at a restaurant suddenly cannot speak, cough effectively, or breathe and is clutching the throat. What is your immediate action?",
@@ -2561,7 +2561,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Chest thrusts replace abdominal thrusts in late pregnancy and for patients whose abdomen cannot be encircled.",
+      "explanation": "Chest thrusts replace abdominal thrusts in late pregnancy and when the abdomen cannot be encircled. Under the 2025 AHA guidelines they follow back blows: cycles of 5 back blows, then 5 chest thrusts.",
       "module": "Airway",
       "options": [
         "Abdomen below the navel",
@@ -3345,7 +3345,7 @@
     },
     {
       "module": "Assessment",
-      "question": "A fall from greater than about 20 feet in an adult is concerning because it is:",
+      "question": "A fall from more than about 10 feet is concerning because it is:",
       "options": [
         "Never associated with internal injury",
         "A significant mechanism with risk of multisystem trauma",
@@ -3353,7 +3353,7 @@
         "Less concerning than a ground-level fall"
       ],
       "correct": 1,
-      "explanation": "Falls from height are high-energy mechanisms with risk of severe multisystem injury.",
+      "explanation": "Falls from height are high-energy mechanisms with a risk of severe multisystem injury. The 2021 national field triage guideline uses more than 10 feet for all ages.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-239"
     },
@@ -5858,7 +5858,7 @@
         "Rub the child with alcohol",
         "Wrap the child in heavy blankets to induce sweating"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Remove excess clothing and avoid overcooling. Ice baths and alcohol rubs are not recommended and can cause shivering or other harm.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-418"
@@ -5970,7 +5970,7 @@
         "Apply very hot water directly to the skin",
         "Give alcohol to dilate blood vessels"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "Older adults are vulnerable to hypothermia. Gentle handling, insulation, airway and breathing support, and transport are appropriate.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-426"
@@ -6203,7 +6203,7 @@
       "module": "Special Populations",
       "question": "A newborn remains apneic after drying and stimulation, with a heart rate of 80 beats per minute. What should you do?",
       "options": [
-        "Begin positive-pressure ventilation at 40 to 60 breaths per minute",
+        "Begin positive-pressure ventilation at 30 to 60 breaths per minute",
         "Start chest compressions before ventilating",
         "Give free-flow oxygen only and wait 5 minutes",
         "Perform abdominal thrusts"
@@ -6306,7 +6306,7 @@
         "Use painful stimuli to test awareness first",
         "Avoid touching the patient during assessment"
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": "Caregivers often know baseline function and communication methods. Asking what has changed helps distinguish acute illness from chronic disability.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-450"
@@ -6334,7 +6334,7 @@
         "Confront the caregiver and accuse them at the scene",
         "Wait to see whether more bruises appear"
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": "Bruising in a non-mobile infant, especially on the ear or cheek, is concerning for abuse. Document objectively and follow mandatory reporting requirements without accusing at the scene.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-452"
@@ -6593,12 +6593,12 @@
     },
     {
       "correct": 2,
-      "explanation": "Brief cooling with cool (not cold) water helps small burns. Cover with a dry sterile dressing, do not apply home remedies, and leave blisters intact.",
+      "explanation": "Red Cross first aid advises cooling a small burn with clean, cool running water for about 5 to 20 minutes. Cover it with a dry sterile dressing, do not apply home remedies or ice, and leave blisters intact.",
       "module": "Trauma",
       "options": [
         "Break any blisters to release fluid",
         "Apply butter or ointment before covering",
-        "Cool briefly with clean cool water, then cover with a dry sterile dressing",
+        "Cool with clean, cool running water for 5 to 20 minutes, then cover with a dry sterile dressing",
         "Apply ice directly for 30 minutes"
       ],
       "question": "What is correct initial care for a small, superficial thermal burn on the forearm?",
@@ -8069,10 +8069,10 @@
         "Epidural hematoma",
         "Subarachnoid hemorrhage from an aneurysm only",
         "Concussion",
-        "Chronic subdural hematoma"
+        "Subdural hematoma"
       ],
       "correct": 3,
-      "explanation": "Older adults can develop a subdural hematoma that declares itself days after a fall as blood slowly accumulates. Progressive neurologic deficits require urgent evaluation.",
+      "explanation": "In older adults a subdural hematoma can declare itself days or weeks after a fall as venous blood slowly collects. Progressive neurologic deficits require urgent evaluation.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8122,13 +8122,13 @@
       "module": "Airway",
       "question": "A conscious adult with a very large abdomen has a severe foreign-body airway obstruction and cannot cough or speak. Abdominal thrusts are not feasible, so you should perform:",
       "options": [
-        "Chest thrusts",
+        "Cycles of 5 back blows and 5 chest thrusts",
         "Blind finger sweeps",
         "Back blows only and stop",
         "Rescue breaths while standing"
       ],
       "correct": 0,
-      "explanation": "When abdominal thrusts cannot be performed effectively because of body size, chest thrusts are used for a conscious adult with severe obstruction.",
+      "explanation": "When the abdomen cannot be encircled, chest thrusts replace abdominal thrusts. Under the 2025 AHA guidelines the cycle is 5 back blows followed by 5 chest thrusts.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8419,10 +8419,10 @@
         "Encourage him to drink water",
         "Leave him alone to cough",
         "Offer food to push it down",
-        "Treat it as a severe obstruction and give thrusts"
+        "Treat it as a severe obstruction with back blows and abdominal thrusts"
       ],
       "correct": 3,
-      "explanation": "Loss of effective cough, speech, and air movement signals severe obstruction requiring immediate thrusts in a conscious adult.",
+      "explanation": "Loss of effective cough, speech and air movement signals severe obstruction. In a responsive adult, give repeated cycles of 5 back blows followed by 5 abdominal thrusts (2025 AHA).",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9061,12 +9061,12 @@
       "question": "You are providing positive-pressure ventilation to an apneic newborn. What rate and endpoint are correct?",
       "options": [
         "About 10 breaths per minute, regardless of chest movement",
-        "About 40 to 60 breaths per minute, enough to produce visible chest rise",
+        "About 30 to 60 breaths per minute, enough to produce visible chest rise",
         "About 100 breaths per minute with maximal bag squeezes",
         "Ventilate only when the heart rate falls below 60"
       ],
       "correct": 1,
-      "explanation": "Newborn ventilation is given at 40-60 per minute, titrated to visible chest rise.",
+      "explanation": "Newborn ventilation is given at 30-60 per minute (2025 AHA and AAP), titrated to visible chest rise.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9243,12 +9243,12 @@
       "question": "A shard of glass is impaled in a patient's cheek with heavy bleeding into the mouth. What is the priority concern and action?",
       "options": [
         "Cosmetic scarring; apply a bandage and leave",
-        "Airway obstruction from blood; suction, position to drain, and stabilize the object",
+        "Airway obstruction from blood; suction, position to drain, and control the bleeding",
         "Tooth loss; search the scene first",
         "Infection only; give oral fluids"
       ],
       "correct": 1,
-      "explanation": "Bleeding into the mouth threatens the airway. Suction as needed, position to allow drainage if spinal injury is not suspected, and stabilize the impaled object.",
+      "explanation": "Bleeding into the mouth threatens the airway, so suction and position for drainage come first. An object in the cheek is normally stabilized, but it is one of the few that may be removed per protocol when it interferes with the airway.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11219,10 +11219,10 @@
         "Apply ice directly for 20 minutes",
         "Break the blisters to release fluid",
         "Apply toothpaste or butter to the burn",
-        "Stop the burning process, cool briefly with room-temperature water, cover with a dry sterile dressing, and transport"
+        "Stop the burning, cool with clean, cool running water for 5 to 20 minutes while watching for chilling, then cover with a clean dry dressing"
       ],
       "correct": 3,
-      "explanation": "Brief cooling with room-temperature water and a dry sterile cover is appropriate; ice and home remedies worsen injury.",
+      "explanation": "Cool running water limits the burn; Red Cross first aid advises 5 to 20 minutes. Keep a small child from getting chilled. Ice and home remedies worsen the injury.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11247,10 +11247,10 @@
         "A nonurgent move",
         "Abandonment",
         "A refusal of care",
-        "An urgent move"
+        "An emergency move"
       ],
       "correct": 3,
-      "explanation": "An urgent move is used when the patient's condition requires rapid repositioning for lifesaving care, such as ventilation. It is not abandonment because care continues during and after the move.",
+      "explanation": "An emergency move is used when life-saving care, such as ventilation, cannot be given in the patient’s present position or place. It is not abandonment because care continues during and after the move.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11928,7 +11928,7 @@
     {
       "id": "NREMT-852",
       "module": "Preparatory",
-      "question": "You notice patterned bruising and inconsistent explanations for a 4-year-old injury. Your legal and ethical duty is to:",
+      "question": "You notice patterned bruising on a 4-year-old child, and the caregivers give inconsistent explanations. Your legal and ethical duty is to:",
       "options": [
         "Prove who caused the injury before reporting",
         "Confront the suspected abuser at the scene",
@@ -12054,7 +12054,7 @@
     {
       "id": "NREMT-861",
       "module": "Assessment",
-      "question": "Severe tearing back pain that the patient feels between the shoulder blades should be documented as pain that:",
+      "question": "A patient has severe tearing chest pain that spreads to the back between the shoulder blades. This should be documented as pain that:",
       "options": [
         "Is only a severity score",
         "Cannot be assessed by EMTs",
@@ -13098,7 +13098,7 @@
         "Let bystanders choose the hospital"
       ],
       "correct": 2,
-      "explanation": "Physiologic trauma criteria such as low GCS, hypotension, and abnormal respirations indicate transport to a trauma center with early notification.",
+      "explanation": "Systolic pressure below 90 mmHg and a respiratory rate above 29 are red criteria in the 2021 national field triage guideline, so a trauma center is preferred, with early notification.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13168,7 +13168,7 @@
         "Ejection from a vehicle in a rollover crash"
       ],
       "correct": 3,
-      "explanation": "Ejection, rollover, death in the same compartment, and falls over 20 feet are high-risk mechanisms. They warrant trauma-center triage even before injuries are fully known.",
+      "explanation": "The 2021 national field triage guideline lists ejection, death in the passenger compartment, significant intrusion, extrication of an entrapped patient and falls over 10 feet as high-risk mechanisms.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13300,15 +13300,15 @@
     {
       "id": "NREMT-950",
       "correct": 3,
-      "explanation": "Emergency privileges never remove the duty to drive with due regard; the driver must ensure the intersection is safe before proceeding.",
+      "explanation": "Emergency privileges never remove the duty to drive with due regard. State laws differ, but a full stop and a check of every lane is the safest practice at a red light.",
       "module": "Preparatory",
       "options": [
-        "Sounds the siren continuously through the intersection",
-        "Is transporting a patient with a time-critical condition",
-        "Can see that cross traffic has a green light",
-        "Slows as needed and proceeds with due regard for others' safety"
+        "Sound the siren and keep a steady speed",
+        "Speed up to clear the intersection quickly",
+        "Follow closely behind another emergency vehicle",
+        "Stop, confirm that all traffic has yielded, then proceed with due regard"
       ],
-      "question": "Lights and sirens at an intersection allow an ambulance driver to proceed against a red light only when the driver:",
+      "question": "An ambulance with lights and siren on reaches a red light. What is the safest practice before entering the intersection?",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13803,7 +13803,7 @@
     },
     {
       "id": "NREMT-986",
-      "correct": 3,
+      "correct": 1,
       "explanation": "Fontanelles are membranous gaps between an infant's unfused skull bones that close as the child grows.",
       "module": "Preparatory",
       "options": [
@@ -14084,15 +14084,15 @@
     {
       "id": "NREMT-1006",
       "correct": 2,
-      "explanation": "In young children the airway is narrowest at the cricoid ring, so even small amounts of swelling can greatly increase resistance.",
+      "explanation": "Resistance rises sharply as the airway radius falls. In a child’s small airway, even slight swelling near the larynx and cricoid can cause serious obstruction.",
       "module": "Airway",
       "options": [
-        "Nostrils",
-        "Vocal cords",
-        "Cricoid ring",
-        "Epiglottis tip"
+        "A child has a longer trachea than an adult",
+        "A child breathes only through the mouth",
+        "A child’s airway is narrower, so slight swelling greatly increases resistance",
+        "A child’s tongue is small relative to the mouth"
       ],
-      "question": "In a young child, the narrowest portion of the upper airway is generally at the level of the:",
+      "question": "Why can a small amount of airway swelling cause severe breathing difficulty in a young child?",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -14602,12 +14602,12 @@
     {
       "id": "NREMT-1043",
       "correct": 2,
-      "explanation": "Post-ROSC care targets normoxia, roughly 92% to 98%, because excess oxygen can worsen brain injury.",
+      "explanation": "In adults after ROSC the 2025 AHA target is 90% to 98%: hypoxia and prolonged excess oxygen can both worsen brain injury.",
       "module": "Airway",
       "options": [
         "100% at all times",
         "80% to 85%",
-        "92% to 98%, avoiding prolonged hyperoxia",
+        "90% to 98%, avoiding prolonged hyperoxia",
         "Whatever level the nonrebreather produces"
       ],
       "question": "After return of spontaneous circulation, oxygen should generally be titrated to an SpO2 of about:",
@@ -14952,11 +14952,11 @@
     {
       "id": "NREMT-1068",
       "correct": 1,
-      "explanation": "Inability to speak, ineffective cough, and cyanosis indicate severe obstruction, which needs immediate relief maneuvers in a responsive adult.",
+      "explanation": "Inability to speak, ineffective cough and cyanosis indicate severe obstruction. In a responsive adult give repeated cycles of 5 back blows followed by 5 abdominal thrusts (2025 AHA).",
       "module": "Assessment",
       "options": [
         "A mild obstruction that should be monitored while he keeps coughing",
-        "A severe airway obstruction requiring immediate abdominal thrusts",
+        "A severe airway obstruction requiring immediate back blows and abdominal thrusts",
         "An asthma attack best treated first with a full SAMPLE history",
         "A circulation problem requiring a blood pressure before airway care"
       ],
@@ -15259,7 +15259,7 @@
     },
     {
       "id": "NREMT-1090",
-      "correct": 3,
+      "correct": 1,
       "explanation": "A fractured femur can bleed substantially into the thigh, contributing to hypovolemic shock.",
       "module": "Assessment",
       "options": [
@@ -15338,17 +15338,17 @@
         "Splint the leg bent at the knee with pillows only",
         "Straighten the leg forcefully without analgesia or reassessment"
       ],
-      "question": "A patient with a fractured femur has a shortened, externally rotated leg and signs of shock. After controlling external bleeding, the best splinting approach per protocol is:",
+      "question": "A patient has a closed fracture with deformity and swelling of the middle of the thigh. There is no injury to the pelvis, hip, knee or lower leg. After controlling life threats, the best splinting approach per protocol is:",
       "source": "Play to Pass NREMT Prep"
     },
     {
       "id": "NREMT-1096",
       "correct": 1,
-      "explanation": "Hypothermia can cause profound bradycardia; guidelines allow a longer pulse check before starting CPR to avoid compressing a perfusing rhythm.",
+      "explanation": "Hypothermia can cause profound bradycardia. Wilderness Medical Society guidance allows a pulse check of up to 60 seconds before CPR; follow local protocol.",
       "module": "Assessment",
       "options": [
         "Cold patients always have strong pulses",
-        "The heart rate may be very slow and hard to detect, so check carefully for up to 30–45 seconds per protocol",
+        "The heart rate may be very slow and hard to detect, so check carefully for up to 60 seconds per protocol",
         "CPR is never indicated in hypothermia",
         "A longer check warms the patient"
       ],
@@ -16942,7 +16942,7 @@
       "module": "Trauma",
       "question": "After a stab wound near the spine, a patient has right-leg weakness and loss of pain and temperature sensation in the left leg. This pattern is classic for:",
       "options": [
-        "Brown-Seéquard syndrome from a hemisection of the spinal cord",
+        "Brown-Séquard syndrome from a hemisection of the spinal cord",
         "Central cord syndrome",
         "Complete spinal cord transection",
         "Isolated peripheral nerve injury"
@@ -17098,11 +17098,11 @@
       "options": [
         "Children cannot sustain spinal injury from falls",
         "Normal vitals exclude internal injury in children",
-        "A fall greater than roughly 10 feet or two to three times the child's height is a high-risk mechanism",
+        "A fall greater than 10 feet is a high-risk mechanism at any age",
         "Playground falls are always minor"
       ],
       "correct": 2,
-      "explanation": "Significant fall height relative to a child's size raises concern for multisystem injury. Assess carefully and follow pediatric field-triage criteria.",
+      "explanation": "The 2021 national field triage guideline lists a fall of more than 10 feet as a high-risk mechanism for all ages, even when the first vital signs are normal.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -18550,15 +18550,15 @@
     {
       "id": "NREMT-1325",
       "correct": 2,
-      "explanation": "Contaminated linens are regulated medical waste and go in labeled biohazard bags.",
+      "explanation": "Reusable blood-soaked linen is contaminated laundry under the OSHA bloodborne pathogens standard. Bag it where it was used, in a leak-resistant bag that is labeled or color-coded.",
       "module": "Operations",
       "options": [
         "Regular trash if double-bagged in clear plastic",
-        "The patient's personal belongings bag",
-        "A labeled biohazard bag",
+        "The patient’s personal belongings bag",
+        "A leak-resistant laundry bag that is labeled or color-coded as contaminated",
         "A sharps container"
       ],
-      "question": "Blood-soaked linens from a trauma patient should be placed in which container?",
+      "question": "Reusable linens soaked with a trauma patient’s blood should be placed in which container?",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -18760,7 +18760,7 @@
     {
       "id": "NREMT-1340",
       "correct": 1,
-      "explanation": "An inappropriate response to pain indicates altered mental status in JumpSTART and is categorized red.",
+      "explanation": "Posturing or no response to pain is an inappropriate response on the AVPU step and is categorized red. A child who localizes or withdraws from pain is categorized yellow.",
       "module": "Operations",
       "options": [
         "Green",
@@ -18768,7 +18768,7 @@
         "Yellow",
         "Black"
       ],
-      "question": "In JumpSTART, a child breathes 30 times per minute with a pulse but responds to pain only by withdrawing inappropriately and moaning. What category is assigned?",
+      "question": "In JumpSTART, a child breathes 30 times per minute and has a pulse, but responds to pain only with abnormal posturing. What category is assigned?",
       "source": "Play to Pass NREMT Prep"
     },
     {
