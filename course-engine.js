@@ -1,6 +1,6 @@
 /* Play to Pass Academy — full course engine (client-side).
    Modes: Practice, FSRS Review, Timed Exam, Duel vs Bot, Weak Areas, Bookmarks.
-   Progress: localStorage per course (rating, XP, streak, league, FSRS cards, bookmarks, module stats). */
+   Progress: localStorage per course (rating, XP, streak, week XP, FSRS cards, bookmarks, module stats). */
 (function(){
 const C=window.COURSE,$=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DAY=864e5,now=()=>Date.now(),today=()=>new Date().toISOString().slice(0,10);
@@ -14,9 +14,6 @@ S=Object.assign({rating:1000,xp:0,weekXp:0,weekStart:today(),streak:0,lastDay:''
 if((now()-new Date(S.weekStart))/DAY>=7){S.weekXp=0;S.weekStart=today()}
 function touchDay(){const t=today();if(S.lastDay!==t){const y=new Date(now()-DAY).toISOString().slice(0,10);S.streak=(S.lastDay===y)?S.streak+1:1;S.lastDay=t;save()}}
 function title(r){const T=C.titles;return r>=1450?T[5]:r>=1300?T[4]:r>=1180?T[3]:r>=1080?T[2]:r>=1020?T[1]:T[0]}
-function league(){const base=[['Aigerim',420],['Marcus',365],['Sofia',310],['Kenji',255],['Priya',205],['Omar',160],['Lena',120],['Diego',85],['Nia',50]];
- const rows=base.map(([n,x])=>({n,x,you:false}));rows.push({n:'You',x:S.weekXp,you:true});return rows.sort((a,b)=>b.x-a.x)}
-function leagueName(){const r=S.rating;return r>=1350?'Diamond League':r>=1220?'Platinum League':r>=1120?'Gold League':r>=1040?'Silver League':'Bronze League'}
 function dueCards(){return ALL.filter(q=>{const c=S.cards[q.uid];return c&&c.due<=now()})}
 
 /* Rank merit badges: ornate Academy shield, escalating materials.
@@ -45,13 +42,13 @@ function avatarHTML(size,initials){const t=rankTier(S.rating);
  return `<div class="avatar ${size==='small'?'small':''}" title="${RANKS[t].mat} · ${esc(title(S.rating))} · Rating ${S.rating}">${esc(initials||'You')}<span class="badge">${badgeSVG(t,size==='small'?36:52)}</span></div>`}
 function renderProfile(){const el=$('profile');if(!el)return;const t=rankTier(S.rating),next=RANKS[t+1];
  el.innerHTML=`<div class="profile">${avatarHTML('big','★')}<div><div class="rankname">${RANKS[t].mat} · ${esc(title(S.rating))}</div>
- <div class="ranksub">Rating ${S.rating} · ${leagueName()} · 🔥 ${S.streak} day streak${next?` · next badge <b>${next.mat}</b> at ${next.min} (${next.min-S.rating} to go)`:' · highest badge earned 👑'}</div></div></div>`;
+ <div class="ranksub">Rating ${S.rating} · 🔥 ${S.streak} day streak${next?` · next badge <b>${next.mat}</b> at ${next.min} (${next.min-S.rating} to go)`:' · highest badge earned 👑'}</div></div></div>`;
  const g=$('ranks');if(g)g.innerHTML=RANKS.map((R,j)=>`<div class="rankcard ${j===t?'current':j>t?'locked':''}" title="${R.mat} · ${esc(C.titles[j])} · rating ${R.min}+">${badgeSVG(j,84)}<b>${R.mat}</b><span>${esc(C.titles[j])}<br>Rating ${R.min}+${j===t?'<br>★ Your badge':j<t?'<br>✓ Earned':'<br>🔒 Locked'}</span></div>`).join('')}
 
 function statsHTML(){
  const acc=S.answered?Math.round(100*S.correct/S.answered):0;
  return `<span class="stat">⭐ Rating <b>${S.rating}</b> · ${esc(title(S.rating))}</span>
- <span class="stat">🏆 ${leagueName()}</span><span class="stat">⚡ XP <b>${S.xp}</b> (week ${S.weekXp})</span>
+ <span class="stat">⚡ XP <b>${S.xp}</b> (week ${S.weekXp})</span>
  <span class="stat">🔥 Streak <b>${S.streak}</b> day${S.streak===1?'':'s'}</span>
  <span class="stat">🎯 Accuracy <b>${acc}%</b> · ${S.correct}/${S.answered}</span>
  <span class="stat">🧠 FSRS due <b>${dueCards().length}</b></span>
@@ -174,12 +171,11 @@ function finishDuel(){clearInterval(timerInt);const win=duel.you>duel.bot,tie=du
  if(win){S.duels.w++;S.xp+=50;S.weekXp+=50;S.rating+=20}else if(!tie){S.duels.l++;S.rating=Math.max(600,S.rating-10)}save();
  $('body').innerHTML=`<h2>${tie?'Draw 🤝':win?'Victory! 🏆':'Defeat — rematch?'}</h2><div class="duel"><div class="fighter">You<b>${duel.you}</b></div><div class="vs">VS</div><div class="fighter"><div class="avatar small" title="Silver · Academy Bot">🤖<span class="badge">${badgeSVG(1,36)}</span></div>${esc(duel.botName)}<b>${duel.bot}</b></div></div>
  <p class="exp">${win?'+50 XP bonus.':''} Duel record: ${S.duels.w}W–${S.duels.l}L. Live duels vs real opponents need accounts — bot duels work now, online matchmaking is the next step.</p>
- ${leagueHTML()}`;
+ ${weekHTML()}`;
  $('exp').innerHTML='';$('check').hidden=true;$('next').hidden=false;$('next').textContent='Rematch →';duel=null}
-function leagueHTML(){return `<h3>🏆 ${leagueName()} — this week</h3><table class="league"><tr><th>#</th><th>Player</th><th>XP</th></tr>`+
- league().map((r,j)=>`<tr class="${r.you?'you':''}"><td>${j+1}</td><td>${r.you?badgeSVG(rankTier(S.rating),22):''} ${esc(r.n)}</td><td>${r.x}</td></tr>`).join('')+'</table>'}
+function weekHTML(){return `<h3>⚡ Your week</h3><p class="exp"><b>${S.weekXp} XP</b> on this page. The weekly league with other students is in the app: <a href="/app/?course=${C.id}">open the app</a>.</p>`}
 function analytics(){const w=weakModules();
- $('body').innerHTML=`<h2>Your analytics</h2>${leagueHTML()}
+ $('body').innerHTML=`<h2>Your analytics</h2>${weekHTML()}
  <h3>Modules by accuracy</h3><table><tr><th>Module</th><th>Accuracy</th><th>Answered</th></tr>
  ${Object.entries(S.mods).sort((a,b)=>(a[1].c/a[1].a)-(b[1].c/b[1].a)).map(([m,v])=>`<tr><td>${esc(m)}</td><td class="${v.c/v.a<.6?'weak':v.c/v.a>=.8?'strong':''}">${Math.round(100*v.c/v.a)}%</td><td>${v.c}/${v.a}</td></tr>`).join('')||'<tr><td colspan="3">Answer some questions first.</td></tr>'}</table>
  <p class="exp">${w.length?'Weakest: <b>'+esc(w[0])+'</b> — Weak Areas mode targets your 3 weakest modules.':'Weak areas appear after 3+ answers per module.'} FSRS cards: ${Object.keys(S.cards).length}, due now: ${dueCards().length}.</p>`;
