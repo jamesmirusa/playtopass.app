@@ -2023,6 +2023,39 @@ body.tbplay #mnav{display:none}
 .mkgauge.nopass b{display:none}
 .rvf-card span,.face .ans,.face .big{white-space:pre-line}
 
+/* ============ XP leagues (app2/leagues.js) ============ */
+.lg{display:flex;flex-direction:column}
+.lgl{list-style:none;margin:0 0 14px;padding:0;display:flex;align-items:center;gap:0}
+.lgl li{display:flex;align-items:center;flex:1}
+.lgl li:first-child{flex:none}
+.lgl li:not(:first-child)::before{content:"";flex:1;height:2px;min-width:6px;background:var(--line)}
+.lgl li.done::before,.lgl li.cur::before{background:var(--lc)}
+.lgl i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--muted);border:2px solid var(--line);background:var(--surface);flex:none}
+.lgl .done i{color:var(--lc);border-color:var(--lc)}
+.lgl .cur i{width:48px;height:48px;color:#fff;background:var(--lc);border-color:var(--lc)}
+.lgh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px}
+.lgh b{font-family:var(--font-display);font-size:16px}
+.lgh span{font-size:13px;color:var(--muted);white-space:nowrap}
+.lgx{display:flex;align-items:center;gap:10px}
+.lgx .bar{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.lgx .bar i{display:block;height:100%;background:var(--lc);border-radius:99px;transition:width .5s var(--ease)}
+.lgx span{font-size:13px;font-weight:600;white-space:nowrap}
+.lg .lgn{margin:8px 0 10px;font-size:13.5px;color:var(--ink)}
+.lgc{color:var(--gold);display:inline-grid;place-items:center;vertical-align:middle}
+.lgf{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;font-size:13px;color:var(--muted)}
+.lgf .linkbtn{flex:none}
+.lgp{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-bottom:16px;padding:14px;border-radius:12px;background:var(--gold-soft);text-align:left}
+.lgp.ok{background:var(--mint-soft)}
+.lgp b{font-size:15px}.lgp span{font-size:13.5px;line-height:1.45}.lgp .btn{margin-top:8px}
+.lgres .badge{background:var(--lc)!important;color:#fff!important}
+.lgres .lgp{margin:14px 0 0}
+.lgt{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0}
+.lgt th+th,.lgt td+td{padding-left:12px!important}.lgt th{font-size:12px;font-weight:600;color:var(--muted);text-align:right;padding:4px 0 6px;vertical-align:bottom}.lgt th:first-child{text-align:left}
+.lgt td{padding:7px 0;border-top:1px solid var(--line);text-align:right;white-space:nowrap}.lgt td:first-child{text-align:left}
+.lgt td i{display:inline-grid;vertical-align:-3px;margin-right:7px;color:var(--lc)}
+.lgt tr.cur td{font-weight:700}
+.lgr{margin:0;padding-left:18px;font-size:13.5px;line-height:1.5;display:flex;flex-direction:column;gap:6px}
+
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="Play to Pass">
@@ -8568,6 +8601,111 @@ const Minds = (() => {
   const _go = go; go = function (v) { if (VIEW === 'mind' && v !== 'mind' && Minds.active) Minds.quit(true); return _go.apply(this, arguments); };
 }
 
+/* ============ XP leagues: five leagues by weekly XP, the first place of each gets a free Pro week ============
+   Everything that decides a place or a prize is counted by the server (supabase/migrations/20261224_xp_leagues_weekly_pro.sql):
+   this file only shows what public.league_state() returns. While the server part is off or unreachable, the old
+   weekly table stays in place, so this file is safe to ship before the migration. */
+const Leagues = (() => {
+  let st = null, at = 0, timer = null, busy = false, shown = '';
+  const DEMO_ = () => window.LEAGUE_DEMO || null;
+  const COL = ['#c98a4b', '#93a4bb', '#e0a92e', '#35b8a6', '#6c8cff'];
+  const on = () => !!(st && st.on && st.tiers);
+  const T1 = n => st.tiers.find(x => x.tier === n) || st.tiers[0];
+  const nm = x => (S.lang === 'ru' ? x.ru : x.en);
+  const col = n => COL[(n - 1) % COL.length];
+  const who = r => (r.me ? (S.nick || t('you')) : r.nick || t('someone') + ' ' + r.n);
+  const day = iso => new Date(iso).toLocaleDateString(S.lang === 'ru' ? 'ru-RU' : 'en-US', {day: 'numeric', month: 'long'});
+  function left() {
+    const ms = Math.max(0, new Date(st.ends_at) - new Date(st.now) - (Date.now() - at)), d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
+    return d ? R2(`${d} дн. ${h} ч`, `${d}d ${h}h`) : h ? R2(`${h} ч ${m} мин`, `${h}h ${m}m`) : R2(`${m} мин`, `${m}m`);
+  }
+  async function load() {
+    if (busy) return; busy = true;
+    try {
+      let d = null;
+      if (DEMO_()) d = DEMO_().state();
+      else if (window.USMLE_AUTH && window.USMLE_AUTH.boot && !(window.USMLE_CFG || {}).ownerMode) {
+        const {sb} = await window.USMLE_AUTH.boot(), r = await sb.rpc('league_state');
+        if (r.error) throw r.error; d = r.data;
+      }
+      const had = st && st.prize && st.prize.status; st = d; at = Date.now();
+      if (['home', 'game', 'versus'].includes(VIEW)) paintLeague();
+      /* the days have just been added: ask the server for Pro again so the bank opens without a reload */
+      if (on() && st.prize && st.prize.status === 'granted' && had !== 'granted' && !DEMO_() && (S.lgPro || '') !== st.prize.id) { S.lgPro = st.prize.id; save(); if (typeof PRO !== 'undefined') PRO.refresh(true); }
+      result();
+    } catch (e) { /* not switched on yet, or offline: the old table stays */ }
+    busy = false;
+  }
+  const soon = ms => { clearTimeout(timer); timer = setTimeout(load, ms || 2500); };
+
+  /* ---- pieces ---- */
+  function ladder() {
+    return `<ol class="lgl">${st.tiers.map(x => `<li class="${x.tier === st.tier ? 'cur' : x.tier < st.tier ? 'done' : ''}" style="--lc:${col(x.tier)}"${x.tier === st.tier ? ' aria-current="step"' : ''} title="${esc(nm(x))}"><i>${ic('shield', x.tier === st.tier ? 26 : 18)}</i></li>`).join('')}</ol>`;
+  }
+  const days = n => R2(`${n} ${n % 10 === 1 && n % 100 !== 11 ? 'день' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'дня' : 'дней'}`, `${n} day${n === 1 ? '' : 's'}`);
+  function goalLine(xp) {
+    const c = T1(st.tier), top = st.tier === st.tiers.length, need = c.bar - xp, rank = st.me && st.me.rank;
+    if (need > 0) return top ? R2(`Ещё ${need} XP, чтобы бороться за Pro`, `${need} XP more to be in for Pro`) : R2(`Ещё ${need} XP — и вы в следующей лиге`, `${need} XP more and you move up`);
+    if (rank === 1) return R2('Вы первый. Удержите место до конца недели', 'You are first. Hold it until the week ends');
+    return top ? R2('Порог взят. Pro получит первое место', 'Bar reached. First place gets Pro') : R2('Следующая лига уже ваша. Pro получит первое место', 'You are moving up. First place gets Pro');
+  }
+  function prizeHTML() {
+    const p = st.prize; if (!p || p.status === 'expired') return '';
+    const l = nm(T1(p.tier));
+    if (p.status === 'review') return `<div class="lgp"><b>${esc(R2(`Первое место: ${l}`, `First place: ${l}`))}</b><span>${esc(R2('Проверяем результат вручную. Если всё в порядке, Pro появится здесь.', 'We are checking this result by hand. If all is well, Pro will show up here.'))}</span></div>`;
+    if (p.status === 'granted') return `<div class="lgp ok"><b>${esc(R2(`Вы чемпион: ${l}`, `You are the champion: ${l}`))}</b><span>${esc(R2(`${days(p.days)} Pro начислено. Если Pro у вас уже есть, они начнутся после него.`, `${days(p.days)} of Pro added. If you already have Pro, they start after it.`))}</span></div>`;
+    return `<div class="lgp"><b>${esc(R2(`Вы чемпион: ${l}`, `You are the champion: ${l}`))}</b><span>${esc(R2(`Ваш приз — ${days(p.days)} Pro. Подтвердите email до ${day(p.claim_by)}, и Pro откроется.`, `Your prize is ${days(p.days)} of Pro. Confirm your email before ${day(p.claim_by)} to open it.`))}</span><button class="btn gold sm" data-act="lgclaim">${esc(R2('Забрать Pro', 'Get Pro'))}</button></div>`;
+  }
+  const rowHTML = r => `<div class="lead-row ${r.me ? 'me' : ''}"><span class="pos">${r.rank === 1 ? `<span class="lgc" title="Pro">${ic('trophy', 16)}</span>` : r.rank}</span><span class="av" style="background:${avColor(who(r))}">${esc(initials(who(r)))}</span><span>${esc(who(r))}</span><b class="num">${r.xp} XP</b></div>`;
+  function html() {
+    const c = T1(st.tier), xp = (st.me && st.me.xp) || 0, pct = Math.min(100, Math.round(xp / c.bar * 100)), rows = st.board.slice(), mine = rows.find(r => r.me), top = rows.filter(r => r.rank <= 5);
+    if (mine && mine.rank > 5) top.push(mine);
+    return `<div class="lg" style="--lc:${col(st.tier)}">${prizeHTML()}${ladder()}
+      <div class="lgh"><b>${esc(nm(c))}</b><span class="num">${esc(R2('ещё ', ''))}${esc(left())}${esc(R2('', ' left'))}</span></div>
+      <div class="lgx"><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${c.bar}" aria-valuenow="${Math.min(xp, c.bar)}"><i style="width:${pct}%"></i></div><span class="num">${xp}/${c.bar} XP</span></div>
+      <p class="lgn">${esc(goalLine(xp))}</p>
+      ${top.length ? top.map(rowHTML).join('') : `<p class="muted lgn">${esc(R2('На этой неделе в вашей лиге ещё никого. Первый верный ответ выведет вас на первое место.', 'No one in your league yet this week. Your first right answer puts you on top.'))}</p>`}
+      <div class="lgf"><span>${st.prize_days ? esc(R2(`Первое место каждой лиги получает ${days(st.prize_days)} Pro`, `First place in each league gets ${days(st.prize_days)} of Pro`)) : ''}</span><button class="linkbtn" data-act="lgrules">${esc(R2('Правила', 'Rules'))}</button></div></div>`;
+  }
+  function rules() {
+    const c = st, li = (ru, en) => `<li>${esc(R2(ru, en))}</li>`;
+    modal(`<h3>${esc(R2('Как работают лиги', 'How leagues work'))}</h3>
+      <table class="lgt"><thead><tr><th>${esc(R2('Лига', 'League'))}</th><th>${esc(R2('Подняться и выиграть', 'Move up and win'))}</th><th>${esc(R2('Удержаться', 'Stay'))}</th></tr></thead><tbody>${st.tiers.map(x => `<tr${x.tier === st.tier ? ' class="cur"' : ''} style="--lc:${col(x.tier)}"><td><i>${ic('shield', 15)}</i>${esc(nm(x))}</td><td class="num">${x.bar} XP</td><td class="num">${x.stay ? x.stay + ' XP' : '—'}</td></tr>`).join('')}</tbody></table>
+      <ul class="lgr">
+      ${li('Все начинают с бронзы. Лига не меняется до конца недели.', 'Everyone starts in Bronze. Your league stays the same all week.')}
+      ${li('Набрали порог за неделю — следующая лига. Не удержались или пропустили неделю — на одну ниже.', 'Reach the bar in a week and you move up. Fall short of “stay”, or skip a week, and you move one down.')}
+      ${c.prize_days ? li(`Первое место в каждой лиге, если порог взят, получает ${days(c.prize_days)} Pro. При равном XP выше тот, кто набрал его раньше.`, `First place in each league, once the bar is reached, gets ${days(c.prize_days)} of Pro. On equal XP, whoever got there first is ahead.`) : ''}
+      ${c.prize_days ? li(`Pro открывается на аккаунте с подтверждённым email. На это есть ${days(c.claim_days)}.`, `Pro opens on an account with a confirmed email. You have ${days(c.claim_days)} to add one.`) : ''}
+      ${li(`XP лиги дают верные ответы на вопросы в любом режиме: первый ответ на каждый вопрос за неделю, до ${c.cap} ответов в день, не быстрее ${c.min_s} секунд. Поэтому он отличается от общего XP.`, `League XP comes from right answers in any mode: your first answer to each question in a week, up to ${c.cap} answers a day, no faster than ${c.min_s} seconds. That is why it differs from your total XP.`)}
+      ${COURSE === 'nclex' ? li('Задания NGN с несколькими ответами пока не дают XP лиги.', 'NGN items with several answers do not bring league XP yet.') : ''}
+      ${li(`Конец недели по вашему времени: ${endsAt()}.`, `The week ends, in your time: ${endsAt()}.`)}</ul>`, [{l: R2('Понятно', 'Got it')}]);
+  }
+  const endsAt = () => new Date(st.ends_at).toLocaleString(S.lang === 'ru' ? 'ru-RU' : 'en-US', {weekday: 'long', hour: '2-digit', minute: '2-digit'});
+  /* the week's result, once */
+  function result() {
+    const l = on() && st.last; if (!l || shown === l.week || S.lgSeen === l.week || VIEW === 'exam' || document.querySelector('.mscrim')) return;
+    if (typeof Tour !== 'undefined' && !S.tour && !DEMO_()) return;
+    shown = l.week; if (!DEMO_()) { S.lgSeen = l.week; save(); }
+    const was = nm(T1(l.tier)), now = nm(T1(st.tier)), p = st.prize && st.prize.week === l.week ? st.prize : null, up = l.moved > 0, champ = p && p.status !== 'expired';
+    const head = champ ? R2('Вы чемпион недели', 'You are the champion of the week') : up ? R2('Вы поднялись выше', 'You moved up') : l.moved < 0 ? R2('Новая неделя, новый шанс', 'New week, new chance') : R2('Неделя закрыта', 'The week is over');
+    const body = R2(`${was}: ${l.rank} место, ${l.xp} XP. ${up ? 'Теперь у вас ' + now + '.' : l.moved < 0 ? 'Сейчас ' + now + ', вернуться можно за неделю.' : 'Вы остаётесь в этой лиге.'}`, `${was}: place ${l.rank}, ${l.xp} XP. ${up ? 'You are now in the ' + now + '.' : l.moved < 0 ? 'You are in the ' + now + ' now, and one good week brings you back.' : 'You stay in this league.'}`);
+    if (champ || up) { SFX.level(); FX.burst(innerWidth / 2, innerHeight / 3, 160); }
+    modal(`<div class="levelup lgres" style="--lc:${col(st.tier)}"><div class="badge">${ic(champ ? 'trophy' : 'shield', 34)}</div><h3>${esc(head)}</h3><p class="muted" style="margin:0">${esc(body)}</p>${champ ? prizeHTML().replace(/<button.*?<\/button>|<b>.*?<\/b>/g, '') : ''}</div>`,
+      champ && p.status === 'won' ? [{l: R2('Позже', 'Later'), cls: 'ghost'}, {l: R2('Забрать Pro', 'Get Pro'), cls: 'gold', fn: () => { claim(); }}] : [{l: t('cont')}]);
+  }
+  /* a guest confirms an email with the same form that saves the progress; the days are added on the next load */
+  function claim() { if (DEMO_()) return DEMO_().claim(); const g = typeof Growth !== 'undefined' && Growth.act.savego; if (g) g(); }
+  const act = {lgrules: () => { if (on()) rules(); }, lgclaim: () => claim()};
+  return {on, html, load, soon, act, get state() { return st; }, reset() { shown = ''; }};
+})();
+{
+  const _old = leagueHTML; leagueHTML = function () { return Leagues.on() ? Leagues.html() : _old.apply(this, arguments); };
+  const _log = logAttempt; logAttempt = function () { _log.apply(this, arguments); Leagues.soon(3500); };
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) Leagues.soon(800); });
+  window.addEventListener('load', () => Leagues.soon(3000));
+  setInterval(() => { if (!document.hidden && Leagues.on()) Leagues.load(); }, 120000);
+}
+
 /* ============ events ============ */
 const ACT = {
   go: el => go(el.dataset.v),
@@ -8628,7 +8766,7 @@ const ACT = {
   dpick: el => Versus.answer(+el.dataset.i),
   vplay: el => Voice.play(el.dataset.x, el.dataset.l)
 };
-Object.assign(ACT, NGN.act, Physio.act, Anatomy.act, Design.act, Textbooks.act, Mock.act, PRO.act, Account.act, Courses.act, Install.act, Tour.act, Fun.act, Growth.act, Neuro.act, Academy.act, MR.act, Minds.act);
+Object.assign(ACT, NGN.act, Physio.act, Anatomy.act, Design.act, Textbooks.act, Mock.act, PRO.act, Account.act, Courses.act, Install.act, Tour.act, Fun.act, Growth.act, Neuro.act, Academy.act, MR.act, Minds.act, Leagues.act);
 const QREP_R = [['key', 'Неверный правильный ответ', 'Wrong answer key'], ['guide', 'Устаревшее лечение или данные', 'Outdated management or data'], ['lang', 'Ошибка перевода или опечатка', 'Translation error or typo'], ['unclear', 'Неясная формулировка', 'Unclear wording'], ['other', 'Другое', 'Other']];
 ACT.qreport = el => {
   const id = el.dataset.id; S.qrep = S.qrep || {}; const cur = S.qrep[id] || {};
