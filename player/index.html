@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Play to Pass video</title>
+<style>html,body{margin:0;height:100%;background:#05080f;color:#dfe6f5;font:16px/1.45 system-ui,sans-serif}#p,iframe{width:100%;height:100%;border:0;display:block}.m{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:18px;box-sizing:border-box;text-align:center}.m a{color:#05080f;background:#ffc94d;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px}</style></head>
+<body><div id="p"></div>
+<script>
+/* Holds one YouTube video of ours for the site and for the phone apps (the apps run from a local file, and YouTube
+   plays only on pages with a web address). #v=<video id>&s=<start second>&e=<end second>&l=<ru|en>. Tells the page
+   around it when the part is over. */
+(function () {
+  var q = new URLSearchParams(location.hash.slice(1)), v = q.get('v') || '', s = parseInt(q.get('s'), 10) || 0, e = parseInt(q.get('e'), 10) || 0, l = q.get('l') === 'ru' ? 'ru' : 'en', over = false;
+  function say(state) { if (window.parent !== window) window.parent.postMessage({ptp: 'video', state: state}, '*'); }
+  function fail() {
+    say('error');
+    var m = document.createElement('div'); m.className = 'm';
+    m.innerHTML = '<span></span>'; m.firstChild.textContent = l === 'ru' ? 'Видео здесь не открылось.' : 'The video did not open here.';
+    if (/^[\w-]{11}$/.test(v)) { var a = document.createElement('a'); a.href = 'https://www.youtube.com/watch?v=' + v + '&t=' + s + 's'; a.target = '_blank'; a.rel = 'noopener'; a.textContent = l === 'ru' ? 'Открыть на YouTube' : 'Open on YouTube'; m.appendChild(a); }
+    document.body.replaceChildren(m);
+  }
+  if (!/^[\w-]{11}$/.test(v)) { fail(); return; }
+  var ready = false; setTimeout(function () { if (!ready) fail(); }, 12000);
+  window.onYouTubeIframeAPIReady = function () {
+    var pv = {autoplay: 1, playsinline: 1, rel: 0, start: s, hl: l, origin: location.origin}; if (e > s) pv.end = e;
+    new YT.Player('p', {host: 'https://www.youtube-nocookie.com', videoId: v, playerVars: pv, events: {
+      onReady: function () { ready = true; },
+      onStateChange: function (x) { if (x.data === 1) say('playing'); if (x.data === 0 && !over) { over = true; say('ended'); } },
+      onError: function () { ready = true; fail(); }
+    }});
+  };
+  var t = document.createElement('script'); t.src = 'https://www.youtube.com/iframe_api'; t.onerror = fail; document.head.appendChild(t);
+})();
+</script></body></html>

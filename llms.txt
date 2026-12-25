@@ -21,6 +21,7 @@
 - [USMLE Pharmacology Questions Tutorial](https://playtopass.app/blog/usmle-pharmacology-questions/): A five-step tutorial for USMLE pharmacology questions: deconstruct the vignette, name the pathophysiology, predict the drug class, then check side effects.
 - [How to Pass USMLE Step 1 on Your First Attempt](https://playtopass.app/blog/how-to-pass-usmle-step-1/): How to pass USMLE Step 1 on the first attempt: start question blocks on day one, review every distractor, run spaced repetition daily and protect the streak.
 - [IMG Pathway to US residency](https://playtopass.app/pathway/): every step from a medical school outside the United States to a residency post, with the documents each step needs and the 2027 Match deadlines
+- [USMLE video lessons](https://playtopass.app/lessons/): one-minute clinical cases with an answer breakdown, each tied to a practice question; Russian versions at https://playtopass.app/ru/uroki/
 - [USMLE guides](https://playtopass.app/guides/): Step 1, Step 2 CK and the path for international medical graduates
 - [NCLEX-RN Prep](https://playtopass.app/nclex/): original NCLEX-RN questions with case studies, bow-tie, matrix, cloze, highlight and select-all items, in English
 - [NREMT Prep](https://playtopass.app/emt/): original NREMT EMT questions, in English
