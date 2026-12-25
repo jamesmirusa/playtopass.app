@@ -1746,6 +1746,20 @@ body.tbplay #mnav{display:none}
 
 /* ============ Morning Report («Пятиминутка»): the Chief (Unpaid CEO raccoon), the chalkboard, captions ============ */
 .mr-lead{margin:-2px 0 12px;font-size:14px;max-width:70ch}
+.mr-any{margin:0 0 14px;padding:14px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface)}
+.mr-any label{display:block;font-weight:650;font-size:17px;line-height:1.25;margin-bottom:4px}
+.mr-any>p.muted{margin:0 0 10px;font-size:13.5px;max-width:70ch}
+.mr-anyrow{display:flex;gap:8px;flex-wrap:wrap}
+.mr-anyrow input{flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:10px;background:var(--raised);color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
+.mr-anyrow input:focus-visible{outline:2px solid var(--venous);outline-offset:1px}
+.mr-anyrow .btn[aria-pressed=true]{border-color:var(--venous);color:var(--ink)}
+.mr-sug{margin-top:10px}.mr-sug:empty{display:none}
+.mr-qc{min-height:84px}
+.mr-none{margin:0;font-size:14px;grid-column:1/-1}
+.mr-mine{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.mr-stem{margin:10px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--raised);font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.mr-stem p{margin:0 0 8px}.mr-stem .mr-ask{margin:0;font-weight:650}
+.mr-stem table{max-width:100%;font-size:14px}
 .mr-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .mr-card{display:flex;flex-direction:column;gap:6px;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);color:var(--ink);cursor:pointer;font:inherit;min-height:112px}
 .mr-card:hover,.mr-card.on{border-color:var(--venous)}
@@ -7382,7 +7396,7 @@ SOFTWARE.
 var RoughNotation=function(t){"use strict";const e="http://www.w3.org/2000/svg";class s{constructor(t){this.seed=t}next(){return this.seed?(2**31-1&(this.seed=Math.imul(48271,this.seed)))/2**31:Math.random()}}function i(t,e,s,i,n){return{type:"path",ops:u(t,e,s,i,n)}}function n(t,e,s){const n=(t||[]).length;if(n>2){const i=[];for(let e=0;e<n-1;e++)i.push(...u(t[e][0],t[e][1],t[e+1][0],t[e+1][1],s));return e&&i.push(...u(t[n-1][0],t[n-1][1],t[0][0],t[0][1],s)),{type:"path",ops:i}}return 2===n?i(t[0][0],t[0][1],t[1][0],t[1][1],s):{type:"path",ops:[]}}function o(t,e,s,i,o){return function(t,e){return n(t,!0,e)}([[t,e],[t+s,e],[t+s,e+i],[t,e+i]],o)}function r(t,e,s,i,n){return function(t,e,s,i){const[n,o]=g(i.increment,t,e,i.rx,i.ry,1,i.increment*a(.1,a(.4,1,s),s),s);let r=l(n,null,s);if(!s.disableMultiStroke){const[n]=g(i.increment,t,e,i.rx,i.ry,1.5,0,s),o=l(n,null,s);r=r.concat(o)}return{estimatedPoints:o,opset:{type:"path",ops:r}}}(t,e,n,function(t,e,s){const i=Math.sqrt(2*Math.PI*Math.sqrt((Math.pow(t/2,2)+Math.pow(e/2,2))/2)),n=Math.max(s.curveStepCount,s.curveStepCount/Math.sqrt(200)*i),o=2*Math.PI/n;let r=Math.abs(t/2),h=Math.abs(e/2);const a=1-s.curveFitting;return r+=c(r*a,s),h+=c(h*a,s),{increment:o,rx:r,ry:h}}(s,i,n)).opset}function h(t){return t.randomizer||(t.randomizer=new s(t.seed||0)),t.randomizer.next()}function a(t,e,s,i=1){return s.roughness*i*(h(s)*(e-t)+t)}function c(t,e,s=1){return a(-t,t,e,s)}function u(t,e,s,i,n,o=!1){const r=o?n.disableMultiStrokeFill:n.disableMultiStroke,h=f(t,e,s,i,n,!0,!1);if(r)return h;const a=f(t,e,s,i,n,!0,!0);return h.concat(a)}function f(t,e,s,i,n,o,r){const a=Math.pow(t-s,2)+Math.pow(e-i,2),u=Math.sqrt(a);let f=1;f=u<200?1:u>500?.4:-.0016668*u+1.233334;let l=n.maxRandomnessOffset||0;l*l*100>a&&(l=u/10);const g=l/2,d=.2+.2*h(n);let p=n.bowing*n.maxRandomnessOffset*(i-e)/200,_=n.bowing*n.maxRandomnessOffset*(t-s)/200;p=c(p,n,f),_=c(_,n,f);const m=[],w=()=>c(g,n,f),v=()=>c(l,n,f);return o&&(r?m.push({op:"move",data:[t+w(),e+w()]}):m.push({op:"move",data:[t+c(l,n,f),e+c(l,n,f)]})),r?m.push({op:"bcurveTo",data:[p+t+(s-t)*d+w(),_+e+(i-e)*d+w(),p+t+2*(s-t)*d+w(),_+e+2*(i-e)*d+w(),s+w(),i+w()]}):m.push({op:"bcurveTo",data:[p+t+(s-t)*d+v(),_+e+(i-e)*d+v(),p+t+2*(s-t)*d+v(),_+e+2*(i-e)*d+v(),s+v(),i+v()]}),m}function l(t,e,s){const i=t.length,n=[];if(i>3){const o=[],r=1-s.curveTightness;n.push({op:"move",data:[t[1][0],t[1][1]]});for(let e=1;e+2<i;e++){const s=t[e];o[0]=[s[0],s[1]],o[1]=[s[0]+(r*t[e+1][0]-r*t[e-1][0])/6,s[1]+(r*t[e+1][1]-r*t[e-1][1])/6],o[2]=[t[e+1][0]+(r*t[e][0]-r*t[e+2][0])/6,t[e+1][1]+(r*t[e][1]-r*t[e+2][1])/6],o[3]=[t[e+1][0],t[e+1][1]],n.push({op:"bcurveTo",data:[o[1][0],o[1][1],o[2][0],o[2][1],o[3][0],o[3][1]]})}if(e&&2===e.length){const t=s.maxRandomnessOffset;n.push({op:"lineTo",data:[e[0]+c(t,s),e[1]+c(t,s)]})}}else 3===i?(n.push({op:"move",data:[t[1][0],t[1][1]]}),n.push({op:"bcurveTo",data:[t[1][0],t[1][1],t[2][0],t[2][1],t[2][0],t[2][1]]})):2===i&&n.push(...u(t[0][0],t[0][1],t[1][0],t[1][1],s));return n}function g(t,e,s,i,n,o,r,h){const a=[],u=[],f=c(.5,h)-Math.PI/2;u.push([c(o,h)+e+.9*i*Math.cos(f-t),c(o,h)+s+.9*n*Math.sin(f-t)]);for(let r=f;r<2*Math.PI+f-.01;r+=t){const t=[c(o,h)+e+i*Math.cos(r),c(o,h)+s+n*Math.sin(r)];a.push(t),u.push(t)}return u.push([c(o,h)+e+i*Math.cos(f+2*Math.PI+.5*r),c(o,h)+s+n*Math.sin(f+2*Math.PI+.5*r)]),u.push([c(o,h)+e+.98*i*Math.cos(f+r),c(o,h)+s+.98*n*Math.sin(f+r)]),u.push([c(o,h)+e+.9*i*Math.cos(f+.5*r),c(o,h)+s+.9*n*Math.sin(f+.5*r)]),[u,a]}function d(t,e){return{maxRandomnessOffset:2,roughness:"highlight"===t?3:1.5,bowing:1,stroke:"#000",strokeWidth:1.5,curveTightness:0,curveFitting:.95,curveStepCount:9,fillStyle:"hachure",fillWeight:-1,hachureAngle:-41,hachureGap:-1,dashOffset:-1,dashGap:-1,zigzagOffset:-1,combineNestedSvgPaths:!1,disableMultiStroke:"double"!==t,disableMultiStrokeFill:!1,seed:e}}function p(t,s,h,a,c,u){const f=[];let l=h.strokeWidth||2;const g=function(t){const e=t.padding;if(e||0===e){if("number"==typeof e)return[e,e,e,e];if(Array.isArray(e)){const t=e;if(t.length)switch(t.length){case 4:return[...t];case 1:return[t[0],t[0],t[0],t[0]];case 2:return[...t,...t];case 3:return[...t,t[1]];default:return[t[0],t[1],t[2],t[3]]}}}return[5,5,5,5]}(h),p=void 0===h.animate||!!h.animate,_=h.iterations||2,m=h.rtl?1:0,w=d("single",u);switch(h.type){case"underline":{const t=s.y+s.h+g[2];for(let e=m;e<_+m;e++)e%2?f.push(i(s.x+s.w,t,s.x,t,w)):f.push(i(s.x,t,s.x+s.w,t,w));break}case"strike-through":{const t=s.y+s.h/2;for(let e=m;e<_+m;e++)e%2?f.push(i(s.x+s.w,t,s.x,t,w)):f.push(i(s.x,t,s.x+s.w,t,w));break}case"box":{const t=s.x-g[3],e=s.y-g[0],i=s.w+(g[1]+g[3]),n=s.h+(g[0]+g[2]);for(let s=0;s<_;s++)f.push(o(t,e,i,n,w));break}case"bracket":{const t=Array.isArray(h.brackets)?h.brackets:h.brackets?[h.brackets]:["right"],e=s.x-2*g[3],i=s.x+s.w+2*g[1],o=s.y-2*g[0],r=s.y+s.h+2*g[2];for(const h of t){let t;switch(h){case"bottom":t=[[e,s.y+s.h],[e,r],[i,r],[i,s.y+s.h]];break;case"top":t=[[e,s.y],[e,o],[i,o],[i,s.y]];break;case"left":t=[[s.x,o],[e,o],[e,r],[s.x,r]];break;case"right":t=[[s.x+s.w,o],[i,o],[i,r],[s.x+s.w,r]]}t&&f.push(n(t,!1,w))}break}case"crossed-off":{const t=s.x,e=s.y,n=t+s.w,o=e+s.h;for(let s=m;s<_+m;s++)s%2?f.push(i(n,o,t,e,w)):f.push(i(t,e,n,o,w));for(let s=m;s<_+m;s++)s%2?f.push(i(t,o,n,e,w)):f.push(i(n,e,t,o,w));break}case"circle":{const t=d("double",u),e=s.w+(g[1]+g[3]),i=s.h+(g[0]+g[2]),n=s.x-g[3]+e/2,o=s.y-g[0]+i/2,h=Math.floor(_/2),a=_-2*h;for(let s=0;s<h;s++)f.push(r(n,o,e,i,t));for(let t=0;t<a;t++)f.push(r(n,o,e,i,w));break}case"highlight":{const t=d("highlight",u);l=.95*s.h;const e=s.y+s.h/2;for(let n=m;n<_+m;n++)n%2?f.push(i(s.x+s.w,e,s.x,e,t)):f.push(i(s.x,e,s.x+s.w,e,t));break}}if(f.length){const s=function(t){const e=[];for(const s of t){let t="";for(const i of s.ops){const s=i.data;switch(i.op){case"move":t.trim()&&e.push(t.trim()),t=`M${s[0]} ${s[1]} `;break;case"bcurveTo":t+=`C${s[0]} ${s[1]}, ${s[2]} ${s[3]}, ${s[4]} ${s[5]} `;break;case"lineTo":t+=`L${s[0]} ${s[1]} `}}t.trim()&&e.push(t.trim())}return e}(f),i=[],n=[];let o=0;const r=(t,e,s)=>t.setAttribute(e,s);for(const a of s){const s=document.createElementNS(e,"path");if(r(s,"d",a),r(s,"fill","none"),r(s,"stroke",h.color||"currentColor"),r(s,"stroke-width",""+l),p){const t=s.getTotalLength();i.push(t),o+=t}t.appendChild(s),n.push(s)}if(p){let t=0;for(let e=0;e<n.length;e++){const s=n[e],r=i[e],h=o?c*(r/o):0,u=a+t,f=s.style;f.strokeDashoffset=""+r,f.strokeDasharray=""+r,f.animation=`rough-notation-dash ${h}ms ease-out ${u}ms forwards`,t+=h}}}}class _{constructor(t,e){this._state="unattached",this._resizing=!1,this._seed=Math.floor(Math.random()*2**31),this._lastSizes=[],this._animationDelay=0,this._resizeListener=()=>{this._resizing||(this._resizing=!0,setTimeout(()=>{this._resizing=!1,"showing"===this._state&&this.haveRectsChanged()&&this.show()},400))},this._e=t,this._config=JSON.parse(JSON.stringify(e)),this.attach()}get animate(){return this._config.animate}set animate(t){this._config.animate=t}get animationDuration(){return this._config.animationDuration}set animationDuration(t){this._config.animationDuration=t}get iterations(){return this._config.iterations}set iterations(t){this._config.iterations=t}get color(){return this._config.color}set color(t){this._config.color!==t&&(this._config.color=t,this.refresh())}get strokeWidth(){return this._config.strokeWidth}set strokeWidth(t){this._config.strokeWidth!==t&&(this._config.strokeWidth=t,this.refresh())}get padding(){return this._config.padding}set padding(t){this._config.padding!==t&&(this._config.padding=t,this.refresh())}attach(){if("unattached"===this._state&&this._e.parentElement){!function(){if(!window.__rno_kf_s){const t=window.__rno_kf_s=document.createElement("style");t.textContent="@keyframes rough-notation-dash { to { stroke-dashoffset: 0; } }",document.head.appendChild(t)}}();const t=this._svg=document.createElementNS(e,"svg");t.setAttribute("class","rough-annotation");const s=t.style;s.position="absolute",s.top="0",s.left="0",s.overflow="visible",s.pointerEvents="none",s.width="100px",s.height="100px";const i="highlight"===this._config.type;if(this._e.insertAdjacentElement(i?"beforebegin":"afterend",t),this._state="not-showing",i){const t=window.getComputedStyle(this._e).position;(!t||"static"===t)&&(this._e.style.position="relative")}this.attachListeners()}}detachListeners(){window.removeEventListener("resize",this._resizeListener),this._ro&&this._ro.unobserve(this._e)}attachListeners(){this.detachListeners(),window.addEventListener("resize",this._resizeListener,{passive:!0}),!this._ro&&"ResizeObserver"in window&&(this._ro=new window.ResizeObserver(t=>{for(const e of t)e.contentRect&&this._resizeListener()})),this._ro&&this._ro.observe(this._e)}haveRectsChanged(){if(this._lastSizes.length){const t=this.rects();if(t.length!==this._lastSizes.length)return!0;for(let e=0;e<t.length;e++)if(!this.isSameRect(t[e],this._lastSizes[e]))return!0}return!1}isSameRect(t,e){const s=(t,e)=>Math.round(t)===Math.round(e);return s(t.x,e.x)&&s(t.y,e.y)&&s(t.w,e.w)&&s(t.h,e.h)}isShowing(){return"not-showing"!==this._state}refresh(){this.isShowing()&&!this.pendingRefresh&&(this.pendingRefresh=Promise.resolve().then(()=>{this.isShowing()&&this.show(),delete this.pendingRefresh}))}show(){switch(this._state){case"unattached":break;case"showing":this.hide(),this._svg&&this.render(this._svg,!0);break;case"not-showing":this.attach(),this._svg&&this.render(this._svg,!1)}}hide(){if(this._svg)for(;this._svg.lastChild;)this._svg.removeChild(this._svg.lastChild);this._state="not-showing"}remove(){this._svg&&this._svg.parentElement&&this._svg.parentElement.removeChild(this._svg),this._svg=void 0,this._state="unattached",this.detachListeners()}render(t,e){let s=this._config;e&&(s=JSON.parse(JSON.stringify(this._config)),s.animate=!1);const i=this.rects();let n=0;i.forEach(t=>n+=t.w);const o=s.animationDuration||800;let r=0;for(let e=0;e<i.length;e++){const h=o*(i[e].w/n);p(t,i[e],s,r+this._animationDelay,h,this._seed),r+=h}this._lastSizes=i,this._state="showing"}rects(){const t=[];if(this._svg)if(this._config.multiline){const e=this._e.getClientRects();for(let s=0;s<e.length;s++)t.push(this.svgRect(this._svg,e[s]))}else t.push(this.svgRect(this._svg,this._e.getBoundingClientRect()));return t}svgRect(t,e){const s=t.getBoundingClientRect(),i=e;return{x:(i.x||i.left)-(s.x||s.left),y:(i.y||i.top)-(s.y||s.top),w:i.width,h:i.height}}}return t.annotate=function(t,e){return new _(t,e)},t.annotationGroup=function(t){let e=0;for(const s of t){const t=s;t._animationDelay=e;e+=0===t.animationDuration?0:t.animationDuration||800}const s=[...t];return{show(){for(const t of s)t.show()},hide(){for(const t of s)t.hide()}}},Object.defineProperty(t,"__esModule",{value:!0}),t}({});
 
 /* generated by tools/talk_voice.py: recorded lines of Morning Report, hash -> duration in ms */
-const MR_AUDIO = {"ru":{"c9bcf4cd":5224,"aeafc8fb":3866,"bb651397":4127,"4ad69291":4884,"4d2ce814":5015,"8d3dae5e":3500,"955ef491":5694,"9f7bd2c4":5407,"cbd3a76f":5851,"34b60c4d":3317,"36c9fe1d":4493,"0633ee39":4440,"dd6fda84":6452,"f330ecf5":3892,"8db556b7":3186,"a10c9416":5224,"47ea4979":3604,"91d9f9d4":4832,"06739b12":6138,"4e17268f":3813,"08eafe95":3004,"1a94efa8":5250,"52a9269d":7314,"965e2535":5250,"7f842cfd":3134,"8fded2bf":3160,"8c7e6148":3813,"ee0d3e9d":3787,"87881b12":5146,"ac8c5387":3160,"db10b939":2481,"da00a3f2":4153,"7f80b896":4336,"367a4131":4806,"eafc6496":4545,"5cd2993b":5015,"e30b6e0b":5668,"fedb16c4":4858,"372dcddc":4780,"9d1584b3":5041,"32d7a653":4022,"5157aea3":2586,"40582c79":5590,"a2b6644e":5407,"672497c2":5355,"b6593a5e":4362,"01f490fe":3918,"1c0fcda6":2351,"59dfb134":3343,"1488a61f":5720,"a400268c":2168,"4c92523b":1880,"41b1bbd6":2586,"9fa3acf1":3134,"448bfecb":2168,"4bf0bc85":2742,"9666fa47":2455,"853deeb8":2272,"776f5e9b":2847,"fa9c1e6c":2638,"0b1ce44d":2925,"0d475423":3813,"0b0b07d1":2716,"49c1ba14":2873,"ffc77b27":2351,"457638fc":2142,"a982cec9":2351,"0674201f":2873,"fb40ed59":2873,"7f496ee9":3291,"58d37a11":3631,"0bd2a2a7":4022},"en":{"9fc9da56":6008,"f94a03ab":5355,"2b524328":5982,"edcda046":5616,"15b8aa55":5746,"287f3840":5172,"0ad65a22":6452,"870db31f":6556,"cc6a30f1":7653,"7fcaf00f":4022,"ab001724":5955,"2840ff2f":5250,"9ea56723":6765,"f8c9838d":5172,"61bd2ec5":4179,"64a62138":6452,"486083a9":4963,"c4d4c0eb":5511,"ed5a6df5":7706,"09350283":4806,"febae05c":5067,"df4272c4":6034,"d7016040":7209,"b3fbefca":6817,"92d5aa6a":3892,"604f7613":4937,"9edccdff":5381,"539ffb4a":5041,"93c38ea6":5381,"372b9c74":4623,"94fc21e2":3526,"c691e84b":5537,"0a6a2993":5276,"91aa09ca":5590,"c3d15c01":5381,"a3db259e":6112,"8b40ece6":7653,"80807869":5564,"f1143a3a":6556,"ed374f86":7209,"0485379a":5067,"18baadac":3840,"d409c6f8":6191,"cb42247b":6896,"430d327c":5642,"8b3c2abb":5851,"051b6ee7":5120,"bb45fa68":3317,"992fd62c":4545,"1c00711d":8594,"9c7c0b5a":3578,"baf1b95a":3369,"96c66137":3317,"37cb3ba0":3500,"7a2683e5":3134,"23ea888e":4153,"bc0ecf73":2612,"5f9631b3":3213,"536e4dc2":3996,"4f4a4fdd":3343,"a29a8fdc":4153,"1b01e6d4":4466,"2d69754c":4101,"f2955db0":3709,"a8874778":3448,"20f37511":2638,"c5ed1056":3160,"fc8f25e7":3840,"3c4aa91d":3265,"03113d57":3082,"8b497507":5198,"5d2e0499":5459},"v":1,"voice":{"ru":"piper ru_RU-dmitri-medium","en":"kokoro v0.19 bm_george"}};
+const MR_AUDIO = {"ru":{"c9bcf4cd":5224,"aeafc8fb":3866,"bb651397":4127,"4ad69291":4884,"4d2ce814":5015,"8d3dae5e":3500,"955ef491":5694,"9f7bd2c4":5407,"cbd3a76f":5851,"34b60c4d":3317,"36c9fe1d":4493,"0633ee39":4440,"dd6fda84":6452,"f330ecf5":3892,"8db556b7":3186,"a10c9416":5224,"47ea4979":3604,"91d9f9d4":4832,"06739b12":6138,"4e17268f":3813,"08eafe95":3004,"1a94efa8":5250,"52a9269d":7314,"965e2535":5250,"7f842cfd":3134,"8fded2bf":3160,"8c7e6148":3813,"ee0d3e9d":3787,"87881b12":5146,"ac8c5387":3160,"db10b939":2481,"da00a3f2":4153,"7f80b896":4336,"367a4131":4806,"eafc6496":4545,"5cd2993b":5015,"e30b6e0b":5668,"fedb16c4":4858,"372dcddc":4780,"9d1584b3":5041,"32d7a653":4022,"5157aea3":2586,"40582c79":5590,"a2b6644e":5407,"672497c2":5355,"b6593a5e":4362,"01f490fe":3918,"1c0fcda6":2351,"59dfb134":3343,"1488a61f":5720,"a400268c":2168,"4c92523b":1880,"41b1bbd6":2586,"9fa3acf1":3134,"448bfecb":2168,"4bf0bc85":2742,"9666fa47":2455,"853deeb8":2272,"c570e06a":2011,"2a688d17":2847,"8c742da5":2272,"3e292eb2":2089,"6d62712b":2115,"776f5e9b":2847,"fa9c1e6c":2638,"0b1ce44d":2925,"0d475423":3813,"0b0b07d1":2716,"49c1ba14":2873,"ffc77b27":2351,"457638fc":2142,"a982cec9":2351,"0674201f":2873,"fb40ed59":2873,"7f496ee9":3291,"58d37a11":3631,"0bd2a2a7":4022},"en":{"80807869":5564,"9fc9da56":6008,"f94a03ab":5355,"2b524328":5982,"edcda046":5616,"15b8aa55":5746,"287f3840":5172,"0ad65a22":6452,"870db31f":6556,"cc6a30f1":7653,"7fcaf00f":4022,"ab001724":5955,"2840ff2f":5250,"9ea56723":6765,"f8c9838d":5172,"61bd2ec5":4179,"64a62138":6452,"486083a9":4963,"c4d4c0eb":5511,"ed5a6df5":7706,"09350283":4806,"febae05c":5067,"df4272c4":6034,"d7016040":7209,"b3fbefca":6817,"92d5aa6a":3892,"604f7613":4937,"9edccdff":5381,"539ffb4a":5041,"93c38ea6":5381,"372b9c74":4623,"94fc21e2":3526,"c691e84b":5537,"0a6a2993":5276,"91aa09ca":5590,"c3d15c01":5381,"a3db259e":6112,"8b40ece6":7653,"f1143a3a":6556,"ed374f86":7209,"0485379a":5067,"18baadac":3840,"d409c6f8":6191,"cb42247b":6896,"430d327c":5642,"8b3c2abb":5851,"051b6ee7":5120,"bb45fa68":3317,"992fd62c":4545,"1c00711d":8594,"9c7c0b5a":3578,"baf1b95a":3369,"96c66137":3317,"37cb3ba0":3500,"7a2683e5":3134,"23ea888e":4153,"bc0ecf73":2612,"5f9631b3":3213,"095debe1":2821,"b86f4c48":3787,"fd9096e0":3056,"bf38883a":2533,"50f61b5f":2742,"536e4dc2":3996,"4f4a4fdd":3343,"a29a8fdc":4153,"1b01e6d4":4466,"2d69754c":4101,"f2955db0":3709,"a8874778":3448,"20f37511":2638,"c5ed1056":3160,"fc8f25e7":3840,"3c4aa91d":3265,"03113d57":3082,"8b497507":5198,"5d2e0499":5459},"v":1,"voice":{"ru":"piper ru_RU-dmitri-medium","en":"kokoro v0.19 bm_george"}};
 
 /* ============ Morning Report («Пятиминутка»): the Chief asks one short question aloud, reacts to the answer,
    then explains it at the chalkboard, line by line, with spoken narration and word-by-word captions.
@@ -7569,11 +7583,76 @@ const MR_YES_X = {
 const MR_CRISIS_X = {ru: 'Всё, *пиздец*: гипертонический криз. Сдохну у этой доски — напишут, что из-за тебя.', en: 'That is it. *Hypertensive fucking crisis*. If I drop dead at this board, it is on you.'};
 const MR_BP = ['120/80', '160/100', '190/115', '220/130'];
 
+/* boards on demand (any question of the bank): the Chief asks and turns to the board with these recorded lines */
+const MR_ASK = {
+  ru: ['Условие перед вами. *Ваш ответ*?', 'Читайте внимательно, пациент ждёт. *Что выбираете*?', 'Тему заказали вы сами. *Отвечайте*.'],
+  en: ['The case is in front of you. *Your answer*?', 'Read it carefully, the patient is waiting. *What is your pick*?', 'You asked for this topic yourself. *Answer*.']
+};
+const MR_OUT = {
+  ru: ['Теперь смотрите на доску. *Запоминайте*.', 'Пишу один раз. *Смотрите сюда*.'],
+  en: ['Now look at the board. *Remember this*.', 'I write this once. *Eyes on the board*.']
+};
 const MR = (() => {
   let st = null, TOK = 0, skip = null, pickRes = null, utter = null, muteNow = false, rage = 0, lastLn = -1, UID = 0, notes = [];
   const URL0 = 'https://playtopass.app/app/';
   const lg = () => (S.lang === 'ru' ? 'ru' : 'en');
-  const L = id => MR_L.find(x => x.id === id);
+  const L = id => MR_L.find(x => x.id === id) || qboard(id);
+  /* boards on demand: id 'q-<question id>'. The answer, the reason the learner's own pick is wrong, the hook and the
+     closing line are the bank's own text, shown as captions; only the generic lines and the reactions are voiced */
+  const QBD = {}; let anyQ = '', anyMine = false;
+  const qOK = q => !!q && !q.ngn && !q.ai && typeof q.answer === 'number' && q.en && Array.isArray(q.en.options) && q.en.options.length > 1;
+  const cut = (t, n) => { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; const m = t.slice(0, n).match(/^[\s\S]*[.!?…](?=\s|$)/); return m && m[0].length > n * .45 ? m[0].trim() : t.slice(0, n - 1).replace(/[\s,;:]+\S*$/, '') + '…'; };
+  const why = t => String(t || '').replace(/^\s*(Верно|Неверно|Правильно|Неправильно|Correct|Incorrect)[.!:]?\s*/i, '');
+  /* a short name of the topic: the bank's topic lines can run long and name the answer after a colon */
+  const shortT = t => { t = String(t || ''); const m = t.split(/\s*[:(]|\s+[—–-]\s+/)[0].trim(), r = m.length >= 12 ? m : t; return r.length > 72 ? cut(r, 72) : r; };
+  function qboard(id) {
+    id = String(id || ''); if (id.slice(0, 2) !== 'q-') return null;
+    const q = QMAP[id.slice(2)]; if (!qOK(q)) return null;
+    if (QBD[id]) return QBD[id];
+    const B = f => ({ru: f(q.ru || q.en, 'ru'), en: f(q.en, 'en')});
+    const k = Math.floor(Math.random() * MR_ASK.ru.length);
+    const b = {id, dyn: q, sys: q.system, a: q.answer, t: {ru: shortT(q.topicRu || q.topic), en: shortT(q.topic)}, q: {ru: MR_ASK.ru[k], en: MR_ASK.en[k]},
+      o: q.en.options.map((_, i) => B(c => String((c.options || [])[i] == null ? q.en.options[i] : c.options[i]))),
+      rule: B(c => cut(c.objective || c.explanation, 260)),
+      mk(pick) {
+        const ex = (c, i) => cut(why((c.optionExplanations || [])[i]), 240);
+        const rows = [{ic: 'yes', h: B((c, g) => (g === 'ru' ? 'Верно: ' : 'Correct: ') + (c.options || q.en.options)[q.answer]), n: B(c => ex(c, q.answer) || cut(c.explanation, 240))}];
+        if (pick != null && pick !== q.answer && ex(q.en, pick)) rows.push({ic: 'no', h: B((c, g) => (g === 'ru' ? 'Не подходит: ' : 'Not this: ') + (c.options || q.en.options)[pick]), n: B(c => ex(c, pick))});
+        if (q.en.hook) rows.push({ic: 'brain', h: B((c, g) => (g === 'ru' ? 'Как запомнить' : 'How to remember')), n: B(c => cut(c.hook || q.en.hook, 240))});
+        rows.forEach(r => { r.say = r.n; });
+        return rows;
+      }};
+    b.rows = b.mk(null);
+    return (QBD[id] = b);
+  }
+  const mine = () => QB.filter(q => qOK(q) && S.qstats[q.id] && S.qstats[q.id].last === 0).sort((a, b) => (S.qstats[b.id].ts || 0) - (S.qstats[a.id].ts || 0));
+  const nextQ = l => { let pool = QB.filter(q => qOK(q) && q.system === l.sys && q.id !== l.dyn.id && !seen('q-' + q.id)); if (!pool.length) pool = QB.filter(q => qOK(q) && q.id !== l.dyn.id); return pool.length ? 'q-' + pool[Math.floor(Math.random() * pool.length)].id : l.id; };
+  const cardQ = q => `<button class="mr-card mr-qc${seen('q-' + q.id) ? ' done' : ''}" data-act="mropen" data-x="q-${esc(q.id)}"><small>${esc(sysN(q.system))} · ${esc(EXAMS[q.exam] || '')}</small><b>${esc(shortT(topN(q)))}</b><span class="mr-go">${seen('q-' + q.id) ? ic('check', 14) + ' ' + R2('Разобрано', 'Done') : R2('К доске', 'To the board')}</span></button>`;
+  function sugHTML() {
+    if (anyMine) { const m = mine().slice(0, 8); return m.length ? m.map(cardQ).join('') : ''; }
+    const w = anyQ.toLowerCase().split(/\s+/).filter(x => x.length > 1); if (!w.length) return '';
+    const g = lg(), a = [], b = [];
+    for (const q of QB) {
+      if (!qOK(q)) continue;
+      const t = ((q.topicRu || '') + ' ' + q.topic + ' ' + sysN(q.system) + ' ' + q.system).toLowerCase();
+      if (w.every(x => t.includes(x))) { a.push(q); if (a.length >= 8) break; continue; }
+      if (b.length < 8) { const o = String(((q[g] || q.en).objective) || '').toLowerCase(); if (w.every(x => o.includes(x))) b.push(q); }
+    }
+    const hit = a.concat(b).slice(0, 8);
+    return hit.length ? hit.map(cardQ).join('') : `<p class="muted mr-none">${esc(R2('В банке нет такой темы. Попробуйте другое слово: болезнь, препарат или систему органов.', 'No such topic in the bank. Try another word: a disease, a drug or an organ system.'))}</p>`;
+  }
+  function anyHTML() {
+    const n = QB.filter(qOK).length; if (!n) return '';
+    const m = mine().length, d = S.mrDays || {}, streak = (d.last === today() || d.last === dayOffset(-1)) ? d.n | 0 : 0, tot = Object.keys(S.mr || {}).length;
+    return `<div class="mr-any"><label for="mrAny">${esc(R2('Какую тему разобрать?', 'Which topic shall we take apart?'))}</label>
+      <p class="muted">${esc(R2('Любая из ' + n + ' задач банка. Шеф спросит, отреагирует и объяснит у доски, почему не подошёл именно ваш ответ.', 'Any of the ' + n + ' questions in the bank. The Chief asks, reacts and explains at the board why your own pick was wrong.'))}</p>
+      <div class="mr-anyrow"><input id="mrAny" type="search" enterkeyhint="search" autocomplete="off" value="${esc(anyQ)}" placeholder="${esc(R2('Например: инфаркт, литий, сепсис', 'For example: infarction, lithium, sepsis'))}" aria-controls="mrSug">
+        <button class="btn ghost" data-act="mrrand">${esc(R2('Случайная', 'Random'))}</button>${m ? `<button class="btn ghost" data-act="mrmine" aria-pressed="${anyMine}">${esc(R2('Мои ошибки', 'My mistakes'))} · <span class="num">${m}</span></button>` : ''}</div>
+      <div class="mr-list mr-sug" id="mrSug" aria-live="polite">${st ? '' : sugHTML()}</div>
+      <p class="mr-mine">${esc(R2('Мои доски', 'My boards'))}: <b class="num">${tot}</b>${streak ? ' · ' + esc(R2('дней подряд', 'days in a row')) + ': <b class="num">' + streak + '</b>' : ''}</p></div>`;
+  }
+  function dayMark() { const d = S.mrDays || {}, t = today(); if (d.last !== t) S.mrDays = {last: t, n: d.last === dayOffset(-1) ? (d.n | 0) + 1 : 1}; }
+  try { document.addEventListener('input', e => { const t = e.target; if (t && t.id === 'mrAny') { anyQ = String(t.value || '').slice(0, 60); anyMine = false; const el = document.getElementById('mrSug'); if (el) el.innerHTML = sugHTML(); } }); } catch (e) {}
   const seen = id => !!(S.mr && S.mr[id]);
   const nSeen = () => MR_L.filter(l => seen(l.id)).length;
   const plain = s => String(s).replace(/\*/g, '');
@@ -7767,7 +7846,8 @@ const MR = (() => {
       const mark = i => { if (i <= wi) return; wi = i; const sp = document.querySelectorAll('#mrStage .mr-cap .w'); for (let j = 0; j < sp.length; j++) sp[j].classList.toggle('on', j <= i); };
       const talk = on => { const r = document.querySelector('#mrStage .mrv'); if (r) r.classList.toggle('talk', !!on); C3.talk(on); };
       const fin = () => { if (done) return; done = true; clearTimeout(timer); clearTimeout(guard); skip = null; utter = null; mark(words.length - 1); talk(false); res(); };
-      const dur = w => Math.min(900, 150 + w.length * (lg() === 'ru' ? 62 : 56) + (/[.!?:]$/.test(w) ? 260 : /,$/.test(w) ? 120 : 0));
+      const quiet = !!(L(st.id) || {}).dyn && !clip(text), qk = quiet ? .5 : 1;
+      const dur = w => Math.min(900, 150 + w.length * (lg() === 'ru' ? 62 : 56) + (/[.!?:]$/.test(w) ? 260 : /,$/.test(w) ? 120 : 0)) * qk;
       const tick = ends => { if (done) return; ticking = true; if (wi + 1 >= words.length) { if (ends) timer = setTimeout(fin, 420); else { const chk = () => { if (done) return; let sp = false; try { sp = speechSynthesis.speaking; } catch (e) {} if (!sp) fin(); else timer = setTimeout(chk, 300); }; timer = setTimeout(chk, 600); } return; } mark(wi + 1); timer = setTimeout(() => tick(ends), dur(words[wi])); };
       guard = setTimeout(fin, words.reduce((a, w) => a + dur(w), 0) * 1.9 + 3000);
       skip = () => { try { if (utter) speechSynthesis.cancel(); } catch (e) {} fin(); };
@@ -7800,7 +7880,7 @@ const MR = (() => {
         try { A.muted = false; A.src = c.url; const pr = A.play(); if (pr && pr.catch) pr.catch(fall); } catch (e) { fall(); }
         return;
       }
-      if (browserSay()) return;
+      if (!quiet && browserSay()) return;
       tick(true);
     });
   }
@@ -7819,7 +7899,8 @@ const MR = (() => {
       ${l.rows.slice(0, st.rows).map((r, i) => `<div class="mr-row c${i % 3}${st.anim === i ? ' wr' : ''}">${mrbi(r.ic)}<div><b>${esc(r.h[g])}</b><i>${esc(r.n[g])}</i></div></div>`).join('')}
       ${st.rule ? `<p class="mr-rule${st.anim === 'rule' ? ' wr' : ''}">${esc(plain(l.rule[g]))}</p>` : ''}</div>` : '';
     const opts = (ph === 'ask' || ph === 'react') ? `<div class="mr-opts">${st.ord.map(i => `<button class="mr-o${st.pick == null ? '' : i === l.a ? ' ok' : i === st.pick ? ' no' : ' dim'}" data-act="mrpick" data-i="${i}"${st.pick == null ? '' : ' disabled'}>${esc(l.o[i][g])}</button>`).join('')}</div>` : '';
-    const nx = MR_L.find(x => !seen(x.id) && x.id !== l.id) || MR_L[(MR_L.indexOf(l) + 1) % MR_L.length];
+    const nx = l.dyn ? {id: ph === 'done' ? (st.nx || (st.nx = nextQ(l))) : l.id} : MR_L.find(x => !seen(x.id) && x.id !== l.id) || MR_L[(MR_L.indexOf(l) + 1) % MR_L.length];
+    const stem = l.dyn && (ph === 'ask' || ph === 'react') ? `<div class="mr-stem">${paras((l.dyn[g] || l.dyn.en).stem || '', false)}<p class="mr-ask">${esc((l.dyn[g] || l.dyn.en).question || '')}</p></div>` : '';
     const end = ph === 'done' ? `<div class="mr-end"><button class="btn" data-act="mropen" data-x="${nx.id}">${R2('Следующая доска', 'Next board')}</button><button class="btn ghost" data-act="mrdrill" data-x="${l.id}">${R2('Закрепить: 5 задач по теме', 'Lock it in: 5 questions on this')}</button><button class="btn ghost" data-act="mropen" data-x="${l.id}">${ic('mragain', 15)} ${R2('Ещё раз', 'Again')}</button></div>`
       : ph === 'intro' ? `<div class="mr-end"><button class="btn" data-act="mrstart">${R2('Начать', 'Start')}</button></div>` : '';
     const r = st.r || 0, bp = (ph === 'intro' || ph === 'ask' || ph === 'react') ? `<span class="mr-bp" title="${esc(R2('Давление Шефа', "The Chief's blood pressure"))}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${MR_BI.heart}</svg><b id="mrBp">${MR_BP[st.bp == null ? r : st.bp]}</b><small>${esc(R2('АД Шефа', 'Chief BP'))}${r === 3 ? ' · ' + esc(R2('криз', 'crisis')) : ''}</small></span>` : '';
@@ -7827,7 +7908,7 @@ const MR = (() => {
       <div class="mr-top"><span class="mr-name">${esc(NAME())} · ${esc(sysN(l.sys))}</span><span class="mr-st"><i></i>${esc(stt)}</span><span class="sp"></span><button class="iconb" data-act="mrclose" aria-label="${esc(R2('Закрыть', 'Close'))}">${ic('mrx', 16)}</button></div>
       <div class="mr-scene">${board}${bp}<div class="mr-who"><i class="mr-lines"></i><span class="mr-fx3" aria-hidden="true"><i></i><i></i><i></i><i></i><svg viewBox="0 0 24 24"><path d="M5 4q5 1 6 6M19 4q-5 1-6 6M5 20q5-1 6-6M19 20q-5-1-6-6"/></svg></span>${chief(st.mood, st.cool)}</div></div>
       <p class="mr-cap" aria-live="polite">${st.cap ? capHTML(st.cap, true) : ''}</p>
-      ${opts}${end}
+      ${stem}${opts}${end}
       <div class="mr-bar"><button class="mr-b" data-act="mrvoice" aria-pressed="${voiceOn()}">${ic(voiceOn() ? 'mrvoice' : 'mrmute', 16)}<span>${voiceOn() ? R2('Голос включён', 'Voice on') : R2('Голос выключен', 'Voice off')}</span></button>
         ${ph !== 'done' && ph !== 'intro' ? `<button class="mr-b" data-act="mrskip">${ic('mrskip', 16)}<span>${R2('Дальше', 'Skip')}</span></button>` : ''}
         ${hardBtn()}
@@ -7866,7 +7947,7 @@ const MR = (() => {
   function sectionHTML() {
     return `<section class="sec mr-sec"><div class="h2">${esc(NAME())} <small class="num">${nSeen()}/${MR_L.length}</small><small>${esc(R2('с Шефом', 'with the Chief'))}</small></div>
       <p class="muted mr-lead">${esc(R2('Шеф — енот из Unpaid CEO, теперь заведующий. Задаёт один вопрос вслух, злится на неверный ответ и за две минуты объясняет тему у доски. +15 XP за каждую доску.', 'The Chief is the Unpaid CEO raccoon, now head of department. He asks one question out loud, loses his temper over a wrong answer and explains the topic at the board in two minutes. +15 XP per board.'))}</p>
-      ${st ? stageHTML() : ''}${listHTML()}</section>`;
+      ${anyHTML()}${st ? stageHTML() : ''}${listHTML()}</section>`;
   }
   function pickDay() { const un = MR_L.filter(l => !seen(l.id)); const pool = un.length ? un : MR_L; return pool[Math.floor(Date.now() / 864e5) % pool.length]; }
   function homeHTML() {
@@ -7900,6 +7981,7 @@ const MR = (() => {
     await say(l.q[lg()]); if (!live()) return end();
     if (st.pick == null) await new Promise(r => { pickRes = r; });
     if (!live() || st.pick == null) return end();
+    if (l.dyn) { l.rows = l.mk(st.pick); try { st.xp = (recordAnswer(l.dyn, st.pick, null, 0, {learn: true}) || {}).xp | 0; } catch (e) { st.xp = 0; } }
     const prev = rage;
     rage = st.ok ? Math.max(0, rage - 1) : Math.min(3, rage + 1);
     st.r = rage; st.bp = prev; st.phase = 'react'; st.mood = st.ok ? 'glad' : 'mad'; st.fx = st.ok ? 'win' : 'hit'; paint(); st.fx = ''; st.bp = null;
@@ -7910,6 +7992,7 @@ const MR = (() => {
     await wait(450); if (!live()) return end();
     st.phase = 'teach'; st.mood = 'teach'; st.rows = 0; st.cap = ''; st.anim = 't'; st.cool = !st.ok; paint(); st.anim = -1; st.cool = false;
     await wait(700); if (!live()) return end();
+    if (l.dyn) { const k = Math.floor(Math.random() * MR_OUT.ru.length); await say(MR_OUT[lg()][k]); if (!live()) return end(); }
     for (let i = 0; i < l.rows.length; i++) {
       st.rows = i + 1; st.anim = i; paint(); st.anim = -1;
       await say(l.rows[i].say[lg()]); if (!live()) return end();
@@ -7920,11 +8003,13 @@ const MR = (() => {
     const first = !seen(l.id);
     S.mr = Object.assign({}, S.mr, {[l.id]: {t: Date.now(), ok: st.ok ? 1 : 0}});
     st.phase = 'done'; st.mood = 'glad';
-    if (first) addXP(15, 'talk');
+    dayMark();
+    if (l.dyn) { if (st.xp) addXP(st.xp, 'talk'); } else if (first) addXP(15, 'talk');
     save();
     try { TRK('talk_done', {id: l.id, ok: st.ok ? 1 : 0, hard: S.mrHard ? 1 : 0}); } catch (e) {}
     if (stage()) { paint(); const ls = document.querySelector('.mr-list'); if (ls) ls.outerHTML = listHTML(); }
-    if (first) toast(R2('Доска разобрана: +15 XP', 'Board done: +15 XP'), 'ok');
+    if (l.dyn) { if (st.xp) toast(R2('Доска разобрана: +' + st.xp + ' XP', 'Board done: +' + st.xp + ' XP'), 'ok'); }
+    else if (first) toast(R2('Доска разобрана: +15 XP', 'Board done: +15 XP'), 'ok');
   }
   function boot() {
     if (!DEEP || !L(DEEP) || !hasV('academy')) return;
@@ -7956,6 +8041,8 @@ const MR = (() => {
         [{l: R2('Отмена', 'Cancel'), cls: 'ghost'}, {l: R2('Мне есть 18, включить', 'I am 18+, turn it on'), fn: () => { set(true); }}]);
     },
     mrclose: () => { kill(); st = null; render(); },
+    mrrand: () => { unlock(); let pool = QB.filter(q => qOK(q) && !seen('q-' + q.id)); if (!pool.length) pool = QB.filter(qOK); if (pool.length) open('q-' + pool[Math.floor(Math.random() * pool.length)].id, false); },
+    mrmine: () => { anyMine = !anyMine; if (anyMine) anyQ = ''; const el = document.getElementById('mrSug'), i = document.getElementById('mrAny'), b = document.querySelector('[data-act="mrmine"]'); if (i && anyMine) i.value = ''; if (b) b.setAttribute('aria-pressed', anyMine); if (el) el.innerHTML = sugHTML(); },
     mrdrill: e => {
       const l = L(e.dataset.x); if (!l) return;
       const pool = QB.filter(q => q.system === l.sys);
@@ -7964,7 +8051,7 @@ const MR = (() => {
     },
     mrshare: async e => {
       const l = L(e.dataset.x); if (!l) return;
-      const url = URL0 + '?talk=' + l.id, text = WHO() + ': ' + plain(l.q[lg()]);
+      const url = URL0 + '?talk=' + l.id, text = WHO() + ': ' + (l.dyn ? l.t[lg()] : plain(l.q[lg()]));
       if (navigator.share) { try { await navigator.share({title: 'Play to Pass', text, url}); } catch (er) {} }
       else { try { await navigator.clipboard.writeText(text + ' ' + url); toast(R2('Ссылка скопирована', 'Link copied')); } catch (er) { toast(url); } }
     }
