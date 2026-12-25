@@ -7067,7 +7067,8 @@ const Growth = (() => {
     const n = answered(), s = streak();
     const line = R2(`${n} ${n % 10 === 1 && n % 100 !== 11 ? 'ответ' : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 'ответа' : 'ответов'}${s > 1 ? `, серия ${s} дн.` : ''} и ${S.xp | 0} XP хранятся только в этом браузере.`,
       `${n} answer${n === 1 ? '' : 's'}${s > 1 ? `, a ${s}-day streak` : ''} and ${S.xp | 0} XP are stored only in this browser.`);
-    return `<div class="savecard" data-trg="${trg}"><div class="svt"><b>${esc(R2('Сохраните серию и XP', 'Save your streak and XP'))}</b><span>${esc(line)}</span></div>
+    const pro = R2('Подтвердите email и получите 7 дней Pro бесплатно, без карты. Неделя даётся один раз на игрока.', 'Confirm your email and get 7 days of Pro free, no card. The week is given once per player.');
+    return `<div class="savecard" data-trg="${trg}"><div class="svt"><b>${esc(R2('Сохраните серию и XP + 7 дней Pro', 'Save your streak and XP + 7 days of Pro'))}</b><span>${esc(line)}</span><span>${esc(pro)}</span></div>
       <div class="sva"><button class="btn sm" data-act="savego">${esc(R2('Сохранить по email', 'Save with email'))}</button><button class="btn ghost sm" data-act="saveno">${esc(R2('Не сейчас', 'Not now'))}</button></div></div>`;
   }
   function decorate() {
@@ -7082,7 +7083,7 @@ const Growth = (() => {
   function open() {
     TRK('save_prompt', {s: 'open', n: answered()});
     modal(`<h3>${esc(R2('Сохранить прогресс', 'Save your progress'))}</h3>
-      <p class="muted">${esc(R2('Пришлём одну ссылку для подтверждения. После неё ответы, серия и XP привязаны к вашему email: не пропадут при очистке браузера и откроются на другом устройстве. Бесплатно, без пароля.', 'We send one confirmation link. After it your answers, streak and XP are tied to your email: they survive a cleared browser and open on another device. Free, no password.'))}</p>
+      <p class="muted">${esc(R2('Пришлём одну ссылку для подтверждения. После неё ответы, серия и XP привязаны к вашему email: не пропадут при очистке браузера и откроются на другом устройстве. Бесплатно, без пароля. После подтверждения — 7 дней Pro бесплатно, один раз на игрока.', 'We send one confirmation link. After it your answers, streak and XP are tied to your email: they survive a cleared browser and open on another device. Free, no password. After you confirm, you get 7 days of Pro free, once per player.'))}</p>
       <input id="svEmail" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" style="width:100%;margin-top:8px" aria-label="Email">`,
       [{l: R2('Отмена', 'Cancel'), cls: 'ghost'}, {l: R2('Отправить ссылку', 'Send link'), fn: root => {
         const v = (root.querySelector('#svEmail').value || '').trim();
