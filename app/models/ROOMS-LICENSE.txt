@@ -1,0 +1,24 @@
+Ready-made assets of the Royal 3D rooms (app2/royal3d.js)
+===========================================================
+
+rp_*.json   3D props, each a .glb as base64 inside JSON, made by tools/room_props.mjs (fields: name, license, source).
+env_*.json  small indoor lighting maps (256 x 128 Radiance .hdr as base64).
+assets/royal/tex/*.webp   floor, carpet and wall materials (colour, normal, roughness).
+
+Poly Haven, https://polyhaven.com , CC0 1.0 (public domain, no attribution required):
+  models   armchair (ArmChair_01), clock (vintage_grandfather_clock_01), bust (marble_bust_01), plant (potted_plant_04),
+           frame (fancy_picture_frame_01), chair (WoodenChair_01), chandelier (Chandelier_03), chandelier2 (Chandelier_01),
+           cabinet (GothicCabinet_01), microscope (vintage_microscope), shelves (steel_frame_shelves_01),
+           stool (metal_stool_01), wheelchair (wheelchair_01), medbox (medical_box)
+  HDRIs    env_study (reading_room), env_ward (hospital_room)
+
+ambientCG, https://ambientcg.com , CC0 1.0:
+  parquet (WoodFloor052), darkwood (WoodFloor048), marble (Marble006), lightmarble (Marble012), carpet (Carpet013),
+  plaster (Wallpaper001C)
+
+The owner's own models, made for the Play to Pass Academy (branch academy/phase-0-1, game/public/models/props):
+  desk, reading, bookcase, bed, stretcher, vent, labset, couch, heart, organs, trophies, plaques, cup, podium
+
+The emblem (assets/royal/emblem*.webp) is the owner's own: brand/reference/academy-emblem.webp, cut out.
+Sources are not in git: the Poly Haven and ambientCG files come from the owner's StudioLibrary on his Mac
+(/Users/Jamshid/Projects/StudioLibrary), collected 12.11.2026.
