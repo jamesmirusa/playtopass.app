@@ -2486,6 +2486,8 @@ html.royal .tbar{background:rgba(6,27,64,.7)}
 .ry-say small{display:flex;align-items:center;gap:8px}
 .ry-state{font-style:normal;font-weight:800;font-size:11px;letter-spacing:.02em;color:#06204f;background:linear-gradient(180deg,#ffe893,#f4b331);border-radius:99px;padding:2px 9px}
 .ry-wave{display:inline-flex;align-items:center;gap:2px;height:16px;margin-left:auto}
+.ry-capn{display:none;margin-left:auto;font-size:11px;font-weight:600;color:#5b6b8c;white-space:nowrap}
+.ry-say.cap .ry-capn{display:inline}.ry-say.cap .ry-wave{display:none}
 .ry-wave i{width:3px;height:4px;border-radius:2px;background:#2a55a6;opacity:.4}
 .ry-say.talk .ry-wave i{opacity:1;animation:rywave .62s ease-in-out infinite}
 .ry-wave i:nth-child(2){animation-delay:.09s}.ry-wave i:nth-child(3){animation-delay:.21s}.ry-wave i:nth-child(4){animation-delay:.04s}.ry-wave i:nth-child(5){animation-delay:.27s}.ry-wave i:nth-child(6){animation-delay:.14s}.ry-wave i:nth-child(7){animation-delay:.33s}
@@ -10414,7 +10416,9 @@ const Royal = (() => {
       <button class="ry-si" data-act="go" data-v="versus"><span class="ry-sic">${ic('trophy', 22)}</span><span><b>${esc(R2('Кубок недели, отряды и лига', 'Weekly Cup, squads and league'))}</b><small>${esc(R2('вся Арена целиком', 'the whole Arena'))}</small></span>${ic('next', 18)}</button></div>`, [{l: R2('Закрыть', 'Close'), cls: 'ghost'}]));
   }
   /* people on the square: real players from the lobby first, then the test-circuit classmates and bots (always labelled) */
-  function crowd() {
+  /* without Friends (the public site) the square shows real players only: no test-circuit people, no bots */
+  function crowd() { const all = crowd0(); return friendsOn() ? all : all.filter(p => !p.soc); }
+  function crowd0() {
     const out = people().map(p => ({id: 'peer:' + p.peer, peer: p.peer, name: p.name, av: p.av, lvl: p.lvl, live: 1, busy: p.busy}));
     Srv.others().forEach(u => out.push({id: u.id, name: u.name, av: u.av, bot: u.bot, on: u.on, soc: 1}));
     return out.slice(0, 9);
@@ -10425,7 +10429,7 @@ const Royal = (() => {
     const st = p.soc ? Srv.rel(p.id) : 'none';
     const status = p.bot ? R2('учебный бот', 'practice bot') : p.live ? (p.busy ? R2('в дуэли', 'in a duel') : R2('в сети', 'online')) : p.on ? R2('в сети', 'online') : R2('не в сети', 'offline');
     let acts = '';
-    if (p.soc) {
+    if (p.soc && friendsOn()) {
       if (st === 'none') acts = `<button class="ry-chip gold" data-act="ryfr" data-op="request" data-x="${esc(p.id)}">${ic('uplus', 16)} ${esc(R2('Добавить в друзья', 'Add friend'))}</button>`;
       else if (st === 'out') acts = `<button class="ry-chip" data-act="ryfr" data-op="cancel" data-x="${esc(p.id)}">${esc(R2('Отменить запрос', 'Cancel request'))}</button>`;
       else if (st === 'in') acts = `<button class="ry-chip gold" data-act="ryfr" data-op="accept" data-x="${esc(p.id)}">${esc(R2('Принять в друзья', 'Accept'))}</button><button class="ry-chip" data-act="ryfr" data-op="decline" data-x="${esc(p.id)}">${esc(R2('Отклонить', 'Decline'))}</button>`;
@@ -10469,7 +10473,7 @@ const Royal = (() => {
     const vbase = () => (CFG().supabaseUrl ? CFG().supabaseUrl.replace(/\/$/, '') + '/storage/v1/object/public/voice/mentor/' : '');
     function remote(force) { if (!vbase() || (!force && remoteAt) || typeof fetch !== 'function') return Promise.resolve(REMOTE); remoteAt = Date.now(); return fetch(vbase() + 'manifest.json', {cache: 'no-cache'}).then(r => (r.ok ? r.json() : null)).then(j => { if (j && typeof j === 'object') REMOTE = j; return REMOTE; }).catch(() => REMOTE); }
     const clip = k => { if (k && k.t != null) return null; const m = typeof RY_AUDIO !== 'undefined' && RY_AUDIO[lg()], tx = text(k); if (!tx) return null; const h = h32(lg() + '|' + tx); if (m && m[h]) return {url: new URL('audio/mentor/' + lg() + '/' + h + '.mp3', CFG().audioBase || CFG().modelsBase || location.href).href, ms: m[h]}; const r = REMOTE && REMOTE[lg()] && REMOTE[lg()][h]; return r ? {url: vbase() + lg() + '/' + h + '.mp3', ms: r} : null; };
-    const mouth = v => { try { R3.talk(v); } catch (e) {} const c = document.querySelector('.ry-say'); if (c) c.classList.toggle('talk', !!v); };
+    const mouth = v => { try { R3.talk(v); } catch (e) {} const c = document.querySelector('.ry-say'); if (c) { c.classList.toggle('talk', !!v); if (v) c.classList.toggle('cap', how === 'text'); } };
     /* phones only let a page play sound it started from a tap: start the shared player once, silently, inside a tap */
     function unlock() { if (unlocked) return; unlocked = true; try { A = A || new Audio(); A.muted = true; A.src = 'data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA'; const pr = A.play(); if (pr && pr.then) pr.then(() => { A.pause(); A.muted = false; }).catch(() => { A.muted = false; }); } catch (e) {} }
     function stop() { seq++; clearTimeout(timer); try { if (A) { A.onended = A.onerror = null; A.pause(); } } catch (e) {} try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {} mouth(false); }
@@ -10493,7 +10497,8 @@ const Royal = (() => {
       });
     }
     function say(keys, onLine) { stop(); const my = seq; let pr = Promise.resolve(); keys.forEach((k, i) => { pr = pr.then(() => { if (my !== seq) return null; if (onLine) { try { onLine(i); } catch (e) {} } return one(k, my); }).then(() => (my === seq && i < keys.length - 1 ? new Promise(r => setTimeout(r, 240)) : null)); }); return pr; }
-    return {say, stop, unlock, text, clip, remote, dur: k => { const c = clip(k); return c ? c.ms : Math.min(15000, 600 + text(k).length * 62); }, hash: k => h32(lg() + '|' + text(k)), get how() { return how; }, get clips() { const m = typeof RY_AUDIO !== 'undefined' && RY_AUDIO[lg()]; return m ? Object.keys(m).length : 0; }};
+    const missing = () => { const L = lg(), b = typeof RY_AUDIO !== 'undefined' && RY_AUDIO[L] || {}, r = REMOTE && REMOTE[L] || {}; return Object.keys(RY_LINES).some(k => { const h = h32(L + '|' + RY_LINES[k][L === 'en' ? 1 : 0]); return !b[h] && !r[h]; }); };
+    return {say, stop, unlock, text, clip, remote, missing, dur: k => { const c = clip(k); return c ? c.ms : Math.min(15000, 600 + text(k).length * 62); }, hash: k => h32(lg() + '|' + text(k)), get how() { return how; }, get clips() { const m = typeof RY_AUDIO !== 'undefined' && RY_AUDIO[lg()]; return m ? Object.keys(m).length : 0; }};
   })();
   const stopVoice = () => Voice.stop();
   const Mentor = (() => {
@@ -10540,7 +10545,7 @@ const Royal = (() => {
        in his voice, otherwise a recorded reaction is played. No backend (the claude.ai preview) hides the block. */
     /* the Professor's clips are made on the server a few at a time; a signed-in visit asks for the missing ones, quietly */
     let warmed = false;
-    async function warm() { if (warmed || !talkOK()) return; warmed = true; try { await Voice.remote(); const {sb} = await window.USMLE_AUTH.boot(); for (let i = 0; i < 40; i++) { const r = await sb.functions.invoke('mentor-talk', {body: {a: 'warm'}}); if (r.error || !r.data || !r.data.made) break; await Voice.remote(true); if (!r.data.left) break; } } catch (e) {} }
+    async function warm() { if (warmed || !talkOK()) return; warmed = true; try { await Voice.remote(); if (!Voice.missing()) return;  /* every fixed line already has its clip */ const {sb} = await window.USMLE_AUTH.boot(); for (let i = 0; i < 40; i++) { const r = await sb.functions.invoke('mentor-talk', {body: {a: 'warm', lang: R2('ru', 'en')}}); const d = r && !r.error && r.data; if (d && d.busy) setTimeout(() => Voice.remote(true), 20000);  /* another visitor's call is making them right now */ if (!d || !d.made) break; await Voice.remote(true); if (!d.left) break; } } catch (e) {} }
     const talkOK = () => typeof window !== 'undefined' && window.USMLE_AUTH && typeof window.USMLE_AUTH.boot === 'function';
     const talkSt = k => (M.talk && M.talk.k === k ? M.talk : (M.talk = {k, log: [], busy: false, note: ''}));
     function talkHTML(k) {
@@ -10693,7 +10698,7 @@ const Royal = (() => {
       const p0 = M ? null : plan(), txt = SAY ? SAY.text : M ? '' : joined([greetKey(), planKey(p0)], planTail(p0)), mood = !M ? 'idle' : M.phase === 'review' ? (M.sel === cur().answer ? 'glad' : 'explain') : M.phase === 'done' ? 'glad' : 'idle';
       return `<div class="ry ry-mentor">${mtop()}<header class="ry-chead"><button class="ry-ib" data-act="go" data-v="campus" aria-label="${esc(R2('Назад в кампус', 'Back to the campus'))}">${ic('prev', 18)}</button><h1>${esc(R2('Кабинет наставника', 'Mentor’s office'))}</h1><span class="sp"></span>
         <button class="ry-ib" data-act="rymute" aria-pressed="${!U().mute && !!S.sound}" aria-label="${esc(R2('Голос наставника', 'Mentor voice'))}">${ic(!U().mute && S.sound ? 'speaker' : 'mute', 18)}</button>${M && M.phase !== 'done' ? `<button class="ry-chip" data-act="rymquit">${esc(R2('Завершить', 'End'))}</button>` : ''}</header>
-        <section class="ry-office r3 m-${mood} t-${tone()} ${M ? 'sm' : ''}" data-r3="office" ${M ? 'data-r3f="close"' : ''} style="background-image:url('${img('office.webp')}')"><div class="ry-say" aria-live="polite"><small><span>${esc(WHO())}</span><em class="ry-state">${esc(!M ? R2('Ждёт', 'Waiting') : M.phase === 'ask' ? R2('Спрашивает', 'Asking') : M.phase === 'conf' ? R2('Слушает', 'Listening') : M.phase === 'review' ? (tone() === 'roast' && M.res.length && !M.res[M.res.length - 1].ok ? R2('Орёт', 'Yelling') : R2('Объясняет', 'Explaining')) : R2('Подводит итог', 'Summing up'))}</em><span class="ry-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></small><p>${esc(txt)}</p></div></section>${bodyHTML()}</div>`;
+        <section class="ry-office r3 m-${mood} t-${tone()} ${M ? 'sm' : ''}" data-r3="office" ${M ? 'data-r3f="close"' : ''} style="background-image:url('${img('office.webp')}')"><div class="ry-say" aria-live="polite"><small><span>${esc(WHO())}</span><em class="ry-state">${esc(!M ? R2('Ждёт', 'Waiting') : M.phase === 'ask' ? R2('Спрашивает', 'Asking') : M.phase === 'conf' ? R2('Слушает', 'Listening') : M.phase === 'review' ? (tone() === 'roast' && M.res.length && !M.res[M.res.length - 1].ok ? R2('Орёт', 'Yelling') : R2('Объясняет', 'Explaining')) : R2('Подводит итог', 'Summing up'))}</em><span class="ry-capn">${esc(R2('без звука', 'no sound'))}</span><span class="ry-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></small><p>${esc(txt)}</p></div></section>${bodyHTML()}</div>`;
     }
     return {plan, start, pick, commit, next, viewHTML, enter, leave, tap, listen, talkSend, talkMic, _match: match, _matchIn: matchIn, get canListen() { return !!SR; }, FREE_DAY, gesture: false, quit: bye => { const was = !!M && M.phase !== 'done'; M = null; idleOff(); if (bye && was && VIEW === 'mentor') { speak(['bye']); board(); } else { Voice.stop(); SAY = null; } }, get say() { return SAY; }, get active() { return !!M && M.phase !== 'done'; }, get st() { return M; }};
   })();
