@@ -64,7 +64,7 @@
         "Only for infectious patients"
       ],
       "correct": 1,
-      "explanation": "Treat all body fluids as potentially infectious on every call.",
+      "explanation": "You cannot tell by looking who carries an infection. Treat blood, body fluids, broken skin, and mucous membranes of every patient as infectious.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -78,7 +78,7 @@
         "Wait for ALS before acting"
       ],
       "correct": 1,
-      "explanation": "CPR and early defibrillation are the priorities in cardiac arrest.",
+      "explanation": "Unresponsive without normal breathing means cardiac arrest if no pulse is felt within 10 seconds. Start compressions and attach the AED at once; glucose and ALS can wait.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -120,7 +120,7 @@
         "Suction for 30 seconds"
       ],
       "correct": 0,
-      "explanation": "Head tilt–chin lift opens the airway when trauma is not suspected.",
+      "explanation": "Tilting the head and lifting the chin pull the tongue off the back of the throat. If a spinal injury is suspected, use the jaw thrust instead.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -218,7 +218,7 @@
         "Dark skin only"
       ],
       "correct": 1,
-      "explanation": "It is less reliable with cold, age and poor perfusion.",
+      "explanation": "Press until the skin turns pale and count until color returns: up to about 2 seconds is normal. Cold, age, and poor circulation slow it in adults even without shock.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -274,7 +274,7 @@
         "Epinephrine"
       ],
       "correct": 1,
-      "explanation": "Aspirin is standard for suspected cardiac chest pain when protocol allows.",
+      "explanation": "Aspirin keeps platelets from building up the clot in the coronary artery. Ask first about allergy and active bleeding, and let the patient chew it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -316,7 +316,7 @@
         "Has no gag reflex"
       ],
       "correct": 1,
-      "explanation": "Never give oral glucose to someone who cannot swallow safely.",
+      "explanation": "A patient who is drowsy, seizing, or without a gag reflex can breathe the gel into the lungs. Give it only to someone awake enough to swallow.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -358,7 +358,7 @@
         "Ice"
       ],
       "correct": 1,
-      "explanation": "Direct pressure first; tourniquet for life-threatening limb bleeding not controlled.",
+      "explanation": "Firm direct pressure stops most bleeding. If life-threatening bleeding from a limb goes on, or pressure is impossible, apply a tourniquet without delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -372,7 +372,7 @@
         "2 to 3 inches below the wound"
       ],
       "correct": 1,
-      "explanation": "Place above the bleeding, avoid joints, tighten until bleeding stops.",
+      "explanation": "Place it 2 to 3 inches above the wound, not over a joint, tighten until bleeding stops, and write down the time. Do not loosen it on the way.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -428,7 +428,7 @@
         "36%"
       ],
       "correct": 1,
-      "explanation": "Each arm is about 9% in the rule of nines.",
+      "explanation": "Each arm counts 9%, each leg 18%, the front and the back of the trunk 18% each, the head 9%, and the genitals 1%. Only partial and full thickness burns are counted.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -624,7 +624,7 @@
         "Asks for transport"
       ],
       "correct": 1,
-      "explanation": "Unresponsive patients with life threats are treated under implied consent.",
+      "explanation": "The law assumes that an unresponsive person with a threat to life would agree to treatment. A conscious adult with capacity may refuse, and a parent who is present decides for a minor.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1590,7 +1590,7 @@
         "A corticosteroid"
       ],
       "correct": 0,
-      "explanation": "Anaphylaxis with airway and circulation involvement requires immediate epinephrine via auto-injector.",
+      "explanation": "Epinephrine narrows vessels, opens airways, and reduces swelling, so it treats every deadly part of anaphylaxis. Antihistamines and steroids are slow and only add to it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1618,7 +1618,7 @@
         "Assist with the patient's own nitroglycerin"
       ],
       "correct": 2,
-      "explanation": "Opioid overdose with respiratory depression needs ventilation/oxygenation and naloxone per protocol.",
+      "explanation": "Opioids stop the drive to breathe. Ventilate first, then give naloxone; the goal is adequate breathing, not full waking. Watch closely, because it can wear off before the opioid.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1898,7 +1898,7 @@
         "To replace medical protocols for a day"
       ],
       "correct": 2,
-      "explanation": "ICS establishes command, roles, span of control, and coordinated resource use.",
+      "explanation": "One command structure gives each person one supervisor, a clear task, and a manageable number of people to lead. It works for a small crash as well as for a disaster.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -2001,7 +2001,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Diaphragmatic contraction increases thoracic volume and draws air into the lungs.",
+      "explanation": "When the diaphragm contracts it moves down, the chest grows, pressure inside falls, and air flows in. It is supplied by the phrenic nerves from C3 to C5.",
       "module": "Airway",
       "options": [
         "Intercostal muscles only",
@@ -2603,7 +2603,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Normal EtCO2 is about 35-45 mmHg, reflecting adequate ventilation and perfusion.",
+      "explanation": "A value above 45 suggests that the patient breathes too little; below 35, breathing too fast or poor blood flow to the lungs. A sudden drop to zero means that the tube or circulation must be checked.",
       "module": "Airway",
       "options": [
         "10-20 mmHg",
@@ -2905,7 +2905,7 @@
         "U on AVPU"
       ],
       "correct": 1,
-      "explanation": "Response only to a painful stimulus is P on AVPU.",
+      "explanation": "P means that the patient responds only to a painful stimulus. V would be a response to your voice, and U would be no response at all.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-207"
     },
@@ -2933,7 +2933,7 @@
         "14"
       ],
       "correct": 1,
-      "explanation": "4 + 5 + 6 = 15, the maximum GCS.",
+      "explanation": "Add the best scores: eyes 4, verbal 5, motor 6. The total of 15 is the maximum; the lowest possible score is 3, not 0.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-209"
     },
@@ -3059,7 +3059,7 @@
         "An allergic reaction limited to the skin"
       ],
       "correct": 0,
-      "explanation": "Pale, cool, clammy skin reflects vasoconstriction and possible inadequate perfusion.",
+      "explanation": "When the heart pumps poorly, epinephrine and norepinephrine narrow the skin vessels and start sweating. Such skin with chest pain is a warning of shock.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-218"
     },
@@ -3087,7 +3087,7 @@
         "Last oral intake"
       ],
       "correct": 1,
-      "explanation": "Current medications, including insulin and anticoagulants, are the M in SAMPLE.",
+      "explanation": "M stands for medications: prescribed, over the counter, herbal, and borrowed. Insulin warns of low glucose, and a blood thinner makes every head injury more dangerous.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-220"
     },
@@ -3143,7 +3143,7 @@
         "Disturbances of cardiac rhythm"
       ],
       "correct": 2,
-      "explanation": "DCAP-BTLS is a mnemonic for inspecting and palpating for traumatic injuries.",
+      "explanation": "The letters stand for deformities, contusions, abrasions, punctures, burns, tenderness, lacerations, and swelling. You look and feel for them region by region.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-224"
     },
@@ -3227,7 +3227,7 @@
         "Splinting every injury again regardless of condition"
       ],
       "correct": 1,
-      "explanation": "Reassessment tracks the primary assessment elements and whether interventions are working.",
+      "explanation": "Repeat the primary assessment, vital signs, and the check of your treatments: every 5 minutes in an unstable patient and every 15 minutes in a stable one.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-230"
     },
@@ -3269,7 +3269,7 @@
         "Mental status declines and pulse becomes rapid and weak"
       ],
       "correct": 3,
-      "explanation": "Declining mentation with a rapid weak pulse suggests worsening perfusion.",
+      "explanation": "A falling level of consciousness with a fast weak pulse means that the brain and organs get too little blood. The other changes show a patient who is getting better.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-233"
     },
@@ -3395,7 +3395,7 @@
         "Patient requesting transport for a prescription refill"
       ],
       "correct": 2,
-      "explanation": "Altered mentation, abnormal breathing, and shock signs indicate a time-critical patient.",
+      "explanation": "Altered mental status with fast shallow breathing and signs of shock can end in arrest within minutes. The other patients are stable and can wait.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-242"
     },
@@ -3919,7 +3919,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Albuterol is a beta-2 agonist bronchodilator that relaxes airway smooth muscle.",
+      "explanation": "Albuterol stimulates beta-2 receptors, and the muscle around the bronchi relaxes. A fast pulse and trembling hands are common side effects.",
       "module": "Medical",
       "options": [
         "It replaces the need for oxygen in all patients",
@@ -5361,7 +5361,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Safety-engineered devices and immediate sharps-container disposal, without recapping, reduce needlestick injuries.",
+      "explanation": "Most needlesticks happen when a needle is recapped, bent, or left lying. Drop it at once, uncapped, into a hard container within reach, and use devices with a safety shield.",
       "module": "Preparatory",
       "options": [
         "Bending each needle before it is thrown away",
@@ -5571,7 +5571,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Eye-level positioning, introductions, explanations, and listening build trust and reduce anxiety.",
+      "explanation": "Sitting at eye level and giving your name make you less threatening, and listening shows respect. Do not promise that all will be well; it may be untrue.",
       "module": "Preparatory",
       "options": [
         "Stand over the patient and ask rapid closed questions",
@@ -7540,7 +7540,7 @@
         "Carina"
       ],
       "correct": 2,
-      "explanation": "The cricoid cartilage forms a complete ring below the thyroid cartilage.",
+      "explanation": "The cricoid lies just below the thyroid cartilage and goes all the way around. The rings of the trachea are open at the back, and the epiglottis is only a flap.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7638,7 +7638,7 @@
         "Surfactant"
       ],
       "correct": 3,
-      "explanation": "Surfactant lowers alveolar surface tension and keeps alveoli from collapsing.",
+      "explanation": "Surfactant is made by type II cells of the alveoli and lowers surface tension. Babies born too early have too little of it, and their alveoli collapse.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9360,7 +9360,7 @@
         "Suction only after chest compressions have begun"
       ],
       "correct": 0,
-      "explanation": "Mouth-before-nose, brief gentle suction clears secretions while minimizing vagal bradycardia.",
+      "explanation": "Suctioning the nose first can make the baby gasp and draw fluid from the mouth into the lungs. Keep it short, since deep suction can slow the heart.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9612,7 +9612,7 @@
         "Pinpoint and unresponsive"
       ],
       "correct": 1,
-      "explanation": "Equal, round pupils that constrict to light are described as PERRL.",
+      "explanation": "Equal, round, and reactive to light is the normal finding. Pinpoint pupils suggest opioids, and one wide pupil that does not react suggests pressure in the skull.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9892,7 +9892,7 @@
         "Backward into the ears"
       ],
       "correct": 2,
-      "explanation": "Nasal cannula prongs are designed to curve downward into the nostrils.",
+      "explanation": "The nostrils run back and slightly down, so prongs that curve downward follow them and send oxygen toward the throat. Turned upward, they irritate the nose.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10312,7 +10312,7 @@
         "Hypoglycemia alone"
       ],
       "correct": 2,
-      "explanation": "Spreading cellulitis with fever, tachycardia, confusion, and hypotension suggests sepsis.",
+      "explanation": "A spreading skin infection with fever, fast pulse, new confusion, and low pressure is sepsis. Give oxygen, treat for shock, transport fast, and warn the hospital.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10592,7 +10592,7 @@
         "Traction"
       ],
       "correct": 2,
-      "explanation": "DCAP-BTLS includes deformities, contusions, abrasions, punctures, burns, tenderness, lacerations, and swelling.",
+      "explanation": "T is tenderness: pain when you press. The full list is deformities, contusions, abrasions, punctures, burns, tenderness, lacerations, and swelling.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10732,7 +10732,7 @@
         "An expected response after exercise that resolves with rest"
       ],
       "correct": 2,
-      "explanation": "Short-phrase speech, tripod posture, and accessory muscle use indicate severe distress.",
+      "explanation": "A child who can say only short phrases and uses the neck muscles is close to exhaustion. Give oxygen, assist with the inhaler, and transport; a sleepy, quiet child is worse still.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10788,7 +10788,7 @@
         "A patient requesting transport for a chronic rash with no distress"
       ],
       "correct": 1,
-      "explanation": "Altered mentation with signs of poor perfusion indicates a time-critical condition.",
+      "explanation": "A changed mental state, fast breathing, weak pulse, and pale moist skin together mean shock. The other three patients are stable.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10970,7 +10970,7 @@
         "Faster hair growth"
       ],
       "correct": 1,
-      "explanation": "CPAP increases intrathoracic pressure and can reduce venous return, causing hypotension.",
+      "explanation": "Higher pressure in the chest slows the return of blood to the heart, so output can fall. Recheck blood pressure often and stop CPAP if it drops below the protocol limit.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11096,7 +11096,7 @@
         "Heart failure"
       ],
       "correct": 2,
-      "explanation": "Fever, rust-colored sputum, pleuritic pain, and focal crackles suggest lobar pneumonia.",
+      "explanation": "Fever with rust-colored sputum and crackles in one place points to infection of one lobe. A clot rarely gives high fever, and heart failure gives crackles on both sides.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11474,7 +11474,7 @@
         "2 — incomprehensible sounds"
       ],
       "correct": 1,
-      "explanation": "Confused but conversational speech scores 4 on the GCS verbal component.",
+      "explanation": "Verbal scores: 5 oriented, 4 confused, 3 inappropriate words, 2 sounds, 1 none. He speaks in sentences but is disoriented, so the score is 4.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11516,7 +11516,7 @@
         "The patient must be an athlete with a slow resting pulse"
       ],
       "correct": 2,
-      "explanation": "Beta blockers blunt heart-rate response, masking a key sign of shock.",
+      "explanation": "A beta blocker keeps the heart from speeding up when blood is lost. Look at skin, breathing, mental status, and the trend of pressure instead of trusting the pulse.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11950,7 +11950,7 @@
         "Hyperventilation"
       ],
       "correct": 3,
-      "explanation": "Rapid, deep breathing exhales excess carbon dioxide and lowers EtCO2.",
+      "explanation": "Fast deep breathing blows off carbon dioxide, so the value falls below 35. First exclude serious causes such as a clot in the lung, acidosis, or low oxygen before calling it anxiety.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12202,7 +12202,7 @@
         "Remove the hearing aids and speak directly into the better ear"
       ],
       "correct": 1,
-      "explanation": "Optimizing sensory aids and environment improves communication with older adults.",
+      "explanation": "Less noise, your face in good light, and working hearing aids and glasses let the patient follow you. Speak clearly at normal volume, and talk to the patient rather than past them.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13140,7 +13140,7 @@
         "Whether the patient lives alone"
       ],
       "correct": 2,
-      "explanation": "Last-known-well time drives stroke treatment eligibility and destination decisions.",
+      "explanation": "Clot-dissolving treatment has a strict time window, and it is counted from when the patient was last seen normal, not from when the signs were noticed. Pass this time to the hospital early.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -14756,7 +14756,7 @@
     {
       "id": "NREMT-1054",
       "correct": 1,
-      "explanation": "PEEP prevents alveolar collapse, recruiting more alveoli for oxygen exchange.",
+      "explanation": "Pressure that stays in the airway at the end of a breath keeps alveoli open, so more of them take up oxygen. Too much of it can lower blood pressure.",
       "module": "Airway",
       "options": [
         "Speeding up the rate of each exhalation",
@@ -18354,7 +18354,7 @@
     {
       "id": "NREMT-1311",
       "correct": 0,
-      "explanation": "Hand hygiene and fresh gloves between patients prevent cross-contamination.",
+      "explanation": "Gloves can have tiny holes, and hands are soiled while removing them. Clean the hands and put on a fresh pair for each patient; wiped or doubled gloves still carry blood.",
       "module": "Operations",
       "options": [
         "Perform hand hygiene and apply fresh gloves",
@@ -18816,7 +18816,7 @@
     {
       "id": "NREMT-1344",
       "correct": 1,
-      "explanation": "The liaison officer coordinates with assisting and cooperating agencies.",
+      "explanation": "The liaison officer is the contact for police, utilities, and other agencies that come to help. The operations chief runs the tactical work, and the staging manager holds units that wait.",
       "module": "Operations",
       "options": [
         "Operations section chief",
