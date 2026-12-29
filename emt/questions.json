@@ -450,10 +450,10 @@
       "module": "Special Populations",
       "question": "A febrile infant under 3 months should generally be:",
       "options": [
-        "Left at home",
+        "Left at home with the parents",
         "Transported for evaluation",
-        "Given aspirin",
-        "Cooled in ice water"
+        "Given aspirin for the fever",
+        "Cooled in a bath of ice water"
       ],
       "correct": 1,
       "explanation": "Young febrile infants need prompt medical evaluation.",
@@ -1753,9 +1753,9 @@
       "question": "A 2-year-old is lethargic, has sunken eyes, dry mucous membranes, and no wet diapers today. What condition is most concerning?",
       "options": [
         "Dehydration with possible shock",
-        "Normal toddler behavior",
-        "Teething",
-        "Mild hunger only"
+        "Normal behavior for a toddler",
+        "Teething with mild discomfort",
+        "Mild hunger after a late meal"
       ],
       "correct": 0,
       "explanation": "Sunken eyes, dry membranes, lethargy, and decreased urine output suggest significant dehydration.",
@@ -2256,10 +2256,10 @@
       "explanation": "Repositioning and a two-handed seal improve mask fit; excessive force or rate does not fix a leak.",
       "module": "Airway",
       "options": [
-        "Use a two-rescuer technique and reposition the head/jaw and mask",
-        "Ventilate faster to compensate",
-        "Remove the airway adjunct",
-        "Press down harder on the bridge of the nose only"
+        "Use a two-rescuer technique and reposition the head and mask",
+        "Ventilate at a faster rate to make up for the leaking air",
+        "Remove the airway adjunct so that the mask can lie flatter",
+        "Press down harder on the bridge of the nose with one hand"
       ],
       "question": "You cannot get a mask seal on a bearded patient during BVM ventilation. Which action is most likely to help?",
       "source": "Play to Pass NREMT Prep",
@@ -2773,10 +2773,10 @@
       "module": "Assessment",
       "question": "Which finding during scene size-up would most strongly suggest a significant mechanism of injury?",
       "options": [
-        "A patient sitting on a curb after tripping",
+        "A patient who sits on a curb after tripping on the sidewalk",
         "Ejection of an unrestrained driver from a rolling vehicle",
-        "A minor dent in a parked car's bumper",
-        "A patient who walked to the ambulance"
+        "A minor dent in the bumper of a car that had been parked",
+        "A patient who was able to walk to the ambulance unaided"
       ],
       "correct": 1,
       "explanation": "Ejection and rollover are high-energy mechanisms associated with severe, possibly hidden injuries.",
@@ -3347,10 +3347,10 @@
       "module": "Assessment",
       "question": "A fall from more than about 10 feet is concerning because it is:",
       "options": [
-        "Never associated with internal injury",
+        "A mechanism that is never linked with internal injury",
         "A significant mechanism with risk of multisystem trauma",
-        "Only a risk for ankle sprains",
-        "Less concerning than a ground-level fall"
+        "A risk for ankle sprains only, with no other injuries",
+        "Less concerning than a simple fall from ground level"
       ],
       "correct": 1,
       "explanation": "Falls from height are high-energy mechanisms with a risk of severe multisystem injury. The 2021 national field triage guideline uses more than 10 feet for all ages.",
@@ -3488,10 +3488,10 @@
       "explanation": "Phosphodiesterase-5 inhibitors plus nitrates can produce severe, prolonged hypotension. Ask about recent use before assisting with nitroglycerin.",
       "module": "Medical",
       "options": [
-        "It raises blood glucose abruptly",
-        "Combined vasodilation can cause profound hypotension",
-        "It can cause a severe allergic reaction",
-        "It will neutralize his aspirin"
+        "Together they raise blood glucose abruptly",
+        "Together they can cause profound hypotension",
+        "Together they cause a severe allergic reaction",
+        "Together they neutralize the aspirin he took"
       ],
       "question": "A man with chest pressure took sildenafil earlier today for erectile dysfunction. Why is nitroglycerin dangerous for him?",
       "source": "Play to Pass NREMT Prep",
@@ -3684,10 +3684,10 @@
       "explanation": "Protect the airway, keep the patient NPO, elevate the head if tolerated and not hypotensive, and transport rapidly per stroke destination protocol.",
       "module": "Medical",
       "options": [
-        "Keep her flat and delay transport to observe improvement",
-        "Transport to the closest facility regardless of stroke capability in all cases",
-        "Sit her up and give water to test swallowing",
-        "Head elevated about 30 degrees if tolerated, nothing by mouth, rapid transport to a stroke-capable facility"
+        "Flat on her back, with transport delayed so that you can observe for improvement",
+        "Whatever position she likes, with transport to the closest facility of any kind",
+        "Sitting upright, with sips of water to test swallowing before you leave the scene",
+        "Head raised about 30 degrees, nothing by mouth, rapid transport to a stroke center"
       ],
       "question": "A suspected stroke patient is alert, protecting her airway, and not hypoxic. What positioning and transport approach is best?",
       "source": "Play to Pass NREMT Prep",
@@ -3852,10 +3852,10 @@
       "explanation": "Epinephrine auto-injectors are given intramuscularly into the mid-outer thigh and can be used through clothing.",
       "module": "Medical",
       "options": [
-        "Into the deltoid muscle of the arm only",
-        "Into the lateral thigh, through clothing if necessary",
-        "Under the tongue",
-        "Into a vein in the hand"
+        "Into the deltoid muscle of the upper arm only",
+        "Into the outer thigh, through clothing if needed",
+        "Under the tongue, after the needle is removed",
+        "Into a vein on the back of the hand or wrist"
       ],
       "question": "Where is an epinephrine auto-injector administered for anaphylaxis?",
       "source": "Play to Pass NREMT Prep",
@@ -4174,10 +4174,10 @@
       "explanation": "Sudden braking or steering can worsen loss of control. Reduce speed gradually, avoid abrupt inputs, and increase following distance; early rain lifts oil and makes roads especially slick.",
       "module": "Operations",
       "options": [
-        "Turn the steering wheel sharply opposite the skid",
-        "Accelerate briefly to regain tire contact",
-        "Brake firmly and steer toward the shoulder",
-        "Ease off the accelerator and steer smoothly until traction returns"
+        "Turn the steering wheel sharply in the direction opposite the skid",
+        "Accelerate briefly so that the tires regain contact with the road",
+        "Brake firmly and steer the ambulance toward the right shoulder",
+        "Ease off the accelerator and steer smoothly until the tires grip"
       ],
       "question": "Rain has just begun after a dry week and the ambulance starts to hydroplane at highway speed. What is the best immediate action?",
       "source": "Play to Pass NREMT Prep",
@@ -4202,10 +4202,10 @@
       "explanation": "A second train may approach on another track. Stop and verify both directions are clear before crossing, even during an emergency response.",
       "module": "Operations",
       "options": [
-        "Stop, look and listen in both directions for a second train before crossing",
-        "Proceed immediately because the first train has cleared",
-        "Cross only in the opposing lane to save time",
-        "Sound the siren and maintain speed"
+        "Stop, look, and listen both ways for a second train",
+        "Go at once, because the first train has cleared the road",
+        "Cross in the opposing lane in order to save some time",
+        "Sound the siren and keep the same speed over the tracks"
       ],
       "question": "Approaching a railroad crossing during an emergency response, the gates are rising after a train passes. What should the driver do?",
       "source": "Play to Pass NREMT Prep",
@@ -4230,10 +4230,10 @@
       "explanation": "Fatigue impairs reaction time and judgment like alcohol. The impaired driver should stop driving; swap with a rested provider or pull over safely and request assistance.",
       "module": "Operations",
       "options": [
-        "Drink coffee and finish the shift",
-        "Swap drivers or stop safely and notify dispatch/supervision",
+        "Drink coffee and finish the rest of the shift",
+        "Swap drivers, or stop safely and notify dispatch",
         "Open the window and continue to the hospital",
-        "Use lights and sirens to stay alert"
+        "Use lights and sirens in order to stay alert"
       ],
       "question": "After several overnight calls, the driver reports repeatedly drifting within the lane. What is the safest action?",
       "source": "Play to Pass NREMT Prep",
@@ -4818,10 +4818,10 @@
       "explanation": "High-visibility apparel, apparatus shielding, advance warning, and minimizing time in live lanes reduce struck-by risk. Emergency lights alone do not protect responders.",
       "module": "Operations",
       "options": [
-        "No vest because emergency lights are on",
-        "Reflective jacket but facing away from traffic in the lane",
-        "High-visibility vest and working on the protected side of apparatus/ambulance",
-        "Dark uniform and standing in the open lane"
+        "No vest, because the emergency lights of the ambulance are flashing",
+        "Reflective jacket, facing away from the traffic in the open lane",
+        "High-visibility vest, working on the protected side of the ambulance",
+        "Dark uniform, standing in the open lane next to the damaged vehicle"
       ],
       "question": "At a roadway scene, which clothing/positioning combination best reduces struck-by risk?",
       "source": "Play to Pass NREMT Prep",
@@ -4916,10 +4916,10 @@
       "explanation": "Suspected tuberculosis requires airborne precautions: a fit-tested respirator for providers and source control with a mask on the patient when tolerated.",
       "module": "Preparatory",
       "options": [
-        "Gloves only, because tuberculosis is bloodborne",
+        "Gloves alone, because tuberculosis is spread through the blood",
         "No precautions once the patient is inside the ambulance",
-        "Surgical mask on the crew only",
-        "Fit-tested respirator for the crew and a mask on the patient if tolerated"
+        "Surgical masks for the crew and nothing for the patient",
+        "Fit-tested respirators for the crew and a mask on the patient"
       ],
       "question": "A patient with weeks of cough, night sweats, and weight loss is coughing blood-tinged sputum. Which precaution best protects the crew during transport?",
       "source": "Play to Pass NREMT Prep",
@@ -5588,10 +5588,10 @@
       "explanation": "Pushing with a straight back and leg drive, avoiding twisting, reduces back strain compared with pulling or bending.",
       "module": "Preparatory",
       "options": [
-        "Pushing while keeping your back straight and using leg muscles",
-        "Bending at the waist and reaching far forward",
-        "Lifting the foot end alone",
-        "Pulling with a twisted trunk"
+        "Pushing with a straight back and using the leg muscles",
+        "Bending at the waist and reaching far forward to push",
+        "Lifting the foot end alone while a partner steers",
+        "Pulling with one arm while the trunk is twisted"
       ],
       "question": "When moving a stretcher across a flat surface, which technique is generally safer for your back?",
       "source": "Play to Pass NREMT Prep",
@@ -5755,10 +5755,10 @@
       "module": "Special Populations",
       "question": "For a child with suspected croup who is breathing adequately but has stridor, which action is most appropriate?",
       "options": [
-        "Inspect the posterior pharynx",
-        "Force the child to lie flat",
+        "Inspect the back of the throat with a light and tongue blade",
+        "Make the child lie flat so that the airway becomes straight",
         "Keep the child calm, give oxygen as tolerated, and transport",
-        "Give oral fluids rapidly to soothe the airway"
+        "Give fluids by mouth rapidly in order to soothe the airway"
       ],
       "correct": 2,
       "explanation": "Calm handling and oxygen as tolerated are appropriate in croup. Agitation and throat inspection can worsen airway obstruction.",
@@ -5853,10 +5853,10 @@
       "module": "Special Populations",
       "question": "After a brief febrile seizure, a toddler is postictal and febrile. Which cooling measure is appropriate?",
       "options": [
-        "Remove excess clothing and keep the child comfortable during transport",
-        "Place the child in an ice bath",
-        "Rub the child with alcohol",
-        "Wrap the child in heavy blankets to induce sweating"
+        "Remove excess clothing and keep the child comfortable",
+        "Place the child in a bath of ice water for ten minutes",
+        "Rub the child's arms and legs with cool alcohol",
+        "Wrap the child in heavy blankets to cause sweating"
       ],
       "correct": 0,
       "explanation": "Remove excess clothing and avoid overcooling. Ice baths and alcohol rubs are not recommended and can cause shivering or other harm.",
@@ -5909,10 +5909,10 @@
       "module": "Special Populations",
       "question": "An 86-year-old woman reports sudden fatigue, nausea, and shortness of breath but denies chest pain. What serious condition must you consider?",
       "options": [
-        "Only indigestion",
-        "An atypical presentation of myocardial infarction",
-        "A panic attack with no medical cause",
-        "Normal aging"
+        "Simple indigestion after a heavy evening meal",
+        "Myocardial infarction with atypical symptoms",
+        "A panic attack with no underlying medical cause",
+        "Normal aging that calls for no evaluation"
       ],
       "correct": 1,
       "explanation": "Older adults may have myocardial infarction without classic chest pain, presenting instead with dyspnea, fatigue, nausea, or confusion.",
@@ -5966,9 +5966,9 @@
       "question": "An elderly man is found in a cold apartment, confused, with cool skin and slow respirations. What is the best handling approach?",
       "options": [
         "Handle gently, prevent further heat loss, and transport",
-        "Have him walk around to warm up quickly",
-        "Apply very hot water directly to the skin",
-        "Give alcohol to dilate blood vessels"
+        "Have him walk around the room so that he warms up quickly",
+        "Apply very hot water directly to the skin of the limbs",
+        "Give a little alcohol so that the blood vessels widen"
       ],
       "correct": 0,
       "explanation": "Older adults are vulnerable to hypothermia. Gentle handling, insulation, airway and breathing support, and transport are appropriate.",
@@ -6343,10 +6343,10 @@
       "module": "Special Populations",
       "question": "An elderly patient is dehydrated, has untreated pressure injuries, soiled clothing, and no access to prescribed medicines while a caregiver controls the home. What does this suggest?",
       "options": [
-        "Normal aging",
-        "Possible elder neglect requiring reporting and medical evaluation",
-        "A reason to leave the patient without assessment",
-        "Only a housekeeping issue"
+        "Normal aging in a person who lives at home",
+        "Possible elder neglect that must be reported",
+        "A reason to leave without any assessment",
+        "A housekeeping issue for the family only"
       ],
       "correct": 1,
       "explanation": "Dehydration, pressure injuries, poor hygiene, and withheld medicines can indicate elder neglect. Provide care, document findings, and report as required.",
@@ -6694,10 +6694,10 @@
       "explanation": "A pulseless deformed extremity may need gentle alignment with manual traction to restore circulation, following local protocol, then splinting and reassessment.",
       "module": "Trauma",
       "options": [
-        "Apply gentle manual traction to align it, then splint and reassess the pulse",
-        "Apply a tourniquet to stop internal bleeding",
-        "Splint it exactly as found and never attempt alignment",
-        "Have the patient push against resistance to test strength"
+        "Apply gentle traction to align it, then splint and recheck the pulse",
+        "Apply a tourniquet above the elbow in order to stop internal bleeding",
+        "Splint it exactly as found, since alignment must never be attempted",
+        "Have the patient push against your hand in order to test the strength"
       ],
       "question": "A deformed, angulated forearm fracture has no palpable distal pulse. Per most protocols, you should:",
       "source": "Play to Pass NREMT Prep",
@@ -6919,9 +6919,9 @@
       "module": "Trauma",
       "options": [
         "Have the patient hold it while walking to the ambulance",
-        "Stabilize it in place with bulky dressings and transport without removing it",
-        "Push it deeper to tamponade bleeding",
-        "Remove it quickly and pack the wound"
+        "Hold it still with bulky dressings and transport",
+        "Push it in deeper so that it stops the bleeding",
+        "Remove it quickly and pack the wound with gauze"
       ],
       "question": "A knife remains impaled in a patient's abdomen with minimal external bleeding. What should you do?",
       "source": "Play to Pass NREMT Prep",
@@ -7002,10 +7002,10 @@
       "explanation": "Never remove an impaled eye object or apply pressure. Stabilize it, cover the uninjured eye too to reduce conjugate movement, and transport.",
       "module": "Trauma",
       "options": [
-        "Irrigate forcefully around the nail",
-        "Remove the nail and patch the eye",
+        "Irrigate forcefully around the nail with sterile saline",
+        "Remove the nail and then patch the injured eye",
         "Apply firm pressure to stop bleeding inside the eye",
-        "Stabilize the object, cover both eyes to limit movement, and transport"
+        "Stabilize the object, cover both eyes, and transport"
       ],
       "question": "A nail is impaled in a patient's eye. What is correct care?",
       "source": "Play to Pass NREMT Prep",
@@ -7562,10 +7562,10 @@
       "module": "Medical",
       "question": "A 19-year-old with asthma becomes wheezy after running in cold air. She is alert, speaking in full sentences, and has her prescribed albuterol inhaler. What should you do?",
       "options": [
-        "Withhold the inhaler because exercise caused the symptoms",
-        "Give aspirin and place her supine",
-        "Assist with her prescribed albuterol per protocol and reassess her breathing",
-        "Administer oral glucose before assessing her lungs"
+        "Withhold the inhaler, because exercise brought on the symptoms",
+        "Give aspirin by mouth and place her in the supine position",
+        "Assist with her prescribed albuterol and reassess her breathing",
+        "Give oral glucose first, before you listen to her lungs"
       ],
       "correct": 2,
       "explanation": "A prescribed albuterol inhaler may be assisted for bronchospasm when protocol criteria are met, followed by reassessment.",
@@ -7843,9 +7843,9 @@
       "question": "A 3-year-old with fever has nasal flaring, grunting, and retractions between the ribs. These findings indicate:",
       "options": [
         "Increased work of breathing and possible inadequate ventilation",
-        "Normal breathing for a toddler",
-        "Only anxiety, with no respiratory concern",
-        "A circulation problem with no airway component"
+        "Normal breathing for a toddler who has a fever and is upset",
+        "Anxiety only, with no respiratory concern at this time",
+        "A problem with circulation that does not involve the airway"
       ],
       "correct": 0,
       "explanation": "Nasal flaring, grunting, and retractions are pediatric signs of respiratory distress and increased work of breathing.",
@@ -8500,10 +8500,10 @@
       "module": "Preparatory",
       "question": "A conscious 19-year-old swallowed a handful of acetaminophen tablets 40 minutes ago, is alert, and can protect her airway. Medical direction may consider activated charcoal because it:",
       "options": [
-        "Binds some ingested substances and reduces absorption",
-        "Neutralizes all poisons in the stomach",
-        "Induces vomiting safely in all patients",
-        "Reverses liver damage already done"
+        "Binds some swallowed substances and reduces absorption",
+        "Neutralizes every kind of poison within the stomach",
+        "Brings on vomiting safely in patients of any age",
+        "Reverses damage that has already been done to the liver"
       ],
       "correct": 0,
       "explanation": "Activated charcoal adsorbs certain ingested substances in the gastrointestinal tract when given early to a patient who can protect the airway. It does not neutralize every poison and is not used to induce vomiting.",
@@ -8528,10 +8528,10 @@
       "module": "Assessment",
       "question": "A woman says her headache 'hit like a switch' while she was lifting groceries. Which OPQRST element does 'hit like a switch' best describe?",
       "options": [
-        "Onset — sudden rather than gradual",
-        "Radiation",
-        "Severity",
-        "Provocation by medication"
+        "Onset, because it was sudden",
+        "Radiation, because it spread",
+        "Severity, because it was strong",
+        "Provocation, because of a drug"
       ],
       "correct": 0,
       "explanation": "Onset describes how the symptom began, including whether it was sudden or gradual and what the patient was doing.",
@@ -9438,10 +9438,10 @@
       "module": "Trauma",
       "question": "When splinting a fractured tibia, the splint should immobilize:",
       "options": [
-        "Only the fracture site itself",
-        "The ankle only",
+        "The site of the fracture itself and no more",
+        "The ankle joint alone on the injured side",
         "The joints above and below the fracture",
-        "The hip only"
+        "The hip joint alone on the injured side"
       ],
       "correct": 2,
       "explanation": "Effective splinting immobilizes the joint above and the joint below the fracture. Pad voids and reassess distal neurovascular status.",
@@ -9452,10 +9452,10 @@
       "module": "Special Populations",
       "question": "A premature newborn is breathing but has poor tone and becomes cool quickly. Which handling is best?",
       "options": [
-        "Stimulate vigorously by slapping the feet repeatedly",
-        "Keep the baby warm with minimal handling, support the airway, and transport gently to an appropriate facility",
-        "Bathe the baby to remove vernix before transport",
-        "Give routine high-flow oxygen by mask even though breathing and color are adequate"
+        "Stimulate vigorously by slapping the soles of the feet again and again",
+        "Keep the baby warm, handle gently, support the airway, and transport",
+        "Bathe the baby in warm water to remove the vernix before transport",
+        "Give high-flow oxygen by mask although breathing and color are good"
       ],
       "correct": 1,
       "explanation": "Premature infants are fragile and lose heat quickly; warmth, gentle handling, and airway support are priorities.",
@@ -9802,9 +9802,9 @@
       "module": "Assessment",
       "question": "A febrile patient has hot, flushed, dry skin and feels warm to touch. This skin presentation is most consistent with:",
       "options": [
-        "Fever or heat-related illness rather than classic shock skin",
-        "The pale, cool, clammy skin of poor perfusion",
-        "Cyanosis from hypoxia",
+        "Fever or heat-related illness",
+        "Shock with poor perfusion",
+        "Cyanosis from low oxygen",
         "Mottling from severe shock"
       ],
       "correct": 0,
@@ -10196,8 +10196,8 @@
       "options": [
         "Crackles from fluid at the lung bases",
         "Wheezing from the lower airways only",
-        "Normal breath sounds for age",
-        "Stridor from upper-airway narrowing or obstruction"
+        "Normal breath sounds for a young child",
+        "Stridor from a narrowed upper airway"
       ],
       "correct": 3,
       "explanation": "Stridor is an upper-airway sound and can signal significant obstruction, especially with drooling.",
@@ -10516,9 +10516,9 @@
       "module": "Trauma",
       "question": "During eye irrigation for a chemical splash, contact lenses should be:",
       "options": [
-        "Left in place to protect the eye",
-        "Removed if possible so irrigation reaches the eye surface",
-        "Pushed deeper under the lid",
+        "Left in place so that they protect the eye",
+        "Removed if possible so water reaches the eye",
+        "Pushed deeper under the lid with a finger",
         "Removed only after arrival at the hospital"
       ],
       "correct": 1,
@@ -10656,10 +10656,10 @@
       "module": "Preparatory",
       "question": "Activation of the sympathetic nervous system during stress typically causes:",
       "options": [
-        "Slower heart rate and constricted pupils",
-        "Increased digestion and salivation",
-        "Lower blood glucose in all cases",
-        "Faster heart rate, dilated pupils, and bronchodilation"
+        "Slower heart rate, small pupils, and narrower bronchi",
+        "Increased digestion, salivation, and a slower pulse",
+        "Lower blood glucose, small pupils, and more saliva",
+        "Faster heart rate, dilated pupils, and wider bronchi"
       ],
       "correct": 3,
       "explanation": "The sympathetic 'fight or flight' response increases heart rate, dilates pupils and bronchi, and redirects blood to muscles. Slower heart rate and increased digestion are parasympathetic effects.",
@@ -10852,9 +10852,9 @@
       "module": "Preparatory",
       "question": "Oxygen is carried in the blood mainly by:",
       "options": [
-        "Platelets",
-        "Plasma proteins alone",
-        "White blood cells",
+        "Granules inside the platelets",
+        "Proteins dissolved in plasma",
+        "Enzymes in white blood cells",
         "Hemoglobin in red blood cells"
       ],
       "correct": 3,
@@ -10880,9 +10880,9 @@
       "module": "Assessment",
       "question": "A stable adult with an isolated closed forearm deformity, good distal pulse, and normal vitals is best categorized for transport as:",
       "options": [
-        "Higher priority than an unresponsive patient",
-        "No transport needed under any circumstance",
-        "Immediate load-and-go before splinting or reassessment",
+        "Higher priority than a patient who does not respond and has noisy breathing",
+        "In need of no transport at all, whatever the later findings turn out to be",
+        "In need of immediate load-and-go before any splinting or reassessment",
         "Lower priority than a patient with airway, breathing, or perfusion problems"
       ],
       "correct": 3,
@@ -10992,10 +10992,10 @@
       "module": "Medical",
       "question": "A COPD patient becomes drowsy, breathes 8 times per minute with shallow tidal volume, and has an SpO2 of 90% on oxygen. What is the priority?",
       "options": [
-        "Remove oxygen and observe",
+        "Remove the oxygen and observe the breathing for a while",
         "Assist ventilations with a bag-valve mask and oxygen",
-        "Give oral glucose because he is drowsy",
-        "Apply CPAP and leave him unattended"
+        "Give oral glucose, because he has become drowsy",
+        "Apply CPAP and then leave him to rest unattended"
       ],
       "correct": 1,
       "explanation": "Inadequate rate and depth with altered mental status require assisted ventilation regardless of the oximetry reading.",
@@ -11636,10 +11636,10 @@
       "module": "Preparatory",
       "question": "Which documentation practice best avoids dangerous ambiguity?",
       "options": [
-        "Using 'cc' for cubic centimeters",
+        "Using the abbreviation 'cc' for cubic centimeters",
         "Writing out units and avoiding unclear abbreviations",
-        "Recording times from memory hours later",
-        "Leaving vital sign times blank"
+        "Recording the times from memory several hours later",
+        "Leaving the times of the vital signs blank"
       ],
       "correct": 1,
       "explanation": "Clear units and unambiguous abbreviations prevent medication and measurement errors. Abbreviations like 'cc' are error-prone and should be avoided.",
@@ -11678,10 +11678,10 @@
       "module": "Medical",
       "question": "An older adult taking glyburide becomes hypoglycemic, improves after oral glucose, and wants to refuse transport. Why is transport strongly recommended?",
       "options": [
-        "Long-acting oral hypoglycemics can cause recurrent hypoglycemia",
-        "Oral glucose always causes hyperglycemia",
-        "Glyburide prevents future low glucose",
-        "Improvement proves the episode was not serious"
+        "The drug acts for many hours, so low glucose can return",
+        "Oral glucose always causes a dangerously high glucose level",
+        "Glyburide prevents any further episode of low glucose",
+        "Improvement proves that the episode was not serious"
       ],
       "correct": 0,
       "explanation": "Sulfonylureas such as glyburide can cause prolonged or recurrent hypoglycemia, so observation and transport are important.",
@@ -12000,10 +12000,10 @@
       "module": "Special Populations",
       "question": "An older adult taking an anticoagulant strikes his head and was last known well 40 minutes ago, now with facial droop and arm weakness. What is most important to communicate to the hospital?",
       "options": [
-        "Only the patient's age",
-        "That anticoagulants make stroke treatment impossible so transport can be slow",
-        "The name of the patient's pharmacy",
-        "Last known well time, symptoms, and anticoagulant use, with rapid transport to a stroke-capable facility"
+        "The patient's age alone, because the hospital will find out all the other details",
+        "That anticoagulants make stroke treatment impossible, so that transport can be slow",
+        "The name and the telephone number of the pharmacy that filled the prescription",
+        "Last known well time, symptoms, and anticoagulant use, on the way to a stroke center"
       ],
       "correct": 3,
       "explanation": "Stroke care is time-critical, and last known well plus anticoagulant use guide hospital treatment.",
@@ -12028,9 +12028,9 @@
       "module": "Preparatory",
       "question": "An older adult is dehydrated, has untreated pressure sores, and reports being left alone without food for days. This presentation should raise concern for:",
       "options": [
-        "Normal aging that needs no follow-up",
+        "Normal aging that needs no further follow-up",
         "A purely financial problem outside EMS concern",
-        "Elder neglect or abuse requiring reporting per law and protocol",
+        "Elder neglect or abuse that must be reported",
         "Refusal of care by the patient in all cases"
       ],
       "correct": 2,
@@ -12504,10 +12504,10 @@
       "module": "Operations",
       "question": "Which patient is most appropriate for a stair chair?",
       "options": [
-        "A conscious patient who can sit upright and has no suspected spinal injury, being moved down stairs",
-        "An unconscious patient with snoring respirations",
-        "A patient with a suspected unstable pelvic fracture who must stay supine",
-        "A patient in cardiac arrest receiving CPR"
+        "A conscious patient who can sit up, with no suspected spinal injury",
+        "An unconscious patient with snoring respirations and a weak pulse",
+        "A patient with a suspected unstable pelvic fracture who must lie flat",
+        "A patient in cardiac arrest who is receiving chest compressions"
       ],
       "correct": 0,
       "explanation": "Stair chairs are for conscious patients who can sit and maintain an airway, without conditions requiring supine immobilization.",
@@ -12518,9 +12518,9 @@
       "module": "Preparatory",
       "question": "A proper hospital notification by radio should be concise and include age, sex, chief complaint, key findings, treatment, and estimated arrival time, while generally avoiding:",
       "options": [
-        "Vital signs",
-        "The number of patients",
-        "The patient full name and detailed identifying information",
+        "The vital signs that were measured on the scene",
+        "The number of patients who are being transported",
+        "The patient's name and other identifying details",
         "Special needs such as isolation precautions"
       ],
       "correct": 2,
@@ -12743,9 +12743,9 @@
       "question": "A segment of chest wall that moves inward on inhalation while the rest expands suggests:",
       "options": [
         "Paradoxical movement, possibly from flail chest",
-        "Normal breathing mechanics",
-        "A simple bruise with no rib injury",
-        "Improved ventilation"
+        "Normal mechanics of breathing during a deep breath",
+        "A simple bruise of the skin with no rib injury",
+        "Improved ventilation of the lung on that side"
       ],
       "correct": 0,
       "explanation": "Paradoxical chest movement suggests multiple rib fractures creating a flail segment.",
@@ -13233,9 +13233,9 @@
       "explanation": "Advanced EMT education typically adds IV access and a limited set of IV therapies beyond the usual EMT scope, subject to local authorization.",
       "module": "Preparatory",
       "options": [
-        "Applying a tourniquet for severe bleeding",
-        "Assisting with a prescribed inhaler",
-        "Establishing intravenous access and giving certain IV fluids or medications",
+        "Applying a tourniquet to a limb with severe bleeding",
+        "Assisting a patient with his or her own prescribed inhaler",
+        "Establishing IV access and giving certain fluids or drugs",
         "Performing CPR with an automated external defibrillator"
       ],
       "question": "Which capability generally distinguishes an Advanced EMT from an EMT, recognizing that exact authorization varies by jurisdiction?",
@@ -13331,10 +13331,10 @@
       "explanation": "Maintaining an escape route and avoiding trapping an agitated patient reduces the chance of a physical confrontation.",
       "module": "Preparatory",
       "options": [
-        "Stand between the patient and the only doorway",
-        "Keep an unobstructed exit path for yourself and avoid cornering the patient",
-        "Turn your back to retrieve equipment from another room",
-        "Move close enough to touch his shoulder to calm him"
+        "Stand between the patient and the only door in the room",
+        "Keep a clear exit path and avoid cornering the patient",
+        "Turn your back to get equipment from another room",
+        "Move close enough to touch his shoulder and calm him"
       ],
       "question": "A patient is pacing, clenching his fists, and shouting threats. Which positioning choice best preserves crew safety while you talk with him?",
       "source": "Play to Pass NREMT Prep"
@@ -13541,10 +13541,10 @@
       "explanation": "Flat bones such as the sternum and skull bones provide protection and broad surfaces for muscle attachment.",
       "module": "Preparatory",
       "options": [
-        "Provides a broad surface that helps protect underlying organs",
+        "Has a broad surface that protects underlying organs",
         "Is longer than it is wide and acts as a lever",
-        "Contains a ball that fits into a socket",
-        "Is made entirely of cartilage in adults"
+        "Contains a ball that fits into a rounded socket",
+        "Is made entirely of cartilage in healthy adults"
       ],
       "question": "The sternum is classified as a flat bone primarily because it:",
       "source": "Play to Pass NREMT Prep"
@@ -14032,9 +14032,9 @@
       "module": "Preparatory",
       "options": [
         "Open the window and continue driving at highway speed",
-        "Drink an energy drink and avoid telling anyone",
+        "Drink an energy drink and avoid telling anyone about it",
         "Turn up the radio and follow the vehicle ahead closely",
-        "Stop driving as soon as safely possible and notify a supervisor or partner"
+        "Stop driving as soon as it is safe and notify a supervisor"
       ],
       "question": "An EMT finishing a long overnight shift feels drowsy and is having trouble concentrating while driving. The safest action is to:",
       "source": "Play to Pass NREMT Prep"
@@ -14284,9 +14284,9 @@
       "module": "Airway",
       "options": [
         "Reassure him that a normal respiratory rate rules out airway injury",
-        "Suspect inhalation injury, give oxygen, and monitor closely for progressive airway swelling",
-        "Have him drink water to wash soot from the airway",
-        "Delay transport until stridor develops"
+        "Suspect inhalation injury, give oxygen, and watch for airway swelling",
+        "Have him drink water to wash the soot out of his mouth and throat",
+        "Delay transport until stridor or another clear airway sign develops"
       ],
       "question": "A man rescued from a house fire has soot around his mouth and nose and a newly hoarse voice, though he is currently breathing comfortably. You should:",
       "source": "Play to Pass NREMT Prep"
@@ -14326,9 +14326,9 @@
       "module": "Airway",
       "options": [
         "Intramuscular epinephrine",
-        "Aspirin",
-        "Nitroglycerin",
-        "Oral antihistamine"
+        "Chewed low-dose aspirin",
+        "Sublingual nitroglycerin",
+        "An oral antihistamine tablet"
       ],
       "question": "Minutes after a bee sting, a woman develops tongue swelling, stridor, wheezing, and a blood pressure of 84/50 mmHg. In addition to oxygen, the priority medication is:",
       "source": "Play to Pass NREMT Prep"
@@ -15137,10 +15137,10 @@
       "explanation": "Glucose below about 70 mg/dL is hypoglycemia and can cause confusion and diaphoresis; treat per protocol if the patient can safely receive it.",
       "module": "Assessment",
       "options": [
-        "Within the normal fasting range",
-        "High enough to explain confusion from hyperglycemia",
-        "Low and consistent with hypoglycemia requiring treatment per protocol",
-        "Unreliable in all diabetic patients"
+        "Within the normal range for an adult who has been fasting",
+        "High enough to explain confusion caused by hyperglycemia",
+        "Low and consistent with hypoglycemia that needs treatment",
+        "Unreliable, as are all readings in patients with diabetes"
       ],
       "question": "A confused, sweaty diabetic patient has a blood glucose reading of 52 mg/dL. This value is:",
       "source": "Play to Pass NREMT Prep"
@@ -15431,10 +15431,10 @@
       "explanation": "Beta-agonists commonly cause tremor and tachycardia; reassessment weighs improved air movement against these effects.",
       "module": "Assessment",
       "options": [
-        "The medication had no effect",
-        "Tremor and tachycardia prove an allergic reaction in every case",
-        "Wheeze improvement means transport is unnecessary",
-        "Tremor and increased heart rate can be expected side effects while breathing improves"
+        "The medication has had no effect on the breathing",
+        "Tremor and a fast pulse prove an allergic reaction",
+        "Less wheezing means that transport is unnecessary",
+        "Tremor and a faster pulse are expected side effects"
       ],
       "question": "Ten minutes after assisting with albuterol, a patient is less wheezy but tremulous with a faster pulse. Reassessment should recognize:",
       "source": "Play to Pass NREMT Prep"
@@ -15641,10 +15641,10 @@
       "explanation": "Anticoagulant use increases bleeding risk after head strike, even from a ground-level fall, warranting evaluation and monitoring.",
       "module": "Assessment",
       "options": [
-        "Reassurance that ground-level falls cannot cause serious injury",
-        "Only the pain level at the impact site",
-        "Risk of delayed intracranial bleeding and the need for evaluation despite mild symptoms",
-        "Skipping a neurologic assessment because she is alert"
+        "Reassurance that a fall from standing cannot cause serious injury",
+        "Only the level of pain at the place where the head was struck",
+        "Risk of delayed bleeding in the head, even with mild symptoms",
+        "Leaving out the neurologic check, because she is fully alert"
       ],
       "question": "An older adult on a blood thinner falls from standing and strikes her head but feels fine. Assessment should emphasize:",
       "source": "Play to Pass NREMT Prep"
@@ -16634,9 +16634,9 @@
       "module": "Trauma",
       "question": "A worker's glove was caught in machinery and the skin of the hand is peeled back in a degloving injury with moderate bleeding. What is appropriate care?",
       "options": [
-        "Pull the skin flap back tightly and tape it under tension",
-        "Scrub the wound with antiseptic before covering it",
-        "Apply a tourniquet automatically for any degloving injury",
+        "Pull the skin flap back tightly and tape it down under tension before transport",
+        "Scrub the wound with an antiseptic before you cover it with a dry dressing",
+        "Apply a tourniquet automatically, as is done for every degloving injury",
         "Control bleeding, cover with a moist sterile dressing, splint, and transport"
       ],
       "correct": 3,
@@ -16676,10 +16676,10 @@
       "module": "Trauma",
       "question": "After blunt neck trauma, a hematoma is expanding and the patient develops hoarseness and stridor. What is the priority?",
       "options": [
-        "Apply a tight circumferential neck bandage",
-        "Have the patient cough forcefully to clear the airway",
-        "Delay transport to apply ice until swelling stops",
-        "Support the airway, give oxygen, and transport rapidly to a trauma center"
+        "Wrap a tight pressure bandage around the whole neck and then transport",
+        "Have the patient cough forcefully again and again to clear the airway",
+        "Stay on scene and apply ice until the swelling of the neck has stopped",
+        "Support the airway, give oxygen, and go rapidly to a trauma center"
       ],
       "correct": 3,
       "explanation": "An expanding neck hematoma can compress or distort the airway. Avoid tight circumferential pressure and prioritize airway support and rapid transport.",
@@ -16830,10 +16830,10 @@
       "module": "Trauma",
       "question": "When using hemostatic gauze for a bleeding wound, what is essential after packing it into the wound?",
       "options": [
-        "Remove pressure immediately so the agent can expand freely",
-        "Cover it loosely and reassess in 30 minutes",
-        "Apply heat to activate the dressing",
-        "Maintain firm direct pressure for the time directed by the product and protocol"
+        "Remove the pressure at once so that the agent can expand",
+        "Cover it loosely and look at the wound again in 30 minutes",
+        "Apply heat over the dressing in order to activate the agent",
+        "Keep firm direct pressure for the time the product requires"
       ],
       "correct": 3,
       "explanation": "Hemostatic dressings work with packing plus sustained pressure. Follow manufacturer and local protocol directions and reassess for continued bleeding.",
@@ -17152,10 +17152,10 @@
       "module": "Trauma",
       "question": "A patient fell onto his shoulder and has a deformed, tender clavicle with intact distal pulse and sensation. Appropriate care includes:",
       "options": [
-        "Sling and swathe immobilization, reassessment of neurovascular status, and transport",
-        "Pushing the clavicle fragments back into alignment",
-        "Applying a traction splint to the arm",
-        "Having the patient rotate the shoulder to test range of motion"
+        "Sling and swathe, a repeat check of pulse and sensation, and transport",
+        "Pushing the fragments of the clavicle back into line before transport",
+        "Applying a traction splint to the arm on the same side as the injury",
+        "Having the patient rotate the shoulder in order to test its motion"
       ],
       "correct": 0,
       "explanation": "Clavicle fractures are immobilized with a sling and swathe. Check for associated lung, vascular, and brachial plexus injury.",
@@ -17880,10 +17880,10 @@
       "module": "Special Populations",
       "question": "A conscious 5-year-old who was eating grapes is coughing forcefully, speaking, and moving air well. What should you do?",
       "options": [
-        "Encourage coughing and monitor closely without blind finger sweeps",
-        "Perform abdominal thrusts immediately",
-        "Reach into the mouth blindly to remove the grape",
-        "Give water to wash it down"
+        "Encourage coughing and watch closely",
+        "Give abdominal thrusts immediately",
+        "Sweep the mouth blindly with a finger",
+        "Give water to wash the grape down"
       ],
       "correct": 0,
       "explanation": "An effective cough indicates a partial obstruction with good air exchange. Encourage coughing, monitor for deterioration, and avoid blind finger sweeps or oral fluids.",
@@ -18048,10 +18048,10 @@
       "module": "Special Populations",
       "question": "After dialysis, blood is spurting from a patient's arteriovenous graft needle site. What is the best initial action?",
       "options": [
-        "Apply a tourniquet above the graft immediately",
-        "Apply firm direct pressure to the bleeding site and assess perfusion",
-        "Take blood pressure on that arm to check flow",
-        "Remove the graft dressing and leave the site open"
+        "Apply a tourniquet above the graft before anything else",
+        "Apply firm direct pressure to the site and assess perfusion",
+        "Take the blood pressure on that arm to check the flow",
+        "Remove the graft dressing and leave the site open to air"
       ],
       "correct": 1,
       "explanation": "Direct pressure is the first step for bleeding from a dialysis access site. Monitor for shock, avoid blood pressure measurement on that arm, and transport urgently if bleeding persists.",
@@ -18245,8 +18245,8 @@
       "explanation": "A single leader and a coordinated count synchronize the lift, reducing sudden load shifts and injury risk.",
       "module": "Operations",
       "options": [
-        "One rescuer gives a clear count and all lift together on that signal",
-        "Each rescuer lifts when individually ready",
+        "One rescuer gives a clear count and all lift together",
+        "Each rescuer lifts as soon as he or she feels ready",
         "The strongest rescuer lifts first to set the pace",
         "The patient is asked to push up with both arms"
       ],
@@ -18455,9 +18455,9 @@
       "explanation": "Near-miss reporting exposes system hazards so they can be corrected before harm occurs.",
       "module": "Operations",
       "options": [
-        "Only actual patient harm matters",
-        "Reporting is required only if a supervisor saw it",
-        "It proves the crew should be disciplined",
+        "It matters only when an actual patient has been harmed by the error",
+        "It is required only when a supervisor has seen the mistake happen",
+        "It proves that the crew should be disciplined for the mistake",
         "It can reveal storage or labeling hazards before a patient is harmed"
       ],
       "question": "A crew notices a medication vial that looks similar to another drug but catches the error before administration. Why should this near miss be reported through the QI system?",
@@ -18609,10 +18609,10 @@
       "explanation": "Lockout/tagout prevents accidental restart of machinery during rescue.",
       "module": "Operations",
       "options": [
-        "The farmer can wiggle free",
-        "Bystanders agree it is safe",
+        "The farmer is able to wiggle his own arm free",
+        "The bystanders all agree that the scene is safe",
         "The equipment is locked out so it cannot restart",
-        "The auger is reversed at full speed"
+        "The auger has been reversed at its full speed"
       ],
       "question": "A farmer is entangled in a powered auger that is now switched off. What must be confirmed before rescuers reach into the mechanism?",
       "source": "Play to Pass NREMT Prep"
