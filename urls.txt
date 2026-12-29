@@ -72,6 +72,7 @@ https://playtopass.app/questions/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-w
 https://playtopass.app/questions/a-dye-put-into-1-cell-that-appears-in-30-neighbours-until/
 https://playtopass.app/questions/a-first-twin-head-down-and-a-second-one-breech-with-weights/
 https://playtopass.app/questions/a-flail-leaflet-with-an-ejection-fraction-of-58-in-a-man-who/
+https://playtopass.app/questions/a-flat-belly-and-bowel-sounds-in-the-chest/
 https://playtopass.app/questions/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
 https://playtopass.app/questions/a-fourth-admission-in-6-months-for-a-man-who-wants-no-more/
 https://playtopass.app/questions/a-fourth-chest-infection-in-8-months-in-a-woman-whose-b/
@@ -152,6 +153,7 @@ https://playtopass.app/questions/a-tumor-line-that-loses-class-i-molecules-and-i
 https://playtopass.app/questions/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
 https://playtopass.app/questions/a-violaceous-rash-on-the-eyelids-and-knuckles-with-weakness/
 https://playtopass.app/questions/a-vitamin-that-stays-unabsorbed-although-the-stomach/
+https://playtopass.app/questions/a-wet-navel-that-smells-of-urine/
 https://playtopass.app/questions/a-white-patch-under-a-smoker-s-tongue/
 https://playtopass.app/questions/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
 https://playtopass.app/questions/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
@@ -240,6 +242,7 @@ https://playtopass.app/questions/cisplatin-toxicity-ototoxicity-nephrotoxicity-h
 https://playtopass.app/questions/clinical-equipoise-randomization-is-justified-while-the/
 https://playtopass.app/questions/clostridioides-difficile-colitis-after-clindamycin-toxins-a/
 https://playtopass.app/questions/clover-shaped-nuclei-and-thirst-in-a-woman-from-southern/
+https://playtopass.app/questions/collapse-minutes-after-the-first-cry/
 https://playtopass.app/questions/common-variable-immunodeficiency-low-igg-and-iga-with-poor/
 https://playtopass.app/questions/competent-patient-with-als-requests-withdrawal-of-mechanical/
 https://playtopass.app/questions/complete-heart-block-in-a-patient-with-pulmonary-sarcoidosis/
@@ -523,6 +526,7 @@ https://playtopass.app/questions/sleep-terrors-nrem-stage-n3-delta-wave-parasomn
 https://playtopass.app/questions/slipped-capital-femoral-epiphysis-in-an-obese-adolescent/
 https://playtopass.app/questions/small-potentials-appear-first-large-ones-join-as-force-rises/
 https://playtopass.app/questions/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
+https://playtopass.app/questions/spots-on-the-palms-and-a-refused-bottle/
 https://playtopass.app/questions/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/questions/starting-allopurinol-in-a-patient-of-han-chinese-descent/
 https://playtopass.app/questions/starving-a-mycobacterium-of-its-fuel/
@@ -573,6 +577,7 @@ https://playtopass.app/questions/three-springs-of-maximal-medication-and-a-posit
 https://playtopass.app/questions/thrombosed-external-hemorrhoid-presenting-within-72-hours-of/
 https://playtopass.app/questions/thyroid-tissue-that-concentrates-a-tracer-30-fold-until-an/
 https://playtopass.app/questions/timing-and-content-of-prophylaxis-after-a-hollow-needle/
+https://playtopass.app/questions/too-much-of-it-to-be-seen/
 https://playtopass.app/questions/topics/biochemistry/
 https://playtopass.app/questions/topics/biostatistics/
 https://playtopass.app/questions/topics/cardiovascular/
@@ -632,9 +637,11 @@ https://playtopass.app/questions/what-a-newborn-screening-panel-actually-measure
 https://playtopass.app/questions/what-share-of-all-new-cases-would-disappear-if-30-of-the/
 https://playtopass.app/questions/what-to-check-before-three-times-weekly-azithromycin-in-a/
 https://playtopass.app/questions/when-inherited-thrombophilia-testing-gives-a-result-that/
+https://playtopass.app/questions/when-the-lung-can-no-longer-say-enough/
 https://playtopass.app/questions/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/questions/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
 https://playtopass.app/questions/white-ridges-that-a-spatula-cannot-scrape/
+https://playtopass.app/questions/white-threads-by-flashlight/
 https://playtopass.app/questions/who-should-ask-the-parents/
 https://playtopass.app/questions/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
 https://playtopass.app/questions/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
@@ -710,6 +717,7 @@ https://playtopass.app/ru/voprosy/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-
 https://playtopass.app/ru/voprosy/a-dye-put-into-1-cell-that-appears-in-30-neighbours-until/
 https://playtopass.app/ru/voprosy/a-first-twin-head-down-and-a-second-one-breech-with-weights/
 https://playtopass.app/ru/voprosy/a-flail-leaflet-with-an-ejection-fraction-of-58-in-a-man-who/
+https://playtopass.app/ru/voprosy/a-flat-belly-and-bowel-sounds-in-the-chest/
 https://playtopass.app/ru/voprosy/a-floppy-alert-infant-with-a-twitching-tongue-and-a-drug/
 https://playtopass.app/ru/voprosy/a-fourth-admission-in-6-months-for-a-man-who-wants-no-more/
 https://playtopass.app/ru/voprosy/a-fourth-chest-infection-in-8-months-in-a-woman-whose-b/
@@ -790,6 +798,7 @@ https://playtopass.app/ru/voprosy/a-tumor-line-that-loses-class-i-molecules-and-
 https://playtopass.app/ru/voprosy/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
 https://playtopass.app/ru/voprosy/a-violaceous-rash-on-the-eyelids-and-knuckles-with-weakness/
 https://playtopass.app/ru/voprosy/a-vitamin-that-stays-unabsorbed-although-the-stomach/
+https://playtopass.app/ru/voprosy/a-wet-navel-that-smells-of-urine/
 https://playtopass.app/ru/voprosy/a-white-patch-under-a-smoker-s-tongue/
 https://playtopass.app/ru/voprosy/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
 https://playtopass.app/ru/voprosy/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
@@ -878,6 +887,7 @@ https://playtopass.app/ru/voprosy/cisplatin-toxicity-ototoxicity-nephrotoxicity-
 https://playtopass.app/ru/voprosy/clinical-equipoise-randomization-is-justified-while-the/
 https://playtopass.app/ru/voprosy/clostridioides-difficile-colitis-after-clindamycin-toxins-a/
 https://playtopass.app/ru/voprosy/clover-shaped-nuclei-and-thirst-in-a-woman-from-southern/
+https://playtopass.app/ru/voprosy/collapse-minutes-after-the-first-cry/
 https://playtopass.app/ru/voprosy/common-variable-immunodeficiency-low-igg-and-iga-with-poor/
 https://playtopass.app/ru/voprosy/competent-patient-with-als-requests-withdrawal-of-mechanical/
 https://playtopass.app/ru/voprosy/complete-heart-block-in-a-patient-with-pulmonary-sarcoidosis/
@@ -1161,6 +1171,7 @@ https://playtopass.app/ru/voprosy/sleep-terrors-nrem-stage-n3-delta-wave-parasom
 https://playtopass.app/ru/voprosy/slipped-capital-femoral-epiphysis-in-an-obese-adolescent/
 https://playtopass.app/ru/voprosy/small-potentials-appear-first-large-ones-join-as-force-rises/
 https://playtopass.app/ru/voprosy/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
+https://playtopass.app/ru/voprosy/spots-on-the-palms-and-a-refused-bottle/
 https://playtopass.app/ru/voprosy/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/ru/voprosy/starting-allopurinol-in-a-patient-of-han-chinese-descent/
 https://playtopass.app/ru/voprosy/starving-a-mycobacterium-of-its-fuel/
@@ -1233,6 +1244,7 @@ https://playtopass.app/ru/voprosy/three-springs-of-maximal-medication-and-a-posi
 https://playtopass.app/ru/voprosy/thrombosed-external-hemorrhoid-presenting-within-72-hours-of/
 https://playtopass.app/ru/voprosy/thyroid-tissue-that-concentrates-a-tracer-30-fold-until-an/
 https://playtopass.app/ru/voprosy/timing-and-content-of-prophylaxis-after-a-hollow-needle/
+https://playtopass.app/ru/voprosy/too-much-of-it-to-be-seen/
 https://playtopass.app/ru/voprosy/toxic-shock-syndrome-toxin-1-superantigen-bridging-mhc-class/
 https://playtopass.app/ru/voprosy/transfusion-related-acute-lung-injury-after-plasma-stop-the/
 https://playtopass.app/ru/voprosy/trastuzumab-cardiotoxicity-her2-blockade-causes-mostly/
@@ -1270,9 +1282,11 @@ https://playtopass.app/ru/voprosy/what-a-newborn-screening-panel-actually-measur
 https://playtopass.app/ru/voprosy/what-share-of-all-new-cases-would-disappear-if-30-of-the/
 https://playtopass.app/ru/voprosy/what-to-check-before-three-times-weekly-azithromycin-in-a/
 https://playtopass.app/ru/voprosy/when-inherited-thrombophilia-testing-gives-a-result-that/
+https://playtopass.app/ru/voprosy/when-the-lung-can-no-longer-say-enough/
 https://playtopass.app/ru/voprosy/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/ru/voprosy/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
 https://playtopass.app/ru/voprosy/white-ridges-that-a-spatula-cannot-scrape/
+https://playtopass.app/ru/voprosy/white-threads-by-flashlight/
 https://playtopass.app/ru/voprosy/who-should-ask-the-parents/
 https://playtopass.app/ru/voprosy/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
 https://playtopass.app/ru/voprosy/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/

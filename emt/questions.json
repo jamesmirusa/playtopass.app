@@ -36,7 +36,7 @@
         "Ask police to order the transport"
       ],
       "correct": 1,
-      "explanation": "Competent adults may refuse; assess, explain risks, involve medical control per protocol, document.",
+      "explanation": "An adult who understands the risks may refuse. Check capacity, explain what could happen, try again, offer to return, consult medical direction, and have the refusal signed and witnessed.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1478,7 +1478,7 @@
         "Give sips of water to replace the fluid that was lost"
       ],
       "correct": 0,
-      "explanation": "Signs suggest developing shock. Reassess ABCs, address bleeding, prevent hypothermia, and transport rapidly.",
+      "explanation": "Pale skin, restlessness, and a fast weak pulse mean that hidden bleeding is outrunning the body's reserve. Find and stop what you can, keep the patient warm, and shorten the way to surgery.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1520,7 +1520,7 @@
         "Alert, oriented to person and place only"
       ],
       "correct": 3,
-      "explanation": "Document orientation specifically rather than overstating it; this patient is not oriented x4.",
+      "explanation": "Write exactly what the patient knows: person and place, but not time or event. This lets the next team see at once whether the mental state is getting better or worse.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1562,7 +1562,7 @@
         "Nitroglycerin assist"
       ],
       "correct": 2,
-      "explanation": "Hypoglycemia with intact swallowing/airway protection is treated with oral glucose per EMT protocol.",
+      "explanation": "A confused, sweaty diabetic with 48 mg/dL needs sugar now. He can swallow, so give oral glucose, recheck in a few minutes, and transport; insulin would lower glucose further.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1744,7 +1744,7 @@
         "Cover with a moist sterile dressing and do not replace them"
       ],
       "correct": 3,
-      "explanation": "Evisceration: cover with moist sterile dressing, protect from drying/contamination, never push organs back.",
+      "explanation": "Exposed bowel dries out and dies. Keep it moist and clean under a sterile dressing with a covering layer, bend the knees if there is no spinal injury, and give nothing by mouth.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1842,7 +1842,7 @@
         "Record the caregiver's version only, and leave the rest to police"
       ],
       "correct": 2,
-      "explanation": "Suspected child abuse requires objective documentation, medical care, and mandatory reporting per jurisdiction/protocol.",
+      "explanation": "Bruises of different ages with a changing story suggest abuse. Do not accuse or question at length; describe what you see and hear in quotation marks, and report as the law requires.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -2183,7 +2183,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Oxygenating before and between brief suction attempts helps maintain saturation during the procedure.",
+      "explanation": "Suction takes oxygen out of the airway along with the fluid. Oxygen before each short attempt builds a reserve that keeps saturation from dropping.",
       "module": "Airway",
       "options": [
         "Suction for one full minute first",
@@ -2365,7 +2365,7 @@
     },
     {
       "correct": 0,
-      "explanation": "A minimum flow around 6 L/min flushes exhaled CO2 from the simple mask.",
+      "explanation": "A simple mask has no reservoir, so exhaled gas stays in it until fresh oxygen pushes it out. Use 6 to 10 L/min; for less oxygen choose a nasal cannula.",
       "module": "Airway",
       "options": [
         "Exhaled carbon dioxide can be rebreathed",
@@ -2463,7 +2463,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Early hypoxia stimulates the sympathetic system, causing agitation, rapid pulse, and faster breathing.",
+      "explanation": "The brain and the sympathetic system react first: the patient is restless, anxious, and has a fast pulse. Blue skin, a slow pulse, and a falling level of consciousness come late.",
       "module": "Airway",
       "options": [
         "Cyanosis and bradycardia",
@@ -2505,7 +2505,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Flaring, retractions, and tripod-like positioning show increased work of breathing in respiratory distress.",
+      "explanation": "Nasal flaring and retractions show hard work, while alertness shows that it still suffices. Failure begins when the child becomes sleepy, limp, or slow in breathing.",
       "module": "Airway",
       "options": [
         "Normal breathing",
@@ -3185,7 +3185,7 @@
         "Quickly, before you have checked the airway"
       ],
       "correct": 0,
-      "explanation": "Palpate gently and begin away from pain to avoid guarding and increased discomfort.",
+      "explanation": "If you press the sore spot first, the muscles tighten and hide everything else. Ask where it hurts, begin on the opposite side, and touch that place last.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-227"
     },
@@ -3255,7 +3255,7 @@
         "60 minutes"
       ],
       "correct": 0,
-      "explanation": "Stable patients are typically reassessed about every 15 minutes; unstable patients more often.",
+      "explanation": "A stable patient is checked at least every 15 minutes, an unstable one every 5. Check again at any time after a treatment or when something changes.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-232"
     },
@@ -3283,7 +3283,7 @@
         "Stop writing the documentation"
       ],
       "correct": 0,
-      "explanation": "Deterioration requires returning to the primary assessment to find and treat life threats.",
+      "explanation": "A sudden change means that something in airway, breathing, or circulation has failed. Start again from the beginning, correct what you find, and tell the hospital.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-234"
     },
@@ -3311,7 +3311,7 @@
         "Green"
       ],
       "correct": 1,
-      "explanation": "In START, apnea after airway opening is black (deceased/expectant) in a mass-casualty setting.",
+      "explanation": "Black means that the patient does not breathe even after the airway is opened. When there are many victims, helpers move on to those who can be saved.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-236"
     },
@@ -5179,7 +5179,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Sitting upright in Fowler or semi-Fowler position usually eases breathing when not contraindicated.",
+      "explanation": "Sitting up lets the diaphragm drop and keeps fluid at the lung bases, so breathing is easier. Lying flat makes breathlessness worse; let the patient choose the best position.",
       "module": "Preparatory",
       "options": [
         "Left lateral with knees flexed",
@@ -5249,7 +5249,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Repeating orders back (closed-loop communication) confirms accuracy and reduces medication and treatment errors.",
+      "explanation": "Saying the order back lets the physician hear and correct a mistake in drug, dose, or route. Act only after \"correct,\" then write down the time.",
       "module": "Preparatory",
       "options": [
         "Repeat it back and confirm it before acting",
@@ -5543,7 +5543,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Continuing education maintains competency and keeps practice aligned with current evidence and protocols.",
+      "explanation": "Protocols and evidence change, and rarely used skills fade within months. Regular practice and new knowledge keep care safe between certifications.",
       "module": "Preparatory",
       "options": [
         "Replace the initial certification exam",
@@ -7988,7 +7988,7 @@
         "Sit her upright and encourage her to drink water until she is fully awake"
       ],
       "correct": 2,
-      "explanation": "After an eclamptic seizure, airway protection, left-lateral positioning, suction, and oxygenation/ventilation take priority.",
+      "explanation": "After the seizure her tongue and secretions block the airway. Lying on her left side drains the mouth and takes the uterus off the large vein. Put nothing between her teeth.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8142,7 +8142,7 @@
         "Delay primary assessment until the patient is indoors"
       ],
       "correct": 1,
-      "explanation": "Exposure must balance assessment needs with dignity and prevention of further heat loss.",
+      "explanation": "Cold patients lose more heat through bare, wet skin. Uncover one area at a time, look, then dry and cover it again; do not skip the assessment of life threats.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8198,7 +8198,7 @@
         "Remove the patient first, then stabilize the car"
       ],
       "correct": 0,
-      "explanation": "Vehicle stabilization prevents movement that could injure the patient and rescuers during extrication.",
+      "explanation": "A car on a slope can roll when weight shifts. Chocks at the wheels and cribbing under the frame, with the engine off and the brake set, come before anyone climbs in.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8590,7 +8590,7 @@
         "Black (deceased/expectant)"
       ],
       "correct": 0,
-      "explanation": "A nonambulatory START patient with acceptable respirations, perfusion, and mental status is yellow/delayed.",
+      "explanation": "He cannot walk, so he is not green. Breathing under 30, a radial pulse, and obeyed commands mean that he is not red either, so he is yellow and can wait a while.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8632,7 +8632,7 @@
         "Radiation"
       ],
       "correct": 1,
-      "explanation": "Quality captures the character of pain, such as squeezing, sharp, burning, or aching.",
+      "explanation": "Quality is the patient's own description of what the pain feels like. Write it in his words, because squeezing or pressure points to the heart.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8828,7 +8828,7 @@
         "Severity, because it peaks"
       ],
       "correct": 0,
-      "explanation": "Timing describes duration, frequency, and whether symptoms are constant or come and go.",
+      "explanation": "Timing covers how long it lasts and whether it is constant or comes and goes. Pain in waves suggests a hollow organ, such as bowel, ureter, or a uterus in labor.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9262,7 +9262,7 @@
         "10"
       ],
       "correct": 3,
-      "explanation": "Each of the five components scores 2, for a total Apgar of 10.",
+      "explanation": "Appearance, pulse over 100, grimace with cough, activity, and strong breathing each earn 2 points. Ten is uncommon at 1 minute, since hands and feet are often still blue.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9374,7 +9374,7 @@
         "Finance/administration"
       ],
       "correct": 0,
-      "explanation": "Logistics obtains and provides facilities, services, and materials needed to support the incident.",
+      "explanation": "Logistics gets people what they need: fuel, food, radios, vehicles, and shelter. Operations does the work, planning looks ahead, and finance keeps track of costs.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9654,7 +9654,7 @@
         "About one-third the depth of the chest, with 3 compressions to 1 ventilation"
       ],
       "correct": 3,
-      "explanation": "Newborn compressions are about one-third the anterior-posterior chest depth at a 3:1 ratio.",
+      "explanation": "Most newborns stop because of lack of oxygen, so breaths count more than in adults: 3 compressions to 1 breath, about 120 events a minute, one-third of the chest depth.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10018,7 +10018,7 @@
         "Gallbladder disease"
       ],
       "correct": 3,
-      "explanation": "Right-upper-quadrant pain after fatty food radiating to the right shoulder suggests gallbladder disease.",
+      "explanation": "Fat makes the gallbladder squeeze against a stone, and irritation of the diaphragm is felt in the right shoulder. Fever suggests that it is inflamed. Give nothing by mouth.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10200,7 +10200,7 @@
         "Stridor from a narrowed upper airway"
       ],
       "correct": 3,
-      "explanation": "Stridor is an upper-airway sound and can signal significant obstruction, especially with drooling.",
+      "explanation": "Stridor comes from narrowing at or above the trachea. Drooling means that the child cannot swallow, as in epiglottitis: keep the child calm and upright and put nothing in the mouth.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10536,7 +10536,7 @@
         "A wide pulse pressure with bounding pulses"
       ],
       "correct": 0,
-      "explanation": "Children compensate for shock with tachycardia and vasoconstriction; hypotension is a late sign.",
+      "explanation": "Children hold their blood pressure by a faster heart and tighter skin vessels until about a third of blood volume is lost. A fall in pressure means that arrest is near.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10676,7 +10676,7 @@
         "Activated charcoal"
       ],
       "correct": 2,
-      "explanation": "Opioid-induced hypoventilation is treated with assisted ventilation and naloxone when authorized by protocol.",
+      "explanation": "Ventilation comes first, because lack of oxygen kills. Naloxone then displaces the opioid from its receptors; give just enough for the patient to breathe.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11068,7 +11068,7 @@
         "Lower the respiratory rate"
       ],
       "correct": 2,
-      "explanation": "CPAP is contraindicated with a suspected pneumothorax because positive pressure can enlarge it.",
+      "explanation": "Pressure from CPAP can push more air through the hole in the lung and turn a simple pneumothorax into a tension one. Give high-flow oxygen and call for advanced care.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11082,7 +11082,7 @@
         "Blood pressure taken on both arms"
       ],
       "correct": 1,
-      "explanation": "General impression is the initial overall picture formed on approach, before detailed measurements.",
+      "explanation": "From the doorway you judge whether the patient looks sick: position, color, effort, bleeding, and surroundings. Measurements with instruments come later.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11278,7 +11278,7 @@
         "P — responsive to painful stimulus"
       ],
       "correct": 3,
-      "explanation": "Response only to pain, even purposeful localization, is classified as P on AVPU.",
+      "explanation": "AVPU uses only the stimulus that brings a reaction. He reacts to pain and not to voice, so it is P; the purposeful push is recorded separately in the motor part of the GCS.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11768,7 +11768,7 @@
         "It takes the place of a question about allergies"
       ],
       "correct": 1,
-      "explanation": "Medication history includes adherence, recent changes, and missed doses that may explain symptoms.",
+      "explanation": "Blood pressure may rebound, and seizures or clots may appear, when medicines are missed. Note the drug, the usual dose, and when the last one was really taken.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12104,7 +12104,7 @@
         "Their vital signs show serious injury earlier than in others"
       ],
       "correct": 0,
-      "explanation": "Reduced reserve and fragile bones make complications more likely in older trauma patients.",
+      "explanation": "Older bones break easily, and a painful rib stops deep breathing, so pneumonia follows. Blood thinners and beta blockers hide or worsen bleeding.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12244,7 +12244,7 @@
         "Upper airway obstruction only"
       ],
       "correct": 2,
-      "explanation": "Minimal chest rise and diminished breath sounds show inadequate tidal volume and ventilation.",
+      "explanation": "Volume per breath matters as much as rate. If the chest hardly moves, air stays in the windpipe and does not reach the alveoli, so assist with a bag-valve mask.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12370,7 +12370,7 @@
         "Pyelonephritis with sepsis"
       ],
       "correct": 3,
-      "explanation": "Flank pain with fever, rigors, vomiting, and hypotension suggests pyelonephritis complicated by sepsis.",
+      "explanation": "Bacteria from an infected kidney can enter the blood. Shaking chills with low pressure and a fast pulse mean sepsis: give oxygen, treat for shock, and alert the hospital.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -14700,7 +14700,7 @@
     {
       "id": "NREMT-1050",
       "correct": 1,
-      "explanation": "Special nasal cannulas deliver oxygen while sampling exhaled gas for waveform capnography.",
+      "explanation": "One prong delivers oxygen and the other samples the exhaled gas, so the waveform shows each breath. It warns of slowing or stopped breathing before SpO2 falls.",
       "module": "Airway",
       "options": [
         "A nonrebreather mask on its own",
@@ -15162,7 +15162,7 @@
     {
       "id": "NREMT-1083",
       "correct": 0,
-      "explanation": "Battle sign, bruising over the mastoid, is associated with basilar skull fracture.",
+      "explanation": "Blood from a fracture at the base of the skull collects behind the ear, often only after several hours. Bruises around both eyes or clear fluid from the nose point the same way; do not use a nasal airway.",
       "module": "Assessment",
       "options": [
         "A basilar skull fracture",
@@ -15400,7 +15400,7 @@
     {
       "id": "NREMT-1100",
       "correct": 1,
-      "explanation": "Collateral history and medical identification fill gaps when the patient cannot communicate.",
+      "explanation": "With expressive aphasia the patient often understands but cannot find words. Ask yes-or-no questions, look for a bracelet or medicine list, and ask relatives, all without delaying a stroke transport.",
       "module": "Assessment",
       "options": [
         "Assume that there are no allergies or medicines",
@@ -15498,7 +15498,7 @@
     {
       "id": "NREMT-1107",
       "correct": 0,
-      "explanation": "Tetanus status is pertinent history for wound management decisions at the hospital.",
+      "explanation": "Clostridium tetani lives in soil and dust and enters through deep wounds. The hospital needs the date of the last tetanus shot to decide on a booster.",
       "module": "Assessment",
       "options": [
         "Tetanus immunization status",
@@ -15596,7 +15596,7 @@
     {
       "id": "NREMT-1114",
       "correct": 3,
-      "explanation": "A sunken anterior fontanelle is a sign of volume depletion in infants.",
+      "explanation": "When an infant loses fluid, the soft spot sinks below the level of the skull. A bulging one in a quiet, upright child suggests raised pressure in the head.",
       "module": "Assessment",
       "options": [
         "Increased intracranial pressure",
@@ -18326,7 +18326,7 @@
     {
       "id": "NREMT-1309",
       "correct": 2,
-      "explanation": "Confirming height and latch engagement prevents cot collapse or tipping during loading.",
+      "explanation": "Most cots tip or drop when one partner moves before the other is ready. Say the height, check that the hook has caught, and move on a shared count.",
       "module": "Operations",
       "options": [
         "Stay silent, so that neither of you is distracted",
@@ -18382,7 +18382,7 @@
     {
       "id": "NREMT-1313",
       "correct": 2,
-      "explanation": "Disinfectants require the manufacturer's wet contact time to be effective against pathogens.",
+      "explanation": "Disinfectant kills only while the surface stays wet, for the time printed on the label. Visible blood is wiped off first, because it shields germs from the chemical.",
       "module": "Operations",
       "options": [
         "The chemical must first evaporate completely",
@@ -18858,7 +18858,7 @@
     {
       "id": "NREMT-1347",
       "correct": 0,
-      "explanation": "Unity of command means each responder has one supervisor, preventing conflicting orders.",
+      "explanation": "One supervisor for each person prevents orders that contradict each other. Span of control is a different rule: one leader directs three to seven people, ideally five.",
       "module": "Operations",
       "options": [
         "Each person reports to only one designated supervisor",
