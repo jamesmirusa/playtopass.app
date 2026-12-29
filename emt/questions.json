@@ -106,7 +106,7 @@
         "One lung has fully collapsed"
       ],
       "correct": 1,
-      "explanation": "Snoring is a classic sign of upper airway obstruction by the tongue.",
+      "explanation": "In an unresponsive person the tongue falls back and vibrates with each breath. Open the airway with a head tilt-chin lift, or a jaw thrust if trauma is suspected; gurgling calls for suction.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1464,7 +1464,7 @@
         "Events before the illness"
       ],
       "correct": 3,
-      "explanation": "SAMPLE: Signs/symptoms, Allergies, Medications, Past history, Last oral intake, Events leading up.",
+      "explanation": "E stands for the events that led up to the call: what the patient was doing and what happened first. Exposure belongs to the physical exam and is not part of this history.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1674,7 +1674,7 @@
         "Have him bear weight briefly to judge its stability"
       ],
       "correct": 2,
-      "explanation": "Splint suspected fractures in position found, reassess neurovascular status, and minimize movement.",
+      "explanation": "A splint stops broken ends from cutting vessels and nerves. Check pulse, movement, and sensation before and after; straighten gently only if there is no pulse, and only as the protocol allows.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1758,7 +1758,7 @@
         "Mild hunger after a late meal"
       ],
       "correct": 0,
-      "explanation": "Sunken eyes, dry membranes, lethargy, and decreased urine output suggest significant dehydration.",
+      "explanation": "A small child has little reserve. Lethargy with sunken eyes and no urine means that fluid loss already affects the brain and circulation, so keep the child warm and transport without delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1968,7 +1968,7 @@
         "Disinfect patient-contact surfaces before the next call"
       ],
       "correct": 3,
-      "explanation": "Decontamination of surfaces and equipment per protocol protects subsequent patients and crews.",
+      "explanation": "Germs survive on the cot, rails, handles, and monitor even when nothing is visible. Clean these surfaces with an approved disinfectant and let it stay wet for the time on the label.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -2379,7 +2379,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Pre-inflating the reservoir ensures high-concentration oxygen is available from the first breath.",
+      "explanation": "A full bag gives nearly pure oxygen from the first breath. Set 10 to 15 L/min; if the bag collapses during inhalation, raise the flow.",
       "module": "Airway",
       "options": [
         "Squeeze it flat to clear old gas",
@@ -2435,7 +2435,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Continuous positive pressure recruits fluid-filled alveoli and eases the effort of breathing.",
+      "explanation": "Constant pressure keeps alveoli open, pushes fluid back from them, and eases the work of breathing. The patient must be awake, breathing alone, and not have a very low blood pressure.",
       "module": "Airway",
       "options": [
         "It pulls fluid out by suction",
@@ -2779,7 +2779,7 @@
         "A patient who was able to walk to the ambulance unaided"
       ],
       "correct": 1,
-      "explanation": "Ejection and rollover are high-energy mechanisms associated with severe, possibly hidden injuries.",
+      "explanation": "A person thrown from a vehicle is far more likely to be killed or badly hurt than one who stays inside. Treat it as a high-risk mechanism even if the patient looks well.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-198"
     },
@@ -3017,7 +3017,7 @@
         "Respiratory distress with hypoxia"
       ],
       "correct": 3,
-      "explanation": "Rapid shallow breathing with low oxygen saturation indicates respiratory distress and hypoxia.",
+      "explanation": "A normal adult breathes 12 to 20 times a minute with a saturation of 94% or more. Fast shallow breaths with 88% mean too little oxygen: give it now and watch for tiring.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-215"
     },
@@ -3241,7 +3241,7 @@
         "Work of breathing and SpO2"
       ],
       "correct": 3,
-      "explanation": "Effectiveness is judged by breathing effort, oxygenation, mentation, and breath sounds together.",
+      "explanation": "Look at the whole patient: rate and effort, use of neck muscles, speech, color, mental status, and SpO2. Numbers alone can improve while the patient tires.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-231"
     },
@@ -3339,7 +3339,7 @@
         "Less than 30-60 seconds"
       ],
       "correct": 3,
-      "explanation": "START is a rapid sorting tool, ideally under a minute per patient.",
+      "explanation": "START checks walking, breathing, perfusion, and mental status, and allows only an opened airway and control of heavy bleeding. Longer care for one person costs others their chance.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-238"
     },
@@ -3437,7 +3437,7 @@
         "A patient with chronic back pain that is unchanged this week"
       ],
       "correct": 2,
-      "explanation": "Time-critical patients benefit from rapid transport while treating life threats en route.",
+      "explanation": "Bleeding inside the chest or abdomen can be stopped only in the operating room. Keep scene time to about 10 minutes and do the rest on the way.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-245"
     },
@@ -5123,7 +5123,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Anterior refers to the front of the body. Posterior is the back.",
+      "explanation": "Anterior is the front of the body and posterior the back. Dorsal is another word for the back or the top of the foot, and plantar is the sole.",
       "module": "Preparatory",
       "options": [
         "Dorsal",
@@ -8030,7 +8030,7 @@
         "Nasopharynx"
       ],
       "correct": 3,
-      "explanation": "The NPA travels through the nostril into the nasopharynx, bypassing the tongue.",
+      "explanation": "Behind the nostril lies the nasopharynx, and the tip of the airway ends in the oropharynx above the epiglottis. Avoid it when a fracture of the skull base is suspected.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9556,7 +9556,7 @@
         "No stimulation until the hospital has evaluated the baby"
       ],
       "correct": 2,
-      "explanation": "A vigorous meconium-stained newborn receives routine care; invasive suctioning is not indicated.",
+      "explanation": "A baby who cries, moves well, and has a heart rate above 100 is clearing the airway alone. Deep suction would only delay warmth and slow the heart.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9906,7 +9906,7 @@
         "Adequate circulation requiring no reassessment"
       ],
       "correct": 1,
-      "explanation": "Mottling with delayed refill and lethargy in an infant suggests inadequate perfusion.",
+      "explanation": "Mottling comes from vessels that narrow to save blood for the main organs. With slow refill and lethargy it means shock, even when blood pressure is still normal.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9990,7 +9990,7 @@
         "10-15 L/min"
       ],
       "correct": 3,
-      "explanation": "A nonrebreather generally requires 10-15 L/min so the reservoir bag stays inflated.",
+      "explanation": "A person in distress breathes in more than 6 L/min can supply. At 10 to 15 L/min the bag stays at least partly full, and the patient does not breathe room air or rebreathe gas.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10004,7 +10004,7 @@
         "Wheezing from narrowed lower airways"
       ],
       "correct": 3,
-      "explanation": "Wheezes are musical sounds from narrowed lower airways, commonly heard on exhalation.",
+      "explanation": "Air whistles through narrowed small airways, first when breathing out, as in asthma or COPD. Stridor is a harsh sound on breathing in from above, and crackles are wet popping sounds.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10144,7 +10144,7 @@
         "Overhydration from drinking too much water"
       ],
       "correct": 0,
-      "explanation": "Absent tears and urine, dry membranes, and sunken eyes indicate significant dehydration.",
+      "explanation": "No tears, a dry mouth, sunken eyes, and 10 hours without urine show a large loss of fluid. Being alert means that shock has not begun yet, but the child needs care in a hospital.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10242,7 +10242,7 @@
         "All three sides equally"
       ],
       "correct": 1,
-      "explanation": "Retractions show increased work of breathing, while appearance and circulation appear reassuring.",
+      "explanation": "The triangle has three sides: appearance, work of breathing, and circulation to the skin. She is alert and pink, so only the retractions are abnormal, which means respiratory distress.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11040,7 +11040,7 @@
         "Heat exhaustion"
       ],
       "correct": 1,
-      "explanation": "Cessation of shivering with worsening mental status signals progressing, more severe hypothermia.",
+      "explanation": "Below about 32°C (90°F) muscles stop shivering, and the brain slows. Handle the patient gently, since rough movement can start ventricular fibrillation; remove wet clothes and warm the trunk.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11180,7 +11180,7 @@
         "A substitute for the hospital's diagnostic tests"
       ],
       "correct": 0,
-      "explanation": "Primary assessment identifies and treats immediate life threats before detailed secondary assessment.",
+      "explanation": "It takes about a minute: general impression, responsiveness, airway, breathing, circulation, and the transport decision. Threats to life are treated as soon as they are found.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11194,7 +11194,7 @@
         "Pulmonary embolism"
       ],
       "correct": 3,
-      "explanation": "Recent prolonged travel, pleuritic pain, dyspnea, tachycardia, and hemoptysis suggest pulmonary embolism.",
+      "explanation": "Sitting for hours lets a clot form in a leg vein, and it can travel to the lung. Lungs often sound clear. Give oxygen, keep the patient still, and transport fast.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11558,7 +11558,7 @@
         "A nasal cannula with a sampling line"
       ],
       "correct": 3,
-      "explanation": "A sampling nasal cannula measures exhaled carbon dioxide in spontaneously breathing patients.",
+      "explanation": "The special cannula draws a small sample of each exhaled breath to the monitor. It shows a rising or lost waveform earlier than the pulse oximeter shows low oxygen.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11754,7 +11754,7 @@
         "The oxygen flow has been set too high"
       ],
       "correct": 1,
-      "explanation": "Colorimetric detectors turn yellow in the presence of exhaled carbon dioxide.",
+      "explanation": "Carbon dioxide forms a weak acid on the paper, and the color turns from purple to yellow. That supports a tube in the airway; in cardiac arrest little gas may arrive, so confirm with a waveform.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11880,7 +11880,7 @@
         "The law requires transport after any use of naloxone"
       ],
       "correct": 2,
-      "explanation": "Long-acting opioids such as methadone may outlast naloxone, leading to recurrent hypoventilation.",
+      "explanation": "Naloxone works for about 30 to 90 minutes, methadone for a day or more. When naloxone wears off, breathing can stop again, so watch closely and be ready to ventilate and repeat the dose.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11964,7 +11964,7 @@
         "Quality"
       ],
       "correct": 2,
-      "explanation": "Provocation/palliation asks what aggravates or relieves the symptom, including position and movement.",
+      "explanation": "Provocation covers what makes the pain worse or better: movement, position, pressure, breathing, or food. Quality is how it feels, and radiation is where it goes.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12146,7 +12146,7 @@
         "A position of comfort without oxygen"
       ],
       "correct": 1,
-      "explanation": "Respiratory failure means oxygenation or ventilation is inadequate and requires assisted ventilation.",
+      "explanation": "When breathing is too slow and shallow, oxygen from a mask does not reach the alveoli. Squeeze the bag once about every 6 seconds in an adult and look for chest rise.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12748,7 +12748,7 @@
         "Improved ventilation of the lung on that side"
       ],
       "correct": 0,
-      "explanation": "Paradoxical chest movement suggests multiple rib fractures creating a flail segment.",
+      "explanation": "Two or more neighboring ribs broken in two or more places form a loose segment that moves against the rest. The lung beneath is usually bruised, so watch oxygen and be ready to ventilate.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12790,7 +12790,7 @@
         "Fluid overload and dangerous electrolyte imbalance such as hyperkalemia"
       ],
       "correct": 3,
-      "explanation": "Missed dialysis can cause fluid overload and hyperkalemia, both potentially life-threatening.",
+      "explanation": "Without dialysis water and potassium stay in the body. Crackles show fluid in the lungs, and high potassium can stop the heart: give oxygen, sit the patient up, monitor the ECG, and transport fast.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12846,7 +12846,7 @@
         "Irritation of the peritoneum"
       ],
       "correct": 3,
-      "explanation": "Rigidity and guarding are concerning abdominal findings that raise transport priority.",
+      "explanation": "Blood, bowel contents, or infection irritates the lining of the abdomen, and the muscles tighten by themselves. Such a patient lies still and needs prompt transport to surgical care.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13084,7 +13084,7 @@
         "Precautions are never needed in a child"
       ],
       "correct": 2,
-      "explanation": "Down syndrome is associated with atlantoaxial instability, raising cervical injury risk.",
+      "explanation": "In Down syndrome the ligament between the first two neck vertebrae is often loose, so a small force can shift them and injure the cord. Limit neck movement even after a minor crash.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13482,7 +13482,7 @@
     {
       "id": "NREMT-963",
       "correct": 0,
-      "explanation": "The thoracic cavity contains the heart, lungs, great vessels, trachea, and esophagus.",
+      "explanation": "The chest holds the heart, lungs, great vessels, trachea, and esophagus. The liver, stomach, and spleen lie below the diaphragm, and the kidneys lie behind the abdominal cavity.",
       "module": "Preparatory",
       "options": [
         "Heart and lungs",
@@ -13664,7 +13664,7 @@
     {
       "id": "NREMT-976",
       "correct": 1,
-      "explanation": "Thyroid hormones influence metabolic rate, growth, and energy use throughout the body.",
+      "explanation": "Too much thyroid hormone speeds the body up: fast pulse, heat, weight loss, tremor. Too little slows it: cold skin, slow pulse, weight gain, sleepiness.",
       "module": "Preparatory",
       "options": [
         "Blood clotting",
@@ -13706,7 +13706,7 @@
     {
       "id": "NREMT-979",
       "correct": 0,
-      "explanation": "Cutaneous vasodilation, vasoconstriction, and sweating help the skin dissipate or conserve heat.",
+      "explanation": "When the body is hot, skin vessels widen and sweat evaporates; when it is cold, they narrow to keep heat inside. Large burns destroy this control, so burned patients cool quickly.",
       "module": "Preparatory",
       "options": [
         "Adjusting blood flow to its surface and producing sweat",
@@ -13776,7 +13776,7 @@
     {
       "id": "NREMT-984",
       "correct": 1,
-      "explanation": "Peri- means around; the pericardium is the sac surrounding the heart.",
+      "explanation": "Peri- means around, endo- means within, and epi- means upon. The pericardium is the sac around the heart; fluid that collects in it can cause tamponade.",
       "module": "Preparatory",
       "options": [
         "Inside the heart chambers",
@@ -13986,7 +13986,7 @@
     {
       "id": "NREMT-999",
       "correct": 0,
-      "explanation": "Never recapping and using a puncture-resistant sharps container greatly reduces needlestick injuries.",
+      "explanation": "Most injuries happen during recapping. Drop the needle or lancet, uncapped, straight into a rigid container within reach; never bend it or put it in the trash.",
       "module": "Preparatory",
       "options": [
         "Drop it into a sharps container without recapping",
@@ -14196,7 +14196,7 @@
     {
       "id": "NREMT-1014",
       "correct": 0,
-      "explanation": "Seesaw (paradoxical) breathing in a child signals severe distress and ineffective ventilation.",
+      "explanation": "When the diaphragm pulls hard against a blocked or stiff airway, the soft chest sinks while the belly rises. The child will soon tire, so support breathing and transport at once.",
       "module": "Airway",
       "options": [
         "Severe respiratory distress",
@@ -14266,7 +14266,7 @@
     {
       "id": "NREMT-1019",
       "correct": 1,
-      "explanation": "Pursed-lip breathing prolongs exhalation and maintains airway pressure, reducing air trapping.",
+      "explanation": "Breathing out against half-closed lips keeps pressure in the airways, so the small ones do not collapse and trapped air can leave. It also slows the breathing rate.",
       "module": "Airway",
       "options": [
         "Raising the oxygen level of inhaled air",
@@ -14644,7 +14644,7 @@
     {
       "id": "NREMT-1046",
       "correct": 1,
-      "explanation": "Methemoglobinemia impairs oxygen carrying and characteristically makes pulse oximetry plateau around 85%.",
+      "explanation": "Oxidized hemoglobin cannot carry oxygen, turns blood brown, and holds the oximeter near 85%. Carbon monoxide gives a falsely normal reading. The antidote is methylene blue in the hospital.",
       "module": "Airway",
       "options": [
         "Carbon monoxide poisoning",
@@ -15204,7 +15204,7 @@
     {
       "id": "NREMT-1086",
       "correct": 3,
-      "explanation": "Side-to-side comparison helps detect unilateral decreases or absence of breath sounds.",
+      "explanation": "Listen to one side and then to the same place on the other, front and back, on bare skin. A difference between sides points to pneumothorax, fluid, or a tube placed too deep.",
       "module": "Assessment",
       "options": [
         "Listen only over the sternum where sounds are loudest",
@@ -18410,7 +18410,7 @@
     {
       "id": "NREMT-1315",
       "correct": 0,
-      "explanation": "Closed-loop repeat-back confirms drug, dose, and route and prevents communication errors.",
+      "explanation": "Repeating the drug, dose, and route aloud lets the physician catch a mistake before it reaches the patient. If any part is unclear, ask again; never fill the gap by guessing.",
       "module": "Operations",
       "options": [
         "Repeat the order back and confirm it before administration",
@@ -18508,7 +18508,7 @@
     {
       "id": "NREMT-1322",
       "correct": 3,
-      "explanation": "Shoulder restraints prevent forward sliding during sudden deceleration or a crash.",
+      "explanation": "In a hard stop the body keeps moving forward. Leg and waist straps alone let the patient slide toward the driver, so shoulder straps are used on every trip.",
       "module": "Operations",
       "options": [
         "Shoulder straps are meant for comfort on long trips only",
@@ -18564,7 +18564,7 @@
     {
       "id": "NREMT-1326",
       "correct": 3,
-      "explanation": "Covering the patient protects against glass fragments and debris during extrication.",
+      "explanation": "Tempered glass breaks into hundreds of small pieces that can hit eyes and skin. Cover the patient with a heavy blanket, tell them what will happen, and protect your own eyes too.",
       "module": "Operations",
       "options": [
         "A sheet of paper laid over the face and neck",
@@ -18802,7 +18802,7 @@
     {
       "id": "NREMT-1343",
       "correct": 0,
-      "explanation": "The ICS safety officer monitors hazards and can stop unsafe operations.",
+      "explanation": "The safety officer watches hazards for the whole incident and may stop any dangerous action at once, without asking the section chiefs first.",
       "module": "Operations",
       "options": [
         "The safety officer",

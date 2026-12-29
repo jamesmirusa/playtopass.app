@@ -311,6 +311,7 @@ https://playtopass.app/questions/guillain-barr-syndrome-serial-vital-capacity-mo
 https://playtopass.app/questions/haemolysis-that-worsens-in-the-cold-with-agglutination-on/
 https://playtopass.app/questions/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
 https://playtopass.app/questions/he-grabbed-a-shirt-and-heard-a-pop/
+https://playtopass.app/questions/he-lies-with-one-hip-bent/
 https://playtopass.app/questions/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
 https://playtopass.app/questions/health-maintenance-iron-supplementation-1-mg-kg-day-for/
 https://playtopass.app/questions/heart-failure-from-valve-destruction-as-an-indication-for/
@@ -532,6 +533,7 @@ https://playtopass.app/questions/stopping-a-trial-early-at-an-interim-look-exagg
 https://playtopass.app/questions/substituting-a-trainee-for-the-named-surgeon-without-telling/
 https://playtopass.app/questions/succinylcholine-induced-hyperkalemia-after-a-major-burn/
 https://playtopass.app/questions/sudden-infant-death-syndrome-brainstem-serotonergic/
+https://playtopass.app/questions/sugar-tastes-of-nothing-after-ear-surgery/
 https://playtopass.app/questions/superior-vena-cava-syndrome-from-a-mediastinal-mass-without/
 https://playtopass.app/questions/supraspinatus-tear-empty-can-test-and-suprascapular-nerve/
 https://playtopass.app/questions/surface-antigen-negative-core-antibody-positive-and/
@@ -559,6 +561,7 @@ https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonis
 https://playtopass.app/questions/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/questions/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/questions/the-second-infection-is-worse-than-the-first/
+https://playtopass.app/questions/the-top-number-climbs-the-bottom-number-sinks/
 https://playtopass.app/questions/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/questions/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/questions/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
@@ -946,6 +949,7 @@ https://playtopass.app/ru/voprosy/guillain-barr-syndrome-serial-vital-capacity-m
 https://playtopass.app/ru/voprosy/haemolysis-that-worsens-in-the-cold-with-agglutination-on/
 https://playtopass.app/ru/voprosy/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
 https://playtopass.app/ru/voprosy/he-grabbed-a-shirt-and-heard-a-pop/
+https://playtopass.app/ru/voprosy/he-lies-with-one-hip-bent/
 https://playtopass.app/ru/voprosy/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
 https://playtopass.app/ru/voprosy/health-maintenance-iron-supplementation-1-mg-kg-day-for/
 https://playtopass.app/ru/voprosy/heart-failure-from-valve-destruction-as-an-indication-for/
@@ -1167,6 +1171,7 @@ https://playtopass.app/ru/voprosy/stopping-a-trial-early-at-an-interim-look-exag
 https://playtopass.app/ru/voprosy/substituting-a-trainee-for-the-named-surgeon-without-telling/
 https://playtopass.app/ru/voprosy/succinylcholine-induced-hyperkalemia-after-a-major-burn/
 https://playtopass.app/ru/voprosy/sudden-infant-death-syndrome-brainstem-serotonergic/
+https://playtopass.app/ru/voprosy/sugar-tastes-of-nothing-after-ear-surgery/
 https://playtopass.app/ru/voprosy/superior-vena-cava-syndrome-from-a-mediastinal-mass-without/
 https://playtopass.app/ru/voprosy/supraspinatus-tear-empty-can-test-and-suprascapular-nerve/
 https://playtopass.app/ru/voprosy/surface-antigen-negative-core-antibody-positive-and/
@@ -1216,6 +1221,7 @@ https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agoni
 https://playtopass.app/ru/voprosy/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/ru/voprosy/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/ru/voprosy/the-second-infection-is-worse-than-the-first/
+https://playtopass.app/ru/voprosy/the-top-number-climbs-the-bottom-number-sinks/
 https://playtopass.app/ru/voprosy/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/ru/voprosy/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/ru/voprosy/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
