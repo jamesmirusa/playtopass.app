@@ -2351,7 +2351,7 @@
     },
     {
       "correct": 3,
-      "explanation": "A nasal cannula provides low-flow oxygen, roughly 24-44% depending on flow and breathing pattern.",
+      "explanation": "A nasal cannula at 1 to 6 L/min raises inspired oxygen to about 24 to 44%, because room air mixes in with every breath. A nonrebreather mask is needed for much higher values.",
       "module": "Airway",
       "options": [
         "90-100%",
@@ -2393,7 +2393,7 @@
     },
     {
       "correct": 2,
-      "explanation": "A Venturi mask entrains air at fixed ratios to deliver a precise oxygen concentration.",
+      "explanation": "A Venturi mask mixes oxygen with a fixed share of room air through colored adapters, so the percentage stays constant. Cannula, simple mask and nonrebreather vary with the patient's breathing.",
       "module": "Airway",
       "options": [
         "Nonrebreather",
@@ -2477,7 +2477,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Children respond to severe hypoxia with bradycardia, an ominous pre-arrest sign requiring immediate oxygenation/ventilation.",
+      "explanation": "A child's heart slows when it lacks oxygen, and arrest may follow within minutes. Open the airway and ventilate with oxygen at once; do not mistake the slow pulse for calm or recovery.",
       "module": "Airway",
       "options": [
         "Severe hypoxia",
@@ -2617,7 +2617,7 @@
     },
     {
       "correct": 2,
-      "explanation": "A repeating waveform shows exhaled CO2 reaching the sensor, confirming ventilation of the lungs.",
+      "explanation": "A repeating waveform means carbon dioxide leaves the lungs with each breath, so air moves in and out. It does not measure oxygen saturation or blood pressure.",
       "module": "Airway",
       "options": [
         "The patient's blood pressure is adequate",
@@ -2835,7 +2835,7 @@
         "Check blood glucose before clearing the airway"
       ],
       "correct": 0,
-      "explanation": "Visible vomit must be suctioned to clear the airway before ventilation or adjunct placement.",
+      "explanation": "Vomit in the mouth would be pushed into the lungs by ventilation. Suction it first, then place an adjunct and ventilate, keeping the jaw thrust because of possible spinal injury.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-202"
     },
@@ -2849,7 +2849,7 @@
         "An isolated extremity injury"
       ],
       "correct": 2,
-      "explanation": "Weak rapid pulse, cool pale skin, and delayed refill are signs of inadequate perfusion.",
+      "explanation": "The body narrows skin vessels and speeds up the heart to protect vital organs. Weak rapid pulse, cool pale skin and slow refill together suggest shock, not a reaction to cold alone.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-203"
     },
@@ -2961,7 +2961,7 @@
         "Skin becomes warm, pink and dry"
       ],
       "correct": 0,
-      "explanation": "A declining level of responsiveness suggests worsening neurologic status and is a critical change.",
+      "explanation": "A patient who answered a voice and now responds only to pain is getting worse. This drop may mean rising pressure in the skull and calls for airway care and rapid transport.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-211"
     },
@@ -3003,7 +3003,7 @@
         "The patient's height and body weight"
       ],
       "correct": 1,
-      "explanation": "Blood pressure must be interpreted with the full clinical picture, including perfusion and symptoms.",
+      "explanation": "Neither number alone tells whether the organs receive enough blood. Read systolic and diastolic values together with skin, pulse, capillary refill and mental status, and compare repeated measurements.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-214"
     },
@@ -3171,7 +3171,7 @@
         "A carotid pulse that is regular and strong"
       ],
       "correct": 2,
-      "explanation": "Tracheal deviation with distress can indicate a tension pneumothorax or other serious chest injury.",
+      "explanation": "The trachea moves away from the side where pressure builds up in the chest. With respiratory distress this is a late sign of tension pneumothorax; flat veins when supine suggest blood loss.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-226"
     },
@@ -3555,7 +3555,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Single-rescuer adult CPR uses 30 compressions to 2 ventilations, at 100-120 compressions per minute.",
+      "explanation": "One rescuer gives 30 compressions and then 2 breaths for an adult, at 100 to 120 per minute. The 15 to 2 ratio is for two rescuers with a child or infant.",
       "module": "Medical",
       "options": [
         "30 compressions to 2 ventilations",
@@ -3597,7 +3597,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Defibrillation is indicated for ventricular fibrillation and pulseless ventricular tachycardia, not asystole or PEA.",
+      "explanation": "In both rhythms the heart has electrical activity but pumps no blood, and a shock can reset it. Asystole and PEA do not respond to a shock and need compressions.",
       "module": "Medical",
       "options": [
         "Sinus bradycardia and first-degree atrioventricular block",
@@ -4031,7 +4031,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Early recognition, supportive care, rapid transport, and prenotification help hospitals begin time-sensitive sepsis treatment.",
+      "explanation": "Sepsis can turn into shock within hours. Recognize infection with fast breathing, confusion or low pressure, give oxygen as needed, transport promptly and alert the hospital so that treatment starts early.",
       "module": "Medical",
       "options": [
         "Cooling with ice before transport is started",
@@ -5011,7 +5011,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Touching or treating a patient without consent, when consent is required, may constitute battery.",
+      "explanation": "Touching or treating a competent adult who has refused is battery, even when the care would help. Explain the risks, document the refusal and leave the choice with the patient.",
       "module": "Preparatory",
       "options": [
         "Negligence per se",
@@ -5151,7 +5151,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Inferior means below or toward the feet; the chin is inferior to the forehead.",
+      "explanation": "Inferior means closer to the feet, and superior means closer to the head. The chin lies below the forehead, so it is inferior to it.",
       "module": "Preparatory",
       "options": [
         "Lateral",
@@ -5263,7 +5263,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Plain, concise language and clear transmission reduce misunderstanding between field crews, dispatch, and hospitals.",
+      "explanation": "Short, plain sentences are understood the first time, even by crews from another service. Codes, shouting and long messages cause errors and keep the channel busy for others.",
       "module": "Preparatory",
       "options": [
         "Transmitting long narratives without pausing",
@@ -5333,7 +5333,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Patient advocacy means protecting the patient's interests, rights, and dignity within the EMS encounter.",
+      "explanation": "An advocate speaks for a patient who is too frightened or ill to do it. You make sure that the choices are explained and that the person is treated with respect.",
       "module": "Preparatory",
       "options": [
         "Abandonment",
@@ -5347,7 +5347,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Needlestick exposures require immediate washing, prompt reporting, risk assessment, and follow-up testing/prophylaxis as indicated.",
+      "explanation": "Wash with soap and water at once and report without delay, because preventive medicine works best within hours. Do not squeeze the site, use bleach or wait until the next day.",
       "module": "Preparatory",
       "options": [
         "Squeeze the site and soak it in diluted bleach",
@@ -5375,7 +5375,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Sleep, exercise, nutrition, and healthy support strategies improve resilience and reduce cumulative stress effects.",
+      "explanation": "Sleep, movement and good food keep mood and concentration stable over years of shift work. Alcohol harms sleep, and silence about hard calls lets stress build up.",
       "module": "Preparatory",
       "options": [
         "Regular sleep, exercise, and balanced nutrition",
@@ -6195,7 +6195,7 @@
         "Separate the baby from the mother for a long examination"
       ],
       "correct": 2,
-      "explanation": "Vigorous newborns need warmth, drying, stimulation, and ongoing assessment. Avoid unnecessary suctioning or separation.",
+      "explanation": "A crying, pink newborn is breathing well and needs warmth most. Dry the skin, place the baby on the mother's chest, cover both and keep watching; no suctioning is needed.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-442"
     },
@@ -7498,7 +7498,7 @@
         "From rupture of membranes until contractions become regular"
       ],
       "correct": 1,
-      "explanation": "The second stage begins at complete dilation and ends with birth of the infant.",
+      "explanation": "The second stage runs from full dilation of the cervix to the birth of the child. The first stage is dilation, and the third ends with delivery of the placenta.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8058,7 +8058,7 @@
         "Ventilate with oxygen, give naloxone per protocol, and transport"
       ],
       "correct": 3,
-      "explanation": "Opioid exposure with hypoventilation requires airway and ventilatory support, naloxone per protocol, and transport.",
+      "explanation": "Fentanyl slows breathing, and a child can die from lack of oxygen before the drug wears off. Ventilate first, remove the patch from the skin, give naloxone per protocol and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8282,7 +8282,7 @@
         "It makes the next blood pressure readings falsely low"
       ],
       "correct": 1,
-      "explanation": "In suspected placenta previa, vaginal examination can disrupt the placenta and trigger life-threatening bleeding.",
+      "explanation": "If the placenta lies over the cervix, a finger can tear it and cause massive bleeding. Look at the bleeding from outside only, give oxygen if needed and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8478,7 +8478,7 @@
         "Save the passed tissue, treat for shock, and transport"
       ],
       "correct": 3,
-      "explanation": "Possible miscarriage with shock signs requires transport; passed tissue should be saved for examination.",
+      "explanation": "Cramps, clots and tissue at 11 weeks suggest a miscarriage, and a pale skin with a rapid pulse suggests shock. Bring the tissue so that the hospital can examine it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8730,7 +8730,7 @@
         "Region and radiation"
       ],
       "correct": 2,
-      "explanation": "Severity is tracked over time to judge whether symptoms are improving, worsening, or unchanged.",
+      "explanation": "The number from 0 to 10 measures severity. Asking again after treatment shows whether it helped; quality, onset and radiation are separate parts of the pain history.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8968,7 +8968,7 @@
         "Hypothermia improves oxygen delivery to tissues"
       ],
       "correct": 0,
-      "explanation": "Newborns lose heat rapidly, and cold stress worsens breathing, heart rate, and blood sugar.",
+      "explanation": "A wet newborn loses heat within minutes and burns oxygen and sugar to stay warm. Cold can cause pauses in breathing, a slow heart and low blood sugar.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9122,7 +9122,7 @@
         "Within the normal range for this age"
       ],
       "correct": 3,
-      "explanation": "School-age children normally have faster resting pulses than adults; around 70–110/min is commonly expected.",
+      "explanation": "A school-age child at rest usually has a pulse of about 70 to 110 per minute, so 92 is normal. Children's hearts beat faster than those of adults.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9164,7 +9164,7 @@
         "Count the breaths for 30 seconds and double them"
       ],
       "correct": 2,
-      "explanation": "Umbilical cord pulsation at its base or chest auscultation gives the newborn heart rate.",
+      "explanation": "The pulse at the base of the umbilical cord or a stethoscope on the chest gives a quick, dependable count. The wrist pulse of a newborn is too weak to trust.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9178,7 +9178,7 @@
         "The staging area manager"
       ],
       "correct": 2,
-      "explanation": "The triage officer oversees initial sorting, tagging, and movement of patients to treatment areas.",
+      "explanation": "The triage officer sorts and tags every patient and sends each to the right area. Staging holds waiting vehicles, logistics brings supplies, and the information officer speaks to the press.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9206,7 +9206,7 @@
         "Toward the nasal septum"
       ],
       "correct": 3,
-      "explanation": "Lubrication and directing the bevel toward the septum reduce nasal trauma during NPA insertion.",
+      "explanation": "The septum is flat and has fewer folds than the side wall. A lubricated tube with its bevel toward the septum slides along the nasal floor with less bleeding.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9416,7 +9416,7 @@
         "Pulse oximeters measure blood pressure instead"
       ],
       "correct": 0,
-      "explanation": "Carbon monoxide can make standard SpO2 appear normal, so history and symptoms remain essential.",
+      "explanation": "A standard pulse oximeter cannot tell hemoglobin with carbon monoxide from hemoglobin with oxygen. Trust the story of the running car and the symptoms, and give high-flow oxygen.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9710,7 +9710,7 @@
         "Excessive oxygen in the blood"
       ],
       "correct": 0,
-      "explanation": "Cyanosis of lips and nail beds is a skin sign associated with inadequate oxygenation.",
+      "explanation": "Blue lips and nail beds appear when much hemoglobin in the blood carries no oxygen. In a patient who is struggling to breathe, give oxygen and be ready to ventilate.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10046,7 +10046,7 @@
         "6 months to 5 years"
       ],
       "correct": 3,
-      "explanation": "Simple febrile seizures most often occur between 6 months and 5 years of age.",
+      "explanation": "Simple febrile seizures occur mostly between 6 months and 5 years, when a rising temperature irritates the young brain. A seizure with fever outside this age needs a search for another cause.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10060,7 +10060,7 @@
         "It lists hazards, health effects and first-aid measures"
       ],
       "correct": 3,
-      "explanation": "An SDS details a chemical's identity, hazards, exposure effects, protective equipment, and first-aid guidance.",
+      "explanation": "A Safety Data Sheet describes one product: what it does to the body, which protection is needed and what first aid to give. Isolation distances are found in the Emergency Response Guidebook.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10368,7 +10368,7 @@
         "Study of"
       ],
       "correct": 0,
-      "explanation": "-itis means inflammation, while -ectomy means surgical removal. Appendicitis is inflammation of the appendix.",
+      "explanation": "The ending -itis means inflammation, as in appendicitis or bronchitis. The ending -ectomy means removal, -megaly means enlargement, and -logy means the study of something.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10494,7 +10494,7 @@
         "Skipping reassessment until hospital arrival"
       ],
       "correct": 2,
-      "explanation": "Multisystem trauma with altered consciousness requires a rapid secondary assessment and high transport priority.",
+      "explanation": "An ejected, unresponsive patient may have hidden injuries anywhere. A quick check from head to toe finds the dangerous ones while the crew prepares to leave; details can wait for the hospital.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10928,7 +10928,7 @@
         "A normal viral rash; no precautions are needed for the crew"
       ],
       "correct": 0,
-      "explanation": "Fever with a petechial/purpuric rash and bulging fontanelle suggests serious infection such as meningitis.",
+      "explanation": "Purple spots that do not fade under pressure, with fever and a bulging fontanelle, suggest meningococcal disease. It kills within hours and spreads by droplets, so protect the crew and hurry.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10942,7 +10942,7 @@
         "It prevents the patient from starting to shiver"
       ],
       "correct": 0,
-      "explanation": "The hypothermic heart is irritable; rough handling and upright posture can precipitate ventricular fibrillation.",
+      "explanation": "A very cold heart is irritable, and a jolt can start ventricular fibrillation. Move him slowly and level, remove wet clothes, insulate him and check the pulse for longer than usual.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10984,7 +10984,7 @@
         "The abdomen, with pertinent history and symptoms"
       ],
       "correct": 3,
-      "explanation": "A stable, responsive medical patient with a localized complaint receives a focused secondary assessment.",
+      "explanation": "He is awake, stable and points to one place, so examine the abdomen and ask about onset, vomiting, fever and past illness. A full trauma survey would not help here.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11460,7 +11460,7 @@
         "Hyperventilation caused by anxiety"
       ],
       "correct": 2,
-      "explanation": "Supplemental oxygen can keep saturation normal while inadequate ventilation allows carbon dioxide to rise.",
+      "explanation": "Extra oxygen keeps the saturation high even when too little air moves. The rising carbon dioxide shows that breathing is failing, so assist ventilation instead of trusting the 99%.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11572,7 +11572,7 @@
         "SAMPLE history complete"
       ],
       "correct": 1,
-      "explanation": "A&O ×4 means the patient correctly identifies person, place, time, and event or situation.",
+      "explanation": "The four questions are person, place, time and event. When all four are answered correctly, write alert and oriented times four; AVPU and GCS are separate scales.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11726,7 +11726,7 @@
         "Rest at this altitude with cold packs on the chest"
       ],
       "correct": 0,
-      "explanation": "High-altitude pulmonary edema is life-threatening; immediate descent and oxygen are the definitive field treatments.",
+      "explanation": "Fluid is filling the lungs because of the thin air, and confusion suggests swelling of the brain. Going down is the treatment, and oxygen buys time during the descent.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11852,7 +11852,7 @@
         "A leaking mask seal"
       ],
       "correct": 2,
-      "explanation": "Slow, shallow breathing retains carbon dioxide, raising EtCO2 above the normal 35-45 mmHg range.",
+      "explanation": "Slow breathing leaves carbon dioxide in the body, so the value rises above the normal 35 to 45 mmHg. Fast breathing or poor blood flow to the lungs would lower it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11908,7 +11908,7 @@
         "Beta blockers cool the skin by increasing the amount of sweat"
       ],
       "correct": 2,
-      "explanation": "Aging plus diuretics and beta blockers impair thermoregulation and fluid balance during heat exposure.",
+      "explanation": "A diuretic takes away water, a beta blocker keeps the heart from speeding up, and age weakens thirst and sweating. Together they make it hard to lose heat, so cool the patient early.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12006,7 +12006,7 @@
         "Last known well time, symptoms, and anticoagulant use, on the way to a stroke center"
       ],
       "correct": 3,
-      "explanation": "Stroke care is time-critical, and last known well plus anticoagulant use guide hospital treatment.",
+      "explanation": "The hospital decides about clot-dissolving drugs by the time last known well and by blood thinners. Report both with the signs on the way, so that the scan and the team are ready.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12048,7 +12048,7 @@
         "Limp, with gasping breaths several seconds apart"
       ],
       "correct": 0,
-      "explanation": "In distress the patient is still compensating: alert, breathing fast, and using accessory muscles.",
+      "explanation": "In distress the patient is awake and works hard: fast breathing, short phrases. Drowsiness, slow or gasping breaths and a falling heart rate show failure, and then you must ventilate.",
       "source": "Play to Pass NREMT Prep"
     },
     {

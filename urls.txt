@@ -128,6 +128,7 @@ https://playtopass.app/questions/a-small-girl-without-a-thumb-who-bruises/
 https://playtopass.app/questions/a-small-groin-lump-that-does-not-hurt/
 https://playtopass.app/questions/a-small-newborn-with-clenched-fists-and-curved-soles/
 https://playtopass.app/questions/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
+https://playtopass.app/questions/a-small-triangle-with-an-expensive-mistake/
 https://playtopass.app/questions/a-smoker-who-attacks-the-study-and-cites-a-grandfather-who/
 https://playtopass.app/questions/a-smoker-with-bronchitis-booked-for-an-operation-high-in-the/
 https://playtopass.app/questions/a-smoothly-enlarged-gland-pressing-on-the-urethra-and-a/
@@ -196,6 +197,7 @@ https://playtopass.app/questions/antipsychotic-induced-akathisia-recognize-it-an
 https://playtopass.app/questions/aspiration-lung-abscess-with-an-air-fluid-level-a-prolonged/
 https://playtopass.app/questions/aspiration-while-supine-the-superior-segment-of-the-right/
 https://playtopass.app/questions/aspirin-exacerbated-respiratory-disease-cox-inhibition/
+https://playtopass.app/questions/asthma-with-brown-plugs/
 https://playtopass.app/questions/asymptomatic-early-stage-chronic-lymphocytic-leukemia/
 https://playtopass.app/questions/ataxia-telangiectasia-atm-defect-in-dna-double-strand-break/
 https://playtopass.app/questions/atopic-dermatitis-a-loss-of-function-filaggrin-variant/
@@ -530,6 +532,7 @@ https://playtopass.app/questions/slipped-capital-femoral-epiphysis-in-an-obese-a
 https://playtopass.app/questions/small-potentials-appear-first-large-ones-join-as-force-rises/
 https://playtopass.app/questions/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/questions/spots-on-the-palms-and-a-refused-bottle/
+https://playtopass.app/questions/stable-but-still-leaking/
 https://playtopass.app/questions/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/questions/starting-allopurinol-in-a-patient-of-han-chinese-descent/
 https://playtopass.app/questions/starving-a-mycobacterium-of-its-fuel/
@@ -565,6 +568,8 @@ https://playtopass.app/questions/testicular-choriocarcinoma-markedly-elevated-hc
 https://playtopass.app/questions/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/questions/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/questions/the-clock-that-runs-two-years-late/
+https://playtopass.app/questions/the-crossbar-and-the-spreading-swelling/
 https://playtopass.app/questions/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/questions/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/questions/the-second-infection-is-worse-than-the-first/
@@ -614,6 +619,7 @@ https://playtopass.app/questions/tuberous-sclerosis-complex-tsc1-tsc2-loss-relea
 https://playtopass.app/questions/tumor-lysis-syndrome-rasburicase-mechanism-and-g6pd/
 https://playtopass.app/questions/turner-syndrome-primary-amenorrhea-from-accelerated-oocyte/
 https://playtopass.app/questions/twice-on-the-way-to-the-bathroom/
+https://playtopass.app/questions/two-circles-that-never-meet/
 https://playtopass.app/questions/two-hours-of-paralysis-after-a-drug-meant-to-last-8-minutes/
 https://playtopass.app/questions/two-hundred-forty-b-cell-clones-each-secreting-one-of-two/
 https://playtopass.app/questions/two-screening-tests-in-a-row-and-what-happens-to-the/
@@ -778,6 +784,7 @@ https://playtopass.app/ru/voprosy/a-small-girl-without-a-thumb-who-bruises/
 https://playtopass.app/ru/voprosy/a-small-groin-lump-that-does-not-hurt/
 https://playtopass.app/ru/voprosy/a-small-newborn-with-clenched-fists-and-curved-soles/
 https://playtopass.app/ru/voprosy/a-small-nodule-on-ct-in-a-man-whose-hormone-excess-is/
+https://playtopass.app/ru/voprosy/a-small-triangle-with-an-expensive-mistake/
 https://playtopass.app/ru/voprosy/a-smoker-who-attacks-the-study-and-cites-a-grandfather-who/
 https://playtopass.app/ru/voprosy/a-smoker-with-bronchitis-booked-for-an-operation-high-in-the/
 https://playtopass.app/ru/voprosy/a-smoothly-enlarged-gland-pressing-on-the-urethra-and-a/
@@ -846,6 +853,7 @@ https://playtopass.app/ru/voprosy/antipsychotic-induced-akathisia-recognize-it-a
 https://playtopass.app/ru/voprosy/aspiration-lung-abscess-with-an-air-fluid-level-a-prolonged/
 https://playtopass.app/ru/voprosy/aspiration-while-supine-the-superior-segment-of-the-right/
 https://playtopass.app/ru/voprosy/aspirin-exacerbated-respiratory-disease-cox-inhibition/
+https://playtopass.app/ru/voprosy/asthma-with-brown-plugs/
 https://playtopass.app/ru/voprosy/asymptomatic-early-stage-chronic-lymphocytic-leukemia/
 https://playtopass.app/ru/voprosy/ataxia-telangiectasia-atm-defect-in-dna-double-strand-break/
 https://playtopass.app/ru/voprosy/atopic-dermatitis-a-loss-of-function-filaggrin-variant/
@@ -1180,6 +1188,7 @@ https://playtopass.app/ru/voprosy/slipped-capital-femoral-epiphysis-in-an-obese-
 https://playtopass.app/ru/voprosy/small-potentials-appear-first-large-ones-join-as-force-rises/
 https://playtopass.app/ru/voprosy/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/ru/voprosy/spots-on-the-palms-and-a-refused-bottle/
+https://playtopass.app/ru/voprosy/stable-but-still-leaking/
 https://playtopass.app/ru/voprosy/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/ru/voprosy/starting-allopurinol-in-a-patient-of-han-chinese-descent/
 https://playtopass.app/ru/voprosy/starving-a-mycobacterium-of-its-fuel/
@@ -1237,6 +1246,8 @@ https://playtopass.app/ru/voprosy/testicular-choriocarcinoma-markedly-elevated-h
 https://playtopass.app/ru/voprosy/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/ru/voprosy/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/ru/voprosy/the-clock-that-runs-two-years-late/
+https://playtopass.app/ru/voprosy/the-crossbar-and-the-spreading-swelling/
 https://playtopass.app/ru/voprosy/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/ru/voprosy/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/ru/voprosy/the-second-infection-is-worse-than-the-first/
@@ -1264,6 +1275,7 @@ https://playtopass.app/ru/voprosy/tuberous-sclerosis-complex-tsc1-tsc2-loss-rele
 https://playtopass.app/ru/voprosy/tumor-lysis-syndrome-rasburicase-mechanism-and-g6pd/
 https://playtopass.app/ru/voprosy/turner-syndrome-primary-amenorrhea-from-accelerated-oocyte/
 https://playtopass.app/ru/voprosy/twice-on-the-way-to-the-bathroom/
+https://playtopass.app/ru/voprosy/two-circles-that-never-meet/
 https://playtopass.app/ru/voprosy/two-hours-of-paralysis-after-a-drug-meant-to-last-8-minutes/
 https://playtopass.app/ru/voprosy/two-hundred-forty-b-cell-clones-each-secreting-one-of-two/
 https://playtopass.app/ru/voprosy/two-screening-tests-in-a-row-and-what-happens-to-the/
