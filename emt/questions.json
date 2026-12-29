@@ -92,7 +92,7 @@
         "The advice of senior coworkers"
       ],
       "correct": 1,
-      "explanation": "EMTs practice under state rules and physician medical direction.",
+      "explanation": "State law sets what an EMT may do, and the medical director gives the protocols and orders. Neither the family nor a senior coworker can widen it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -134,7 +134,7 @@
         "2 minutes"
       ],
       "correct": 1,
-      "explanation": "Limit suctioning to about 15 seconds to avoid hypoxia.",
+      "explanation": "Suction removes oxygen as well as fluid, so an adult attempt lasts no more than about 15 seconds, and only while you withdraw the catheter. Give oxygen between attempts. Children need shorter times.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -162,7 +162,7 @@
         "Cyanosis worsening"
       ],
       "correct": 0,
-      "explanation": "Visible chest rise shows air is entering the lungs.",
+      "explanation": "The chest should rise gently with each breath, and color and pulse should improve. A swelling abdomen or no rise means a poor seal, a wrong head position, or too much force.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -176,7 +176,7 @@
         "Is talking normally with the crew"
       ],
       "correct": 1,
-      "explanation": "OPA is for unresponsive patients without a gag reflex.",
+      "explanation": "The device holds the tongue off the back of the throat. In a patient with a gag reflex it causes vomiting and aspiration. If there is any gag, remove it and think of a nasal airway.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -232,7 +232,7 @@
         "Assessment"
       ],
       "correct": 1,
-      "explanation": "Signs/symptoms, Allergies, Medications, Past history, Last oral intake, Events.",
+      "explanation": "A is allergies to medicines, food, latex, and insect stings. Ask before any drug is given, and look for a medical alert bracelet.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -260,7 +260,7 @@
         "Hour"
       ],
       "correct": 2,
-      "explanation": "Unstable patients need reassessment about every 5 minutes.",
+      "explanation": "An unstable patient can worsen within minutes, so vital signs and treatment are checked at least every 5 minutes. For a stable patient every 15 minutes is enough.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -302,7 +302,7 @@
         "Jaundice"
       ],
       "correct": 1,
-      "explanation": "Low glucose often causes clammy skin and altered mentation.",
+      "explanation": "Low glucose starves the brain and releases epinephrine: confusion, shaking, fast pulse, pale and sweaty skin. Hot, dry skin suggests heat stroke or very high glucose.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -344,7 +344,7 @@
         "Croup or epiglottitis"
       ],
       "correct": 0,
-      "explanation": "Obstructive airway disease causes wheeze and prolonged exhalation.",
+      "explanation": "Narrow lower airways trap air: breathing out is long and whistles, and neck muscles help. Croup and epiglottitis give stridor on breathing in, and a pneumothorax gives weak sounds on one side.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -400,7 +400,7 @@
         "A moist trauma pad"
       ],
       "correct": 1,
-      "explanation": "Seal open chest wounds to prevent air entry.",
+      "explanation": "A dressing that does not let air through (vented, or taped on three sides) stops air from being sucked into the chest. Gauze lets air pass. If breathing worsens, lift the seal to let trapped air out.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -414,7 +414,7 @@
         "Place a traction splint on the painful side"
       ],
       "correct": 1,
-      "explanation": "Pelvic bleeding can be fatal; stabilize and transport rapidly.",
+      "explanation": "A broken pelvis can hide liters of blood. A binder at the level of the hips closes the space. Rocking the pelvis or rolling the patient again loosens clots, and a traction splint pulls against the broken ring.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -470,7 +470,7 @@
         "Wheezing after exercise"
       ],
       "correct": 0,
-      "explanation": "Croup causes barking cough and inspiratory stridor.",
+      "explanation": "Croup swells the area below the vocal cords: a seal-like barking cough, hoarse voice, and stridor on breathing in. Drooling with a tripod position suggests epiglottitis, and a silent chest suggests very severe asthma.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -484,7 +484,7 @@
         "Prone with head turned"
       ],
       "correct": 1,
-      "explanation": "Left tilt improves venous return in late pregnancy.",
+      "explanation": "In the second half of pregnancy the uterus presses on the large vein when she lies flat, and less blood returns to the heart. Tilting her to the left, or moving the uterus by hand, relieves it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -512,7 +512,7 @@
         "Force supine"
       ],
       "correct": 1,
-      "explanation": "Possible epiglottitis; avoid agitating or instrumenting the airway.",
+      "explanation": "This picture fits epiglottitis. Crying or an instrument in the throat may close the airway completely, so leave the child in the position of comfort, give oxygen gently, and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -540,7 +540,7 @@
         "Close to moving traffic"
       ],
       "correct": 1,
-      "explanation": "LZ must be flat, clear of hazards and secured.",
+      "explanation": "The zone should be flat, firm, about 100 by 100 feet, free of wires and loose objects, and guarded so that no one walks in. Slopes, dust, and power lines bring helicopters down.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -554,7 +554,7 @@
         "Document billing"
       ],
       "correct": 1,
-      "explanation": "Command structure and triage organize scarce resources.",
+      "explanation": "Without a leader and triage, helpers treat whoever is loudest and block each other. The first crew sizes up, reports, takes command, and starts sorting patients.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -568,7 +568,7 @@
         "Delay transport"
       ],
       "correct": 1,
-      "explanation": "Never give a drug the patient is allergic to.",
+      "explanation": "Aspirin may cause severe swelling or bronchospasm in an allergic patient. Withhold it, write down the reason, tell medical control, and go on with the other care without delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -582,7 +582,7 @@
         "The scene is outside in the rain"
       ],
       "correct": 1,
-      "explanation": "HazMat exposure requires decontamination before transport when possible.",
+      "explanation": "A person exposed to a hazardous substance can carry it to the crew, ambulance, and hospital. Remove it before transport, in the warm zone, by trained and protected staff.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -610,7 +610,7 @@
         "Completing more paperwork"
       ],
       "correct": 1,
-      "explanation": "QI reviews care to find system improvements.",
+      "explanation": "Quality improvement looks at records and results to find weak points in the system and fix them. It is not a search for someone to punish.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -652,7 +652,7 @@
         "Sleep apnea"
       ],
       "correct": 1,
-      "explanation": "NRB delivers high-concentration oxygen at 10–15 L/min.",
+      "explanation": "A nonrebreather mask with a full bag at 10 to 15 L/min gives a high oxygen concentration to a patient who breathes adequately. If breathing is too weak, use a bag-valve mask instead.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -666,7 +666,7 @@
         "Allergy"
       ],
       "correct": 1,
-      "explanation": "Unequal pupils can signal increased intracranial pressure.",
+      "explanation": "A new wide, slow pupil on one side after a head injury can mean that swelling presses on the third cranial nerve. Some healthy people have slightly unequal pupils, but both react to light.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -694,7 +694,7 @@
         "An albuterol inhaler treatment"
       ],
       "correct": 1,
-      "explanation": "Combining nitrates with PDE5 inhibitors can cause severe hypotension.",
+      "explanation": "Both widen vessels through the same messenger, so blood pressure may collapse. Ask about sildenafil or vardenafil in the past 24 hours and tadalafil in the past 48 hours.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -792,7 +792,7 @@
         "Asthma attack"
       ],
       "correct": 1,
-      "explanation": "Kussmaul breathing and fruity odor fit DKA.",
+      "explanation": "Without insulin the body burns fat and makes acids; deep rapid breaths blow off carbon dioxide, and acetone smells fruity. Low glucose starts fast with cool, clammy skin and normal breathing.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -820,7 +820,7 @@
         "1"
       ],
       "correct": 2,
-      "explanation": "Eye: spontaneous 4, voice 3, pain 2, none 1.",
+      "explanation": "Eye opening scores 4 when spontaneous, 3 to voice, 2 to pain, and 1 when there is none.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -848,7 +848,7 @@
         "A tight pressure bandage"
       ],
       "correct": 1,
-      "explanation": "Keep organs moist and covered; never replace them.",
+      "explanation": "Exposed bowel dries and dies quickly. Cover it with a moist sterile dressing and then an occlusive layer, keep it warm, and never push it back in. A dry towel sticks, and cold or pressure harms it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1030,7 +1030,7 @@
         "Shivering with pale skin and slow pulse"
       ],
       "correct": 1,
-      "explanation": "Heat stroke is a life threat needing rapid cooling/transport.",
+      "explanation": "Confusion, seizure, or coma with a very hot body means that the brain is failing: cool at once. In heat exhaustion the skin is moist and the mind is clear, and heat cramps affect only muscles.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1100,7 +1100,7 @@
         "Scrub, then wrap in dry cotton"
       ],
       "correct": 1,
-      "explanation": "Preserve part cool and moist, transport with patient.",
+      "explanation": "Wrap the part in moist sterile gauze, seal it in a bag, and keep the bag cool on ice water. Direct contact with ice freezes the tissue, and warm water or scrubbing destroys it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1184,7 +1184,7 @@
         "Early pneumonia with fever"
       ],
       "correct": 0,
-      "explanation": "CO binds hemoglobin and fools pulse oximeters.",
+      "explanation": "The sensor cannot tell carbon monoxide on hemoglobin from oxygen, so it may read 98% in a poisoned patient. Trust the history (fire, heater, several people ill) and give high-flow oxygen.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1450,7 +1450,7 @@
         "Signs, allergies, medications, past history, and last meal"
       ],
       "correct": 2,
-      "explanation": "OPQRST explores onset, provocation/palliation, quality, radiation, severity, and time.",
+      "explanation": "OPQRST describes one complaint in depth. Allergies, medicines, and past history belong to SAMPLE, and airway, breathing, and circulation belong to the primary assessment.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -2947,7 +2947,7 @@
         "9"
       ],
       "correct": 2,
-      "explanation": "2 + 2 + 3 = 7.",
+      "explanation": "Add eye opening 2, sounds 2, and abnormal flexion 3: the total is 7. A score of 8 or less warns that the patient may not protect the airway.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-210"
     },
@@ -2975,7 +2975,7 @@
         "Within normal adult ranges"
       ],
       "correct": 3,
-      "explanation": "These are normal resting adult vital signs.",
+      "explanation": "Adults at rest have a pulse of 60 to 100, 12 to 20 breaths a minute, and a systolic pressure of about 90 to 120 or slightly more. All three values fit.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-212"
     },
@@ -3031,7 +3031,7 @@
         "Ask the patient to count"
       ],
       "correct": 0,
-      "explanation": "Longer counting improves accuracy, especially with irregular patterns.",
+      "explanation": "Irregular breathing has pauses and bursts, so a short count can be far off. Watch the chest for 30 to 60 seconds, best without telling the patient.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-216"
     },
@@ -3045,7 +3045,7 @@
         "120-160 beats per minute"
       ],
       "correct": 3,
-      "explanation": "Newborns normally have heart rates around 120-160 per minute.",
+      "explanation": "A newborn's heart beats about 120 to 160 times a minute at rest. Below 100 calls for ventilation, and below 60 in spite of effective ventilation calls for compressions.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-217"
     },
@@ -3073,7 +3073,7 @@
         "Sleep patterns"
       ],
       "correct": 2,
-      "explanation": "S in SAMPLE is signs and symptoms.",
+      "explanation": "S is signs and symptoms: what you see and what the patient feels. The other letters are allergies, medications, past history, last oral intake, and events before the call.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-219"
     },
@@ -3101,7 +3101,7 @@
         "Radiation"
       ],
       "correct": 0,
-      "explanation": "Onset covers when symptoms began and their duration/course.",
+      "explanation": "Onset covers when and how the pain began and what the patient was doing. Provocation is what changes it, quality is what it feels like, and radiation is where it spreads.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-221"
     },
@@ -3115,7 +3115,7 @@
         "Radiation"
       ],
       "correct": 3,
-      "explanation": "Radiation asks whether pain spreads to another area.",
+      "explanation": "Radiation asks where the pain travels. Pain that moves to the jaw, arm, or back can point to the heart or the aorta. Severity is the 0 to 10 score.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-222"
     },
@@ -3199,7 +3199,7 @@
         "Broken ribs"
       ],
       "correct": 3,
-      "explanation": "Crepitus can result from rib fractures or subcutaneous emphysema.",
+      "explanation": "Grating under the hand comes from broken rib ends; a fine crackle like bubble wrap is air under the skin from an injured lung. Either one means a serious chest injury.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-228"
     },
@@ -3367,7 +3367,7 @@
         "No need for assessment"
       ],
       "correct": 2,
-      "explanation": "Major intrusion indicates high energy transfer to occupants.",
+      "explanation": "Deep damage to the cabin (more than 12 inches at an occupant's place) means that much energy reached the people inside. Suspect hidden injuries and consider a trauma center even if they feel well.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-240"
     },
@@ -3381,7 +3381,7 @@
         "Rapid deceleration alone, without contact"
       ],
       "correct": 1,
-      "explanation": "Pedestrian collisions can involve multiple impacts, each causing injury.",
+      "explanation": "A pedestrian is hit by the bumper, thrown on the hood or windshield, and then strikes the ground, sometimes to be run over. Look for injuries from every one of these impacts.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-241"
     },
@@ -5165,7 +5165,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Prone is face down. Supine is face up.",
+      "explanation": "Prone is face down, supine is face up. Fowler is sitting with the head raised, and Trendelenburg is supine with the head lower than the feet.",
       "module": "Preparatory",
       "options": [
         "Supine",
@@ -5277,7 +5277,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Bilateral means involving both sides of the body.",
+      "explanation": "Bilateral means both sides. Unilateral is one side, ipsilateral is the same side as another finding, and contralateral is the opposite side.",
       "module": "Preparatory",
       "options": [
         "Contralateral",
@@ -11656,7 +11656,7 @@
         "A disconnected oxygen cylinder"
       ],
       "correct": 0,
-      "explanation": "The shark-fin waveform reflects slow, obstructed exhalation from bronchospasm.",
+      "explanation": "In bronchospasm air leaves some parts of the lung late, so carbon dioxide rises slowly and the corner of the wave is lost. A normal wave is almost square, and in cardiac arrest it is low.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12398,7 +12398,7 @@
         "Preoxygenate, then suction briefly while withdrawing the catheter"
       ],
       "correct": 3,
-      "explanation": "Tracheostomy suctioning should be brief, with preoxygenation and monitoring.",
+      "explanation": "Give oxygen first, pass the catheter without suction to the set depth, then suction while you withdraw it, no more than 10 to 15 seconds. Long suction lowers oxygen and slows the heart.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -18606,7 +18606,7 @@
     {
       "id": "NREMT-1329",
       "correct": 2,
-      "explanation": "Lockout/tagout prevents accidental restart of machinery during rescue.",
+      "explanation": "A machine that is only switched off may start again or release stored energy. The power source is locked and tagged, and one person guards it, before anyone reaches in.",
       "module": "Operations",
       "options": [
         "The farmer is able to wiggle his own arm free",
@@ -18844,7 +18844,7 @@
     {
       "id": "NREMT-1346",
       "correct": 3,
-      "explanation": "Finance/administration handles cost tracking, timekeeping, and procurement documentation.",
+      "explanation": "Finance/administration counts costs, hours, contracts, and claims. Planning gathers information, logistics brings supplies, and operations does the work on the scene.",
       "module": "Operations",
       "options": [
         "Planning and intelligence",
@@ -20014,7 +20014,7 @@
         "Alert"
       ],
       "correct": 2,
-      "explanation": "No response to any stimulus is unresponsive.",
+      "explanation": "A means alert, V responds to voice, P responds to pain, and U is unresponsive. An unresponsive patient needs an airway check at once.",
       "source": "Play to Pass NREMT Prep"
     },
     {

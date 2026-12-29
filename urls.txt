@@ -281,6 +281,7 @@ https://playtopass.app/questions/exogenous-anabolic-steroids-negative-feedback-s
 https://playtopass.app/questions/facial-numbness-proptosis-and-a-black-crust-on-the-palate-in/
 https://playtopass.app/questions/family-demands-continued-life-sustaining-treatment-the-team/
 https://playtopass.app/questions/fanconi-syndrome-from-tenofovir-generalized-proximal-tubule/
+https://playtopass.app/questions/fast-shallow-breaths-with-a-normal-oxygen-level/
 https://playtopass.app/questions/feet-that-burn-and-one-aspirin-that-helps/
 https://playtopass.app/questions/feet-that-leave-a-full-print/
 https://playtopass.app/questions/fever-and-a-spreading-rash-4-weeks-after-an-antiepileptic/
@@ -322,6 +323,7 @@ https://playtopass.app/questions/hereditary-spherocytosis-defects-of-spectrin-an
 https://playtopass.app/questions/heritable-pulmonary-arterial-hypertension-inactivating-bmpr2/
 https://playtopass.app/questions/high-altitude-acclimatization-acetazolamide-induces/
 https://playtopass.app/questions/high-risk-febrile-neutropenia-after-aml-induction-empiric-iv/
+https://playtopass.app/questions/his-chest-still-rises/
 https://playtopass.app/questions/hiv-infection-offer-one-time-opt-out-testing-to-all/
 https://playtopass.app/questions/horseshoe-kidney-fused-lower-poles-are-trapped-beneath-the/
 https://playtopass.app/questions/human-monocytic-ehrlichiosis-after-a-lone-star-tick-bite/
@@ -624,6 +626,7 @@ https://playtopass.app/questions/when-inherited-thrombophilia-testing-gives-a-re
 https://playtopass.app/questions/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/questions/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
 https://playtopass.app/questions/white-ridges-that-a-spatula-cannot-scrape/
+https://playtopass.app/questions/who-should-ask-the-parents/
 https://playtopass.app/questions/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
 https://playtopass.app/questions/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/questions/why-several-unrelated-glands-are-attacked-in-one-young/
@@ -907,6 +910,7 @@ https://playtopass.app/ru/voprosy/exogenous-anabolic-steroids-negative-feedback-
 https://playtopass.app/ru/voprosy/facial-numbness-proptosis-and-a-black-crust-on-the-palate-in/
 https://playtopass.app/ru/voprosy/family-demands-continued-life-sustaining-treatment-the-team/
 https://playtopass.app/ru/voprosy/fanconi-syndrome-from-tenofovir-generalized-proximal-tubule/
+https://playtopass.app/ru/voprosy/fast-shallow-breaths-with-a-normal-oxygen-level/
 https://playtopass.app/ru/voprosy/feet-that-burn-and-one-aspirin-that-helps/
 https://playtopass.app/ru/voprosy/feet-that-leave-a-full-print/
 https://playtopass.app/ru/voprosy/fever-and-a-spreading-rash-4-weeks-after-an-antiepileptic/
@@ -948,6 +952,7 @@ https://playtopass.app/ru/voprosy/hereditary-spherocytosis-defects-of-spectrin-a
 https://playtopass.app/ru/voprosy/heritable-pulmonary-arterial-hypertension-inactivating-bmpr2/
 https://playtopass.app/ru/voprosy/high-altitude-acclimatization-acetazolamide-induces/
 https://playtopass.app/ru/voprosy/high-risk-febrile-neutropenia-after-aml-induction-empiric-iv/
+https://playtopass.app/ru/voprosy/his-chest-still-rises/
 https://playtopass.app/ru/voprosy/hiv-infection-offer-one-time-opt-out-testing-to-all/
 https://playtopass.app/ru/voprosy/horseshoe-kidney-fused-lower-poles-are-trapped-beneath-the/
 https://playtopass.app/ru/voprosy/human-monocytic-ehrlichiosis-after-a-lone-star-tick-bite/
@@ -1250,6 +1255,7 @@ https://playtopass.app/ru/voprosy/when-inherited-thrombophilia-testing-gives-a-r
 https://playtopass.app/ru/voprosy/which-layer-of-the-wall-suffers-first-when-the-heart-beats/
 https://playtopass.app/ru/voprosy/whipple-disease-tropheryma-whipplei-with-pas-positive-acid/
 https://playtopass.app/ru/voprosy/white-ridges-that-a-spatula-cannot-scrape/
+https://playtopass.app/ru/voprosy/who-should-ask-the-parents/
 https://playtopass.app/ru/voprosy/why-2400-kcal-a-day-through-a-feeding-tube-does-not-stop-the/
 https://playtopass.app/ru/voprosy/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/ru/voprosy/why-several-unrelated-glands-are-attacked-in-one-young/
