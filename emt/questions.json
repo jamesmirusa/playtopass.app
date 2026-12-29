@@ -1296,7 +1296,7 @@
         "To record care for continuity and as a legal record"
       ],
       "correct": 3,
-      "explanation": "The report communicates findings and treatment, supports continuity, quality review, and serves as a legal record.",
+      "explanation": "The hospital learns from it what was found and given, and years later it shows in court what happened. Billing and statistics use it too, but they come second.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1394,7 +1394,7 @@
         "Sighing deeply once every few minutes"
       ],
       "correct": 2,
-      "explanation": "Accessory muscle use, fragmented speech, and altered mentation indicate respiratory distress/failure and inadequate oxygenation or ventilation.",
+      "explanation": "When a person must breathe after every few words, too little air is moving. The other findings are normal: 16 breaths a minute, 97% saturation and an occasional sigh.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1408,7 +1408,7 @@
         "Nonrebreather mask at 15 L/min"
       ],
       "correct": 3,
-      "explanation": "Significant hypoxia with distress warrants high-flow oxygen via nonrebreather, then titration per protocol to target saturation.",
+      "explanation": "He is short of oxygen and breathing on his own, so give a high concentration by mask with the bag filled. Later lower the flow to reach the target saturation.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1688,7 +1688,7 @@
         "Protect the airway and transport rapidly"
       ],
       "correct": 3,
-      "explanation": "Signs of serious head injury need airway/oxygenation, perfusion support, and rapid transport to appropriate trauma care.",
+      "explanation": "Rising pressure inside the skull squeezes the brain, and only a surgeon can relieve it. Keep the airway clear, prevent low oxygen and low pressure, and go to a trauma center.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1702,7 +1702,7 @@
         "Pressure bandage wrapped tightly around the whole chest"
       ],
       "correct": 0,
-      "explanation": "An open chest wound needs an occlusive (preferably vented) dressing and close monitoring for tension physiology.",
+      "explanation": "The vent lets air escape when he breathes out but not enter when he breathes in. If breathing worsens, lift the dressing for a moment, because pressure may be building.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1926,7 +1926,7 @@
         "A patient who asks for a faster trip than by road"
       ],
       "correct": 0,
-      "explanation": "Air medical transport is for time-critical patients where it meaningfully shortens time to appropriate definitive care.",
+      "explanation": "A helicopter helps when injuries are severe and the road to the right hospital is long. In cardiac arrest CPR in the cabin is hard, and the nearest hospital is better.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -2099,7 +2099,7 @@
     },
     {
       "correct": 1,
-      "explanation": "NPA length is estimated from nostril tip to earlobe; diameter should fit the nostril without blanching.",
+      "explanation": "Measured this way, the tip ends just behind the tongue. A tube that is too long may enter the esophagus, and one that is too short does not hold the tongue away.",
       "module": "Airway",
       "options": [
         "Corner of mouth to earlobe",
@@ -2113,7 +2113,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Forcing an NPA causes bleeding and tissue injury; try the opposite nostril or a smaller adjunct.",
+      "explanation": "The inner nose bleeds easily, and force can tear it or push the tube where it does not belong. The other side is often wider; if both resist, choose another way.",
       "module": "Airway",
       "options": [
         "Push harder until it passes the block",
@@ -2155,7 +2155,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Apply suction on withdrawal, rotating the catheter, to clear secretions while limiting hypoxia and tissue trauma.",
+      "explanation": "Suction on the way in would remove oxygen before the catheter reaches the fluid. Turn it on while you pull back, no longer than 10 to 15 seconds in an adult.",
       "module": "Airway",
       "options": [
         "While inserting the catheter",
@@ -2295,7 +2295,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Infants and children with a pulse but inadequate breathing are ventilated about 20-30 times per minute.",
+      "explanation": "That gives 20 to 30 breaths a minute for a child with a pulse. An adult needs one breath about every 6 seconds; watch that the chest rises each time.",
       "module": "Airway",
       "options": [
         "1 breath every 5 to 6 seconds",
@@ -2589,7 +2589,7 @@
     },
     {
       "correct": 0,
-      "explanation": "An effective cough indicates partial obstruction with good air exchange; encourage coughing and monitor for deterioration.",
+      "explanation": "A strong cough moves more air than anything you can do and may bring the peanut out. Step in only when the cough becomes weak or silent or the skin turns blue.",
       "module": "Airway",
       "options": [
         "Encourage coughing, monitor closely, and transport",
@@ -2673,7 +2673,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Oxygen is titrated to need; a comfortable patient saturating 97% does not require routine supplemental oxygen.",
+      "explanation": "Too much oxygen can narrow the arteries of the heart, so it is given only for a real need: saturation below target, shortness of breath, shock or heart failure.",
       "module": "Airway",
       "options": [
         "Apply a nonrebreather mask at 15 L/min routinely",
@@ -2695,7 +2695,7 @@
         "Fluid in the alveoli, as in pulmonary edema"
       ],
       "correct": 3,
-      "explanation": "Crackles reflect fluid in alveoli and small airways; orthopnea with crackles is classic for pulmonary edema.",
+      "explanation": "Small air sacs filled with fluid pop open with each breath and make the fine sound. When he lies flat, more blood returns to the lungs, so he prefers to sit up.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-192"
     },
@@ -2821,7 +2821,7 @@
         "A patient with noisy, gurgling respirations and decreased responsiveness"
       ],
       "correct": 3,
-      "explanation": "Gurgling indicates an airway threat from fluid or secretions with decreased responsiveness, requiring immediate airway management.",
+      "explanation": "Gurgling means fluid in the airway, and a drowsy person cannot clear it alone. Suction comes before everything else; the ankle, the cut and the nausea can wait.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-201"
     },
@@ -2919,7 +2919,7 @@
         "Has normal function after a brief faint"
       ],
       "correct": 2,
-      "explanation": "A GCS of 8 or less reflects severe neurologic impairment and high risk of airway compromise.",
+      "explanation": "At this level the person neither opens the eyes nor follows commands, so the tongue can fall back and vomit can enter the lungs. Open the airway and assist breathing.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-208"
     },
@@ -2989,7 +2989,7 @@
         "Warm and pink skin on the trunk"
       ],
       "correct": 2,
-      "explanation": "Bradycardia in an infant, especially with poor perfusion and lethargy, is ominous and often reflects hypoxia.",
+      "explanation": "An infant's pulse should be well over 100. When it falls and the child is limp, oxygen is lacking and arrest is near: ventilate at once, and begin compressions if it is under 60.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-213"
     },
@@ -3793,7 +3793,7 @@
     },
     {
       "correct": 0,
-      "explanation": "DKA causes hyperglycemia, dehydration, Kussmaul respirations to compensate for acidosis, abdominal symptoms, and ketone breath odor.",
+      "explanation": "Without insulin the body burns fat and makes acids. Deep, fast breathing blows acid off, and acetone gives the fruity smell. It develops over days, unlike low blood sugar.",
       "module": "Medical",
       "options": [
         "High glucose, deep rapid breathing and fruity breath",
@@ -4927,7 +4927,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Procedures likely to generate splashes call for gloves plus mask and eye protection under standard precautions.",
+      "explanation": "Vomit and saliva can carry germs into the eyes, nose and mouth. Put on a mask and eye shield before suctioning, because a splash comes without warning.",
       "module": "Preparatory",
       "options": [
         "A gown and shoe covers",
@@ -5067,7 +5067,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Online medical direction is real-time physician guidance for a particular patient, usually by radio or phone.",
+      "explanation": "You speak directly with a physician about this one patient, so it is online direction. Standing orders and protocols written beforehand are the offline kind.",
       "module": "Preparatory",
       "options": [
         "Quality assurance",
@@ -5137,7 +5137,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Medial means closer to the midline of the body; the nose is medial to the ears.",
+      "explanation": "Medial means nearer the line that divides the body into left and right halves, and the nose lies on that line. The ears lie away from it, which is lateral.",
       "module": "Preparatory",
       "options": [
         "Inferior",
@@ -5305,7 +5305,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Corrections should be made transparently by addendum per policy, preserving the original record and audit trail.",
+      "explanation": "The first version must stay readable, so that everyone sees what was changed, when and by whom. Deleting or hiding an entry looks like fraud and can end a career.",
       "module": "Preparatory",
       "options": [
         "Delete the report and write a complete new one",
@@ -5529,7 +5529,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Certification attests to meeting educational/competency standards, while licensure is legal permission from the state to practice.",
+      "explanation": "Passing the exam proves that you know and can do the work. The state then gives the legal right to practice there, and moving to another state usually means applying again.",
       "module": "Preparatory",
       "options": [
         "Certification shows competence; licensure is permission from the state",
@@ -13944,7 +13944,7 @@
     {
       "id": "NREMT-996",
       "correct": 1,
-      "explanation": "Plain language is understood across agencies and jurisdictions, reducing errors during mutual-aid and multi-agency operations.",
+      "explanation": "Ten-codes differ from town to town, so another agency may misread them. Plain words mean the same to every crew, which matters most when several services work together.",
       "module": "Preparatory",
       "options": [
         "Makes transmissions longer and more detailed",
@@ -14070,7 +14070,7 @@
     {
       "id": "NREMT-1005",
       "correct": 2,
-      "explanation": "The vocal cords lie within the larynx and surround the glottic opening into the trachea.",
+      "explanation": "The larynx, or voice box, holds the vocal cords, and the gap between them is the glottis. Below it the trachea begins and divides farther down at the carina.",
       "module": "Airway",
       "options": [
         "Oropharynx",
@@ -14154,7 +14154,7 @@
     {
       "id": "NREMT-1011",
       "correct": 1,
-      "explanation": "Carotid and aortic bodies sense low arterial oxygen and signal the brainstem to increase ventilation.",
+      "explanation": "These sensors sit at the fork of the carotid arteries and at the aortic arch. When oxygen in the blood falls, they signal the brainstem to breathe faster and deeper.",
       "module": "Airway",
       "options": [
         "Walls of the small alveoli",
@@ -14308,7 +14308,7 @@
     {
       "id": "NREMT-1022",
       "correct": 3,
-      "explanation": "Croup causes subglottic swelling with a barking cough and stridor, typically at night in toddlers.",
+      "explanation": "Swelling below the vocal cords narrows a small child's airway and gives the barking sound at night. In epiglottitis the child drools, looks very ill and hardly coughs.",
       "module": "Airway",
       "options": [
         "Epiglottitis",
@@ -14420,7 +14420,7 @@
     {
       "id": "NREMT-1030",
       "correct": 2,
-      "explanation": "The regulator steps down high cylinder pressure, while the flowmeter adjusts the delivered flow rate.",
+      "explanation": "Gas leaves the cylinder at a pressure far too high to breathe. The regulator brings it down to a safe level, and the flowmeter then sets liters per minute.",
       "module": "Airway",
       "options": [
         "The regulator sets liters per minute; the flowmeter stores oxygen",
@@ -14490,7 +14490,7 @@
     {
       "id": "NREMT-1035",
       "correct": 3,
-      "explanation": "A spacer holds the aerosol so the patient can inhale it effectively without precise coordination.",
+      "explanation": "The chamber holds the cloud of medicine, so the patient can breathe it in slowly afterward. More drug reaches the lungs and less sticks to the mouth and throat.",
       "module": "Airway",
       "options": [
         "Warming the medication before it reaches the lungs",
@@ -14854,7 +14854,7 @@
     {
       "id": "NREMT-1061",
       "correct": 1,
-      "explanation": "Suctioning can stimulate the vagus nerve and cause bradycardia; stop, oxygenate, and reassess before continuing.",
+      "explanation": "The catheter irritates the vagus nerve and also removes air, and both slow the heart. Take it out, ventilate with oxygen and check the pulse before trying again.",
       "module": "Airway",
       "options": [
         "Suction longer to finish clearing the airway",
@@ -14924,7 +14924,7 @@
     {
       "id": "NREMT-1066",
       "correct": 3,
-      "explanation": "Placard information obtained from a safe distance helps identify the hazard without exposing the crew.",
+      "explanation": "The four-digit number and the color of the placard name the danger without anyone going near. Stay uphill and upwind, and let trained hazmat teams handle the leak.",
       "module": "Assessment",
       "options": [
         "Walk close enough to smell the vapor and identify the chemical",
@@ -15064,7 +15064,7 @@
     {
       "id": "NREMT-1076",
       "correct": 1,
-      "explanation": "Dry mucous membranes and poor skin turgor are classic assessment signs of dehydration in children.",
+      "explanation": "A pinched fold that stays up, a dry mouth, few tears and fewer wet diapers all point to lost fluid. Check pulse and capillary refill, since shock may follow.",
       "module": "Assessment",
       "options": [
         "Fluid overload",
@@ -15092,7 +15092,7 @@
     {
       "id": "NREMT-1078",
       "correct": 3,
-      "explanation": "Arm position at heart level avoids falsely high or low readings caused by hydrostatic pressure.",
+      "explanation": "If the arm hangs down, the weight of the blood column makes the reading too high; if it is raised, too low. Support it so the cuff lies level with the heart.",
       "module": "Assessment",
       "options": [
         "Hanging below the level of the stretcher",
@@ -15246,7 +15246,7 @@
     {
       "id": "NREMT-1089",
       "correct": 2,
-      "explanation": "Left shoulder-tip pain with LUQ trauma can indicate splenic injury and diaphragmatic irritation from blood.",
+      "explanation": "Blood under the diaphragm irritates a nerve that also serves the shoulder, so pain is felt there. The spleen bleeds heavily; treat for shock and transport quickly.",
       "module": "Assessment",
       "options": [
         "A dislocated shoulder",
@@ -15708,7 +15708,7 @@
     {
       "id": "NREMT-1122",
       "correct": 3,
-      "explanation": "Pregnancy, including ectopic pregnancy, must be considered in abdominal pain with dizziness in this population.",
+      "explanation": "A missed period may mean pregnancy, and a pregnancy in the tube can rupture and bleed inside. Dizziness with belly pain is treated as bleeding until proven otherwise.",
       "module": "Assessment",
       "options": [
         "Date of her last eye examination",
@@ -16962,7 +16962,7 @@
         "A normal withdrawal reflex"
       ],
       "correct": 0,
-      "explanation": "Decorticate flexion reflects severe cerebral injury. Support airway and oxygenation, avoid hypotension, and transport rapidly.",
+      "explanation": "Arms bent toward the core with straight legs mean damage above the brainstem. When the arms straighten and turn inward instead, it is called decerebrate and is even worse.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -17228,7 +17228,7 @@
         "The popliteal artery may be injured"
       ],
       "correct": 3,
-      "explanation": "Knee dislocation carries high risk of popliteal artery injury. Immobilize, reassess perfusion, and transport rapidly.",
+      "explanation": "A dislocated knee can slip back by itself, but the artery behind it may be torn or blocked. Without blood the leg can be lost within hours, so transport at once.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -17340,7 +17340,7 @@
         "Cover with ointment without washing"
       ],
       "correct": 0,
-      "explanation": "Alkaline burns penetrate deeply and need prolonged irrigation. Do not attempt chemical neutralization on skin.",
+      "explanation": "Alkali turns fat into soap and keeps sinking into the tissue, so flush for at least 20 minutes and on the way. Vinegar would create heat and add a second burn.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -18396,7 +18396,7 @@
     {
       "id": "NREMT-1314",
       "correct": 3,
-      "explanation": "A repeater receives a weak signal and retransmits it at higher power, extending radio coverage.",
+      "explanation": "The device sits high or in the vehicle, picks up a weak signal and sends it out again with more power. A portable radio alone reaches only a short distance.",
       "module": "Operations",
       "options": [
         "A scanner",
@@ -18424,7 +18424,7 @@
     {
       "id": "NREMT-1316",
       "correct": 1,
-      "explanation": "Objective documentation of assessment, informed refusal discussion, capacity, and witnesses protects the patient and crew.",
+      "explanation": "The record should show what you found, that he understood the dangers of staying and that he could decide for himself. Add advice given, signatures and a witness.",
       "module": "Operations",
       "options": [
         "A note that the patient was difficult and rude",
@@ -18466,7 +18466,7 @@
     {
       "id": "NREMT-1319",
       "correct": 0,
-      "explanation": "Wet pavement and higher speeds increase stopping distance, so a larger following gap is required.",
+      "explanation": "On wet pavement tires grip less, and an ambulance is heavy, so it needs far more road to stop. Drivers ahead may also brake suddenly when they hear the siren.",
       "module": "Operations",
       "options": [
         "Increase it to allow more stopping distance",
@@ -18480,7 +18480,7 @@
     {
       "id": "NREMT-1320",
       "correct": 1,
-      "explanation": "Unknown flood depth can stall or sweep a vehicle; ambulances must not enter flooded roadways.",
+      "explanation": "About two feet of moving water can carry away most vehicles, and the road below may be gone. Turn around, choose another way and report the closed road to dispatch.",
       "module": "Operations",
       "options": [
         "Drive through slowly with all emergency lights on",
@@ -18522,7 +18522,7 @@
     {
       "id": "NREMT-1323",
       "correct": 0,
-      "explanation": "Children must ride in an approved pediatric restraint system, never held in arms during transport.",
+      "explanation": "In a crash no adult can hold a child, whose weight seems to multiply many times. Use a seat or harness made for the child's size and fasten it to the cot.",
       "module": "Operations",
       "options": [
         "In a pediatric restraint secured to the cot",
@@ -18620,7 +18620,7 @@
     {
       "id": "NREMT-1330",
       "correct": 3,
-      "explanation": "Elevator rescue requires trained personnel and proper controls; forcing doors creates fall and crushing hazards.",
+      "explanation": "The car can move without warning, and people who climb out may fall into the shaft. Talk with them, ask about health problems and let trained technicians open it.",
       "module": "Operations",
       "options": [
         "Force the doors open with a long pry bar",
@@ -18718,7 +18718,7 @@
     {
       "id": "NREMT-1337",
       "correct": 2,
-      "explanation": "Responders keep distance and limit radio transmissions near suspected explosive devices according to bomb-squad protocol.",
+      "explanation": "A radio wave can act like the signal that sets off the charge, and phones can too. Move back to the distance given by the bomb squad before you transmit.",
       "module": "Operations",
       "options": [
         "Radios drain the battery of the device",
@@ -19012,7 +19012,7 @@
     {
       "id": "NREMT-1358",
       "correct": 3,
-      "explanation": "Without a valid, verifiable DNR, resuscitation is started and medical control is contacted per protocol.",
+      "explanation": "A DNR counts only when you can see a valid form or bracelet. Start CPR, since lost minutes cannot be regained, and let the physician on the line decide about stopping.",
       "module": "Operations",
       "options": [
         "Withhold CPR on the word of the family alone",

@@ -47,6 +47,7 @@ https://playtopass.app/questions/a-boy-of-9-who-can-bear-weight-after-a-fall-but
 https://playtopass.app/questions/a-boy-taken-for-a-girl-s-syndrome/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-boy-whose-repeat-is-30-units-longer-than-his-father-s/
+https://playtopass.app/questions/a-brake-on-the-appetite-is-lost/
 https://playtopass.app/questions/a-calm-bladder-without-a-dry-mouth/
 https://playtopass.app/questions/a-candidate-for-an-amyloid-lowering-infusion-who-takes-an/
 https://playtopass.app/questions/a-capillary-blood-lead-of-6-2-micrograms-per-deciliter-at-12/
@@ -213,6 +214,7 @@ https://playtopass.app/questions/basal-cell-carcinoma-hedgehog-pathway-and-smoot
 https://playtopass.app/questions/before-and-after-blood-pressures-analysed-as-if-they-came/
 https://playtopass.app/questions/biliary-atresia-in-a-6-week-old-with-conjugated/
 https://playtopass.app/questions/biotin-deficiency-from-raw-egg-whites-avidin-impaired/
+https://playtopass.app/questions/black-smoke-in-the-eye/
 https://playtopass.app/questions/bleeding-from-the-stomach-with-a-healthy-liver/
 https://playtopass.app/questions/blisters-wherever-a-newborn-is-handled-healing-with-scars/
 https://playtopass.app/questions/blood-gas-partition-coefficient-determines-how-fast-the/
@@ -285,6 +287,7 @@ https://playtopass.app/questions/enterobiasis-confirmed-by-perianal-tape-test-si
 https://playtopass.app/questions/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
 https://playtopass.app/questions/erythromycin-speeds-gastric-emptying-in-diabetic/
 https://playtopass.app/questions/estimated-fetal-weight-below-the-tenth-percentile-flow/
+https://playtopass.app/questions/every-april-the-first-sun-leaves-a-rash/
 https://playtopass.app/questions/everything-goes-into-the-mouth-nothing-causes-fear/
 https://playtopass.app/questions/exaggerated-adenosine-response-during-vasodilator-stress/
 https://playtopass.app/questions/exogenous-anabolic-steroids-negative-feedback-suppresses-lh/
@@ -406,6 +409,7 @@ https://playtopass.app/questions/moles-on-the-skin-a-shadow-in-the-pancreas/
 https://playtopass.app/questions/molluscum-contagiosum-in-a-child-firm-dome-shaped/
 https://playtopass.app/questions/motivational-interviewing-in-the-contemplation-stage-an-open/
 https://playtopass.app/questions/mucus-that-stretches-9-cm-on-day-13-and-is-thick-and-scant/
+https://playtopass.app/questions/mulberries-in-the-monocyte/
 https://playtopass.app/questions/multiple-myeloma-with-hypercalcemia-kidney-injury-anemia-and/
 https://playtopass.app/questions/myasthenia-gravis-autoantibodies-against-postsynaptic/
 https://playtopass.app/questions/myasthenic-crisis-elective-intubation-for-falling-vital/
@@ -434,6 +438,7 @@ https://playtopass.app/questions/number-needed-to-treat-the-reciprocal-of-the-ab
 https://playtopass.app/questions/obstructing-ureteral-stone-with-infection-urgent/
 https://playtopass.app/questions/occupational-percutaneous-exposure-to-a-viremic-source-start/
 https://playtopass.app/questions/olanzapine-weight-gain-and-metabolic-syndrome-h1-and-5-ht2c/
+https://playtopass.app/questions/on-the-supermarket-floor/
 https://playtopass.app/questions/one-clinical-phenotype-arising-from-mutations-at-different/
 https://playtopass.app/questions/one-ring-one-target-half-of-the-bacteria/
 https://playtopass.app/questions/operant-conditioning-a-parent-who-gives-candy-to-stop-a/
@@ -575,6 +580,7 @@ https://playtopass.app/questions/testicular-choriocarcinoma-markedly-elevated-hc
 https://playtopass.app/questions/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/questions/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/questions/the-ankle-she-scratches-in-her-sleep/
 https://playtopass.app/questions/the-antibody-blocks-the-door-the-engine-runs-on/
 https://playtopass.app/questions/the-clock-that-runs-two-years-late/
 https://playtopass.app/questions/the-crossbar-and-the-spreading-swelling/
@@ -669,6 +675,7 @@ https://playtopass.app/questions/why-nitrogen-loss-falls-to-a-third-between-the-
 https://playtopass.app/questions/why-several-unrelated-glands-are-attacked-in-one-young/
 https://playtopass.app/questions/why-the-cold-stays-in-the-nose/
 https://playtopass.app/questions/why-the-top-of-an-upright-lung-is-ventilated-but-barely/
+https://playtopass.app/questions/without-protein-the-kidney-cannot-save-water/
 https://playtopass.app/questions/worms-that-lose-their-way/
 https://playtopass.app/ru/
 https://playtopass.app/ru/gajdy/
@@ -714,6 +721,7 @@ https://playtopass.app/ru/voprosy/a-boy-of-9-who-can-bear-weight-after-a-fall-bu
 https://playtopass.app/ru/voprosy/a-boy-taken-for-a-girl-s-syndrome/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-boy-whose-repeat-is-30-units-longer-than-his-father-s/
+https://playtopass.app/ru/voprosy/a-brake-on-the-appetite-is-lost/
 https://playtopass.app/ru/voprosy/a-calm-bladder-without-a-dry-mouth/
 https://playtopass.app/ru/voprosy/a-candidate-for-an-amyloid-lowering-infusion-who-takes-an/
 https://playtopass.app/ru/voprosy/a-capillary-blood-lead-of-6-2-micrograms-per-deciliter-at-12/
@@ -880,6 +888,7 @@ https://playtopass.app/ru/voprosy/basal-cell-carcinoma-hedgehog-pathway-and-smoo
 https://playtopass.app/ru/voprosy/before-and-after-blood-pressures-analysed-as-if-they-came/
 https://playtopass.app/ru/voprosy/biliary-atresia-in-a-6-week-old-with-conjugated/
 https://playtopass.app/ru/voprosy/biotin-deficiency-from-raw-egg-whites-avidin-impaired/
+https://playtopass.app/ru/voprosy/black-smoke-in-the-eye/
 https://playtopass.app/ru/voprosy/bleeding-from-the-stomach-with-a-healthy-liver/
 https://playtopass.app/ru/voprosy/blisters-wherever-a-newborn-is-handled-healing-with-scars/
 https://playtopass.app/ru/voprosy/blood-gas-partition-coefficient-determines-how-fast-the/
@@ -952,6 +961,7 @@ https://playtopass.app/ru/voprosy/enterobiasis-confirmed-by-perianal-tape-test-s
 https://playtopass.app/ru/voprosy/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
 https://playtopass.app/ru/voprosy/erythromycin-speeds-gastric-emptying-in-diabetic/
 https://playtopass.app/ru/voprosy/estimated-fetal-weight-below-the-tenth-percentile-flow/
+https://playtopass.app/ru/voprosy/every-april-the-first-sun-leaves-a-rash/
 https://playtopass.app/ru/voprosy/everything-goes-into-the-mouth-nothing-causes-fear/
 https://playtopass.app/ru/voprosy/exaggerated-adenosine-response-during-vasodilator-stress/
 https://playtopass.app/ru/voprosy/exogenous-anabolic-steroids-negative-feedback-suppresses-lh/
@@ -1073,6 +1083,7 @@ https://playtopass.app/ru/voprosy/moles-on-the-skin-a-shadow-in-the-pancreas/
 https://playtopass.app/ru/voprosy/molluscum-contagiosum-in-a-child-firm-dome-shaped/
 https://playtopass.app/ru/voprosy/motivational-interviewing-in-the-contemplation-stage-an-open/
 https://playtopass.app/ru/voprosy/mucus-that-stretches-9-cm-on-day-13-and-is-thick-and-scant/
+https://playtopass.app/ru/voprosy/mulberries-in-the-monocyte/
 https://playtopass.app/ru/voprosy/multiple-myeloma-with-hypercalcemia-kidney-injury-anemia-and/
 https://playtopass.app/ru/voprosy/myasthenia-gravis-autoantibodies-against-postsynaptic/
 https://playtopass.app/ru/voprosy/myasthenic-crisis-elective-intubation-for-falling-vital/
@@ -1101,6 +1112,7 @@ https://playtopass.app/ru/voprosy/number-needed-to-treat-the-reciprocal-of-the-a
 https://playtopass.app/ru/voprosy/obstructing-ureteral-stone-with-infection-urgent/
 https://playtopass.app/ru/voprosy/occupational-percutaneous-exposure-to-a-viremic-source-start/
 https://playtopass.app/ru/voprosy/olanzapine-weight-gain-and-metabolic-syndrome-h1-and-5-ht2c/
+https://playtopass.app/ru/voprosy/on-the-supermarket-floor/
 https://playtopass.app/ru/voprosy/one-clinical-phenotype-arising-from-mutations-at-different/
 https://playtopass.app/ru/voprosy/one-ring-one-target-half-of-the-bacteria/
 https://playtopass.app/ru/voprosy/operant-conditioning-a-parent-who-gives-candy-to-stop-a/
@@ -1264,6 +1276,7 @@ https://playtopass.app/ru/voprosy/testicular-choriocarcinoma-markedly-elevated-h
 https://playtopass.app/ru/voprosy/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/ru/voprosy/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/ru/voprosy/the-ankle-she-scratches-in-her-sleep/
 https://playtopass.app/ru/voprosy/the-antibody-blocks-the-door-the-engine-runs-on/
 https://playtopass.app/ru/voprosy/the-clock-that-runs-two-years-late/
 https://playtopass.app/ru/voprosy/the-crossbar-and-the-spreading-swelling/
@@ -1336,4 +1349,5 @@ https://playtopass.app/ru/voprosy/why-nitrogen-loss-falls-to-a-third-between-the
 https://playtopass.app/ru/voprosy/why-several-unrelated-glands-are-attacked-in-one-young/
 https://playtopass.app/ru/voprosy/why-the-cold-stays-in-the-nose/
 https://playtopass.app/ru/voprosy/why-the-top-of-an-upright-lung-is-ventilated-but-barely/
+https://playtopass.app/ru/voprosy/without-protein-the-kidney-cannot-save-water/
 https://playtopass.app/ru/voprosy/worms-that-lose-their-way/
