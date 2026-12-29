@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Admin — Play to Pass Academy</title><link rel="stylesheet" href="/academy.css"><style>body{background:#070d2b;color:#eef1ff;font:400 16px/1.55 system-ui,sans-serif;margin:0}.wrap{max-width:1100px;margin:0 auto;padding:28px 20px 70px}h1{font-size:34px;margin:6px 0}.gold{color:#ffc94d}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0}.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,193,77,.35);border-radius:18px;padding:20px}.num{font-size:38px;font-weight:800;color:#ffc94d}.mut{color:#aab3dd}a{color:#2fd3c0}table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid rgba(255,255,255,.12);text-align:left}.btn{display:inline-block;padding:11px 16px;border:1px solid #ffc94d;border-radius:12px;text-decoration:none;margin:4px 6px 4px 0}</style></head><body><div class="wrap"><p class="gold">PLAY TO PASS ACADEMY</p><h1>Админка</h1><p class="mut">Живые счётчики курсов, локальная аналитика этого устройства и быстрые ссылки. Трафик и деньги здесь не выдумываются: Search Console и GA4 открываются по ссылкам, HeyCatch удалён 24.12.2026.</p>
+<div class="grid">
+<div class="card"><div class="num" id="us">2 200</div>USMLE Step 1 + Step 2 CK<br><span class="mut">1 191 + 1 009</span></div>
+<div class="card"><div class="num" id="emt">…</div>NREMT вопросов<br><a href="/emt/">/emt/</a> · цель 4 000</div>
+<div class="card"><div class="num" id="nclex">…</div>NCLEX заданий<br><a href="/nclex/">/nclex/</a> · классика + NGN</div>
+<div class="card"><div class="num">4</div>экзамена<br><span class="mut">USMLE · NREMT · NCLEX</span></div>
+</div>
+<div class="card"><h2>Аналитика этого устройства</h2><div id="local" class="mut">Читаю localStorage…</div></div>
+<div class="card" style="margin-top:16px"><h2>Внешняя статистика</h2>
+<a class="btn" href="https://search.google.com/search-console" target="_blank" rel="noopener">Google Search Console</a>
+<a class="btn" href="https://analytics.google.com" target="_blank" rel="noopener">Google Analytics 4</a>
+<a class="btn" href="https://github.com/jamesmirusa/playtopass.app" target="_blank" rel="noopener">GitHub репозиторий</a>
+<p class="mut">Последняя известная проверка GSC (11.12): 338 страниц в индексе, 880 показов / 26 кликов за 28 дней, CTR 3%, позиция 15,1. GA4 ранее получал 0 событий — проверять по ссылке. HeyCatch: SDK удалён с сайта; доступ пользователя в GSC убирается вручную: GSC → Settings → Users and permissions → удалить HeyCatch, если он там есть.</p></div>
+<div class="card" style="margin-top:16px"><h2>Курсы</h2><table><tr><th>Курс</th><th>Страница</th><th>Статус</th></tr>
+<tr><td>USMLE</td><td><a href="/">/</a></td><td>2 200 вопросов</td></tr>
+<tr><td>NREMT</td><td><a href="/emt/">/emt/</a></td><td id="emt2">загрузка…</td></tr>
+<tr><td>NCLEX</td><td><a href="/nclex/">/nclex/</a></td><td id="nclex2">загрузка…</td></tr></table></div>
+</div><script>
+async function count(urls){let n=0;for(const u of urls){try{const r=await fetch(u);const d=await r.json();n+=Array.isArray(d)?d.length:(d.questions||d.items||[]).length}catch(e){}}return n}
+(async()=>{const e=await count(['/emt/questions.json']);document.getElementById('emt').textContent=e.toLocaleString('ru-RU');document.getElementById('emt2').textContent=e+' вопросов, цель 4 000, осталось '+(4000-e);
+const n=await count(['/nclex/questions.json','/nclex/ngn.json']);document.getElementById('nclex').textContent=n.toLocaleString('ru-RU');document.getElementById('nclex2').textContent=n+' заданий';
+let rows=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/play|nclex|emt|nremt|progress|xp|streak/i.test(k))rows.push(k)}document.getElementById('local').innerHTML=rows.length?('Ключей прогресса на этом устройстве: '+rows.length+'<br>'+rows.map(k=>'<code>'+k+'</code>').join('<br>')):'На этом устройстве прогресса курсов пока нет — открой курс и ответь на вопрос, здесь появится аналитика.'})();
+</script></body></html>
