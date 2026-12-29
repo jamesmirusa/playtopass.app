@@ -64,6 +64,7 @@ https://playtopass.app/questions/a-displaced-femoral-neck-fracture-10-hours-afte
 https://playtopass.app/questions/a-drooping-lid-on-one-side-a-weak-hand-on-the-other/
 https://playtopass.app/questions/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
 https://playtopass.app/questions/a-drowsy-woman-6-hours-after-swallowing-her-mood-stabilizer/
+https://playtopass.app/questions/a-drug-that-stops-the-stare-but-not-the-shake/
 https://playtopass.app/questions/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-whose-action/
 https://playtopass.app/questions/a-dye-put-into-1-cell-that-appears-in-30-neighbours-until/
 https://playtopass.app/questions/a-first-twin-head-down-and-a-second-one-breech-with-weights/
@@ -141,6 +142,7 @@ https://playtopass.app/questions/a-tumor-line-that-loses-class-i-molecules-and-i
 https://playtopass.app/questions/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
 https://playtopass.app/questions/a-violaceous-rash-on-the-eyelids-and-knuckles-with-weakness/
 https://playtopass.app/questions/a-vitamin-that-stays-unabsorbed-although-the-stomach/
+https://playtopass.app/questions/a-white-patch-under-a-smoker-s-tongue/
 https://playtopass.app/questions/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
 https://playtopass.app/questions/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
 https://playtopass.app/questions/a-wound-isolate-reported-as-susceptible-to-one-drug-that/
@@ -269,6 +271,8 @@ https://playtopass.app/questions/exogenous-anabolic-steroids-negative-feedback-s
 https://playtopass.app/questions/facial-numbness-proptosis-and-a-black-crust-on-the-palate-in/
 https://playtopass.app/questions/family-demands-continued-life-sustaining-treatment-the-team/
 https://playtopass.app/questions/fanconi-syndrome-from-tenofovir-generalized-proximal-tubule/
+https://playtopass.app/questions/feet-that-burn-and-one-aspirin-that-helps/
+https://playtopass.app/questions/feet-that-leave-a-full-print/
 https://playtopass.app/questions/fever-and-a-spreading-rash-4-weeks-after-an-antiepileptic/
 https://playtopass.app/questions/fever-cytokine-induced-prostaglandin-e2-raises-the/
 https://playtopass.app/questions/fever-urticaria-and-arthralgia-one-to-two-weeks-after-an/
@@ -355,6 +359,7 @@ https://playtopass.app/questions/loss-of-smell-and-fatal-meningitis-five-days-af
 https://playtopass.app/questions/low-libido-with-a-low-morning-androgen-level-and-pituitary/
 https://playtopass.app/questions/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
 https://playtopass.app/questions/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
+https://playtopass.app/questions/lymphocytes-stuck-in-the-blood/
 https://playtopass.app/questions/lynch-syndrome-defective-dna-mismatch-repair-and/
 https://playtopass.app/questions/major-burns-modified-parkland-formula-fluid-resuscitation/
 https://playtopass.app/questions/maple-syrup-urine-disease-branched-chain-alpha-ketoacid/
@@ -498,6 +503,7 @@ https://playtopass.app/questions/small-potentials-appear-first-large-ones-join-a
 https://playtopass.app/questions/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/questions/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/questions/starting-allopurinol-in-a-patient-of-han-chinese-descent/
+https://playtopass.app/questions/starving-a-mycobacterium-of-its-fuel/
 https://playtopass.app/questions/stiff-limbs-six-hours-after-death-and-a-skinned-fiber-that/
 https://playtopass.app/questions/stiffness-of-the-jaw-and-limbs-8-hours-after-death/
 https://playtopass.app/questions/stiffness-that-loosens-with-repetition-and-a-grip-that-will/
@@ -532,6 +538,7 @@ https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonis
 https://playtopass.app/questions/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/questions/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/questions/the-second-infection-is-worse-than-the-first/
+https://playtopass.app/questions/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/questions/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/questions/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
 https://playtopass.app/questions/three-days-of-more-breathlessness-and-thicker-green-sputum/
@@ -667,6 +674,7 @@ https://playtopass.app/ru/voprosy/a-displaced-femoral-neck-fracture-10-hours-aft
 https://playtopass.app/ru/voprosy/a-drooping-lid-on-one-side-a-weak-hand-on-the-other/
 https://playtopass.app/ru/voprosy/a-drop-in-hormone-within-5-days-of-a-drug-given-to-make-the/
 https://playtopass.app/ru/voprosy/a-drowsy-woman-6-hours-after-swallowing-her-mood-stabilizer/
+https://playtopass.app/ru/voprosy/a-drug-that-stops-the-stare-but-not-the-shake/
 https://playtopass.app/ru/voprosy/a-drug-with-a-therapeutic-range-of-0-6-to-1-2-whose-action/
 https://playtopass.app/ru/voprosy/a-dye-put-into-1-cell-that-appears-in-30-neighbours-until/
 https://playtopass.app/ru/voprosy/a-first-twin-head-down-and-a-second-one-breech-with-weights/
@@ -744,6 +752,7 @@ https://playtopass.app/ru/voprosy/a-tumor-line-that-loses-class-i-molecules-and-
 https://playtopass.app/ru/voprosy/a-urine-ph-moved-from-6-0-to-7-9-that-triples-the-clearance/
 https://playtopass.app/ru/voprosy/a-violaceous-rash-on-the-eyelids-and-knuckles-with-weakness/
 https://playtopass.app/ru/voprosy/a-vitamin-that-stays-unabsorbed-although-the-stomach/
+https://playtopass.app/ru/voprosy/a-white-patch-under-a-smoker-s-tongue/
 https://playtopass.app/ru/voprosy/a-woman-given-a-drug-for-seizure-prophylaxis-whose-knee/
 https://playtopass.app/ru/voprosy/a-woman-with-3-swelling-attacks-a-month-who-already-carries/
 https://playtopass.app/ru/voprosy/a-wound-isolate-reported-as-susceptible-to-one-drug-that/
@@ -872,6 +881,8 @@ https://playtopass.app/ru/voprosy/exogenous-anabolic-steroids-negative-feedback-
 https://playtopass.app/ru/voprosy/facial-numbness-proptosis-and-a-black-crust-on-the-palate-in/
 https://playtopass.app/ru/voprosy/family-demands-continued-life-sustaining-treatment-the-team/
 https://playtopass.app/ru/voprosy/fanconi-syndrome-from-tenofovir-generalized-proximal-tubule/
+https://playtopass.app/ru/voprosy/feet-that-burn-and-one-aspirin-that-helps/
+https://playtopass.app/ru/voprosy/feet-that-leave-a-full-print/
 https://playtopass.app/ru/voprosy/fever-and-a-spreading-rash-4-weeks-after-an-antiepileptic/
 https://playtopass.app/ru/voprosy/fever-cytokine-induced-prostaglandin-e2-raises-the/
 https://playtopass.app/ru/voprosy/fever-urticaria-and-arthralgia-one-to-two-weeks-after-an/
@@ -958,6 +969,7 @@ https://playtopass.app/ru/voprosy/loss-of-smell-and-fatal-meningitis-five-days-a
 https://playtopass.app/ru/voprosy/low-libido-with-a-low-morning-androgen-level-and-pituitary/
 https://playtopass.app/ru/voprosy/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
 https://playtopass.app/ru/voprosy/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
+https://playtopass.app/ru/voprosy/lymphocytes-stuck-in-the-blood/
 https://playtopass.app/ru/voprosy/lynch-syndrome-defective-dna-mismatch-repair-and/
 https://playtopass.app/ru/voprosy/major-burns-modified-parkland-formula-fluid-resuscitation/
 https://playtopass.app/ru/voprosy/maple-syrup-urine-disease-branched-chain-alpha-ketoacid/
@@ -1101,6 +1113,7 @@ https://playtopass.app/ru/voprosy/small-potentials-appear-first-large-ones-join-
 https://playtopass.app/ru/voprosy/spontaneous-type-1-brugada-ecg-pattern-with-arrhythmic/
 https://playtopass.app/ru/voprosy/staging-a-sacral-wound-full-thickness-loss-with-visible-fat/
 https://playtopass.app/ru/voprosy/starting-allopurinol-in-a-patient-of-han-chinese-descent/
+https://playtopass.app/ru/voprosy/starving-a-mycobacterium-of-its-fuel/
 https://playtopass.app/ru/voprosy/stiff-limbs-six-hours-after-death-and-a-skinned-fiber-that/
 https://playtopass.app/ru/voprosy/stiffness-of-the-jaw-and-limbs-8-hours-after-death/
 https://playtopass.app/ru/voprosy/stiffness-that-loosens-with-repetition-and-a-grip-that-will/
@@ -1157,6 +1170,7 @@ https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agoni
 https://playtopass.app/ru/voprosy/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/ru/voprosy/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/ru/voprosy/the-second-infection-is-worse-than-the-first/
+https://playtopass.app/ru/voprosy/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/ru/voprosy/therapeutic-misconception-in-a-phase-i-trial-the-participant/
 https://playtopass.app/ru/voprosy/thick-furrowed-skin-on-the-neck-of-a-man-who-roofed-houses/
 https://playtopass.app/ru/voprosy/three-days-of-more-breathlessness-and-thicker-green-sputum/
