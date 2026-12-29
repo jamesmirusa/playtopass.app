@@ -42,6 +42,7 @@ https://playtopass.app/questions/a-5-minute-occlusion-before-a-40-minute-one-lea
 https://playtopass.app/questions/a-6-month-old-with-a-high-pitched-cry-and-a-round-face/
 https://playtopass.app/questions/a-70-narrowing-found-incidentally-while-the-pressure-is/
 https://playtopass.app/questions/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
+https://playtopass.app/questions/a-baby-whose-defenders-have-no-referee/
 https://playtopass.app/questions/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/questions/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/questions/a-boy-whose-repeat-is-30-units-longer-than-his-father-s/
@@ -86,12 +87,14 @@ https://playtopass.app/questions/a-liver-full-of-iron-in-a-pale-young-man-who-ha
 https://playtopass.app/questions/a-liver-tumor-with-a-single-recurring-mutation-in-a-man-who/
 https://playtopass.app/questions/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/questions/a-man-who-lost-height-and-a-scan-that-explains-why/
+https://playtopass.app/questions/a-map-that-is-redrawn-every-week/
 https://playtopass.app/questions/a-maximum-urine-osmolality-of-520-mosm-kg-in-a-man-eating/
 https://playtopass.app/questions/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/questions/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/questions/a-navel-that-pops-out-when-she-cries/
 https://playtopass.app/questions/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
 https://playtopass.app/questions/a-neutral-trial-with-one-positive-subgroup-out-of-14/
+https://playtopass.app/questions/a-new-kidney-that-fades-without-rejection/
 https://playtopass.app/questions/a-newborn-with-2-karyotypes-and-4-parental-haplotypes/
 https://playtopass.app/questions/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/questions/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
@@ -618,6 +621,7 @@ https://playtopass.app/questions/why-2400-kcal-a-day-through-a-feeding-tube-does
 https://playtopass.app/questions/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/questions/why-several-unrelated-glands-are-attacked-in-one-young/
 https://playtopass.app/questions/why-the-top-of-an-upright-lung-is-ventilated-but-barely/
+https://playtopass.app/questions/worms-that-lose-their-way/
 https://playtopass.app/ru/
 https://playtopass.app/ru/gajdy/
 https://playtopass.app/ru/gajdy/probnyj-test-usmle-step-1-na-russkom/
@@ -657,6 +661,7 @@ https://playtopass.app/ru/voprosy/a-5-minute-occlusion-before-a-40-minute-one-le
 https://playtopass.app/ru/voprosy/a-6-month-old-with-a-high-pitched-cry-and-a-round-face/
 https://playtopass.app/ru/voprosy/a-70-narrowing-found-incidentally-while-the-pressure-is/
 https://playtopass.app/ru/voprosy/a-b-cell-that-keeps-its-antigen-specificity-but-changes-the/
+https://playtopass.app/ru/voprosy/a-baby-whose-defenders-have-no-referee/
 https://playtopass.app/ru/voprosy/a-boy-of-9-who-can-bear-weight-after-a-fall-but-is-tender/
 https://playtopass.app/ru/voprosy/a-boy-whose-own-tissues-are-attacked-in-the-first-weeks-of/
 https://playtopass.app/ru/voprosy/a-boy-whose-repeat-is-30-units-longer-than-his-father-s/
@@ -701,12 +706,14 @@ https://playtopass.app/ru/voprosy/a-liver-full-of-iron-in-a-pale-young-man-who-h
 https://playtopass.app/ru/voprosy/a-liver-tumor-with-a-single-recurring-mutation-in-a-man-who/
 https://playtopass.app/ru/voprosy/a-lymphocyte-that-met-its-antigen-but-afterwards-cannot-be/
 https://playtopass.app/ru/voprosy/a-man-who-lost-height-and-a-scan-that-explains-why/
+https://playtopass.app/ru/voprosy/a-map-that-is-redrawn-every-week/
 https://playtopass.app/ru/voprosy/a-maximum-urine-osmolality-of-520-mosm-kg-in-a-man-eating/
 https://playtopass.app/ru/voprosy/a-megaloblastic-anemia-that-ignores-cobalamin-and-folate/
 https://playtopass.app/ru/voprosy/a-mutation-that-stops-a-cell-from-answering-its-growth/
 https://playtopass.app/ru/voprosy/a-navel-that-pops-out-when-she-cries/
 https://playtopass.app/ru/voprosy/a-neck-vein-that-loses-one-deflection-when-the-rhythm/
 https://playtopass.app/ru/voprosy/a-neutral-trial-with-one-positive-subgroup-out-of-14/
+https://playtopass.app/ru/voprosy/a-new-kidney-that-fades-without-rejection/
 https://playtopass.app/ru/voprosy/a-newborn-with-2-karyotypes-and-4-parental-haplotypes/
 https://playtopass.app/ru/voprosy/a-newborn-with-a-large-fontanelle-hypotonia-and-very-long/
 https://playtopass.app/ru/voprosy/a-newborn-with-seizures-on-day-2-whose-urine-gives-a/
@@ -1233,3 +1240,4 @@ https://playtopass.app/ru/voprosy/why-2400-kcal-a-day-through-a-feeding-tube-doe
 https://playtopass.app/ru/voprosy/why-nitrogen-loss-falls-to-a-third-between-the-third-and-the/
 https://playtopass.app/ru/voprosy/why-several-unrelated-glands-are-attacked-in-one-young/
 https://playtopass.app/ru/voprosy/why-the-top-of-an-upright-lung-is-ventilated-but-barely/
+https://playtopass.app/ru/voprosy/worms-that-lose-their-way/
