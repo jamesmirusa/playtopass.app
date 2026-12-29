@@ -21591,9 +21591,9 @@
       "question": "A 10-year-old has fever, severe headache, vomiting, and a stiff neck. His mother says it cannot be meningitis because he has no rash. What is the best interpretation?",
       "options": [
         "No rash means a viral stomach illness is likely",
-        "No rash rules out bacterial, not viral, meningitis",
+        "No rash means meningitis is ruled out",
         "Meningitis is still possible without a rash",
-        "A rash must appear before you need to wear a mask"
+        "No rash means a migraine headache is most likely"
       ],
       "correct": 2,
       "explanation": "Fever, headache, and a stiff neck are warning signs of meningitis with or without a rash. A nonblanching rash points to meningococcal infection, but many patients with bacterial meningitis never have one. Wear a mask, use droplet precautions, and transport promptly.",

@@ -1,6 +1,6 @@
 {
  "id": "/app/",
- "name": "Play to Pass — USMLE prep",
+ "name": "Play to Pass — USMLE, NREMT, NCLEX-RN",
  "short_name": "Play to Pass",
  "start_url": "/app/",
  "scope": "/",
@@ -8,7 +8,7 @@
  "background_color": "#0b1030",
  "theme_color": "#0b1030",
  "lang": "en",
- "description": "USMLE Step 1 and Step 2 CK practice that plays like a game. English and Russian.",
+ "description": "USMLE Step 1 and Step 2 CK, NREMT (EMT) and NCLEX-RN practice that plays like a game.",
  "icons": [
   {
    "src": "/art/icon-192.png",
