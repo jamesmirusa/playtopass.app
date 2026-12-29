@@ -22,7 +22,7 @@
         "Check the blood pressure"
       ],
       "correct": 1,
-      "explanation": "Scene safety comes before patient contact; fuel plus ignition source is an immediate hazard.",
+      "explanation": "Leaking fuel and a lit cigarette can turn into a fire within seconds. Keep people back, remove the ignition source and call the fire department before you approach any patient.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1436,7 +1436,7 @@
         "Obtain a SAMPLE history from the family"
       ],
       "correct": 1,
-      "explanation": "Catastrophic external bleeding is addressed immediately in the primary assessment before less urgent steps.",
+      "explanation": "Spurting blood from the thigh can kill within minutes, faster than most airway problems. Stop it first with firm direct pressure or a tourniquet, then go on to airway and breathing.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1492,7 +1492,7 @@
         "Equal pupils of about 4 mm in dim light"
       ],
       "correct": 1,
-      "explanation": "Unequal, sluggish pupil with declining consciousness can indicate increased intracranial pressure and herniation risk.",
+      "explanation": "One wide, slow pupil suggests that a swelling brain is pressing on the third cranial nerve. With falling alertness this warns of herniation; briskly reacting equal pupils are normal.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1730,7 +1730,7 @@
         "A dull backache for months that is unchanged today"
       ],
       "correct": 2,
-      "explanation": "Significant mechanism plus midline tenderness and neurologic symptoms warrants spinal motion restriction per protocol.",
+      "explanation": "A rollover is a high-energy crash, and midline neck pain with tingling hands points to the spine or cord. The other patients have minor injuries or an old, unchanged complaint.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1786,7 +1786,7 @@
         "Blood thinners prevent bleeding in the head"
       ],
       "correct": 2,
-      "explanation": "Anticoagulants raise the risk of intracranial hemorrhage, which can be delayed; evaluation is important.",
+      "explanation": "A blood thinner lets a small vein in the skull go on bleeding slowly, so the patient may look well at first. Only a scan at the hospital can exclude this.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1800,7 +1800,7 @@
         "The uterus compresses the inferior vena cava"
       ],
       "correct": 3,
-      "explanation": "Supine hypotensive syndrome results from vena cava compression; left lateral displacement improves venous return.",
+      "explanation": "Lying flat lets the heavy uterus press on the inferior vena cava, so less blood returns to the heart and pressure falls. Turning her to the left takes the weight off the vein.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1884,7 +1884,7 @@
         "Move closer from downwind to read labels"
       ],
       "correct": 1,
-      "explanation": "HazMat scenes require isolation, identification, protective equipment, and specialized teams; rescuer safety is paramount.",
+      "explanation": "An unknown vapor that makes people cough can overcome the crew too. Stay uphill and upwind, keep others away, call the hazmat team and treat patients after decontamination.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1954,7 +1954,7 @@
         "Drive along the sidewalk until the intersection is behind you"
       ],
       "correct": 2,
-      "explanation": "Emergency driving still requires due regard; intersections are high-risk and traffic may not yield.",
+      "explanation": "Lights and sirens ask for the right of way; they do not guarantee it. Slow down, look at every lane, and go only when you see that the other drivers have stopped.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1973,7 +1973,7 @@
     },
     {
       "correct": 0,
-      "explanation": "The epiglottis folds over the glottic opening during swallowing, directing food toward the esophagus.",
+      "explanation": "The epiglottis folds over the opening of the larynx during swallowing and sends food into the esophagus. The uvula hangs from the soft palate, and the carina lies where the trachea divides.",
       "module": "Airway",
       "options": [
         "Epiglottis",
@@ -2015,7 +2015,7 @@
     },
     {
       "correct": 3,
-      "explanation": "The carina is the ridge at the tracheal bifurcation into the two mainstem bronchi.",
+      "explanation": "The carina is the ridge where the trachea splits, at about the level of the sternal angle. The right main bronchus is wider and steeper, so swallowed objects or a deep tube often enter it.",
       "module": "Airway",
       "options": [
         "Cricoid cartilage",
@@ -2169,7 +2169,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Infants desaturate quickly; limit suction attempts to about 5 seconds and reoxygenate between attempts.",
+      "explanation": "Suction removes air together with fluid, and an infant has little oxygen in reserve. Keep each attempt to about 5 seconds, then give oxygen before the next one.",
       "module": "Airway",
       "options": [
         "15 seconds",
@@ -2239,7 +2239,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Without an oxygen source the bag refills with room air at about 21% oxygen.",
+      "explanation": "Without an oxygen source the bag fills with room air, which contains 21% oxygen. With a reservoir and a flow of 15 L/min the bag can deliver nearly 100%.",
       "module": "Airway",
       "options": [
         "100%",
@@ -2281,7 +2281,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Excessive rate/volume raises chest pressure, impairs cardiac filling, and pushes air into the stomach.",
+      "explanation": "Breaths that are too fast or too large keep pressure in the chest high, so less blood returns to the heart and pressure falls. Air also enters the stomach and may cause vomiting.",
       "module": "Airway",
       "options": [
         "It lowers chest pressure and overfills the heart",
@@ -2323,7 +2323,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Newborn positive-pressure ventilation is given at 30-60 breaths per minute (2025 AHA and AAP).",
+      "explanation": "A newborn who is not breathing after drying and stimulation needs ventilation at once. Give 30 to 60 breaths a minute, as in 2025 guidance, and watch for a rising heart rate.",
       "module": "Airway",
       "options": [
         "10-12/min",
@@ -2337,7 +2337,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Adult CPR without an advanced airway uses cycles of 30 compressions to 2 ventilations.",
+      "explanation": "Until an advanced airway is in place, pause after 30 compressions for 2 breaths, each just enough to raise the chest. One breath every 6 seconds is used only with an advanced airway.",
       "module": "Airway",
       "options": [
         "1 breath every 6 seconds without pausing",
@@ -12454,7 +12454,7 @@
         "Skin color, temperature, and moisture"
       ],
       "correct": 2,
-      "explanation": "Breathing assessment includes rate, depth, rhythm, and work of breathing, not rate alone.",
+      "explanation": "Describe breathing by four features: rate, depth, rhythm and effort. The rate alone can look normal while shallow, irregular or labored breathing already fails the patient.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12538,7 +12538,7 @@
         "Sitting upright with legs elevated"
       ],
       "correct": 1,
-      "explanation": "Left lateral positioning reduces compression of the vena cava by the gravid uterus.",
+      "explanation": "In late pregnancy the uterus can press on the vena cava when she lies flat. The left side takes this weight away, keeps blood returning to the heart and lets fluids drain.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12594,7 +12594,7 @@
         "Remove the feeding tube immediately and discard it"
       ],
       "correct": 1,
-      "explanation": "Aspiration during tube feeding requires stopping the feed, airway protection, suction, and oxygen.",
+      "explanation": "Vomit at the mouth and gurgling during tube feeding suggest aspiration. Stop the flow so no more fluid enters, clear the airway with suction, give oxygen and transport without delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12860,7 +12860,7 @@
         "Anaphylaxis"
       ],
       "correct": 0,
-      "explanation": "Dysphagia after stroke with fever, cough, and crackles after eating suggests aspiration pneumonia.",
+      "explanation": "A stroke can weaken swallowing, so food and saliva slip into the lungs. Fever, cough and crackles that follow meals fit pneumonia from aspiration; asthma would cause wheezing without fever.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12902,7 +12902,7 @@
         "Test the patient's blood first, then decide about reporting"
       ],
       "correct": 0,
-      "explanation": "Needlestick exposures require immediate washing, prompt reporting, and postexposure evaluation per agency policy.",
+      "explanation": "Wash the area with soap and water at once, then report it. Preventive medicine against HIV works best when started within hours, so waiting or squeezing the wound only costs time.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12944,7 +12944,7 @@
         "Ask the patient to stand and twist at the waist"
       ],
       "correct": 0,
-      "explanation": "Repeated pelvic manipulation can worsen bleeding; assess gently once and stabilize if indicated.",
+      "explanation": "A broken pelvis can bleed heavily, and rocking it may break the clots. Press inward gently one time; if it is tender or unstable, apply a binder according to protocol.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12986,7 +12986,7 @@
         "Carry her down quickly with two EMTs and a relative"
       ],
       "correct": 1,
-      "explanation": "Bariatric transport requires early resources, rated equipment, positioning for ventilation, and respectful care.",
+      "explanation": "Lying flat makes breathing harder for a large patient, because the abdomen pushes on the diaphragm. Call early for extra crew and rated equipment, and keep her sitting up during the move.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13028,7 +13028,7 @@
         "Fatigue from repeated coughing"
       ],
       "correct": 2,
-      "explanation": "Single-word speech, tripod leaning, and nasal flaring are signs of significant respiratory distress.",
+      "explanation": "One or two words per breath, leaning forward and flaring nostrils show that the patient is working hard for air. Give oxygen, prepare to assist ventilation and transport promptly.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13042,7 +13042,7 @@
         "Worsening mental status that needs prompt reassessment"
       ],
       "correct": 3,
-      "explanation": "Declining responsiveness is a critical trend that demands immediate reassessment and rapid transport.",
+      "explanation": "Growing drowsiness after a head injury may mean rising pressure in the skull. Repeat the airway, breathing, pupil and GCS checks now, notify the hospital and do not treat it as normal sleep.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13182,7 +13182,7 @@
         "Compare with his baseline and treat what has changed"
       ],
       "correct": 3,
-      "explanation": "Caregivers help distinguish baseline findings from acute illness in patients with cerebral palsy.",
+      "explanation": "The family knows his usual spasticity and drooling. Fever and more secretions are new, so treat them as an acute illness, watch the airway and use suction if needed.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13426,7 +13426,7 @@
     {
       "id": "NREMT-959",
       "correct": 0,
-      "explanation": "A transverse plane cuts horizontally, separating the body into superior and inferior parts.",
+      "explanation": "A horizontal cut separates upper from lower. The sagittal plane divides left from right, and the frontal (coronal) plane divides front from back.",
       "module": "Preparatory",
       "options": [
         "Upper and lower portions",
@@ -13524,7 +13524,7 @@
     {
       "id": "NREMT-966",
       "correct": 3,
-      "explanation": "Ball-and-socket joints, such as the shoulder and hip, allow movement in multiple directions.",
+      "explanation": "In a ball-and-socket joint a round head turns in a cup, so the limb moves in all directions. The elbow is a hinge, and the first two neck vertebrae form a pivot.",
       "module": "Preparatory",
       "options": [
         "Simple hinge",
@@ -13594,7 +13594,7 @@
     {
       "id": "NREMT-971",
       "correct": 0,
-      "explanation": "The pulmonary veins deliver oxygen-rich blood from the lungs into the left atrium.",
+      "explanation": "Pulmonary veins carry oxygen-rich blood from the lungs to the left atrium. It then passes to the left ventricle and the aorta; the right side of the heart receives blood low in oxygen.",
       "module": "Preparatory",
       "options": [
         "Left atrium",
@@ -13734,7 +13734,7 @@
     {
       "id": "NREMT-981",
       "correct": 2,
-      "explanation": "Tachy- means fast or rapid, so tachycardia is an abnormally fast heart rate.",
+      "explanation": "The prefix tachy- means fast: tachycardia is a heart rate above 100 per minute in an adult, and tachypnea is rapid breathing. The opposite prefix, brady-, means slow.",
       "module": "Preparatory",
       "options": [
         "Slow",
@@ -14140,7 +14140,7 @@
     {
       "id": "NREMT-1010",
       "correct": 2,
-      "explanation": "Minute ventilation equals breaths per minute multiplied by the volume of each breath.",
+      "explanation": "Minute ventilation is breaths per minute times the volume of each breath. For example, 12 breaths of 500 mL give 6 liters; very shallow breathing lowers it even at a fast rate.",
       "module": "Airway",
       "options": [
         "Heart rate by stroke volume",
@@ -14182,7 +14182,7 @@
     {
       "id": "NREMT-1013",
       "correct": 3,
-      "explanation": "Head bobbing in an infant reflects accessory-muscle effort and increased work of breathing.",
+      "explanation": "The head bobs because neck muscles are helping the infant to breathe. It is a sign of serious distress, like nasal flaring and grunting, and the child may tire soon.",
       "module": "Airway",
       "options": [
         "Normal behavior during sleep",
@@ -14210,7 +14210,7 @@
     {
       "id": "NREMT-1015",
       "correct": 1,
-      "explanation": "Healthy adults normally breathe about 12 to 20 times per minute at rest.",
+      "explanation": "A healthy adult at rest breathes about 12 to 20 times a minute. Children breathe faster; a much slower or faster rate in an adult calls for a check of depth and effort.",
       "module": "Airway",
       "options": [
         "6 to 10 breaths per minute",
@@ -14714,7 +14714,7 @@
     {
       "id": "NREMT-1051",
       "correct": 3,
-      "explanation": "CPAP maintains a single continuous pressure, whereas BiPAP cycles between two pressure levels.",
+      "explanation": "CPAP holds one constant pressure during the whole breath. BiPAP gives a higher pressure on breathing in and a lower one on breathing out, which also helps the patient to move air.",
       "module": "Airway",
       "options": [
         "CPAP gives two pressure levels; BiPAP gives one constant level",
@@ -15260,7 +15260,7 @@
     {
       "id": "NREMT-1090",
       "correct": 1,
-      "explanation": "A fractured femur can bleed substantially into the thigh, contributing to hypovolemic shock.",
+      "explanation": "The thigh can hide a liter or more of blood around a broken femur, enough to cause shock. Wrist, finger and shallow skin injuries do not hold such a volume.",
       "module": "Assessment",
       "options": [
         "A sprained wrist",
@@ -15414,7 +15414,7 @@
     {
       "id": "NREMT-1101",
       "correct": 2,
-      "explanation": "Tourniquet effectiveness, application time, and visibility are critical for ongoing care and handoff.",
+      "explanation": "A tourniquet must stop the bleeding, so check that first. Write down the time, leave it uncovered so the hospital sees it, and do not loosen it in the field.",
       "module": "Assessment",
       "options": [
         "Remove the tourniquet every 5 minutes to check the wound beneath",
@@ -15666,7 +15666,7 @@
     {
       "id": "NREMT-1119",
       "correct": 0,
-      "explanation": "Eviscerated organs should be kept moist and covered, never replaced in the field.",
+      "explanation": "Pushing the bowel back can injure it and carry in bacteria. A moist sterile dressing prevents drying, and the airtight layer over it keeps moisture and warmth in.",
       "module": "Assessment",
       "options": [
         "Cover it with a moist sterile dressing and an airtight layer",
@@ -18438,7 +18438,7 @@
     {
       "id": "NREMT-1317",
       "correct": 2,
-      "explanation": "QI focuses on system-level trends, education, and process improvement rather than individual punishment.",
+      "explanation": "Quality improvement looks for patterns across many calls: delays, missed steps, unclear protocols. The aim is better training and safer care, not punishment of one EMT.",
       "module": "Operations",
       "options": [
         "To punish individual EMTs for every error",
@@ -18452,7 +18452,7 @@
     {
       "id": "NREMT-1318",
       "correct": 3,
-      "explanation": "Near-miss reporting exposes system hazards so they can be corrected before harm occurs.",
+      "explanation": "Nobody was harmed, but the same look-alike vials will be there on the next shift. A report lets the service change labels or storage before the mistake reaches a patient.",
       "module": "Operations",
       "options": [
         "It matters only when an actual patient has been harmed by the error",
@@ -18494,7 +18494,7 @@
     {
       "id": "NREMT-1321",
       "correct": 2,
-      "explanation": "Firm steering control and gradual deceleration prevent loss of control after a blowout.",
+      "explanation": "Hard braking or a sharp turn on a burst tire can roll the ambulance. Grip the wheel, ease off the accelerator, let the speed fall and leave the road once in control.",
       "module": "Operations",
       "options": [
         "Brake hard and turn sharply onto the shoulder",
@@ -18578,7 +18578,7 @@
     {
       "id": "NREMT-1327",
       "correct": 0,
-      "explanation": "Laminated windshields have a plastic interlayer and typically require cutting tools for removal.",
+      "explanation": "A plastic layer between two sheets of glass holds the windshield together, so it must be cut with a saw or glass tool. Side and rear windows are usually tempered glass and break into cubes.",
       "module": "Operations",
       "options": [
         "It usually must be cut, since it does not shatter",
@@ -18662,7 +18662,7 @@
     {
       "id": "NREMT-1333",
       "correct": 2,
-      "explanation": "Orange guide pages give initial response actions, PPE, evacuation guidance, and first aid.",
+      "explanation": "Each orange guide describes the fire and health hazards of a group of materials, protective clothing and first aid. Yellow pages list ID numbers, blue pages names, and green pages distances.",
       "module": "Operations",
       "options": [
         "An alphabetical index of the names of all chemicals",
@@ -18690,7 +18690,7 @@
     {
       "id": "NREMT-1335",
       "correct": 0,
-      "explanation": "Minimizing time near the source, maximizing distance, and using shielding reduce radiation dose.",
+      "explanation": "Spend less time near the source, stay farther away and put dense material between you and it. Gloves and gowns stop contamination on the skin but not penetrating radiation.",
       "module": "Operations",
       "options": [
         "Time, distance, and shielding",
@@ -18830,7 +18830,7 @@
     {
       "id": "NREMT-1345",
       "correct": 2,
-      "explanation": "The planning section collects status information and prepares demobilization and incident action plans.",
+      "explanation": "Planning tracks people and equipment and writes both the action plan and the demobilization plan. Logistics supplies resources, operations carries out the tactics, and finance follows costs.",
       "module": "Operations",
       "options": [
         "Logistics",
@@ -18872,7 +18872,7 @@
     {
       "id": "NREMT-1348",
       "correct": 1,
-      "explanation": "The incident action plan defines objectives and coordinated tactics for the operational period.",
+      "explanation": "The incident action plan states what must be achieved in one operational period and how. All units then work toward the same goals; it supports briefings and does not replace them.",
       "module": "Operations",
       "options": [
         "To list every responder with a home contact number",
@@ -18928,7 +18928,7 @@
     {
       "id": "NREMT-1352",
       "correct": 1,
-      "explanation": "Loading with rotors stopped is safer when the patient's condition and timeline permit.",
+      "explanation": "With the rotors stopped there is no risk from turning blades, noise or flying debris. A hot load saves minutes and is used only when the patient's condition requires it.",
       "module": "Operations",
       "options": [
         "It is faster than a hot load in every situation",

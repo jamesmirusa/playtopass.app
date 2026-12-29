@@ -281,6 +281,7 @@ https://playtopass.app/questions/enterobiasis-confirmed-by-perianal-tape-test-si
 https://playtopass.app/questions/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
 https://playtopass.app/questions/erythromycin-speeds-gastric-emptying-in-diabetic/
 https://playtopass.app/questions/estimated-fetal-weight-below-the-tenth-percentile-flow/
+https://playtopass.app/questions/everything-goes-into-the-mouth-nothing-causes-fear/
 https://playtopass.app/questions/exaggerated-adenosine-response-during-vasodilator-stress/
 https://playtopass.app/questions/exogenous-anabolic-steroids-negative-feedback-suppresses-lh/
 https://playtopass.app/questions/facial-numbness-proptosis-and-a-black-crust-on-the-palate-in/
@@ -433,11 +434,13 @@ https://playtopass.app/questions/ostium-secundum-atrial-septal-defect-septum-pri
 https://playtopass.app/questions/output-rises-after-an-infusion-although-the-heart-itself-is/
 https://playtopass.app/questions/ovarian-torsion-emergency-laparoscopy-with-detorsion-and/
 https://playtopass.app/questions/paget-disease-of-bone-overactive-giant-osteoclasts-followed/
+https://playtopass.app/questions/pain-far-greater-than-the-red-eye/
 https://playtopass.app/questions/painless-cervical-lymphadenopathy-with-b-symptoms-and-a/
 https://playtopass.app/questions/painless-third-trimester-bleeding-ultrasonography-before/
 https://playtopass.app/questions/pancoast-tumor-causing-horner-syndrome-via-the-cervical/
 https://playtopass.app/questions/panic-disorder-with-agoraphobic-avoidance-low-dose/
 https://playtopass.app/questions/parathyroid-hormone-lowers-serum-phosphate-by-inhibiting/
+https://playtopass.app/questions/past-a-locked-receptor/
 https://playtopass.app/questions/pcsk9-monoclonal-antibodies-evolocumab-alirocumab-prevent/
 https://playtopass.app/questions/pegaspargase-induced-pancreatitis-in-acute-lymphoblastic/
 https://playtopass.app/questions/pemphigus-vulgaris-autoantibodies-against-desmoglein-3/
@@ -565,6 +568,7 @@ https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonis
 https://playtopass.app/questions/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/questions/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/questions/the-second-infection-is-worse-than-the-first/
+https://playtopass.app/questions/the-steering-wheel-and-one-more-tube-of-blood/
 https://playtopass.app/questions/the-top-number-climbs-the-bottom-number-sinks/
 https://playtopass.app/questions/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/questions/therapeutic-misconception-in-a-phase-i-trial-the-participant/
@@ -617,6 +621,7 @@ https://playtopass.app/questions/two-skins-of-very-different-color-whose-pigment
 https://playtopass.app/questions/two-travellers-with-the-same-exposure-and-only-one-infection/
 https://playtopass.app/questions/uncomplicated-urogenital-gonorrhea-with-chlamydia-excluded/
 https://playtopass.app/questions/ureteral-injury-during-uterine-artery-ligation-at/
+https://playtopass.app/questions/useful-before-the-race-useless-during-the-attack/
 https://playtopass.app/questions/vaccination-before-elective-splenectomy-pneumococcal/
 https://playtopass.app/questions/variable-ratio-reinforcement-slot-machines-unpredictable/
 https://playtopass.app/questions/velvety-dark-plaques-on-the-neck-of-a-15-year-old-with-a/
@@ -926,6 +931,7 @@ https://playtopass.app/ru/voprosy/enterobiasis-confirmed-by-perianal-tape-test-s
 https://playtopass.app/ru/voprosy/erectile-dysfunction-in-a-man-taking-long-acting-nitrates/
 https://playtopass.app/ru/voprosy/erythromycin-speeds-gastric-emptying-in-diabetic/
 https://playtopass.app/ru/voprosy/estimated-fetal-weight-below-the-tenth-percentile-flow/
+https://playtopass.app/ru/voprosy/everything-goes-into-the-mouth-nothing-causes-fear/
 https://playtopass.app/ru/voprosy/exaggerated-adenosine-response-during-vasodilator-stress/
 https://playtopass.app/ru/voprosy/exogenous-anabolic-steroids-negative-feedback-suppresses-lh/
 https://playtopass.app/ru/voprosy/facial-numbness-proptosis-and-a-black-crust-on-the-palate-in/
@@ -1078,11 +1084,13 @@ https://playtopass.app/ru/voprosy/ostium-secundum-atrial-septal-defect-septum-pr
 https://playtopass.app/ru/voprosy/output-rises-after-an-infusion-although-the-heart-itself-is/
 https://playtopass.app/ru/voprosy/ovarian-torsion-emergency-laparoscopy-with-detorsion-and/
 https://playtopass.app/ru/voprosy/paget-disease-of-bone-overactive-giant-osteoclasts-followed/
+https://playtopass.app/ru/voprosy/pain-far-greater-than-the-red-eye/
 https://playtopass.app/ru/voprosy/painless-cervical-lymphadenopathy-with-b-symptoms-and-a/
 https://playtopass.app/ru/voprosy/painless-third-trimester-bleeding-ultrasonography-before/
 https://playtopass.app/ru/voprosy/pancoast-tumor-causing-horner-syndrome-via-the-cervical/
 https://playtopass.app/ru/voprosy/panic-disorder-with-agoraphobic-avoidance-low-dose/
 https://playtopass.app/ru/voprosy/parathyroid-hormone-lowers-serum-phosphate-by-inhibiting/
+https://playtopass.app/ru/voprosy/past-a-locked-receptor/
 https://playtopass.app/ru/voprosy/pcsk9-monoclonal-antibodies-evolocumab-alirocumab-prevent/
 https://playtopass.app/ru/voprosy/pegaspargase-induced-pancreatitis-in-acute-lymphoblastic/
 https://playtopass.app/ru/voprosy/pemphigus-vulgaris-autoantibodies-against-desmoglein-3/
@@ -1232,6 +1240,7 @@ https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agoni
 https://playtopass.app/ru/voprosy/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/ru/voprosy/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/ru/voprosy/the-second-infection-is-worse-than-the-first/
+https://playtopass.app/ru/voprosy/the-steering-wheel-and-one-more-tube-of-blood/
 https://playtopass.app/ru/voprosy/the-top-number-climbs-the-bottom-number-sinks/
 https://playtopass.app/ru/voprosy/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/ru/voprosy/therapeutic-misconception-in-a-phase-i-trial-the-participant/
@@ -1262,6 +1271,7 @@ https://playtopass.app/ru/voprosy/two-skins-of-very-different-color-whose-pigmen
 https://playtopass.app/ru/voprosy/two-travellers-with-the-same-exposure-and-only-one-infection/
 https://playtopass.app/ru/voprosy/uncomplicated-urogenital-gonorrhea-with-chlamydia-excluded/
 https://playtopass.app/ru/voprosy/ureteral-injury-during-uterine-artery-ligation-at/
+https://playtopass.app/ru/voprosy/useful-before-the-race-useless-during-the-attack/
 https://playtopass.app/ru/voprosy/vaccination-before-elective-splenectomy-pneumococcal/
 https://playtopass.app/ru/voprosy/variable-ratio-reinforcement-slot-machines-unpredictable/
 https://playtopass.app/ru/voprosy/velvety-dark-plaques-on-the-neck-of-a-15-year-old-with-a/
