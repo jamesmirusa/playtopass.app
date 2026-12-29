@@ -86,10 +86,10 @@
       "module": "Preparatory",
       "question": "Scope of practice for an EMT is defined by:",
       "options": [
-        "The patient",
-        "State law, protocols and medical direction",
-        "The ambulance manufacturer",
-        "Social media guidance"
+        "The wishes of the patient's family",
+        "State law and medical direction",
+        "The manufacturer of the ambulance",
+        "The advice of senior coworkers"
       ],
       "correct": 1,
       "explanation": "EMTs practice under state rules and physician medical direction.",
@@ -493,9 +493,9 @@
       "question": "Older adults in shock may not show tachycardia because of:",
       "options": [
         "Beta blockers",
-        "Youth",
-        "Fever",
-        "Exercise"
+        "A low-salt diet",
+        "Hearing loss",
+        "Dry skin"
       ],
       "correct": 0,
       "explanation": "Beta blockers blunt heart-rate response.",
@@ -982,10 +982,10 @@
       "module": "Preparatory",
       "question": "EMT well-being: critical incident stress is best handled by:",
       "options": [
-        "Ignoring it",
-        "Peer support/debriefing resources",
-        "Alcohol",
-        "Working extra shifts"
+        "Keeping it private from coworkers",
+        "Peer support and professional help",
+        "A few drinks after the shift ends",
+        "Working extra shifts to stay busy"
       ],
       "correct": 1,
       "explanation": "Use support resources early.",
@@ -1094,10 +1094,10 @@
       "module": "Trauma",
       "question": "Amputated part care:",
       "options": [
-        "Freeze directly on ice",
-        "Wrap moist, bag, keep cool not frozen",
-        "Discard",
-        "Tourniquet the part"
+        "Pack directly in dry ice",
+        "Wrap moist, bag, keep cool",
+        "Soak in warm tap water",
+        "Scrub, then wrap in dry cotton"
       ],
       "correct": 1,
       "explanation": "Preserve part cool and moist, transport with patient.",
@@ -1248,10 +1248,10 @@
       "module": "Preparatory",
       "question": "A patient asks you not to tell the receiving nurse about recent drug use. During handover, what should you do?",
       "options": [
-        "Share clinically relevant information with the care team while protecting it from others not involved in care",
-        "Omit it entirely because confidentiality prohibits all disclosure",
-        "Announce it in the waiting room so staff hear it quickly",
-        "Tell only the patient's family"
+        "Tell the nurse privately what matters for the patient's care",
+        "Omit it, because confidentiality forbids telling any other person",
+        "Say it in the waiting room so that all staff hear it quickly",
+        "Tell only the family and let them decide whether to pass it on"
       ],
       "correct": 0,
       "explanation": "Confidentiality allows sharing relevant information with clinicians involved in treatment; it should not be disclosed to uninvolved people.",
@@ -1612,10 +1612,10 @@
       "module": "Medical",
       "question": "A patient is unresponsive with pinpoint pupils, slow shallow breathing, and a bystander reports opioid use. What should you do?",
       "options": [
-        "Give oral glucose only",
-        "Place in recovery position and leave",
-        "Ventilate with BVM and oxygen and give naloxone per protocol",
-        "Assist with nitroglycerin"
+        "Give oral glucose and check again later",
+        "Place on the side and leave with the bystander",
+        "Ventilate with a BVM and give naloxone",
+        "Assist with the patient's own nitroglycerin"
       ],
       "correct": 2,
       "explanation": "Opioid overdose with respiratory depression needs ventilation/oxygenation and naloxone per protocol.",
@@ -2731,10 +2731,10 @@
       "module": "Assessment",
       "question": "Which information is most important to determine during scene size-up at a multi-patient bus crash?",
       "options": [
-        "The exact number of patients and whether additional resources are needed",
-        "Each patient's medication list",
-        "The bus company's insurance information",
-        "Whether patients prefer a particular hospital"
+        "The number of patients and need for more resources",
+        "The medication list of each patient on the bus",
+        "The insurance information of the bus company",
+        "The hospital that each of the patients prefers"
       ],
       "correct": 0,
       "explanation": "Scene size-up includes determining the number of patients and need for additional resources so triage and transport can be organized.",
@@ -2869,15 +2869,15 @@
     },
     {
       "module": "Assessment",
-      "question": "Which sign indicates inadequate breathing in an adult?",
+      "question": "A 70-kg man breathes 40 times a minute, but each breath moves only about 150 mL. Roughly 150 mL of every breath stays in the airways and never reaches the alveoli. What does this mean for his care?",
       "options": [
-        "Cyanosis, altered mental status, and shallow respirations",
-        "Respiratory rate of 16 with clear speech",
-        "Equal chest rise",
-        "Pink skin and normal capillary refill"
+        "Almost no fresh air reaches his alveoli; assist ventilation",
+        "His fast rate makes up for the small breaths; watch him",
+        "He is hyperventilating; coach him to breathe more slowly",
+        "He needs only a nasal cannula, since air is moving"
       ],
       "correct": 0,
-      "explanation": "Cyanosis, altered mentation, and shallow effort indicate inadequate oxygenation/ventilation.",
+      "explanation": "Air that fills the trachea and bronchi is dead space and takes no part in gas exchange. When the tidal volume is about the same as the dead space, alveolar ventilation is close to zero, however fast he breathes. Oxygen alone does not fix this: give assisted ventilations with a bag-valve mask and watch for chest rise.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-205"
     },
@@ -3151,10 +3151,10 @@
       "module": "Assessment",
       "question": "A focused secondary assessment is most appropriate for:",
       "options": [
-        "An unresponsive patient with unknown injuries",
-        "A responsive patient with an isolated wrist injury and no other complaints",
-        "A patient in cardiac arrest",
-        "A patient with multiple system trauma"
+        "An unresponsive patient found on a sidewalk",
+        "A responsive patient with only a wrist injury",
+        "A patient in cardiac arrest after a collapse",
+        "A patient with injuries to several systems"
       ],
       "correct": 1,
       "explanation": "A focused exam fits a responsive patient with an isolated complaint; unresponsive or multisystem trauma needs a rapid/full assessment.",
@@ -3289,15 +3289,15 @@
     },
     {
       "module": "Assessment",
-      "question": "In START triage, a patient who is walking and has minor cuts is initially categorized as:",
+      "question": "A 60-year-old man with dark brown skin is short of breath. You want to know whether he is cyanotic. Where should you look?",
       "options": [
-        "Red (immediate)",
-        "Yellow (delayed)",
-        "Green (minor)",
-        "Black (deceased/expectant)"
+        "The skin over the forearm",
+        "The skin of the forehead",
+        "The lining of the lower lip",
+        "The back of the hands"
       ],
       "correct": 2,
-      "explanation": "Ambulatory patients with minor injuries are green in START.",
+      "explanation": "In dark skin a blue or gray color is easy to miss on the face and arms. Look where there is little pigment: the lining of the lips and mouth, the conjunctiva inside the lower eyelid, and the nail beds. A pulse oximeter may read higher than the true oxygen level in people with dark skin, so treat the patient's breathing and mental status, not the number alone.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-235"
     },
@@ -3544,10 +3544,10 @@
       "explanation": "Sublingual nitroglycerin may be repeated at protocol intervals with blood-pressure checks. Relief does not rule out ACS, and it is not an intramuscular injection.",
       "module": "Medical",
       "options": [
-        "It may be repeated every 3 to 5 minutes per protocol if pain persists and blood pressure remains adequate",
-        "It should be given even if the patient cannot protect his airway",
-        "It is given by injection into the thigh",
-        "One dose guarantees the pain is not cardiac if it improves"
+        "It may be repeated every 3 to 5 minutes if blood pressure stays adequate",
+        "It should be given even when the patient cannot protect his own airway",
+        "It is injected into the outer thigh when chest pain has lasted 10 minutes",
+        "Relief after one dose proves that the pain does not come from the heart"
       ],
       "question": "Which statement about nitroglycerin assistance by an EMT is correct?",
       "source": "Play to Pass NREMT Prep",
@@ -4272,10 +4272,10 @@
       "explanation": "Hot loading is done only when trained and directed by the flight crew. Stay in the pilot's field of view, approach from the front or side as instructed, keep equipment low, and never approach the tail rotor.",
       "module": "Operations",
       "options": [
-        "Approach from the rear to avoid the pilot's view",
-        "Approach only as directed, in the pilot's view, and never go near the tail rotor",
-        "Carry tall equipment upright toward the aircraft",
-        "Open aircraft doors before the crew signals"
+        "Approach from the rear so that the pilot is not distracted",
+        "Approach as directed, in the pilot's view, away from the tail",
+        "Carry tall equipment upright toward the front of the aircraft",
+        "Open the aircraft doors before the crew gives a signal"
       ],
       "question": "A helicopter crew authorizes a hot load with rotors turning. Which action is correct for ground personnel?",
       "source": "Play to Pass NREMT Prep",
@@ -4286,10 +4286,10 @@
       "explanation": "Gas expands with decreasing pressure at altitude. A pneumothorax, bowel gas, or air in IV lines can become more problematic, so the flight crew needs the information for monitoring and intervention planning.",
       "module": "Operations",
       "options": [
-        "The patient must be placed prone for flight",
-        "Helicopters cannot carry chest seals",
-        "Trapped gas can expand as altitude increases and worsen the pneumothorax",
-        "Altitude makes pulse oximetry read higher"
+        "The patient must lie prone for the whole flight",
+        "Chest seals are not permitted in a helicopter",
+        "Trapped gas expands with altitude and worsens it",
+        "Altitude makes the pulse oximeter read too high"
       ],
       "question": "A patient with a suspected pneumothorax will be flown to a trauma center. Why should the ground EMT specifically alert the flight crew to this finding?",
       "source": "Play to Pass NREMT Prep",
@@ -4510,10 +4510,10 @@
       "explanation": "Decontamination protects responders and facilities and keeps the cold zone clean. Life-saving interventions are coordinated with hazmat personnel, but contaminated patients should not be loaded into a clean ambulance.",
       "module": "Operations",
       "options": [
-        "To keep triage tags dry",
-        "To make the chemical easier to identify",
-        "To prevent secondary contamination of providers, equipment, vehicles, and the hospital",
-        "Because treatment is never allowed before paperwork"
+        "To keep the triage tags dry so that they can still be read",
+        "To make the chemical easier for the laboratory to identify",
+        "To prevent contamination of staff, vehicles, and the hospital",
+        "Because treatment is not allowed until paperwork is done"
       ],
       "question": "Why must contaminated patients generally complete decontamination before entering the cold-zone treatment area or ambulance?",
       "source": "Play to Pass NREMT Prep",
@@ -4972,9 +4972,9 @@
       "explanation": "When a minor needs emergency care and a parent or guardian is unavailable, treatment proceeds under implied consent.",
       "module": "Preparatory",
       "options": [
-        "Treat and transport under implied consent for a minor in an emergency",
-        "Ask the child to sign a refusal form",
-        "Provide only comfort measures",
+        "Treat and transport under implied consent",
+        "Ask the child to sign the refusal form",
+        "Give comfort measures only until a parent agrees",
         "Wait at the school until a parent arrives"
       ],
       "question": "A 9-year-old is injured at school and no parent or guardian can be reached. The child needs urgent treatment and transport. You should:",
@@ -5364,10 +5364,10 @@
       "explanation": "Safety-engineered devices and immediate sharps-container disposal, without recapping, reduce needlestick injuries.",
       "module": "Preparatory",
       "options": [
-        "Bending needles before disposal",
-        "Recapping used needles with two hands",
-        "Using safety devices and disposing of sharps immediately in a sharps container",
-        "Carrying used needles in a pocket until arrival"
+        "Bending each needle before it is thrown away",
+        "Recapping used needles carefully with two hands",
+        "Placing used sharps in a sharps container at once",
+        "Keeping used needles in a pocket until arrival"
       ],
       "question": "Which practice most reduces the risk of bloodborne pathogen transmission in EMS?",
       "source": "Play to Pass NREMT Prep",
@@ -6063,10 +6063,10 @@
       "module": "Special Populations",
       "question": "Which finding best suggests delivery is imminent during transport?",
       "options": [
-        "Contractions 10 minutes apart",
-        "An urge to push with crowning of the baby's head",
-        "Mild back discomfort",
-        "Loss of the mucus plug alone"
+        "Contractions that come 10 minutes apart",
+        "An urge to push with the head crowning",
+        "Mild back discomfort since this morning",
+        "Loss of the mucus plug the day before"
       ],
       "correct": 1,
       "explanation": "Crowning and an involuntary urge to push indicate imminent delivery and the need to prepare for birth.",
@@ -6217,10 +6217,10 @@
       "module": "Special Populations",
       "question": "A newborn's heart rate remains 50 beats per minute despite effective positive-pressure ventilation. What is the next step?",
       "options": [
-        "Stop ventilations and reassess for 1 minute",
-        "Give oral glucose",
-        "Suction the stomach",
-        "Begin chest compressions coordinated with ventilations at a 3-to-1 ratio"
+        "Stop ventilations and reassess after 1 full minute",
+        "Give oral glucose inside the cheek and keep warm",
+        "Suction the stomach and then the nose for 1 minute",
+        "Begin chest compressions with ventilations, 3 to 1"
       ],
       "correct": 3,
       "explanation": "If the newborn heart rate remains below 60 despite effective ventilation, begin chest compressions with ventilations in a 3-to-1 ratio.",
@@ -6245,10 +6245,10 @@
       "module": "Special Populations",
       "question": "A newborn delivered through meconium-stained fluid is limp, apneic, and has poor tone. What is the priority?",
       "options": [
-        "Delay ventilation for prolonged tracheal suctioning",
+        "Suction the trachea for a long time before any breaths",
         "Place the baby prone and slap the back repeatedly",
-        "Clear the airway if obstructed and begin positive-pressure ventilation without delay",
-        "Wait for the Apgar score before acting"
+        "Clear the airway if blocked and begin ventilation",
+        "Wait for the 1-minute Apgar score before acting"
       ],
       "correct": 2,
       "explanation": "A nonvigorous newborn needs airway clearing if obstructed and prompt positive-pressure ventilation. Do not delay ventilation for routine deep suctioning.",
@@ -7058,10 +7058,10 @@
       "explanation": "A pelvic binder at the greater trochanters can reduce pelvic volume and bleeding. Avoid repeated stability testing, which can worsen hemorrhage.",
       "module": "Trauma",
       "options": [
-        "Apply a pelvic binder or sheet wrap at the level of the greater trochanters per protocol",
-        "Give oral fluids to raise blood pressure",
-        "Perform repeated pelvic rocking to confirm instability",
-        "Apply a traction splint to both legs"
+        "Apply a pelvic binder at the greater trochanters",
+        "Give sips of water to raise the blood pressure",
+        "Rock the pelvis again to confirm that it is unstable",
+        "Apply a traction splint to each of the legs"
       ],
       "question": "A patient with a suspected pelvic fracture is hypotensive. In addition to rapid transport, which intervention is most appropriate at the EMT level?",
       "source": "Play to Pass NREMT Prep",
@@ -7352,10 +7352,10 @@
       "module": "Assessment",
       "question": "Before stepping out at a nighttime highway crash, which size-up detail should you confirm first from the ambulance?",
       "options": [
-        "Traffic hazards, scene safety, and whether additional resources are needed",
-        "The exact blood pressure of each driver",
-        "Which hospital has the shortest cafeteria line",
-        "Whether every patient has health insurance"
+        "Traffic hazards and the need for more resources",
+        "The exact blood pressure of each of the drivers",
+        "Which of the nearby hospitals is the least crowded",
+        "Whether each of the patients has health insurance"
       ],
       "correct": 0,
       "explanation": "Scene size-up begins with safety, hazards, number of patients, and resource needs before patient contact.",
@@ -7366,10 +7366,10 @@
       "module": "Medical",
       "question": "A 54-year-old man developed central chest pressure while climbing stairs. It eased after five minutes of rest, but returned while he was sitting and is now accompanied by sweating. What is the best interpretation and action?",
       "options": [
-        "Treat it as possible unstable angina/ACS, give aspirin per protocol if eligible, and transport promptly",
-        "Reassure him because pain that stops with rest cannot be cardiac",
-        "Have him walk to the ambulance to see whether the pain returns",
-        "Delay transport until the pain has been absent for 30 minutes"
+        "Treat it as possible ACS, give aspirin per protocol, and transport promptly",
+        "Reassure him, because pain that stops with rest cannot come from the heart",
+        "Have him walk to the ambulance to see whether the chest pressure returns",
+        "Wait on scene for 30 minutes and transport only if the pain becomes severe"
       ],
       "correct": 0,
       "explanation": "Chest pressure occurring at rest after exertional episodes is concerning for unstable angina or ACS and needs prompt evaluation.",
@@ -7423,9 +7423,9 @@
       "question": "A caller reports chest pain and the dispatcher stays on the line giving aspirin and CPR instructions while units respond. This dispatcher function is best described as:",
       "options": [
         "Medical direction by standing order",
-        "Quality assurance review",
+        "Quality assurance review of calls",
         "Interfacility transfer coordination",
-        "Emergency medical dispatch with pre-arrival instructions"
+        "Emergency medical dispatch"
       ],
       "correct": 3,
       "explanation": "Trained dispatchers gather information, prioritize the response, and give pre-arrival instructions until crews arrive. Standing orders are written protocols from the medical director, not instructions given by dispatch on a specific call.",
@@ -7884,10 +7884,10 @@
       "module": "Special Populations",
       "question": "A prolapsed cord is being compressed by the baby's presenting part during contractions. In addition to positioning the mother knee-to-chest or hips elevated, what helps protect the baby?",
       "options": [
-        "Push the cord back into the uterus between contractions",
-        "With a gloved hand, gently lift the presenting part off the cord and keep it elevated during transport",
-        "Clamp and cut the exposed cord to relieve pressure",
-        "Apply fundal pressure with each contraction to speed delivery"
+        "Push the cord back into the uterus in the pause between contractions",
+        "With a gloved hand, lift the presenting part off the cord and hold it",
+        "Clamp and cut the exposed cord so that the pressure on it is relieved",
+        "Press on the fundus with each contraction to speed up the delivery"
       ],
       "correct": 1,
       "explanation": "Manually elevating the presenting part relieves cord compression and preserves blood flow to the fetus until delivery.",
@@ -8094,10 +8094,10 @@
       "module": "Operations",
       "question": "During vehicle extrication, rescuers need to remove a side window. Which statement about automotive glass is correct?",
       "options": [
-        "All automotive glass shatters into large sharp shards",
-        "Windshield laminated glass and side tempered glass behave the same when broken",
-        "Glass never needs to be managed if the patient is covered",
-        "Side windows are usually tempered and shatter into small pieces, while windshields are laminated and tend to stay in one sheet"
+        "All windows of a car break into large, sharp pieces that hang in the frame",
+        "Windshields shatter into small pieces, while side windows stay in one sheet",
+        "Glass needs no special care once the patient has been covered with a blanket",
+        "Side windows shatter into small pieces; laminated windshields stay in one sheet"
       ],
       "correct": 3,
       "explanation": "Tempered side glass breaks into small granules; laminated windshield glass cracks but holds together, so removal techniques and patient protection differ.",
@@ -8318,10 +8318,10 @@
       "module": "Airway",
       "question": "During care of a choking 5-year-old, why should you avoid a blind finger sweep?",
       "options": [
-        "It always removes the object",
-        "It is only for adults",
-        "It can push the object deeper or injure the airway",
-        "It prevents chest compressions"
+        "It works only in adult patients",
+        "It makes compressions impossible",
+        "It can push the object deeper",
+        "It always causes vomiting at once"
       ],
       "correct": 2,
       "explanation": "Blind sweeps can force a foreign body farther down or damage soft tissues; remove only objects you can see.",
@@ -8346,10 +8346,10 @@
       "module": "Medical",
       "question": "A 59-year-old dialysis patient missed two treatments and now has generalized weakness, nausea, and shortness of breath. Which action is correct?",
       "options": [
-        "Take blood pressure on the arm with the fistula",
-        "Use the fistula for routine IV access as an EMT",
-        "Transport promptly and avoid blood-pressure measurements or constriction on the fistula arm",
-        "Tell him to wait for his next scheduled dialysis session"
+        "Take the blood pressure on the arm with the fistula",
+        "Use the fistula to give fluids while you are on the way",
+        "Transport promptly and keep pressure off the fistula arm",
+        "Tell him to wait for the next scheduled dialysis session"
       ],
       "correct": 2,
       "explanation": "Missed dialysis can cause dangerous fluid and electrolyte problems; protect the vascular access arm and transport promptly.",
@@ -8710,10 +8710,10 @@
       "module": "Airway",
       "question": "While suctioning an infant's airway, the heart rate drops sharply. The best immediate response is to:",
       "options": [
-        "Suction longer to clear faster",
-        "Insert the catheter deeper",
-        "Stop suctioning and oxygenate/ventilate as needed",
-        "Apply abdominal thrusts"
+        "Suction longer to finish faster",
+        "Insert the catheter 2 cm deeper",
+        "Stop suctioning and oxygenate",
+        "Give five quick abdominal thrusts"
       ],
       "correct": 2,
       "explanation": "Suctioning can stimulate the vagus nerve and cause bradycardia in infants; stop and restore oxygenation.",
@@ -8766,10 +8766,10 @@
       "module": "Special Populations",
       "question": "After delivery of a first twin, the mother again feels contractions and pressure. The first baby is warm and vigorous. What should you do?",
       "options": [
-        "Assume contractions are only afterpains and ignore them",
-        "Pull on the first baby's cord to deliver the placenta before the second twin",
-        "Prepare for delivery of the second baby while continuing to assess mother and first newborn, and transport as soon as feasible",
-        "Separate the first baby from the mother and leave it with a neighbor"
+        "Assume that these are afterpains and wait for them to pass before you transport",
+        "Pull on the first baby's cord to deliver the placenta before the second twin comes",
+        "Prepare for the second birth, keep assessing both patients, and transport when feasible",
+        "Leave the first baby with a neighbor so that the crew can focus on the mother"
       ],
       "correct": 2,
       "explanation": "A second twin may deliver soon after the first; prepare for another birth while monitoring both patients.",
@@ -9746,10 +9746,10 @@
       "module": "Special Populations",
       "question": "A 6-week-old with confirmed RSV has repeated 15-second pauses in breathing between coughing spells. Why does this infant need close monitoring and prompt transport?",
       "options": [
-        "Young infants with bronchiolitis can develop apnea and rapid respiratory deterioration",
-        "Apnea in infants is always a normal sleep pattern",
-        "RSV only affects adults with chronic lung disease",
-        "Pauses in breathing protect the infant from fatigue"
+        "Infants with bronchiolitis can stop breathing and tire quickly",
+        "Pauses in breathing are a normal sleep pattern when infants are ill",
+        "RSV causes serious illness only in adults with lung disease",
+        "Pauses in breathing protect the infant from muscle fatigue"
       ],
       "correct": 0,
       "explanation": "Very young infants with bronchiolitis are at risk for apnea and deterioration, requiring monitoring and transport.",
@@ -10278,10 +10278,10 @@
       "module": "Airway",
       "question": "A correctly sized BVM mask should seal with its apex over the bridge of the nose and its base:",
       "options": [
-        "Over the eyes",
-        "Below the chin on the neck",
-        "In the cleft between the lower lip and chin",
-        "Over one cheek only"
+        "Over the front of the neck below the chin",
+        "On the upper lip, just below the nose",
+        "In the cleft between lower lip and chin",
+        "Over the cheek on the side of the EMT"
       ],
       "correct": 2,
       "explanation": "Proper BVM mask fit places the apex on the nasal bridge and the base in the chin cleft for an effective seal.",
@@ -10292,10 +10292,10 @@
       "module": "Assessment",
       "question": "After a steering-wheel impact, breath sounds are present on the right but nearly absent on the left, with increasing distress. You should suspect:",
       "options": [
-        "A significant chest injury affecting ventilation on the left",
-        "A normal finding that needs no action",
-        "Only a minor muscle strain",
-        "An isolated wrist injury"
+        "A serious injury of the left chest",
+        "A normal finding after such a crash",
+        "A strain of the left chest muscles",
+        "A bruise of the skin over the ribs"
       ],
       "correct": 0,
       "explanation": "Markedly unequal breath sounds after blunt chest trauma suggest serious injury such as pneumothorax or hemothorax.",
@@ -10446,10 +10446,10 @@
       "module": "Operations",
       "question": "At a trench collapse, where should excavated soil (the spoil pile) be kept, and why?",
       "options": [
-        "At the trench edge so it can be shoveled back quickly",
-        "Inside the trench to support the walls",
-        "On top of buried workers to mark their location",
-        "Set back from the edge, because its weight can cause further collapse and it can fall in"
+        "Along the trench edge, so it can be shoveled back quickly after rescue",
+        "Inside the trench against the walls, because it supports loose soil",
+        "On top of the buried workers, so that their location stays marked",
+        "Set back from the edge, because its weight can cause another collapse"
       ],
       "correct": 3,
       "explanation": "Spoil piles must be set back from the trench edge; their weight and falling material increase the risk of secondary collapse.",
@@ -10475,9 +10475,9 @@
       "question": "You squeeze the BVM and the chest does not rise. After checking for a visible obstruction, the first correction is usually to:",
       "options": [
         "Reposition the head and improve the mask seal",
-        "Squeeze the bag much harder",
-        "Remove the oxygen reservoir",
-        "Ventilate twice as fast"
+        "Squeeze the bag harder and hold each breath longer",
+        "Remove the reservoir and lower the oxygen flow",
+        "Ventilate at twice the rate with smaller breaths"
       ],
       "correct": 0,
       "explanation": "Poor head position and mask leak are the most common reasons for failed BVM ventilation and should be corrected first.",
@@ -10684,10 +10684,10 @@
       "module": "Assessment",
       "question": "Immediately after assisting a patient into a position of comfort for breathing difficulty, the most useful reassessment is to check:",
       "options": [
-        "Only the patient's insurance information",
-        "Whether the scene has more bystanders",
-        "The color of the ambulance interior",
-        "Work of breathing, speech, lung sounds, and oxygen saturation trend"
+        "The number of bystanders near the scene",
+        "The patient's insurance card and address",
+        "The time left until the shift change",
+        "Work of breathing, speech, and lung sounds"
       ],
       "correct": 3,
       "explanation": "Reassessment after an intervention focuses on whether the targeted problem — breathing — is improving.",
@@ -11006,10 +11006,10 @@
       "module": "Trauma",
       "question": "A multisystem trauma patient has a compromised airway and signs of shock. What scene-time goal best fits the platinum 10 minutes concept?",
       "options": [
-        "Stay 30 minutes to complete every assessment",
-        "Limit scene time to about 10 minutes, treating life threats and moving to transport",
-        "Wait for a full set of repeat vitals before moving",
-        "Splint every minor injury before transport"
+        "Stay about 30 minutes so that every assessment can be completed",
+        "Limit scene time to about 10 minutes and treat only life threats",
+        "Wait on scene for two full sets of vital signs before moving",
+        "Splint each minor injury before the patient is moved to the cot"
       ],
       "correct": 1,
       "explanation": "Critically injured trauma patients benefit from minimal scene time, ideally about 10 minutes, with life-saving interventions en route. Definitive care is at the trauma center.",
@@ -11314,10 +11314,10 @@
       "module": "Special Populations",
       "question": "A 78-year-old reports epigastric discomfort, nausea, and unusual fatigue but denies chest pain. Why is cardiac ischemia still a concern?",
       "options": [
-        "Older adults often present with atypical symptoms instead of classic chest pain",
+        "Older adults often have no classic chest pain",
         "Epigastric pain in older adults is always reflux",
-        "Fatigue rules out a heart problem",
-        "Only younger patients have silent ischemia"
+        "Fatigue with nausea rules out a heart problem",
+        "Silent ischemia occurs only in younger patients"
       ],
       "correct": 0,
       "explanation": "Atypical presentations such as fatigue, nausea, or epigastric discomfort are common in older adults with myocardial ischemia.",
@@ -11510,10 +11510,10 @@
       "module": "Special Populations",
       "question": "A patient taking a beta blocker is bleeding internally but has a heart rate of 68. How should you interpret this?",
       "options": [
-        "A normal heart rate proves there is no significant bleeding",
-        "Beta blockers always cause tachycardia in shock",
-        "The beta blocker may prevent compensatory tachycardia, so a normal rate does not rule out shock",
-        "The patient must be an athlete"
+        "A normal heart rate proves there is no serious bleeding",
+        "The drug makes the heart beat faster when blood is lost",
+        "The drug may hide tachycardia, so shock is still possible",
+        "The patient must be an athlete with a slow resting pulse"
       ],
       "correct": 2,
       "explanation": "Beta blockers blunt heart-rate response, masking a key sign of shock.",
@@ -11692,10 +11692,10 @@
       "module": "Trauma",
       "question": "A deep wound at the shoulder-armpit junction cannot take a tourniquet and is bleeding heavily. The best EMT technique is:",
       "options": [
-        "Wound packing with gauze and sustained firm direct pressure",
-        "A loose dressing and elevation only",
-        "A cold pack over the shoulder",
-        "Pressure on the opposite arm"
+        "Pack the wound and hold firm direct pressure",
+        "Apply a loose dressing and raise the arm",
+        "Place a cold pack over the front of the shoulder",
+        "Press on the brachial artery of the other arm"
       ],
       "correct": 0,
       "explanation": "Junctional wounds that cannot take a tourniquet are managed with tight wound packing and sustained direct pressure. Hemostatic gauze is preferred when available.",
@@ -11818,10 +11818,10 @@
       "module": "Operations",
       "question": "After a dirty bomb explosion, a patient has severe bleeding and is covered in dust that may be radioactive. What is the correct priority?",
       "options": [
-        "Refuse care until radiation levels reach zero",
-        "Control life-threatening bleeding and treat trauma while using PPE and decontamination procedures coordinated with hazmat/command",
-        "Wash the patient for an hour before touching the bleeding",
-        "Transport the patient immediately in a clean ambulance without notifying anyone"
+        "Refuse all care until the radiation meter shows a reading of zero",
+        "Control the bleeding in PPE and coordinate decontamination with hazmat",
+        "Wash the patient for an hour before anyone touches the bleeding wound",
+        "Transport at once in a clean ambulance and notify the hospital later"
       ],
       "correct": 1,
       "explanation": "In a radiological dispersal event, life-threatening trauma is treated first with appropriate PPE and coordinated decontamination.",
@@ -12042,10 +12042,10 @@
       "module": "Airway",
       "question": "Which presentation best describes respiratory distress rather than failure?",
       "options": [
-        "Alert patient, rapid breathing, accessory muscle use, speaking in short phrases",
-        "Unresponsive patient with slow, shallow breathing",
-        "Cyanotic patient with a falling heart rate",
-        "Patient with agonal gasps"
+        "Alert, breathing fast, speaking in short phrases",
+        "Unresponsive, breathing slowly with little chest rise",
+        "Cyanotic and drowsy, with a falling heart rate",
+        "Limp, with gasping breaths several seconds apart"
       ],
       "correct": 0,
       "explanation": "In distress the patient is still compensating: alert, breathing fast, and using accessory muscles.",
@@ -12098,10 +12098,10 @@
       "module": "Special Populations",
       "question": "Why should older trauma patients be transported for evaluation after seemingly minor mechanisms, such as a ground-level fall with rib pain?",
       "options": [
-        "They have less physiologic reserve and higher risk of fractures and complications such as pneumonia",
-        "Older adults feel pain more intensely than younger patients",
-        "Rib fractures never occur in older adults",
-        "Minor mechanisms cannot cause internal injury in the elderly"
+        "They have less reserve and a higher risk of complications",
+        "They always feel pain more intensely than younger patients",
+        "Their ribs do not break in falls from a standing height",
+        "Their vital signs show serious injury earlier than in others"
       ],
       "correct": 0,
       "explanation": "Reduced reserve and fragile bones make complications more likely in older trauma patients.",
@@ -12140,10 +12140,10 @@
       "module": "Airway",
       "question": "An altered patient with slow, shallow respirations, cyanosis, and a falling SpO2 despite oxygen is in respiratory failure and needs:",
       "options": [
-        "Reassurance only",
-        "Assisted ventilation with a BVM and oxygen",
-        "A nasal cannula at 1 L/min",
-        "Oral fluids"
+        "Oxygen by nasal cannula at 1 L/min",
+        "Assisted ventilation with a BVM",
+        "Reassurance and slow breathing advice",
+        "A position of comfort without oxygen"
       ],
       "correct": 1,
       "explanation": "Respiratory failure means oxygenation or ventilation is inadequate and requires assisted ventilation.",
@@ -12224,10 +12224,10 @@
       "module": "Preparatory",
       "question": "A combative patient who is a danger to himself and others must be restrained for transport. The safest approach is to:",
       "options": [
-        "Place him prone with hands and feet tied together behind his back",
-        "Restrain only one wrist loosely to the stretcher rail",
-        "Sedate him with a bystander medication",
-        "Use the least restrictive method, avoid prone hog-tying, and continuously monitor airway and circulation"
+        "Tie hands and feet together behind his back and lay him face down",
+        "Restrain one wrist loosely to the stretcher rail and leave the rest",
+        "Sedate him with a medication that a bystander has offered to you",
+        "Use the least restrictive method and watch the airway constantly"
       ],
       "correct": 3,
       "explanation": "Restraint must protect safety while preserving airway, breathing, and circulation, with continuous monitoring. Prone hog-tying increases risk of positional asphyxia.",
@@ -12448,10 +12448,10 @@
       "module": "Assessment",
       "question": "When documenting breathing quality, which set of features should you include?",
       "options": [
-        "Only the oxygen saturation number",
-        "Only whether the patient can speak one word",
-        "Rate, depth or tidal volume, rhythm, and effort or accessory-muscle use",
-        "Hair color and eye color"
+        "Oxygen saturation and pulse rate",
+        "Number of words spoken in one breath",
+        "Rate, depth, rhythm, and effort",
+        "Skin color, temperature, and moisture"
       ],
       "correct": 2,
       "explanation": "Breathing assessment includes rate, depth, rhythm, and work of breathing, not rate alone.",
@@ -12560,10 +12560,10 @@
       "module": "Medical",
       "question": "A 19-year-old man becomes pale, sweaty, and nauseated while watching blood being drawn, then briefly faints. He recovers quickly. What is the likely cause and care?",
       "options": [
-        "Stroke; activate a stroke alert without assessment",
-        "Vasovagal syncope; place him supine, assess vitals/glucose, and recommend evaluation",
-        "Anaphylaxis; give epinephrine immediately",
-        "Hypoglycemia; give insulin"
+        "Stroke; activate a stroke alert before assessing him",
+        "Vasovagal syncope; lay him flat and assess him",
+        "Anaphylaxis; give epinephrine in the thigh at once",
+        "Hypoglycemia; help him inject his insulin"
       ],
       "correct": 1,
       "explanation": "A trigger of seeing blood with prodromal pallor, sweating, nausea, and brief syncope suggests vasovagal syncope, but assessment is still needed.",
@@ -13120,10 +13120,10 @@
       "module": "Airway",
       "question": "After starting oxygen for a patient in respiratory distress, reassessment should focus on:",
       "options": [
-        "Only the oxygen cylinder pressure",
-        "Skin color alone",
-        "Whether the mask looks comfortable",
-        "Work of breathing, SpO2, mental status, and breath sounds"
+        "Oxygen pressure left in the cylinder",
+        "Skin color of the hands and feet alone",
+        "Comfort and fit of the mask on the face",
+        "Work of breathing, SpO2, and mental status"
       ],
       "correct": 3,
       "explanation": "Reassessment of breathing effort, saturation, mentation, and lung sounds shows whether oxygen therapy is working.",
@@ -13636,15 +13636,15 @@
     {
       "id": "NREMT-974",
       "correct": 3,
-      "explanation": "The epiglottis folds over the opening of the larynx during swallowing to help protect the airway.",
+      "explanation": "The cerebellum, at the lower back of the brain, controls balance and smooth, aimed movement. The medulla controls breathing and heart rate, the frontal lobe controls planning and voluntary movement, and the occipital lobe processes vision. New loss of balance or coordination after an injury or with a sudden headache can mean bleeding or stroke: report it and transport promptly.",
       "module": "Preparatory",
       "options": [
-        "Uvula",
-        "Tonsil",
-        "Carina",
-        "Epiglottis"
+        "Medulla of the brainstem",
+        "Frontal lobe of the cerebrum",
+        "Occipital lobe",
+        "Cerebellum"
       ],
-      "question": "The flap of cartilage that helps prevent food and liquid from entering the larynx during swallowing is the:",
+      "question": "A patient with a head injury is awake and strong in all limbs, but he sways when he stands and misses your finger when he reaches for it. Which part of the brain controls this function?",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -14087,10 +14087,10 @@
       "explanation": "Resistance rises sharply as the airway radius falls. In a child’s small airway, even slight swelling near the larynx and cricoid can cause serious obstruction.",
       "module": "Airway",
       "options": [
-        "A child has a longer trachea than an adult",
-        "A child breathes only through the mouth",
-        "A child’s airway is narrower, so slight swelling greatly increases resistance",
-        "A child’s tongue is small relative to the mouth"
+        "The trachea is longer than an adult's, so air moves slowly",
+        "The child breathes only through the mouth at this age",
+        "The airway is narrower, so resistance rises sharply",
+        "The tongue is small, so it cannot hold the airway open"
       ],
       "question": "Why can a small amount of airway swelling cause severe breathing difficulty in a young child?",
       "source": "Play to Pass NREMT Prep"
@@ -14269,10 +14269,10 @@
       "explanation": "Pursed-lip breathing prolongs exhalation and maintains airway pressure, reducing air trapping.",
       "module": "Airway",
       "options": [
-        "Increasing the oxygen percentage in inhaled air",
-        "Creating back-pressure that keeps small airways open longer during exhalation",
-        "Strengthening the diaphragm",
-        "Preventing carbon dioxide from leaving the blood"
+        "Raising the oxygen level of inhaled air",
+        "Keeping small airways open longer",
+        "Strengthening the diaphragm over time",
+        "Keeping carbon dioxide in the blood"
       ],
       "question": "A COPD patient exhales slowly through pursed lips. This technique helps by:",
       "source": "Play to Pass NREMT Prep"
@@ -14298,9 +14298,9 @@
       "module": "Airway",
       "options": [
         "Look into the throat with a tongue depressor to confirm swelling",
-        "Lay the child flat to open the airway",
-        "Force a nonrebreather mask tightly onto the face",
-        "Keep the child calm and upright with a parent, give oxygen as tolerated, and avoid inspecting the throat"
+        "Lay the child flat and tilt the head back to open the airway",
+        "Hold a nonrebreather mask tightly on the face despite crying",
+        "Keep the child upright with a parent and leave the throat alone"
       ],
       "question": "A febrile 4-year-old sits upright drooling, refuses to lie down, and has soft stridor. You suspect epiglottitis. The safest approach is to:",
       "source": "Play to Pass NREMT Prep"
@@ -14353,10 +14353,10 @@
       "explanation": "Lateral positioning lets blood drain out of the mouth rather than into the trachea while you suction.",
       "module": "Airway",
       "options": [
-        "On his side with the head positioned so blood drains from the mouth",
-        "Prone with the head turned sharply",
-        "Sitting bolt upright with the chin tucked",
-        "Supine with the head elevated on a pillow"
+        "On his side, so that blood drains from the mouth",
+        "Prone with the head turned sharply to one side",
+        "Sitting upright with the chin tucked to the chest",
+        "Supine with the head raised on a thick pillow"
       ],
       "question": "A patient with severe facial trauma is bleeding heavily into the mouth and gurgling. Along with suctioning, which positioning best helps keep blood out of the lower airway if spinal injury is not suspected?",
       "source": "Play to Pass NREMT Prep"
@@ -14773,10 +14773,10 @@
       "explanation": "Prolonged exposure to high FiO2 can injure lung tissue, which is why oxygen is titrated once the patient is stable.",
       "module": "Airway",
       "options": [
-        "A nasal cannula for ten minutes",
-        "High concentrations of oxygen for a prolonged period",
-        "Oxygen through a humidifier",
-        "Oxygen while sitting upright"
+        "Oxygen at 2 L/min for ten minutes",
+        "High oxygen levels for a long time",
+        "Oxygen passed through a humidifier",
+        "Oxygen while sitting fully upright"
       ],
       "question": "Oxygen toxicity is a concern primarily when a patient receives:",
       "source": "Play to Pass NREMT Prep"
@@ -14843,10 +14843,10 @@
       "explanation": "With good air exchange and an effective cough, encourage coughing and monitor; thrusts are reserved for severe obstruction.",
       "module": "Airway",
       "options": [
-        "Perform abdominal thrusts immediately",
-        "Perform a blind finger sweep",
-        "Encourage coughing, monitor closely, and transport for evaluation",
-        "Give back blows until the coughing stops"
+        "Give abdominal thrusts without delay",
+        "Sweep the mouth with one gloved finger",
+        "Encourage coughing and monitor closely",
+        "Give back blows until coughing stops"
       ],
       "question": "An adult who choked on a piece of apple is coughing forcefully, can speak in short phrases, and has good color. The best management is to:",
       "source": "Play to Pass NREMT Prep"
@@ -15081,10 +15081,10 @@
       "explanation": "Palpated blood pressure estimates systolic pressure when auscultation is not possible; it does not provide a diastolic value.",
       "module": "Assessment",
       "options": [
-        "Auscultation, giving both systolic and diastolic values",
-        "Palpation of the carotid, giving the diastolic value",
-        "Palpation of the radial pulse as the cuff deflates, giving an approximate systolic value",
-        "Estimating from pulse strength, giving both values"
+        "Auscultation at the elbow, giving both systolic and diastolic values",
+        "Palpation of the carotid pulse, giving an accurate diastolic value",
+        "Palpation of the radial pulse, giving an approximate systolic value",
+        "Estimation from the strength of the pulse, giving both of the values"
       ],
       "question": "In a noisy ambulance you cannot hear Korotkoff sounds. Which blood pressure method is acceptable and what does it give?",
       "source": "Play to Pass NREMT Prep"
@@ -15627,10 +15627,10 @@
       "explanation": "Death in the same passenger compartment indicates high energy transfer and raises suspicion for serious injury in survivors.",
       "module": "Assessment",
       "options": [
-        "A cracked side mirror",
-        "Death of another occupant in the same vehicle",
-        "A flat tire after the crash",
-        "Minor bumper scratches"
+        "A cracked mirror on the driver's side",
+        "Death of another occupant of the car",
+        "A tire that went flat after the crash",
+        "Scratches on the front and rear bumpers"
       ],
       "question": "Which mechanism finding at a crash scene most increases concern for severe injury?",
       "source": "Play to Pass NREMT Prep"
@@ -16229,10 +16229,10 @@
       "explanation": "Nausea, visual changes, confusion, and bradycardia suggest digoxin toxicity. Monitoring, medication history, ALS support, and transport are appropriate.",
       "module": "Medical",
       "options": [
-        "Give an extra digoxin dose because she may have missed one",
-        "Encourage her to walk until the pulse increases",
-        "Monitor her, assess glucose and oxygenation, bring her medication list, request ALS, and transport",
-        "Give oral glucose regardless of the glucose reading"
+        "Give an extra digoxin dose in case she missed one today",
+        "Walk her around the room until the pulse rate rises",
+        "Monitor her, check glucose, request ALS, and transport",
+        "Give oral glucose now without checking the reading first"
       ],
       "question": "An older adult taking digoxin reports nausea, confusion, and yellow-green halos around lights. Her pulse is 42/min and irregular. What is the best action?",
       "source": "Play to Pass NREMT Prep"
@@ -16285,10 +16285,10 @@
       "explanation": "Benzodiazepine overdose primarily threatens airway and ventilation. EMTs should support breathing and transport; naloxone does not reverse benzodiazepines and is reserved for suspected opioid involvement.",
       "module": "Medical",
       "options": [
-        "Give naloxone repeatedly until she is fully alert",
-        "Give oral glucose even though she cannot swallow safely",
-        "Open the airway, assist ventilation with oxygen as needed, monitor closely, and transport",
-        "Leave her to sleep it off if she arouses to voice"
+        "Give naloxone again and again until she is fully awake and talking",
+        "Give oral glucose even though she cannot swallow it safely",
+        "Open the airway, assist ventilation as needed, and transport",
+        "Let her sleep it off at home if she answers when called"
       ],
       "question": "A patient who took extra clonazepam is drowsy with slow, shallow breathing. There is no evidence of opioid use and pupils are normal. What is the priority?",
       "source": "Play to Pass NREMT Prep"
@@ -17530,10 +17530,10 @@
       "module": "Special Populations",
       "question": "A pregnant patient with known Rh-negative blood type has abdominal trauma but is currently stable. What information is especially important to relay to the receiving hospital?",
       "options": [
-        "Her favorite prenatal vitamin brand",
-        "Her Rh-negative status and the abdominal mechanism of injury",
-        "The exact time of her last meal only",
-        "Whether she plans to breastfeed"
+        "The brand and dose of her prenatal vitamins",
+        "Her Rh-negative status and the abdominal injury",
+        "The exact time and content of her last meal",
+        "Whether she plans to breastfeed after delivery"
       ],
       "correct": 1,
       "explanation": "Abdominal trauma in an Rh-negative pregnant patient may require hospital evaluation for fetomaternal hemorrhage and possible Rh immune globulin. Early notification helps the hospital prepare.",
@@ -18483,10 +18483,10 @@
       "explanation": "Unknown flood depth can stall or sweep a vehicle; ambulances must not enter flooded roadways.",
       "module": "Operations",
       "options": [
-        "Drive through slowly with lights on",
-        "Do not enter; find an alternate route and notify dispatch",
-        "Follow a larger truck through",
-        "Speed up to maintain momentum"
+        "Drive through slowly with all emergency lights on",
+        "Do not enter; find another route and tell dispatch",
+        "Follow closely behind a larger truck that goes through",
+        "Speed up so that the engine does not stall in the water"
       ],
       "question": "Your ambulance approaches a flooded underpass with water of unknown depth covering the roadway. What should the driver do?",
       "source": "Play to Pass NREMT Prep"
@@ -19812,10 +19812,10 @@
       "module": "Airway",
       "question": "A healthy 2-year-old suddenly choked and coughed while eating peanuts. He now looks comfortable and has no hives or fever, but you hear wheezing over the right lung only. What should you suspect?",
       "options": [
-        "Asthma attack",
-        "Bronchiolitis",
+        "Early allergic reaction",
+        "Viral bronchiolitis",
         "Aspirated foreign body",
-        "Croup"
+        "Acute asthma attack"
       ],
       "correct": 2,
       "explanation": "Sudden choking while eating, followed by wheezing on one side, suggests that an object has lodged in a bronchus. The child can look better for a while and still needs transport. Asthma and bronchiolitis usually cause wheezing on both sides.",
