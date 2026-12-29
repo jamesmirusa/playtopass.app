@@ -78,6 +78,7 @@ https://playtopass.app/questions/a-floppy-alert-infant-with-a-twitching-tongue-a
 https://playtopass.app/questions/a-fourth-admission-in-6-months-for-a-man-who-wants-no-more/
 https://playtopass.app/questions/a-fourth-chest-infection-in-8-months-in-a-woman-whose-b/
 https://playtopass.app/questions/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
+https://playtopass.app/questions/a-garden-hose-full-of-holes/
 https://playtopass.app/questions/a-generic-substitution-of-a-narrow-therapeutic-index-drug/
 https://playtopass.app/questions/a-hard-spot-on-the-sole-with-black-dots/
 https://playtopass.app/questions/a-harmless-throat-isolate-starts-making-toxin-after-a/
@@ -231,6 +232,7 @@ https://playtopass.app/questions/carrier-testing-after-a-child-is-diagnosed-show
 https://playtopass.app/questions/case-control-study-calculating-the-odds-ratio/
 https://playtopass.app/questions/cat-scratch-disease-bartonella-henselae-with-a-large-tender/
 https://playtopass.app/questions/cells-that-die-with-swollen-oxidized-membranes-while-every/
+https://playtopass.app/questions/cells-that-melt-into-one/
 https://playtopass.app/questions/cells-that-reach-every-organ-but-grow-in-only-two-of-them/
 https://playtopass.app/questions/cells-that-stop-entering-s-phase-after-irradiation-unless-1/
 https://playtopass.app/questions/cells-that-swell-and-burst-after-tnf-although-every-caspase/
@@ -309,12 +311,14 @@ https://playtopass.app/questions/fick-principle-cardiac-output-equals-oxygen-con
 https://playtopass.app/questions/finasteride-lowers-psa-by-about-half-double-the-measured/
 https://playtopass.app/questions/five-year-survival-that-doubles-while-deaths-per-1000-do-not/
 https://playtopass.app/questions/floaters-and-a-painful-red-eye-2-months-after-a-rash-on-the/
+https://playtopass.app/questions/fluid-behind-one-eardrum/
 https://playtopass.app/questions/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/questions/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
 https://playtopass.app/questions/foreskin-that-does-not-slide-back-at-three/
 https://playtopass.app/questions/four-months-of-dry-cough-in-a-man-taking-the-same-drug-for-2/
 https://playtopass.app/questions/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/questions/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
+https://playtopass.app/questions/fuel-for-a-fire-that-was-waiting/
 https://playtopass.app/questions/garlic-odor-white-transverse-nail-lines-and-a-raised-lactate/
 https://playtopass.app/questions/giant-cell-arteritis-with-transient-monocular-vision-loss-iv/
 https://playtopass.app/questions/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/
@@ -757,6 +761,7 @@ https://playtopass.app/ru/voprosy/a-floppy-alert-infant-with-a-twitching-tongue-
 https://playtopass.app/ru/voprosy/a-fourth-admission-in-6-months-for-a-man-who-wants-no-more/
 https://playtopass.app/ru/voprosy/a-fourth-chest-infection-in-8-months-in-a-woman-whose-b/
 https://playtopass.app/ru/voprosy/a-fourth-pregnancy-after-three-early-losses-and-two-positive/
+https://playtopass.app/ru/voprosy/a-garden-hose-full-of-holes/
 https://playtopass.app/ru/voprosy/a-generic-substitution-of-a-narrow-therapeutic-index-drug/
 https://playtopass.app/ru/voprosy/a-hard-spot-on-the-sole-with-black-dots/
 https://playtopass.app/ru/voprosy/a-harmless-throat-isolate-starts-making-toxin-after-a/
@@ -910,6 +915,7 @@ https://playtopass.app/ru/voprosy/carrier-testing-after-a-child-is-diagnosed-sho
 https://playtopass.app/ru/voprosy/case-control-study-calculating-the-odds-ratio/
 https://playtopass.app/ru/voprosy/cat-scratch-disease-bartonella-henselae-with-a-large-tender/
 https://playtopass.app/ru/voprosy/cells-that-die-with-swollen-oxidized-membranes-while-every/
+https://playtopass.app/ru/voprosy/cells-that-melt-into-one/
 https://playtopass.app/ru/voprosy/cells-that-reach-every-organ-but-grow-in-only-two-of-them/
 https://playtopass.app/ru/voprosy/cells-that-stop-entering-s-phase-after-irradiation-unless-1/
 https://playtopass.app/ru/voprosy/cells-that-swell-and-burst-after-tnf-although-every-caspase/
@@ -988,12 +994,14 @@ https://playtopass.app/ru/voprosy/fick-principle-cardiac-output-equals-oxygen-co
 https://playtopass.app/ru/voprosy/finasteride-lowers-psa-by-about-half-double-the-measured/
 https://playtopass.app/ru/voprosy/five-year-survival-that-doubles-while-deaths-per-1000-do-not/
 https://playtopass.app/ru/voprosy/floaters-and-a-painful-red-eye-2-months-after-a-rash-on-the/
+https://playtopass.app/ru/voprosy/fluid-behind-one-eardrum/
 https://playtopass.app/ru/voprosy/follicular-lymphoma-t-14-18-bcl-2-blocks-intrinsic-apoptosis/
 https://playtopass.app/ru/voprosy/foodborne-botulism-toxin-protease-cleaves-snare-proteins-and/
 https://playtopass.app/ru/voprosy/foreskin-that-does-not-slide-back-at-three/
 https://playtopass.app/ru/voprosy/four-months-of-dry-cough-in-a-man-taking-the-same-drug-for-2/
 https://playtopass.app/ru/voprosy/frequency-of-attacks-drives-the-decision-to-add-long-term/
 https://playtopass.app/ru/voprosy/frostbite-of-the-fingers-without-risk-of-refreezing-rapid/
+https://playtopass.app/ru/voprosy/fuel-for-a-fire-that-was-waiting/
 https://playtopass.app/ru/voprosy/garlic-odor-white-transverse-nail-lines-and-a-raised-lactate/
 https://playtopass.app/ru/voprosy/giant-cell-arteritis-with-transient-monocular-vision-loss-iv/
 https://playtopass.app/ru/voprosy/gilbert-syndrome-mildly-reduced-ugt1a1-activity-causing/

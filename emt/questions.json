@@ -1282,7 +1282,7 @@
         "Avoid pediatric calls and tell nobody why"
       ],
       "correct": 2,
-      "explanation": "Cumulative stress is common in EMS. Early support, rest, exercise, and professional resources help prevent worsening symptoms.",
+      "explanation": "These are common signs of stress after hard calls, not of weakness. Talking early with a trained peer or counselor works better than waiting, and alcohol makes sleep and mood worse.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1422,7 +1422,7 @@
         "A blood glucose reading before contact"
       ],
       "correct": 0,
-      "explanation": "Scene size-up begins with safety for rescuers, patient, and bystanders, plus mechanism, number of patients, and resources.",
+      "explanation": "Fire, wires, falling walls and smoke can hurt you before you reach anyone. Look first, stay uphill and upwind, ask how many people are hurt and call for help.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1632,7 +1632,7 @@
         "Nothing by mouth, treat for shock, and transport promptly"
       ],
       "correct": 3,
-      "explanation": "Rigid abdomen with shock signs suggests a surgical emergency. NPO, shock care, and rapid transport are priorities.",
+      "explanation": "A belly as hard as a board means that blood or bowel contents irritate its lining. Food would delay surgery and could be vomited, so keep him warm, still and without anything to drink.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1856,7 +1856,7 @@
         "Speak calmly, involve a familiar caregiver, and look for hypoxia or low glucose"
       ],
       "correct": 3,
-      "explanation": "Agitation may reflect hypoxia, pain, infection, or hypoglycemia. Calm approach, caregiver input, and medical assessment are key.",
+      "explanation": "New restlessness in dementia often has a physical cause that he cannot name. Check oxygen, glucose, pain and a full bladder, use short sentences and let a known face stay near.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1870,7 +1870,7 @@
         "Yellow (delayed) always"
       ],
       "correct": 0,
-      "explanation": "In START, ambulatory patients with minor injuries are green/minor, directed to a collection area for later assessment.",
+      "explanation": "People who can walk have, for the moment, enough blood and air. Send them together to one place with someone in charge, and check them again, because hidden injuries can show later.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1912,7 +1912,7 @@
         "Treat what you can reach safely and shield the patient"
       ],
       "correct": 3,
-      "explanation": "EMS coordinates with rescue, provides care within safe access, protects the patient, and prepares equipment for extrication.",
+      "explanation": "Your work begins inside, as far as the rescue officer allows. Hold the neck, give oxygen, stop bleeding, cover him against glass and noise, and tell him what is happening.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1987,7 +1987,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Alveoli are tiny air sacs wrapped in capillaries where oxygen and carbon dioxide diffuse across thin membranes.",
+      "explanation": "Millions of tiny sacs give a surface as large as half a tennis court, with a wall thinner than paper. The bronchi and trachea only carry the air there.",
       "module": "Airway",
       "options": [
         "Bronchi",
@@ -2029,7 +2029,7 @@
     },
     {
       "correct": 0,
-      "explanation": "A jaw thrust lifts the tongue forward without tilting the head, preferred when spinal injury is suspected.",
+      "explanation": "Snoring means that the tongue has fallen back. Push the lower jaw forward with both hands while the head stays still; if this fails, the airway comes before the neck.",
       "module": "Airway",
       "options": [
         "Jaw thrust",
@@ -2071,7 +2071,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Inserting inverted and rotating helps the curved airway slide past the tongue instead of displacing it posteriorly.",
+      "explanation": "Put in the usual way, the curve would catch the tongue and shove it into the throat. Turning it only behind the tongue avoids this; in children do not turn it at all.",
       "module": "Airway",
       "options": [
         "To test for a gag reflex first",
@@ -2253,7 +2253,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Repositioning and a two-handed seal improve mask fit; excessive force or rate does not fix a leak.",
+      "explanation": "One person holds the mask with both hands and lifts the jaw into it, and the other squeezes the bag. A little water-based gel on the beard can also close the gaps.",
       "module": "Airway",
       "options": [
         "Use a two-rescuer technique and reposition the head and mask",
@@ -2267,7 +2267,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Delivering each breath over about 1 second with modest volume achieves chest rise and limits gastric inflation.",
+      "explanation": "A slow, small breath goes to the lungs; a fast, big one goes to the stomach and can bring up vomit. Stop squeezing as soon as you see the chest rise.",
       "module": "Airway",
       "options": [
         "Half a second with maximum squeeze",
@@ -2449,7 +2449,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Deterioration with vomiting and altered mentation means CPAP has failed; remove it, clear the airway, and ventilate.",
+      "explanation": "CPAP needs a person who is awake and keeps his own airway open. Under a tight mask vomit would be pushed into the lungs, so take it off at once.",
       "module": "Airway",
       "options": [
         "Increase the CPAP pressure by 5 cm H2O",
@@ -2491,7 +2491,7 @@
     },
     {
       "correct": 1,
-      "explanation": "In distress the patient compensates; in failure compensation is inadequate and mental status and gas exchange deteriorate.",
+      "explanation": "In distress the patient works hard and still gets enough air. In failure he tires: he becomes drowsy, breathing gets slow or shallow, and saturation falls. Then you must breathe for him.",
       "module": "Airway",
       "options": [
         "Distress uses accessory muscles, while failure never does",
@@ -2547,7 +2547,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Infants receive alternating sets of 5 back slaps and 5 chest thrusts; abdominal thrusts are not used.",
+      "explanation": "The head hangs lower than the chest so that gravity helps. Pressing on the belly could injure the large liver, and a blind finger might push the object deeper.",
       "module": "Airway",
       "options": [
         "5 abdominal thrusts, then 5 back slaps",
@@ -2659,7 +2659,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Low cardiac output reduces CO2 delivery to the alveoli, lowering exhaled CO2 even when ventilation is unchanged.",
+      "explanation": "Carbon dioxide can leave only when blood carries it to the lungs. A low number with normal breathing therefore warns of poor circulation, and a rising one shows that treatment works.",
       "module": "Airway",
       "options": [
         "Excess oxygen in the reservoir",
@@ -2863,7 +2863,7 @@
         "Splint the injured arm before you do anything else"
       ],
       "correct": 1,
-      "explanation": "Very slow, shallow breathing in a patient responsive only to pain is inadequate ventilation requiring assisted ventilations.",
+      "explanation": "Six shallow breaths a minute cannot keep the brain alive, and a mask alone moves no air. Give one breath about every 6 seconds and watch the chest rise.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-204"
     },
@@ -2891,7 +2891,7 @@
         "Responsive to verbal stimuli"
       ],
       "correct": 3,
-      "explanation": "Eye opening to voice places the patient at V on AVPU, even though other responses are abnormal.",
+      "explanation": "He reacts to your voice, so he is at V, whatever the other findings are. AVPU is a quick first look; the Glasgow score gives more detail afterward.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-206"
     },
@@ -3409,7 +3409,7 @@
         "Ask the patient to choose without any guidance"
       ],
       "correct": 0,
-      "explanation": "Patients meeting trauma criteria benefit from direct transport to an appropriate trauma center within protocol time limits.",
+      "explanation": "A small hospital without surgeons would only have to send him on, and that costs more time than it saves. If the airway cannot be kept open, stop at the nearest one.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-243"
     },
@@ -3485,7 +3485,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Phosphodiesterase-5 inhibitors plus nitrates can produce severe, prolonged hypotension. Ask about recent use before assisting with nitroglycerin.",
+      "explanation": "Both drugs widen vessels in the same way, and together the pressure can collapse. Ask about sildenafil in the last 24 hours and tadalafil in the last 48, women too.",
       "module": "Medical",
       "options": [
         "Together they raise blood glucose abruptly",
@@ -3583,7 +3583,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Clear the patient for safety, deliver the advised shock, and resume compressions immediately to minimize hands-off time.",
+      "explanation": "Anyone who touches the patient could be shocked as well. After the shock the heart needs compressions for some minutes before it pumps well, so do not stop to feel for a pulse.",
       "module": "Medical",
       "options": [
         "Remove the pads and ventilate for 2 minutes first",
@@ -3751,7 +3751,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Duration, movements, triggers, medications, missed doses, alcohol use, fever, and baseline recovery help determine cause and severity.",
+      "explanation": "The start tells where in the brain it began, and more than 5 minutes means danger. Ask also about falls, fever, pregnancy, drugs and whether he has had seizures before.",
       "module": "Medical",
       "options": [
         "Whether the patient owns a car of his own",
@@ -3821,7 +3821,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Hypoglycemia can recur, especially with long-acting insulin or oral agents. Reassess and recommend evaluation even after improvement.",
+      "explanation": "Sugar given by mouth lasts only a short time, while insulin or tablets may go on working for hours. Give a real meal if allowed and ask what was different today.",
       "module": "Medical",
       "options": [
         "Give insulin in order to prevent a rebound",
@@ -3863,7 +3863,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Persistent anaphylaxis may require repeat intramuscular epinephrine every 5-15 minutes per protocol. Antihistamines are adjuncts, not substitutes.",
+      "explanation": "The first dose fades within minutes, while the reaction goes on. Repeat it in the outer thigh, lay the patient flat with raised legs, and never let her stand up suddenly.",
       "module": "Medical",
       "options": [
         "Give a second epinephrine dose if authorized and transport",
@@ -3975,7 +3975,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Some opioids outlast naloxone, so patients need monitoring, repeat dosing per protocol, and transport even after waking.",
+      "explanation": "Naloxone acts for about 30 to 90 minutes, methadone and many other opioids much longer. Stay with the patient, watch the breathing and be ready to give it again.",
       "module": "Medical",
       "options": [
         "Naloxone turns into a sedative over time",
@@ -4773,7 +4773,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Plain language supports interoperability. Use clear assignments, identify units, and repeat back critical orders to confirm understanding.",
+      "explanation": "A code that means one thing in one town can mean another in the next. Under stress simple words are understood at once, and repeating an order back catches mistakes.",
       "module": "Operations",
       "options": [
         "The public cannot follow the orders that are given",
@@ -4899,7 +4899,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Standard precautions require gloves for blood contact and additional face/eye protection when splashing or spraying is anticipated.",
+      "explanation": "Blood can enter through small cuts in your hands, and a spurting artery can reach eyes and mouth. Put gloves on before you touch him; it takes only seconds.",
       "module": "Preparatory",
       "options": [
         "Gloves, with eye protection and mask if splashing is likely",
@@ -5053,7 +5053,7 @@
     },
     {
       "correct": 2,
-      "explanation": "An EMT may not exceed state scope and medical-direction authorization, even at another clinician's or family's request.",
+      "explanation": "Your license and your medical director set the limits, not the training of someone else at the scene. A physician on the phone can give an order; thank her and explain.",
       "module": "Preparatory",
       "options": [
         "Do it, since a nurse has more training",
@@ -13356,7 +13356,7 @@
     {
       "id": "NREMT-954",
       "correct": 3,
-      "explanation": "Detaining or transporting a competent person without consent or other legal authority may constitute false imprisonment.",
+      "explanation": "A competent adult decides about his own body, even when the choice is unwise. Taking him along by force or trickery is unlawful; explain the danger and call medical direction instead.",
       "module": "Preparatory",
       "options": [
         "Implied consent",
@@ -13608,7 +13608,7 @@
     {
       "id": "NREMT-972",
       "correct": 1,
-      "explanation": "Heart valves open and close with pressure changes to keep blood moving forward and prevent regurgitation.",
+      "explanation": "Four valves open when the chamber behind them squeezes and shut when it relaxes. If one leaks or narrows, the heart must work harder, and a murmur can be heard.",
       "module": "Preparatory",
       "options": [
         "Generate the heart's electrical impulses",
@@ -13804,7 +13804,7 @@
     {
       "id": "NREMT-986",
       "correct": 1,
-      "explanation": "Fontanelles are membranous gaps between an infant's unfused skull bones that close as the child grows.",
+      "explanation": "The gap lets the head pass through birth and the brain grow. A sunken soft spot suggests lack of fluid; a bulging one in a quiet child suggests pressure in the skull.",
       "module": "Preparatory",
       "options": [
         "A sagittal suture",
@@ -14168,7 +14168,7 @@
     {
       "id": "NREMT-1012",
       "correct": 2,
-      "explanation": "Gas exchange occurs by passive diffusion from higher to lower partial pressure across the alveolar-capillary membrane.",
+      "explanation": "Gas always moves from where there is more to where there is less, without using energy. Fluid or pus in the alveoli lengthens the way, and saturation falls.",
       "module": "Airway",
       "options": [
         "Gravity pulling it into dependent lung regions",
@@ -14434,7 +14434,7 @@
     {
       "id": "NREMT-1031",
       "correct": 2,
-      "explanation": "Humidification adds moisture to dry medical oxygen, improving comfort and reducing airway drying on longer transports.",
+      "explanation": "Gas from a cylinder contains no water and dries the nose and throat. On short trips it hardly matters; on long ones it helps, but the bottle must be clean.",
       "module": "Airway",
       "options": [
         "Raise the oxygen concentration",
@@ -14546,7 +14546,7 @@
     {
       "id": "NREMT-1039",
       "correct": 2,
-      "explanation": "Supraglottic airways require an absent gag reflex; gagging indicates the patient will not tolerate the device.",
+      "explanation": "A person who still gags would vomit when the device passes, and vomit can enter the lungs. Use a nasal airway and the bag instead, and keep suction ready.",
       "module": "Airway",
       "options": [
         "An unresponsive patient without a gag reflex",
@@ -14966,7 +14966,7 @@
     {
       "id": "NREMT-1069",
       "correct": 2,
-      "explanation": "Gurgling indicates liquid in the airway; suctioning clears it so ventilation and oxygenation can be effective.",
+      "explanation": "Every breath draws the fluid deeper toward the lungs. Clear it within 10 to 15 seconds, then open the airway and ventilate; everything else, blood pressure included, comes later.",
       "module": "Assessment",
       "options": [
         "Insert an oral airway over the fluid to hold the tongue forward",
@@ -15302,7 +15302,7 @@
     {
       "id": "NREMT-1093",
       "correct": 2,
-      "explanation": "In the adult rule of nines, each leg is about 18% of total body surface area.",
+      "explanation": "Each leg counts 9% in front and 9% behind. Head 9%, each arm 9%, chest and belly 18%, back 18%, groin 1%; in infants the head counts more and the legs less.",
       "module": "Assessment",
       "options": [
         "9%",
@@ -15316,7 +15316,7 @@
     {
       "id": "NREMT-1094",
       "correct": 3,
-      "explanation": "Blistering with pain and swelling indicates a partial-thickness burn involving epidermis and part of the dermis.",
+      "explanation": "Blisters show that the damage reaches the second layer of skin, where the nerve endings still work, so it hurts. A deeper burn is dry, leathery and hardly painful.",
       "module": "Assessment",
       "options": [
         "Superficial (first-degree)",
@@ -15372,7 +15372,7 @@
     {
       "id": "NREMT-1098",
       "correct": 3,
-      "explanation": "Medication bottles provide accurate names and doses for the receiving facility and help explain the presentation.",
+      "explanation": "The labels show name, dose, doctor and date, and the number of tablets left hints at whether they were taken. Give everything to the hospital and note it in the report.",
       "module": "Assessment",
       "options": [
         "Guess the drugs from the diagnosis of the patient",
@@ -15470,7 +15470,7 @@
     {
       "id": "NREMT-1105",
       "correct": 2,
-      "explanation": "A patient who cannot walk but passes respiration, perfusion, and mental-status checks is yellow in START.",
+      "explanation": "He cannot walk, but breathing is under 30, the pulse is present and he follows commands. So he can wait longer than a red patient; check him again, since he may worsen.",
       "module": "Assessment",
       "options": [
         "Red (immediate)",
@@ -15512,7 +15512,7 @@
     {
       "id": "NREMT-1108",
       "correct": 1,
-      "explanation": "Eye to voice scores 3, incomprehensible sounds score 2, and withdrawal flexion scores 4, totaling 9.",
+      "explanation": "Add three numbers: eyes 3, voice 2, movement 4. Report the parts as well as the sum, because they show where the trouble lies, and repeat the score on the way.",
       "module": "Assessment",
       "options": [
         "12",
@@ -15652,7 +15652,7 @@
     {
       "id": "NREMT-1118",
       "correct": 3,
-      "explanation": "External wound size does not reveal internal damage; count wounds, control bleeding, and transport without probing.",
+      "explanation": "A small hole can hide a deep track to the lung or bowel, and probing starts new bleeding. Look at the back, armpits and groin too, and cover chest wounds with a vented seal.",
       "module": "Assessment",
       "options": [
         "Probe the wounds to determine how deep they go",
@@ -15680,7 +15680,7 @@
     {
       "id": "NREMT-1120",
       "correct": 1,
-      "explanation": "Impaled objects are stabilized and left in place because removal can worsen bleeding and tissue damage.",
+      "explanation": "The blade may be pressing on a torn vessel like a cork. Pad it with bulky dressings on both sides, tape it so it cannot move, and take the thigh along as one unit.",
       "module": "Assessment",
       "options": [
         "Remove the knife to assess wound depth",
@@ -18312,7 +18312,7 @@
     {
       "id": "NREMT-1308",
       "correct": 1,
-      "explanation": "Straps prevent sliding or falling, and proper tilt keeps the patient's weight controlled during stair descent.",
+      "explanation": "A foot or hand that slips free can catch on the rail and throw the crew off balance. Tell the patient to keep the arms inside, and let a third person guide from below.",
       "module": "Operations",
       "options": [
         "The patient is holding the handrail with both hands",
@@ -18368,7 +18368,7 @@
     {
       "id": "NREMT-1312",
       "correct": 1,
-      "explanation": "Sharps containers must be closed and replaced at the fill line; compressing contents risks needlestick injury.",
+      "explanation": "Needles that stick out can stab the next person who uses the box. Close the lid, lock it, label it and put a new one in place before the next call.",
       "module": "Operations",
       "options": [
         "Push the contents down with a gloved hand",
@@ -18634,7 +18634,7 @@
     {
       "id": "NREMT-1331",
       "correct": 0,
-      "explanation": "Confined spaces require atmospheric testing because hazardous gases and low oxygen may be invisible and odorless.",
+      "explanation": "A tank or sewer can hold a gas that kills within two breaths, and many victims are would-be rescuers. Only trained teams with air supply enter, and the air is tested all the time.",
       "module": "Operations",
       "options": [
         "Testing the air for oxygen and toxic gases",
@@ -18970,7 +18970,7 @@
     {
       "id": "NREMT-1355",
       "correct": 0,
-      "explanation": "STEMI patients benefit from rapid transport to a PCI-capable center with early activation when protocol allows.",
+      "explanation": "The blocked artery must be opened within about 90 minutes, and only some hospitals can do it. Early notice lets the team gather while you are still driving.",
       "module": "Operations",
       "options": [
         "A PCI-capable center with early notification",
