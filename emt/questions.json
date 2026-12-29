@@ -5557,7 +5557,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Qualified interpreters improve accuracy and confidentiality; children and untrained bystanders should not interpret sensitive medical information.",
+      "explanation": "A trained interpreter passes on every word and keeps it private. Relatives may leave out or soften facts, and a child should never carry such questions. Many services offer interpreters by phone.",
       "module": "Preparatory",
       "options": [
         "Skip the history and transport",
@@ -5599,7 +5599,7 @@
     },
     {
       "correct": 2,
-      "explanation": "A structured handover communicates complaint, history, findings, interventions, response, and changes so care can continue safely.",
+      "explanation": "The receiving team needs the story in order: what happened, what you found, what you gave and how the patient reacted. Leave the written report too, and answer their questions.",
       "module": "Preparatory",
       "options": [
         "Your opinion of the hospital and its staff",
@@ -5613,7 +5613,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Evidence-based practice integrates the best available research with clinical expertise and patient needs to guide protocols.",
+      "explanation": "Care should follow what good studies show to work, joined with experience and the patient's wishes. Backboards and tourniquets are examples where evidence changed old habits.",
       "module": "Preparatory",
       "options": [
         "Tradition-based practice",
@@ -5887,7 +5887,7 @@
         "Medication effects are weaker in older adults"
       ],
       "correct": 0,
-      "explanation": "Older adults often take multiple medicines whose combined effects can cause dizziness, falls, confusion, and hypotension.",
+      "explanation": "Each drug alone may be harmless, but together they lower pressure and dull the brain. Bring all containers along, measure pressure lying and standing, and ask about falls.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-420"
     },
@@ -5957,7 +5957,7 @@
         "Bleeding in the digestive tract"
       ],
       "correct": 3,
-      "explanation": "NSAIDs combined with anticoagulants increase gastrointestinal bleeding risk. Melena, pallor, and dizziness suggest significant blood loss.",
+      "explanation": "Blood that passes through the bowel turns black and sticky. Ibuprofen can cause an ulcer, and the anticoagulant keeps it bleeding, so treat for shock and report both drugs.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-425"
     },
@@ -6027,7 +6027,7 @@
         "Normal labor"
       ],
       "correct": 1,
-      "explanation": "Placenta previa classically causes painless bright-red bleeding in later pregnancy. Avoid vaginal examination and transport promptly.",
+      "explanation": "The placenta lies over the outlet of the uterus and tears a little as the outlet opens, without pain. In abruption the uterus is hard and painful. Never examine inside the vagina.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-430"
     },
@@ -6167,7 +6167,7 @@
         "Keep light and noise low and transport her gently"
       ],
       "correct": 3,
-      "explanation": "Minimizing stimulation may reduce seizure risk in severe preeclampsia. Gentle handling and prompt transport are important.",
+      "explanation": "Bright light, noise and rough roads can set off a seizure when the brain is irritable. Dim the cabin, lay her on the left side and have suction and oxygen ready.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-440"
     },
@@ -7652,7 +7652,7 @@
         "The ABCs are adequate now but need reassessment"
       ],
       "correct": 3,
-      "explanation": "Adequate ABCs at one moment do not eliminate the need for history, secondary assessment, and reassessment.",
+      "explanation": "The first check is a snapshot, and patients change. Repeat it every 15 minutes when stable and every 5 minutes when not, and go on to the history and examination.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7848,7 +7848,7 @@
         "A problem with circulation that does not involve the airway"
       ],
       "correct": 0,
-      "explanation": "Nasal flaring, grunting, and retractions are pediatric signs of respiratory distress and increased work of breathing.",
+      "explanation": "The child is using extra muscles and closing the voice box at each breath to keep the lungs open. A tired child can stop breathing suddenly, so give oxygen and be ready to ventilate.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7932,7 +7932,7 @@
         "Elastic folds of the vocal cords"
       ],
       "correct": 2,
-      "explanation": "C-shaped cartilage rings support the trachea while allowing the esophagus behind it to expand during swallowing.",
+      "explanation": "The open side of each ring faces the esophagus, so a swallowed bite can bulge forward. The stiff front keeps the airway from collapsing when a person breathes in.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7946,7 +7946,7 @@
         "Ask about last oral intake first"
       ],
       "correct": 2,
-      "explanation": "Major external bleeding is a circulation threat and must be controlled promptly during the primary assessment.",
+      "explanation": "He can bleed to death within minutes, faster than he would suffer from anything else here. Press directly on the wound, apply a tourniquet if that fails, then complete the survey.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8450,7 +8450,7 @@
         "Put on a mask and transport urgently for possible meningitis"
       ],
       "correct": 3,
-      "explanation": "Fever, meningismus, altered mentation, and a purpuric rash suggest meningococcal disease, requiring precautions and urgent transport.",
+      "explanation": "These signs fit meningococcal disease, which spreads by droplets and can kill within hours. Mask the patient too if he tolerates it, and tell the hospital so contacts can be protected.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8576,7 +8576,7 @@
         "Raise the head of the board"
       ],
       "correct": 0,
-      "explanation": "Tilting the whole board left displaces the uterus off the vena cava while preserving spinal precautions.",
+      "explanation": "The uterus lies on the large vein and keeps blood from returning to the heart. A tilt of 15 to 30 degrees to the left moves it away while the spine stays in line.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8842,7 +8842,7 @@
         "Consider ACS, give aspirin per protocol, and transport"
       ],
       "correct": 3,
-      "explanation": "ACS can present with back pain, nausea, and diaphoresis without classic chest pain, especially during exertion.",
+      "explanation": "Heart attacks may hurt in the back, jaw or arm, and sweating with nausea after effort is a warning. Ask about aspirin allergy, record an ECG if allowed and do not delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8912,7 +8912,7 @@
         "Triggering a cough reflex only"
       ],
       "correct": 0,
-      "explanation": "An undersized OPA can push the tongue into the posterior pharynx instead of holding it forward.",
+      "explanation": "A short airway ends in the middle of the tongue and presses it into the throat. Measure from the corner of the mouth to the earlobe or the angle of the jaw.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9108,7 +9108,7 @@
         "Insert it through the nose with some lubricant"
       ],
       "correct": 2,
-      "explanation": "In children, direct insertion with a tongue depressor avoids palate injury from the adult rotation technique.",
+      "explanation": "A child's palate is soft and bleeds easily, so do not turn the airway in the mouth. A tongue blade makes room, and the airway then follows the curve of the tongue.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9318,7 +9318,7 @@
         "Listen with a stethoscope and tell him you are counting"
       ],
       "correct": 0,
-      "explanation": "Counting unobtrusively for 30 seconds gives a more accurate rate and avoids the patient altering breathing.",
+      "explanation": "People change their breathing when they know that it is being counted. Keep your fingers on the wrist, watch the chest for 30 seconds and multiply by two.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9402,7 +9402,7 @@
         "Letting oxygen flow too quickly"
       ],
       "correct": 1,
-      "explanation": "An NPA that is too long can reach the posterior pharynx and trigger gagging or vomiting.",
+      "explanation": "The tip touches the back of the throat and sets off the gag reflex, and vomiting may follow. Pull it back a little or choose one measured from nose to earlobe.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9458,7 +9458,7 @@
         "Give high-flow oxygen by mask although breathing and color are good"
       ],
       "correct": 1,
-      "explanation": "Premature infants are fragile and lose heat quickly; warmth, gentle handling, and airway support are priorities.",
+      "explanation": "Early babies have thin skin and little fat, so they cool within minutes, and cold makes breathing worse. Dry, wrap, cover the head and keep the baby against the mother's skin.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9570,7 +9570,7 @@
         "To replace radio contact between sectors and command"
       ],
       "correct": 2,
-      "explanation": "Personnel accountability tracks who is present and their assignment, which is critical for safety and demobilization.",
+      "explanation": "If a wall falls or the air turns bad, command must know at once who is missing and where to look. For the same reason crews check out before they leave.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9724,7 +9724,7 @@
         "Assist with nitroglycerin for throat tightness"
       ],
       "correct": 0,
-      "explanation": "Hoarseness and difficulty swallowing indicate airway involvement in anaphylaxis, so epinephrine is indicated even without hypotension.",
+      "explanation": "Swelling has reached the throat, and it can close before the pressure ever falls. Epinephrine opens the airway and tightens vessels; an antihistamine only eases the itching.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9752,7 +9752,7 @@
         "Pauses in breathing protect the infant from muscle fatigue"
       ],
       "correct": 0,
-      "explanation": "Very young infants with bronchiolitis are at risk for apnea and deterioration, requiring monitoring and transport.",
+      "explanation": "Small infants breathe through narrow airways and tire soon. A long pause is not sleep but a warning of arrest, so watch every breath, suction the nose and have the bag ready.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9822,7 +9822,7 @@
         "Ask them to open one window and stay in the room"
       ],
       "correct": 1,
-      "explanation": "Multiple occupants with similar symptoms suggest carbon monoxide poisoning; standard pulse oximetry can be falsely reassuring.",
+      "explanation": "Several people ill at once in a heated house points to carbon monoxide. The oximeter cannot tell this gas from oxygen on hemoglobin, so its good number means nothing here.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9850,7 +9850,7 @@
         "Hold an oxygen mask tightly on the face even if the child fights against it"
       ],
       "correct": 1,
-      "explanation": "In croup, agitation worsens airway obstruction; calm positioning with a caregiver and gentle oxygen are preferred.",
+      "explanation": "Crying makes the swollen airway narrower. In the parent's arms the child breathes best, and cool air reduces swelling. Touch and examine as little as possible on the way.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9864,7 +9864,7 @@
         "The leaking container is stored after the incident"
       ],
       "correct": 1,
-      "explanation": "The warm zone surrounds the hot zone and contains the decontamination corridor; contamination is possible there.",
+      "explanation": "The hot zone holds the danger, the cold zone holds command and treatment. Between them people are cleaned before they pass, and only trained crews in protection work there.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9920,7 +9920,7 @@
         "Give charcoal from the kit, then release her to a parent"
       ],
       "correct": 2,
-      "explanation": "Acetaminophen toxicity can be delayed, so early evaluation and poison-center/medical-control guidance are important despite few symptoms.",
+      "explanation": "For the first day there may be hardly any complaints, while the liver is already being damaged. The antidote works best within 8 hours, so note the time and amount and do not leave her alone.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9962,7 +9962,7 @@
         "They must be mixed with water at once"
       ],
       "correct": 2,
-      "explanation": "Oxidizers supply oxygen or otherwise promote combustion and can react dangerously with fuels and incompatible materials.",
+      "explanation": "The substance gives off oxygen, so things that hardly burn may flare up, even without air. Keep fuel, oil and clothing away and let the hazmat team choose the means.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10088,7 +10088,7 @@
         "Below 85%"
       ],
       "correct": 0,
-      "explanation": "A target of 88-92% is commonly used in COPD to correct hypoxia while avoiding excessive oxygen.",
+      "explanation": "In some patients with long lung disease too much oxygen lets carbon dioxide rise and makes them drowsy. Staying in this range treats the lack without that danger.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10186,7 +10186,7 @@
         "Withhold oxygen until his lips turn blue"
       ],
       "correct": 1,
-      "explanation": "Hypoxia is the immediate threat; give needed oxygen first, then reduce the concentration as saturation improves.",
+      "explanation": "Damage from oxygen takes many hours, but a brain without oxygen suffers within minutes. Start high, watch the saturation, then turn it down to the target.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10298,7 +10298,7 @@
         "A bruise of the skin over the ribs"
       ],
       "correct": 0,
-      "explanation": "Markedly unequal breath sounds after blunt chest trauma suggest serious injury such as pneumothorax or hemothorax.",
+      "explanation": "Air or blood has filled the space around the left lung, so no breath is heard there. Give oxygen, look for shock and a shifted windpipe, and transport without delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10410,7 +10410,7 @@
         "Work with police, avoid prone restraint, and watch the airway"
       ],
       "correct": 3,
-      "explanation": "Severe agitation with hyperthermia is dangerous; use coordinated safety measures, avoid prone restraint, and monitor closely.",
+      "explanation": "Lying face down with weight on the back has killed such patients, whose bodies are overheated and short of oxygen. Hold him on the side or back, cool him and call for ALS.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10466,7 +10466,7 @@
         "Removal of the gallbladder"
       ],
       "correct": 2,
-      "explanation": "Hepat/o refers to the liver and -megaly means enlargement. Heart inflammation would use cardi/o with -itis.",
+      "explanation": "Medical words can be taken apart: the first part names the organ, the ending says what is wrong. Splenomegaly is the same for the spleen, and cardiomegaly for the heart.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10872,7 +10872,7 @@
         "100 cm H2O"
       ],
       "correct": 0,
-      "explanation": "Field CPAP is typically delivered at about 5-10 cm H2O, adjusted per protocol and patient response.",
+      "explanation": "This gentle pressure holds the small airways open and pushes fluid back. Higher pressure could injure the lung, fill the stomach with air and lower the blood pressure.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10998,7 +10998,7 @@
         "Apply CPAP and then leave him to rest unattended"
       ],
       "correct": 1,
-      "explanation": "Inadequate rate and depth with altered mental status require assisted ventilation regardless of the oximetry reading.",
+      "explanation": "Eight shallow breaths move too little air, whatever the number on the oximeter says. Carbon dioxide builds up and makes him drowsy, so breathe for him at about 10 to 12 a minute.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11264,7 +11264,7 @@
         "Arterial blood pressure"
       ],
       "correct": 0,
-      "explanation": "A pulse oximeter estimates hemoglobin oxygen saturation; it does not measure ventilation or carbon dioxide removal.",
+      "explanation": "Light passes through the finger, and the device compares red with infrared to find the share of hemoglobin that carries oxygen. Whether enough air moves you must judge yourself.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11362,7 +11362,7 @@
         "Turn the probe upside down"
       ],
       "correct": 1,
-      "explanation": "Cold extremities, motion, and poor perfusion cause artifact; warming and an alternate probe site improve accuracy.",
+      "explanation": "The sensor needs a pulse of blood in the finger, and shivering or cold hides it. Compare the pulse rate shown with the one you feel, and treat the patient, not the number.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11614,7 +11614,7 @@
         "Hip fracture"
       ],
       "correct": 3,
-      "explanation": "Shortening and external rotation after a fall in an older adult strongly suggest a hip fracture.",
+      "explanation": "The broken thigh bone is pulled up and turned outward by strong muscles. Support the leg as you find it, check pulse and feeling in the foot, and ask why she fell.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11684,7 +11684,7 @@
         "Improvement proves that the episode was not serious"
       ],
       "correct": 0,
-      "explanation": "Sulfonylureas such as glyburide can cause prolonged or recurrent hypoglycemia, so observation and transport are important.",
+      "explanation": "A small meal lifts sugar for an hour, but this tablet keeps driving insulin out for a day or longer. Alone at home and asleep, she might not notice the next fall.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11782,7 +11782,7 @@
         "Into a forearm vein, after a tourniquet is placed"
       ],
       "correct": 1,
-      "explanation": "Epinephrine auto-injectors are given intramuscularly into the lateral thigh, through clothing if necessary, per device instructions.",
+      "explanation": "The big muscle of the thigh takes up the drug within minutes, and clothing does not stop the needle. Hold it for the time stated on the device and note when it was given.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11824,7 +11824,7 @@
         "Transport at once in a clean ambulance and notify the hospital later"
       ],
       "correct": 1,
-      "explanation": "In a radiological dispersal event, life-threatening trauma is treated first with appropriate PPE and coordinated decontamination.",
+      "explanation": "Radioactive dust on clothes harms slowly, but bleeding kills now. Taking off the outer clothing removes most of it; wrap the patient and warn the hospital before you arrive.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11978,7 +11978,7 @@
         "Protect yourself, remove him from exposure, take off his clothing, support breathing"
       ],
       "correct": 3,
-      "explanation": "Cholinergic signs after pesticide exposure suggest organophosphate poisoning; responder protection, decontamination, and supportive care are priorities.",
+      "explanation": "The poison passes through skin and clothing and can fell the rescuer as well. After clothing is off, rinse with water; ALS can give atropine and pralidoxime.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12412,7 +12412,7 @@
         "Keep the load close and lift with the legs"
       ],
       "correct": 3,
-      "explanation": "Power-lift technique uses the legs, keeps the load close, and avoids twisting to reduce back injury.",
+      "explanation": "The thigh muscles are far stronger than those of the back, and a load held close weighs less on the spine. Feet apart, back straight, no twisting, and call for help early.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12468,7 +12468,7 @@
         "Leave, because panic is not a medical emergency"
       ],
       "correct": 0,
-      "explanation": "Panic-like symptoms require assessment to exclude cardiac, respiratory, and metabolic causes; paper-bag rebreathing is not recommended.",
+      "explanation": "A clot in the lung, a heart problem, asthma or low sugar can look just like panic. Check first, then coach slow breathing; a paper bag can dangerously lower oxygen.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13000,7 +13000,7 @@
         "Remove eye protection first with the dirty gloves on"
       ],
       "correct": 1,
-      "explanation": "Gloves are removed inside-out to contain contamination, followed by hand hygiene; disposable gloves are never reused.",
+      "explanation": "The dirty outside ends up rolled inside, so your skin never touches it. Clean hands afterward, since gloves can have tiny holes, and touch your face only then.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13202,7 +13202,7 @@
     {
       "id": "NREMT-943",
       "correct": 0,
-      "explanation": "Mutual aid is assistance provided by another agency when local resources are insufficient for an incident.",
+      "explanation": "Neighbors agree beforehand to help each other when one runs out of crews. In automatic aid they are sent at once with the first alarm; mutual aid must be requested.",
       "module": "Preparatory",
       "options": [
         "Mutual aid",
