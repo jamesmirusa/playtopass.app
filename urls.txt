@@ -234,6 +234,7 @@ https://playtopass.app/questions/cells-with-tennis-racket-granules-leave-the-ski
 https://playtopass.app/questions/central-retinal-artery-occlusion-a-stroke-equivalent-needing/
 https://playtopass.app/questions/chest-pain-you-can-put-a-finger-on/
 https://playtopass.app/questions/child-after-a-first-episode-of-peanut-anaphylaxis-strict/
+https://playtopass.app/questions/children-at-the-foot-of-the-bed/
 https://playtopass.app/questions/choosing-a-statistical-test-one-way-anova-to-compare-means/
 https://playtopass.app/questions/chronic-aortic-regurgitation/
 https://playtopass.app/questions/chronic-asymptomatic-siadh-hyponatremia-in-an-older-adult/
@@ -264,6 +265,7 @@ https://playtopass.app/questions/cyclophosphamide-hemorrhagic-cystitis-from-acro
 https://playtopass.app/questions/dark-adherent-scales-in-a-boy-whose-mother-never-went-into/
 https://playtopass.app/questions/dark-urine-and-a-low-binding-protein-2-days-after-a-valve/
 https://playtopass.app/questions/day-3-of-antifungal-induction-worse-headache-double-vision/
+https://playtopass.app/questions/dead-crows-and-an-arm-that-will-not-lift/
 https://playtopass.app/questions/delayed-urticaria-after-red-meat-with-tick-exposure-serum/
 https://playtopass.app/questions/developmental-milestones-at-9-months-pulling-to-stand/
 https://playtopass.app/questions/diabetic-foot-ulcer-with-a-positive-probe-to-bone-test-and/
@@ -316,6 +318,7 @@ https://playtopass.app/questions/greasy-stools-spiky-red-cells-and-enterocytes-f
 https://playtopass.app/questions/guillain-barr-syndrome-serial-vital-capacity-monitoring-and/
 https://playtopass.app/questions/haemolysis-that-worsens-in-the-cold-with-agglutination-on/
 https://playtopass.app/questions/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
+https://playtopass.app/questions/he-cannot-open-the-jar-or-leave-the-armchair/
 https://playtopass.app/questions/he-grabbed-a-shirt-and-heard-a-pop/
 https://playtopass.app/questions/he-lies-with-one-hip-bent/
 https://playtopass.app/questions/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
@@ -399,6 +402,7 @@ https://playtopass.app/questions/mild-asthma-gina-track-1-as-needed-low-dose-bud
 https://playtopass.app/questions/mild-gallstone-pancreatitis-cholecystectomy-during-the-same/
 https://playtopass.app/questions/milk-ejection-let-down-reflex-suckling-triggers-oxytocin/
 https://playtopass.app/questions/mitochondrial-inheritance-affected-men-do-not-transmit-mtdna/
+https://playtopass.app/questions/moles-on-the-skin-a-shadow-in-the-pancreas/
 https://playtopass.app/questions/molluscum-contagiosum-in-a-child-firm-dome-shaped/
 https://playtopass.app/questions/motivational-interviewing-in-the-contemplation-stage-an-open/
 https://playtopass.app/questions/mucus-that-stretches-9-cm-on-day-13-and-is-thick-and-scant/
@@ -413,6 +417,7 @@ https://playtopass.app/questions/necrotizing-soft-tissue-infection-emergency-sur
 https://playtopass.app/questions/negative-urine-anion-gap-in-diarrhea-induced-normal-anion/
 https://playtopass.app/questions/neuroleptic-malignant-syndrome-dopamine-d2-blockade/
 https://playtopass.app/questions/new-breathlessness-and-hypoxemia-weeks-after-starting-a/
+https://playtopass.app/questions/new-glasses-every-six-months/
 https://playtopass.app/questions/new-hiv-diagnosis-with-refusal-to-inform-a-partner-public/
 https://playtopass.app/questions/new-unexplained-unilateral-pleural-effusion-diagnostic/
 https://playtopass.app/questions/night-back-pain-for-6-weeks-a-sedimentation-rate-of-92-and-a/
@@ -568,12 +573,14 @@ https://playtopass.app/questions/testicular-choriocarcinoma-markedly-elevated-hc
 https://playtopass.app/questions/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/questions/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/questions/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/questions/the-antibody-blocks-the-door-the-engine-runs-on/
 https://playtopass.app/questions/the-clock-that-runs-two-years-late/
 https://playtopass.app/questions/the-crossbar-and-the-spreading-swelling/
 https://playtopass.app/questions/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/questions/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/questions/the-second-infection-is-worse-than-the-first/
 https://playtopass.app/questions/the-steering-wheel-and-one-more-tube-of-blood/
+https://playtopass.app/questions/the-strong-man-who-could-not-turn-the-key/
 https://playtopass.app/questions/the-top-number-climbs-the-bottom-number-sinks/
 https://playtopass.app/questions/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/questions/therapeutic-misconception-in-a-phase-i-trial-the-participant/
@@ -890,6 +897,7 @@ https://playtopass.app/ru/voprosy/cells-with-tennis-racket-granules-leave-the-sk
 https://playtopass.app/ru/voprosy/central-retinal-artery-occlusion-a-stroke-equivalent-needing/
 https://playtopass.app/ru/voprosy/chest-pain-you-can-put-a-finger-on/
 https://playtopass.app/ru/voprosy/child-after-a-first-episode-of-peanut-anaphylaxis-strict/
+https://playtopass.app/ru/voprosy/children-at-the-foot-of-the-bed/
 https://playtopass.app/ru/voprosy/choosing-a-statistical-test-one-way-anova-to-compare-means/
 https://playtopass.app/ru/voprosy/chronic-aortic-regurgitation/
 https://playtopass.app/ru/voprosy/chronic-asymptomatic-siadh-hyponatremia-in-an-older-adult/
@@ -920,6 +928,7 @@ https://playtopass.app/ru/voprosy/cyclophosphamide-hemorrhagic-cystitis-from-acr
 https://playtopass.app/ru/voprosy/dark-adherent-scales-in-a-boy-whose-mother-never-went-into/
 https://playtopass.app/ru/voprosy/dark-urine-and-a-low-binding-protein-2-days-after-a-valve/
 https://playtopass.app/ru/voprosy/day-3-of-antifungal-induction-worse-headache-double-vision/
+https://playtopass.app/ru/voprosy/dead-crows-and-an-arm-that-will-not-lift/
 https://playtopass.app/ru/voprosy/delayed-urticaria-after-red-meat-with-tick-exposure-serum/
 https://playtopass.app/ru/voprosy/developmental-milestones-at-9-months-pulling-to-stand/
 https://playtopass.app/ru/voprosy/diabetic-foot-ulcer-with-a-positive-probe-to-bone-test-and/
@@ -972,6 +981,7 @@ https://playtopass.app/ru/voprosy/greasy-stools-spiky-red-cells-and-enterocytes-
 https://playtopass.app/ru/voprosy/guillain-barr-syndrome-serial-vital-capacity-monitoring-and/
 https://playtopass.app/ru/voprosy/haemolysis-that-worsens-in-the-cold-with-agglutination-on/
 https://playtopass.app/ru/voprosy/hardy-weinberg-carrier-frequency-and-offspring-risk-in/
+https://playtopass.app/ru/voprosy/he-cannot-open-the-jar-or-leave-the-armchair/
 https://playtopass.app/ru/voprosy/he-grabbed-a-shirt-and-heard-a-pop/
 https://playtopass.app/ru/voprosy/he-lies-with-one-hip-bent/
 https://playtopass.app/ru/voprosy/health-maintenance-fluoride-varnish-applied-to-primary-teeth/
@@ -1055,6 +1065,7 @@ https://playtopass.app/ru/voprosy/mild-asthma-gina-track-1-as-needed-low-dose-bu
 https://playtopass.app/ru/voprosy/mild-gallstone-pancreatitis-cholecystectomy-during-the-same/
 https://playtopass.app/ru/voprosy/milk-ejection-let-down-reflex-suckling-triggers-oxytocin/
 https://playtopass.app/ru/voprosy/mitochondrial-inheritance-affected-men-do-not-transmit-mtdna/
+https://playtopass.app/ru/voprosy/moles-on-the-skin-a-shadow-in-the-pancreas/
 https://playtopass.app/ru/voprosy/molluscum-contagiosum-in-a-child-firm-dome-shaped/
 https://playtopass.app/ru/voprosy/motivational-interviewing-in-the-contemplation-stage-an-open/
 https://playtopass.app/ru/voprosy/mucus-that-stretches-9-cm-on-day-13-and-is-thick-and-scant/
@@ -1069,6 +1080,7 @@ https://playtopass.app/ru/voprosy/necrotizing-soft-tissue-infection-emergency-su
 https://playtopass.app/ru/voprosy/negative-urine-anion-gap-in-diarrhea-induced-normal-anion/
 https://playtopass.app/ru/voprosy/neuroleptic-malignant-syndrome-dopamine-d2-blockade/
 https://playtopass.app/ru/voprosy/new-breathlessness-and-hypoxemia-weeks-after-starting-a/
+https://playtopass.app/ru/voprosy/new-glasses-every-six-months/
 https://playtopass.app/ru/voprosy/new-hiv-diagnosis-with-refusal-to-inform-a-partner-public/
 https://playtopass.app/ru/voprosy/new-unexplained-unilateral-pleural-effusion-diagnostic/
 https://playtopass.app/ru/voprosy/night-back-pain-for-6-weeks-a-sedimentation-rate-of-92-and-a/
@@ -1246,12 +1258,14 @@ https://playtopass.app/ru/voprosy/testicular-choriocarcinoma-markedly-elevated-h
 https://playtopass.app/ru/voprosy/testicular-seminoma-fried-egg-cells-with-lymphocytic-septa/
 https://playtopass.app/ru/voprosy/testosterone-240-ng-dl-in-a-sample-drawn-at-4-p-m/
 https://playtopass.app/ru/voprosy/testosterone-flare-after-starting-a-gnrh-agonist-alone-in/
+https://playtopass.app/ru/voprosy/the-antibody-blocks-the-door-the-engine-runs-on/
 https://playtopass.app/ru/voprosy/the-clock-that-runs-two-years-late/
 https://playtopass.app/ru/voprosy/the-crossbar-and-the-spreading-swelling/
 https://playtopass.app/ru/voprosy/the-fourth-hour-of-the-operation-and-900-ml-of-blood-loss/
 https://playtopass.app/ru/voprosy/the-low-force-first-phase-of-stretching-a-cadaveric-tendon/
 https://playtopass.app/ru/voprosy/the-second-infection-is-worse-than-the-first/
 https://playtopass.app/ru/voprosy/the-steering-wheel-and-one-more-tube-of-blood/
+https://playtopass.app/ru/voprosy/the-strong-man-who-could-not-turn-the-key/
 https://playtopass.app/ru/voprosy/the-top-number-climbs-the-bottom-number-sinks/
 https://playtopass.app/ru/voprosy/the-wheeze-that-albuterol-makes-worse/
 https://playtopass.app/ru/voprosy/therapeutic-misconception-in-a-phase-i-trial-the-participant/

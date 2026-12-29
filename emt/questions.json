@@ -1226,7 +1226,7 @@
         "The patient asks a family member to stay for the night"
       ],
       "correct": 2,
-      "explanation": "Valid refusal requires decision-making capacity. Hypoxia with confusion and inability to understand consequences undermines capacity.",
+      "explanation": "A person must understand the situation and its risks in order to refuse. Too little oxygen clouds the mind, and a patient who cannot explain the consequences lacks this capacity.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1310,7 +1310,7 @@
         "Give oral glucose"
       ],
       "correct": 0,
-      "explanation": "Slow, shallow breathing with hypoxia is inadequate ventilation. Assist ventilations with a BVM and oxygen.",
+      "explanation": "Six shallow breaths a minute do not move enough air, whatever oxygen is given by cannula. Squeeze the bag about once every 6 seconds, watch the chest rise and add oxygen.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1506,7 +1506,7 @@
         "Once in every hour"
       ],
       "correct": 2,
-      "explanation": "Unstable patients need frequent reassessment, typically every 5 minutes; stable patients about every 15 minutes.",
+      "explanation": "An unstable patient can change within minutes, so repeat the vital signs about every 5 minutes. For a stable patient every 15 minutes is usual.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1604,7 +1604,7 @@
         "Have him lie flat and breathe into a paper bag"
       ],
       "correct": 1,
-      "explanation": "EMTs may assist with a patient's prescribed albuterol inhaler for bronchospasm, with oxygen and monitoring.",
+      "explanation": "Albuterol opens the narrowed bronchi, and an EMT may help with the patient's own inhaler under protocol. Keep him sitting up, give oxygen if needed and listen again afterward.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1660,7 +1660,7 @@
         "Normal pulse, pale dry skin, high blood pressure"
       ],
       "correct": 1,
-      "explanation": "Early shock often shows tachycardia, pale cool clammy skin, and anxiety before blood pressure falls.",
+      "explanation": "The body still keeps the pressure up by a faster heart and narrow skin vessels. Pale, clammy skin and a rapid pulse are therefore early signs; a low pressure comes late.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1772,7 +1772,7 @@
         "100:2"
       ],
       "correct": 1,
-      "explanation": "Single-rescuer CPR for children uses 30 compressions to 2 ventilations; two-rescuer child CPR uses 15:2.",
+      "explanation": "One rescuer uses 30 compressions to 2 breaths at every age beyond the newborn. When a second rescuer arrives, a child or infant gets 15 to 2.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1940,7 +1940,7 @@
         "Approach from either side as soon as it lands"
       ],
       "correct": 1,
-      "explanation": "Approach only on crew direction, in pilot's view, avoiding tail rotor, with loose items secured.",
+      "explanation": "From the front the pilot sees you, and you stay far from the tail rotor, which is nearly invisible when it turns. Walk only when the crew signals, bent low, with nothing loose.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -2127,7 +2127,7 @@
     },
     {
       "correct": 3,
-      "explanation": "An NPA is tolerated by patients with a gag reflex and helps bypass tongue obstruction.",
+      "explanation": "A tube through the nose is tolerated when the gag reflex is present and holds the tongue away. An oral airway would make this patient gag and vomit.",
       "module": "Airway",
       "options": [
         "Oropharyngeal airway",
@@ -2141,7 +2141,7 @@
     },
     {
       "correct": 0,
-      "explanation": "A rigid large-bore Yankauer catheter clears bulky material from the oropharynx quickly under direct vision.",
+      "explanation": "The rigid catheter has a wide opening and can be steered, so it removes vomit and thick mucus from the mouth. The soft one is for the nose and for tubes.",
       "module": "Airway",
       "options": [
         "Rigid (Yankauer) catheter",
@@ -2197,7 +2197,7 @@
     },
     {
       "correct": 0,
-      "explanation": "A two-handed mask seal plus a second rescuer squeezing the bag produces more effective ventilations.",
+      "explanation": "One rescuer holds the mask with both hands while the other squeezes the bag. The seal is tighter, less air leaks out, and each breath reaches the lungs.",
       "module": "Airway",
       "options": [
         "A better mask seal and tidal volume",
@@ -2225,7 +2225,7 @@
     },
     {
       "correct": 2,
-      "explanation": "A reservoir with roughly 15 L/min oxygen flow lets the BVM deliver near 90-100% oxygen.",
+      "explanation": "At about 15 L/min the reservoir refills before each breath, so the bag draws almost pure oxygen. At a low flow, room air is mixed in and the concentration falls.",
       "module": "Airway",
       "options": [
         "1 L/min",
@@ -2309,7 +2309,7 @@
     },
     {
       "correct": 0,
-      "explanation": "An infant with a pulse but inadequate breathing needs assisted ventilations at 20-30 per minute.",
+      "explanation": "The heart still beats well, but the infant does not breathe enough. Give one gentle breath every 2 to 3 seconds; compressions start if the pulse falls below 60 with poor perfusion.",
       "module": "Airway",
       "options": [
         "Ventilate at 20-30/min with an infant BVM",
@@ -2421,7 +2421,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Vomiting, altered mentation, hypotension, facial trauma, or inability to protect the airway make CPAP unsafe.",
+      "explanation": "The tight mask traps vomit, and the pressure would push it into the lungs. Low blood pressure, drowsiness and facial injury also speak against CPAP; fast breathing and low saturation speak for it.",
       "module": "Airway",
       "options": [
         "Active vomiting",
@@ -2807,7 +2807,7 @@
         "Place the patient in the recovery position"
       ],
       "correct": 0,
-      "explanation": "Unresponsive, apneic, and pulseless indicates cardiac arrest. Begin CPR and defibrillation with an AED promptly.",
+      "explanation": "No breathing and no pulse mean cardiac arrest. Start compressions at once and attach the AED as soon as it arrives; every minute without them lowers the chance of survival.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-200"
     },
@@ -3423,7 +3423,7 @@
         "Doubt his capacity and involve medical control"
       ],
       "correct": 3,
-      "explanation": "Altered patients may lack capacity to refuse; follow protocol with medical control and appropriate assistance.",
+      "explanation": "A person who cannot explain the risks cannot refuse validly, even with a signature. Look for causes such as low sugar or oxygen, call medical control and act in the patient's interest.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-244"
     },
@@ -3765,7 +3765,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Symptomatic hypoglycemia with intact swallowing is treated with oral glucose per protocol, followed by reassessment.",
+      "explanation": "She is awake and swallows safely, so sugar by mouth works within minutes. Check the glucose again after about 15 minutes; a patient who cannot swallow must not get it.",
       "module": "Medical",
       "options": [
         "Activated charcoal",
@@ -3807,7 +3807,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Hyperosmolar hyperglycemic state involves extreme hyperglycemia and dehydration with altered mentation, often without significant ketosis.",
+      "explanation": "Very high glucose pulls water out of the body over days, which clouds the mind. Without the deep, fast breathing of ketoacidosis, think of the hyperosmolar state, often in older people with type 2 diabetes.",
       "module": "Medical",
       "options": [
         "Diabetic ketoacidosis with fatigue",
@@ -12356,7 +12356,7 @@
         "A measure of respiratory rate"
       ],
       "correct": 2,
-      "explanation": "An undersized cuff can overestimate blood pressure; correct cuff size matters for reliable readings.",
+      "explanation": "A small cuff needs extra pressure to squeeze a large arm, so the number comes out too high. Choose a cuff whose bladder goes around about 80% of the upper arm.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12552,7 +12552,7 @@
         "The forearm over clothing"
       ],
       "correct": 2,
-      "explanation": "The back of the hand is more sensitive to temperature differences when assessing skin.",
+      "explanation": "The back of the hand has thin skin that notices small differences in warmth and moisture. Feel the forehead or trunk with it, wearing thin gloves when body fluids are possible.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12692,7 +12692,7 @@
         "Keeping the arm visible during transport"
       ],
       "correct": 2,
-      "explanation": "Blood pressure cuffs and IVs can damage a dialysis fistula; use the other arm.",
+      "explanation": "A fistula joins an artery and a vein, and pressure or a needle can clot it or make it bleed. Use the other arm and check that a thrill is still felt.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12888,7 +12888,7 @@
         "Use the caregiver alone and put the tablet out of reach"
       ],
       "correct": 0,
-      "explanation": "Communication aids, caregiver knowledge, and behavior cues help assess pain in nonverbal autistic patients.",
+      "explanation": "The tablet is his voice, and the caregiver knows how he shows pain. Give him time and few distractions; rocking may be a sign of pain and also a way to calm himself.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12930,7 +12930,7 @@
         "Raise the head and increase the oxygen"
       ],
       "correct": 1,
-      "explanation": "Vomitus must be cleared by positioning and suction before ventilation resumes to prevent aspiration.",
+      "explanation": "Air pushed in now would carry vomit into the lungs. Stop ventilating, turn the patient as a unit, suction the mouth and then start again with a good seal.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12958,7 +12958,7 @@
         "Walk in a straight line"
       ],
       "correct": 1,
-      "explanation": "Facial droop is assessed by asking the patient to smile or show the teeth.",
+      "explanation": "A smile or bared teeth shows whether both sides of the face move equally. Raised arms test for drift, and a repeated phrase tests speech; these are the other two parts of the scale.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13314,7 +13314,7 @@
     {
       "id": "NREMT-951",
       "correct": 0,
-      "explanation": "Estimating patient count early allows timely requests for additional ambulances, rescue, and other resources.",
+      "explanation": "Many injured people will exceed what one crew can treat. An early count of patients lets dispatch send enough ambulances and rescue teams, while you begin triage.",
       "module": "Preparatory",
       "options": [
         "The number of patients and resources needed",
@@ -13762,7 +13762,7 @@
     {
       "id": "NREMT-983",
       "correct": 0,
-      "explanation": "The suffix -ectomy means surgical removal, so an appendectomy is removal of the appendix.",
+      "explanation": "The ending -ectomy means that something is cut out. Compare: -itis is inflammation, -otomy is cutting into, and -oscopy is looking inside with an instrument.",
       "module": "Preparatory",
       "options": [
         "Surgical removal",
@@ -14224,7 +14224,7 @@
     {
       "id": "NREMT-1016",
       "correct": 3,
-      "explanation": "Infants normally breathe much faster than adults, roughly 30 to 60 times per minute.",
+      "explanation": "A young infant breathes about 30 to 60 times a minute, because small lungs hold little air and the body uses much oxygen. The adult range is 12 to 20.",
       "module": "Airway",
       "options": [
         "60 to 90 breaths per minute",
@@ -14252,7 +14252,7 @@
     {
       "id": "NREMT-1018",
       "correct": 0,
-      "explanation": "Deep, rapid Kussmaul breathing reduces carbon dioxide to partially compensate for severe metabolic acidosis.",
+      "explanation": "In ketoacidosis the blood becomes too acidic. Deep, fast breathing removes carbon dioxide, which acts as an acid, and so brings the pH partly back; the lungs themselves are healthy.",
       "module": "Airway",
       "options": [
         "Blow off carbon dioxide",
@@ -14322,7 +14322,7 @@
     {
       "id": "NREMT-1023",
       "correct": 0,
-      "explanation": "Anaphylaxis with airway swelling and hypotension requires immediate intramuscular epinephrine; antihistamines are only adjuncts.",
+      "explanation": "Epinephrine narrows the vessels, opens the bronchi and reduces the swelling of the airway within minutes. An antihistamine only helps against itching and works far too slowly here.",
       "module": "Airway",
       "options": [
         "Intramuscular epinephrine",
@@ -14980,7 +14980,7 @@
     {
       "id": "NREMT-1070",
       "correct": 3,
-      "explanation": "With suspected spinal injury, a jaw thrust opens the airway while minimizing neck movement.",
+      "explanation": "Snoring means that the tongue blocks the airway. After a fall the neck may be injured, so lift the jaw forward without tilting the head; tilt only if this fails.",
       "module": "Assessment",
       "options": [
         "Head tilt–chin lift with maximal neck extension",
@@ -15120,7 +15120,7 @@
     {
       "id": "NREMT-1080",
       "correct": 1,
-      "explanation": "Rising end-tidal CO2 with hypoventilation indicates CO2 retention and the need to assist ventilation.",
+      "explanation": "Carbon dioxide leaves the body only with moving air. When breathing is too slow or shallow, it builds up and the reading climbs, so assist ventilation before the oxygen level falls.",
       "module": "Assessment",
       "options": [
         "Ventilation is improving and CO2 is being blown off",
@@ -15148,7 +15148,7 @@
     {
       "id": "NREMT-1082",
       "correct": 3,
-      "explanation": "Unilateral arm drift is one of the Cincinnati Prehospital Stroke Scale findings suggesting stroke.",
+      "explanation": "If one arm sinks while the other stays up, the brain controls that side poorly. A single abnormal sign on the scale already makes a stroke likely, so note the time and go.",
       "module": "Assessment",
       "options": [
         "A normal finding in most healthy older adults",
@@ -15232,7 +15232,7 @@
     {
       "id": "NREMT-1088",
       "correct": 1,
-      "explanation": "Rhonchi are coarse sounds from secretions in larger airways and often change with coughing.",
+      "explanation": "Rhonchi are low, rattling sounds of mucus in the large airways, so coughing changes them. Wheezes are high and musical, stridor comes from the throat, and a rub sounds like leather.",
       "module": "Assessment",
       "options": [
         "Wheezes",
@@ -15428,7 +15428,7 @@
     {
       "id": "NREMT-1102",
       "correct": 3,
-      "explanation": "Beta-agonists commonly cause tremor and tachycardia; reassessment weighs improved air movement against these effects.",
+      "explanation": "Albuterol also stimulates the heart and muscles, so shaking and a faster pulse are common and pass. Less wheezing shows that it helped, but keep checking and transport.",
       "module": "Assessment",
       "options": [
         "The medication has had no effect on the breathing",
@@ -15484,7 +15484,7 @@
     {
       "id": "NREMT-1106",
       "correct": 3,
-      "explanation": "Baseline vitals make trends meaningful, showing whether interventions help or the patient is worsening.",
+      "explanation": "One set of numbers is only a snapshot. A set taken before treatment shows later whether the patient is getting better or worse and whether your care had an effect.",
       "module": "Assessment",
       "options": [
         "It makes later reassessment unnecessary",
@@ -16850,7 +16850,7 @@
         "Follow vital signs, mentation, skin, and ongoing bleeding"
       ],
       "correct": 3,
-      "explanation": "Scene blood volume is notoriously unreliable. Physiologic findings and trends better indicate shock severity.",
+      "explanation": "Blood spread on pavement always looks like more or less than it is. Pulse, skin, alertness and bleeding that goes on tell how the body copes, and pressure falls late.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -18256,7 +18256,7 @@
     {
       "id": "NREMT-1304",
       "correct": 1,
-      "explanation": "A draw-sheet slide at matched height minimizes lifting and maintains body alignment during transfer.",
+      "explanation": "When both surfaces are at one height, helpers slide the sheet instead of lifting the person. This keeps the spine straight and protects the backs of the crew.",
       "module": "Operations",
       "options": [
         "Lift the patient by the arms and legs",
@@ -18648,7 +18648,7 @@
     {
       "id": "NREMT-1332",
       "correct": 1,
-      "explanation": "In the NFPA 704 system, blue indicates health hazard, red flammability, and yellow reactivity.",
+      "explanation": "Blue stands for health, red for fire, yellow for instability, and white for special hazards such as reaction with water. Numbers run from 0, no hazard, to 4, extreme.",
       "module": "Operations",
       "options": [
         "Flammability",
@@ -18774,7 +18774,7 @@
     {
       "id": "NREMT-1341",
       "correct": 2,
-      "explanation": "The tag links the patient to triage category and destination tracking throughout the incident.",
+      "explanation": "The patient passes through many hands, and names may be unknown. The tag carries the number, category and care given, so that nobody is lost or sorted twice.",
       "module": "Operations",
       "options": [
         "It replaces the written patient care report",
@@ -18788,7 +18788,7 @@
     {
       "id": "NREMT-1342",
       "correct": 3,
-      "explanation": "A screened morgue area preserves dignity and evidence while awaiting coroner or law-enforcement direction.",
+      "explanation": "A separate, screened place protects dignity and evidence and keeps the treatment areas free for the living. The dead are moved only when the authorities allow it or access requires it.",
       "module": "Operations",
       "options": [
         "Alongside the green-tagged patients",
@@ -18914,7 +18914,7 @@
     {
       "id": "NREMT-1351",
       "correct": 0,
-      "explanation": "Aircraft weight and balance, fuel, altitude, and weather limit what can safely be carried.",
+      "explanation": "Each kilogram costs lift and fuel, above all in heat or at high altitude. The pilot decides what can be carried, and safety comes before convenience.",
       "module": "Operations",
       "options": [
         "Weight limits affect aircraft performance and fuel safety",
@@ -18942,7 +18942,7 @@
     {
       "id": "NREMT-1353",
       "correct": 2,
-      "explanation": "Listening first, identifying the unit, and speaking briefly keeps radio traffic clear and efficient.",
+      "explanation": "If you speak without listening, two messages overlap and both are lost. Wait for a pause, give your unit number, say what is needed in plain words and stop.",
       "module": "Operations",
       "options": [
         "Talk over other units so that you save time",
@@ -18956,7 +18956,7 @@
     {
       "id": "NREMT-1354",
       "correct": 3,
-      "explanation": "Safe interfacility transfer requires appropriate orders, records, staffing, and equipment matched to patient needs.",
+      "explanation": "The orders say what care is needed on the way, and the records tell the next hospital what has been done. Check also that your crew is trained for the equipment in use.",
       "module": "Operations",
       "options": [
         "That the patient can pay for the trip in cash",
@@ -18998,7 +18998,7 @@
     {
       "id": "NREMT-1357",
       "correct": 2,
-      "explanation": "Informed refusal requires capacity assessment, clear risk explanation, medical-control involvement per protocol, and documentation.",
+      "explanation": "A capable adult may refuse, but only after understanding the danger. Explain in plain words that he could die, ask him to repeat it, contact medical control and write everything down.",
       "module": "Operations",
       "options": [
         "Leave immediately after obtaining a signature on the form",
@@ -19040,7 +19040,7 @@
     {
       "id": "NREMT-1360",
       "correct": 1,
-      "explanation": "Separating the patient when safe, with law-enforcement support, allows honest assessment and reduces danger.",
+      "explanation": "The victim may be afraid to speak while the partner listens. Wait for police if the scene is unsafe, then examine the patient alone and ask calm, direct questions.",
       "module": "Operations",
       "options": [
         "Interview the patient only in front of the partner",
@@ -19054,7 +19054,7 @@
     {
       "id": "NREMT-1361",
       "correct": 2,
-      "explanation": "Crew resource management encourages every member to voice safety concerns promptly regardless of rank.",
+      "explanation": "Every member of the crew is expected to name a danger, whatever the rank. A short, clear sentence at the right moment prevents the error; grabbing the wheel would create another.",
       "module": "Operations",
       "options": [
         "Stay silent because the driver outranks them",
