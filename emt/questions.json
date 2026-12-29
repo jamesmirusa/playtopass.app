@@ -268,10 +268,10 @@
       "module": "Medical",
       "question": "Crushing chest pain radiating to the jaw: first medication EMTs commonly assist with per protocol?",
       "options": [
-        "Insulin",
-        "Aspirin if no allergy/contraindication",
+        "Albuterol",
+        "Aspirin",
         "Oral glucose",
-        "Activated charcoal"
+        "Epinephrine"
       ],
       "correct": 1,
       "explanation": "Aspirin is standard for suspected cardiac chest pain when protocol allows.",
@@ -311,8 +311,8 @@
       "question": "Oral glucose is given only if the patient:",
       "options": [
         "Is unresponsive",
-        "Can swallow and protect the airway",
-        "Is seizing",
+        "Can swallow safely",
+        "Is having a seizure",
         "Has no gag reflex"
       ],
       "correct": 1,
@@ -338,10 +338,10 @@
       "module": "Medical",
       "question": "Wheezing, prolonged expiration and accessory muscle use suggest:",
       "options": [
-        "Asthma/COPD exacerbation",
-        "Stroke",
-        "Hypoglycemia",
-        "Fracture"
+        "Asthma or COPD",
+        "Pulmonary edema",
+        "Pneumothorax",
+        "Croup or epiglottitis"
       ],
       "correct": 0,
       "explanation": "Obstructive airway disease causes wheeze and prolonged exhalation.",
@@ -646,10 +646,10 @@
       "module": "Airway",
       "question": "A nonrebreather mask is used for:",
       "options": [
-        "Mild discomfort",
-        "Severe hypoxia needing high-flow oxygen",
-        "Nasal congestion",
-        "Sleep apnea at home"
+        "A stuffy nose",
+        "Severe hypoxia",
+        "Mild anxiety",
+        "Sleep apnea"
       ],
       "correct": 1,
       "explanation": "NRB delivers high-concentration oxygen at 10–15 L/min.",
@@ -744,10 +744,10 @@
       "module": "Special Populations",
       "question": "Apgar is assessed at:",
       "options": [
-        "1 and 5 minutes after birth",
-        "Only at birth",
-        "1 hour",
-        "Discharge"
+        "1 and 5 minutes",
+        "0 and 10 minutes",
+        "5 and 30 minutes",
+        "10 and 60 minutes"
       ],
       "correct": 0,
       "explanation": "Apgar at 1 and 5 minutes.",
@@ -1122,10 +1122,10 @@
       "module": "Special Populations",
       "question": "Newborn not breathing after drying/stimulation:",
       "options": [
-        "Wait 5 minutes",
-        "Begin positive pressure ventilation",
-        "Give oral glucose",
-        "Slap hard"
+        "Dry and rub for 5 more minutes",
+        "Begin ventilation with a BVM",
+        "Give chest compressions only",
+        "Suction the stomach first"
       ],
       "correct": 1,
       "explanation": "Ventilation is key in newborn resuscitation.",
@@ -1654,10 +1654,10 @@
       "module": "Trauma",
       "question": "Which set of findings best fits compensated shock in an adult?",
       "options": [
-        "Low blood pressure, bradycardia, warm skin",
-        "Rapid pulse, pale cool clammy skin, anxiety, and normal or slightly low blood pressure",
-        "Slow pulse and flushed skin",
-        "Normal pulse and no symptoms"
+        "Slow pulse, warm dry skin, low blood pressure",
+        "Rapid pulse, pale clammy skin, near-normal pressure",
+        "Rapid pulse, warm flushed skin, very low pressure",
+        "Normal pulse, pale dry skin, high blood pressure"
       ],
       "correct": 1,
       "explanation": "Early shock often shows tachycardia, pale cool clammy skin, and anxiety before blood pressure falls.",
@@ -1682,10 +1682,10 @@
       "module": "Trauma",
       "question": "After a head strike, a patient vomits, has unequal pupils, and becomes increasingly drowsy. What is the priority?",
       "options": [
-        "Give oral fluids",
-        "Sit the patient up and delay transport",
-        "Apply a tight neck bandage",
-        "Protect airway, give oxygen, avoid hypotension/hypoxia, and transport rapidly"
+        "Give oral fluids and repeat the pupil check",
+        "Apply a firm bandage and observe on scene",
+        "Sit him up and wait for the vomiting to stop",
+        "Protect the airway and transport rapidly"
       ],
       "correct": 3,
       "explanation": "Signs of serious head injury need airway/oxygenation, perfusion support, and rapid transport to appropriate trauma care.",
@@ -1878,10 +1878,10 @@
       "module": "Operations",
       "question": "You arrive at a chemical spill with several coughing patients and an unknown vapor. What is your first action?",
       "options": [
-        "Enter immediately to drag patients out without protection",
-        "Stay upwind at a safe distance, identify hazards, request HazMat/specialized resources, and avoid becoming a victim",
-        "Apply water to the chemical",
-        "Begin CPR in the vapor cloud"
+        "Enter quickly and drag the patients out",
+        "Stay upwind and request a hazmat team",
+        "Spray water on the spill from a distance",
+        "Move closer from downwind to read labels"
       ],
       "correct": 1,
       "explanation": "HazMat scenes require isolation, identification, protective equipment, and specialized teams; rescuer safety is paramount.",
@@ -1906,10 +1906,10 @@
       "module": "Operations",
       "question": "A patient is trapped in a vehicle with a crushed dashboard. Firefighters are stabilizing the car. What is your role before extrication is complete?",
       "options": [
-        "Pull the patient out immediately regardless of stabilization",
-        "Turn off all scene lights",
-        "Enter under an unstabilized vehicle",
-        "Coordinate with rescue, assess/treat what you can safely reach, protect patient from glass/debris, and prepare for removal"
+        "Pull the patient out now before the car can shift",
+        "Crawl under the car to look for leaking fuel",
+        "Wait at the ambulance until the patient is removed",
+        "Treat what you can reach safely and shield the patient"
       ],
       "correct": 3,
       "explanation": "EMS coordinates with rescue, provides care within safe access, protects the patient, and prepares equipment for extrication.",
@@ -2074,10 +2074,10 @@
       "explanation": "Inserting inverted and rotating helps the curved airway slide past the tongue instead of displacing it posteriorly.",
       "module": "Airway",
       "options": [
-        "To stimulate a gag reflex",
-        "To measure the airway",
-        "To suction secretions",
-        "To avoid pushing the tongue backward during insertion"
+        "To test for a gag reflex first",
+        "To open the vocal cords slightly",
+        "To clear secretions from the palate",
+        "To avoid pushing the tongue back"
       ],
       "question": "In an adult, an OPA is commonly inserted with its tip pointing toward the roof of the mouth and then rotated 180 degrees. What is the purpose of this technique?",
       "source": "Play to Pass NREMT Prep",
@@ -2438,10 +2438,10 @@
       "explanation": "Continuous positive pressure recruits fluid-filled alveoli and eases the effort of breathing.",
       "module": "Airway",
       "options": [
-        "It removes fluid directly from the lungs",
-        "Positive pressure keeps alveoli open, improves oxygenation, and reduces work of breathing",
-        "It paralyzes the diaphragm",
-        "It delivers medication into the bloodstream"
+        "It pulls fluid out by suction",
+        "It keeps the alveoli open",
+        "It relaxes the diaphragm fully",
+        "It carries medication to the lungs"
       ],
       "question": "How does CPAP help a patient with pulmonary edema?",
       "source": "Play to Pass NREMT Prep",
@@ -3782,10 +3782,10 @@
       "explanation": "Oral substances risk aspiration in a patient who cannot swallow. Support airway and breathing, obtain ALS, and use glucagon only within scope and protocol.",
       "module": "Medical",
       "options": [
-        "Give oral glucose gel and leave",
-        "Wait for him to wake up before assessing breathing",
-        "Maintain the airway, ventilate as needed, request ALS, and give glucagon only if authorized by protocol",
-        "Pour juice into his mouth"
+        "Rub glucose gel on the tongue",
+        "Wait for him to wake, then feed him",
+        "Maintain the airway and request ALS",
+        "Pour juice slowly into the cheek"
       ],
       "question": "A hypoglycemic patient is unresponsive and cannot swallow. What should you do?",
       "source": "Play to Pass NREMT Prep",
@@ -3950,10 +3950,10 @@
       "explanation": "Both can wheeze, but skin findings, angioedema, exposure history, and hypotension point toward anaphylaxis and the need for epinephrine.",
       "module": "Medical",
       "options": [
-        "Anaphylaxis often adds hives, swelling, or hypotension after an exposure",
-        "Asthma always causes hypotension",
-        "Anaphylaxis never affects breathing",
-        "Wheezing occurs only in asthma"
+        "Hives or hypotension after an exposure",
+        "Wheezing that is heard on breathing out",
+        "A fast pulse with rapid breathing",
+        "A history of using an inhaler at home"
       ],
       "question": "Which finding helps distinguish an asthma exacerbation from anaphylaxis?",
       "source": "Play to Pass NREMT Prep",
@@ -4034,10 +4034,10 @@
       "explanation": "Early recognition, supportive care, rapid transport, and prenotification help hospitals begin time-sensitive sepsis treatment.",
       "module": "Medical",
       "options": [
-        "Delay transport to obtain a complete medication list",
-        "Give oral antibiotics from the patient's cabinet",
-        "Recognize early, support airway/breathing/circulation, keep warm, transport rapidly, and notify the hospital",
-        "Apply ice to reduce fever before transport"
+        "Cooling with ice before transport is started",
+        "A full medication list before transport is started",
+        "Early recognition, ABC support and hospital notice",
+        "Oral antibiotics from the patient's own supply"
       ],
       "question": "What EMT care is most important for suspected sepsis?",
       "source": "Play to Pass NREMT Prep",
@@ -4118,10 +4118,10 @@
       "explanation": "Hypothermic patients need gentle handling to avoid arrhythmias, removal of wet clothing, insulation, and transport. Alcohol and vigorous rubbing are harmful.",
       "module": "Medical",
       "options": [
-        "Rub the extremities vigorously and have him walk",
-        "Handle gently, remove wet clothing, insulate with dry blankets, avoid rough movement, and transport",
-        "Apply direct high heat to frozen skin",
-        "Give alcohol to warm him"
+        "Rub the limbs briskly, give a warm drink, and transport",
+        "Handle gently, remove wet clothing, insulate and transport",
+        "Walk him around to make heat, then insulate and transport",
+        "Place hot packs on bare hands and feet, then transport"
       ],
       "question": "A hypothermic patient found outdoors is shivering, slurred, and clumsy with a slow pulse. What handling is best?",
       "source": "Play to Pass NREMT Prep",
@@ -4636,10 +4636,10 @@
       "explanation": "Odor perception varies genetically and intentionally inhaling unknown vapors endangers responders. Use scene information, detectors operated by trained personnel, signs/symptoms, and hazmat guidance.",
       "module": "Operations",
       "options": [
-        "Cyanide has no hazards",
-        "The odor indicates carbon monoxide instead",
-        "Many people cannot detect the odor, and deliberately smelling an unknown atmosphere is unsafe",
-        "Odor identification replaces decontamination"
+        "The odor appears only after the gas has cleared",
+        "The odor means carbon monoxide rather than cyanide",
+        "Many people cannot smell it, and sniffing is unsafe",
+        "The odor shows that the exposure level is harmless"
       ],
       "question": "Why should EMS avoid relying on a 'bitter almond' odor to identify cyanide at a suspected chemical incident?",
       "source": "Play to Pass NREMT Prep",
@@ -5056,10 +5056,10 @@
       "explanation": "An EMT may not exceed state scope and medical-direction authorization, even at another clinician's or family's request.",
       "module": "Preparatory",
       "options": [
-        "Perform it because a nurse requested it",
-        "Perform it only if the family agrees",
-        "Decline, provide care within your scope, and contact medical direction or request ALS as indicated",
-        "Document that the nurse accepted responsibility"
+        "Do it, since a nurse has more training",
+        "Do it if the family gives its consent",
+        "Decline and contact medical direction",
+        "Let the nurse do it and record her name"
       ],
       "question": "A bystander who is a nurse urges you to perform a procedure that is outside your authorized EMT scope. What should you do?",
       "source": "Play to Pass NREMT Prep",
@@ -5085,9 +5085,9 @@
       "module": "Preparatory",
       "options": [
         "Online medical direction",
-        "Offline medical direction through standing orders",
-        "Implied consent",
-        "Peer review"
+        "Offline medical direction",
+        "Implied patient consent",
+        "Quality improvement"
       ],
       "question": "Written protocols that allow EMTs to give aspirin for suspected cardiac chest pain without calling first are an example of:",
       "source": "Play to Pass NREMT Prep",
@@ -5238,10 +5238,10 @@
       "explanation": "Patients must be secured and the stretcher checked for locking and stability before movement to prevent falls.",
       "module": "Preparatory",
       "options": [
-        "Raise it to the highest position",
-        "Remove the safety bar for speed",
-        "Secure the patient with straps and ensure the stretcher is locked and stable",
-        "Have the patient hold the side rails"
+        "Raise it to the highest level for easier rolling",
+        "Lower both side rails so that you can reach him",
+        "Secure the straps and check that it is locked",
+        "Ask him to hold the rails on uneven ground"
       ],
       "question": "Before moving a loaded wheeled stretcher, the most important safety check is to:",
       "source": "Play to Pass NREMT Prep",
@@ -5629,10 +5629,10 @@
       "module": "Special Populations",
       "question": "From the doorway, a 3-year-old is limp in a caregiver's arms, grunting with each breath, and pale with mottled legs. Which Pediatric Assessment Triangle sides are abnormal?",
       "options": [
-        "Only appearance",
-        "Appearance, work of breathing, and circulation to the skin",
-        "Only work of breathing",
-        "Circulation to the skin only"
+        "Appearance and breathing only",
+        "Appearance, breathing and circulation",
+        "Breathing and circulation only",
+        "Appearance and circulation only"
       ],
       "correct": 1,
       "explanation": "The Pediatric Assessment Triangle assesses appearance, work of breathing, and circulation to the skin. Limpness, grunting, and pale mottled skin make all three sides abnormal.",
@@ -6273,10 +6273,10 @@
       "module": "Special Populations",
       "question": "A child with autism is distressed by lights, sirens, and multiple people talking during assessment. What approach is best?",
       "options": [
-        "Use restraints immediately for all procedures",
-        "Shout instructions to gain attention",
-        "Separate the child from the caregiver",
-        "Reduce sensory stimulation when safe, use calm simple communication, and involve the caregiver"
+        "Finish the exam fast so that it is over sooner",
+        "Hold the child firmly while others examine him",
+        "Ask the caregiver to wait outside the ambulance",
+        "Reduce noise and light and involve the caregiver"
       ],
       "correct": 3,
       "explanation": "Reducing noise and lights, communicating calmly, and involving caregivers can help assess and treat children with autism or sensory sensitivities.",
@@ -7800,10 +7800,10 @@
       "module": "Operations",
       "question": "A bystander lights a cigarette beside the open rear doors while oxygen is flowing to your patient on the cot. What should you do first?",
       "options": [
-        "Tell the person to move well away and extinguish the cigarette, and keep ignition sources away from oxygen equipment",
-        "Turn off the patient's oxygen for the rest of transport",
-        "Close the ambulance doors with the bystander inside",
-        "Ignore it because oxygen itself does not burn"
+        "Have him put it out and move well away",
+        "Turn off the oxygen until you reach the hospital",
+        "Close the doors and drive off with him outside",
+        "Open the side door so that the oxygen can clear"
       ],
       "correct": 0,
       "explanation": "Oxygen greatly accelerates combustion; ignition sources must be kept away from oxygen equipment and the patient area.",
@@ -8080,10 +8080,10 @@
       "module": "Special Populations",
       "question": "After delivery, a mother soaks two pads in 10 minutes, feels dizzy, and has a rapid weak pulse. The uterus feels firm. What is the best EMT care?",
       "options": [
-        "Pack the vagina with gauze until bleeding stops",
-        "Have her stand and walk to help the uterus contract",
-        "Delay transport until the placenta has been inspected at home",
-        "Treat for shock, keep her warm, quantify blood loss, save passed clots/tissue, and transport rapidly without packing the vagina"
+        "Pack the vagina firmly with gauze, then transport her slowly",
+        "Have her stand and walk so that the uterus can contract",
+        "Wait for the bleeding to slow, then inspect the placenta",
+        "Treat for shock, estimate the loss, and transport rapidly"
       ],
       "correct": 3,
       "explanation": "Heavy postpartum bleeding with shock signs needs rapid transport and shock care; vaginal packing can hide ongoing blood loss.",
@@ -8290,10 +8290,10 @@
       "module": "Operations",
       "question": "Firefighters are using hydraulic tools to roll the dashboard away from a trapped patient's legs. What is the EMT's most useful contribution during this phase?",
       "options": [
-        "Operate the hydraulic spreader without fire-service training",
-        "Monitor the patient, protect them from debris, communicate changes, and be ready to move them when command gives the signal",
-        "Stand in the path of the tool to watch the dashboard move",
-        "Disconnect the vehicle's battery cables by hand"
+        "Operate the spreader while firefighters hold the hose",
+        "Watch and shield the patient and be ready to move him",
+        "Stand near the tool so that you can guide its position",
+        "Leave the vehicle and prepare the stretcher outside"
       ],
       "correct": 1,
       "explanation": "The EMT focuses on patient assessment, protection, communication, and readiness to move, while trained rescue personnel operate extrication tools.",
@@ -8850,10 +8850,10 @@
       "module": "Trauma",
       "question": "An older woman with two fractured ribs splints her breathing because of pain. Which coaching helps prevent atelectasis and pneumonia?",
       "options": [
-        "Take only tiny breaths for several days",
-        "Hold her breath after each cough",
-        "Lie flat and avoid moving",
-        "Take slow deep breaths and cough periodically, supporting the ribs with a pillow"
+        "Take small quick breaths until the pain has gone",
+        "Hold each breath for as long as she possibly can",
+        "Lie flat on her back and avoid any coughing",
+        "Take slow deep breaths with a pillow over the ribs"
       ],
       "correct": 3,
       "explanation": "Pain-limited shallow breathing promotes atelectasis. Pillow splinting plus periodic deep breaths and coughing helps keep alveoli open.",
@@ -9088,10 +9088,10 @@
       "module": "Preparatory",
       "question": "You notice a patient's prescribed inhaler expired two years ago and the dose counter reads zero. The best action is to:",
       "options": [
-        "Assist with it anyway because some drug must remain",
-        "Shake it harder to restore potency",
-        "Use another patient's inhaler instead",
-        "Not rely on it; provide oxygen, reassess, and contact medical direction or follow protocol for alternatives"
+        "Shake it well and give twice the usual number of puffs",
+        "Use it once, then look for a relative's inhaler",
+        "Rinse the canister in warm water and test a spray",
+        "Do not use it; give oxygen and call medical direction"
       ],
       "correct": 3,
       "explanation": "An expired, empty inhaler cannot be trusted to deliver an effective dose, and another patient's medication must never be used. Oxygen, reassessment, and medical direction guide the next step.",
@@ -9312,10 +9312,10 @@
       "module": "Assessment",
       "question": "To measure respirations in a patient who becomes self-conscious when watched, the best technique is to:",
       "options": [
-        "Count chest rises while appearing to take the pulse, ideally for 30 seconds and multiply by two",
-        "Ask the patient to count aloud for one minute",
-        "Count only the first five seconds and guess",
-        "Use the pulse rate as the respiratory rate"
+        "Count chest rises while seeming to take the pulse",
+        "Ask the patient to breathe normally and count aloud",
+        "Count for five seconds and multiply the result by 12",
+        "Listen with a stethoscope and tell him you are counting"
       ],
       "correct": 0,
       "explanation": "Counting unobtrusively for 30 seconds gives a more accurate rate and avoids the patient altering breathing.",
@@ -9340,10 +9340,10 @@
       "module": "Trauma",
       "question": "An open forearm fracture has visible bone and moderate bleeding. Which care is correct?",
       "options": [
-        "Push the bone back under the skin",
-        "Apply a traction splint to the forearm",
-        "Irrigate deeply and probe the wound",
-        "Cover with a sterile dressing, control bleeding, and splint in position found"
+        "Push the bone in, then splint it straight",
+        "Traction splint, then a sterile dressing",
+        "Rinse and probe it, then bandage it",
+        "Sterile dressing, then splint as found"
       ],
       "correct": 3,
       "explanation": "Do not push exposed bone back in. Cover it sterilely, control bleeding, splint, and reassess distal circulation, sensation, and movement.",
@@ -10250,10 +10250,10 @@
       "module": "Operations",
       "question": "A person is being swept downstream in fast-moving floodwater. Why must rescuers avoid standing in moving water to grab them?",
       "options": [
-        "Moving water is always too cold for rescue",
-        "A foot can become entrapped and the current can force the rescuer under, creating a second victim",
-        "Floodwater contains no hazards",
-        "Standing in water improves balance in a current"
+        "Cold water stops the rescuer's heart within a minute",
+        "A trapped foot lets the current push the rescuer under",
+        "Mud in the water hides the victim from the rescuer",
+        "A standing rescuer slows the water and deepens it"
       ],
       "correct": 1,
       "explanation": "Swiftwater foot entrapment can pin a rescuer and force them underwater; awareness-level rescuers use reach/throw methods from safe positions.",
@@ -10264,10 +10264,10 @@
       "module": "Preparatory",
       "question": "The prefix 'hypo-' in hypoglycemia means:",
       "options": [
-        "Below normal or deficient",
+        "Below normal",
         "Above normal",
-        "Around",
-        "Painful"
+        "Around or near",
+        "Within a cell"
       ],
       "correct": 0,
       "explanation": "Hypo- means below or deficient, so hypoglycemia is low blood glucose. Hyper- means above normal.",
@@ -10404,10 +10404,10 @@
       "module": "Medical",
       "question": "A severely agitated man is shouting, sweating, hyperthermic, and striking at responders after suspected stimulant use. What is the safest approach?",
       "options": [
-        "Restrain him face-down and leave him unattended",
-        "Place him in a seated position with weight on his back",
-        "Give oral glucose while he is fighting",
-        "Maintain scene safety with law enforcement, avoid prone restraint, monitor airway and temperature, and transport"
+        "Hold him prone until he tires, then roll him onto his side",
+        "Leave him alone in the room until the drug has worn off",
+        "Give oral glucose first, then restrain him in a chair",
+        "Work with police, avoid prone restraint, and watch the airway"
       ],
       "correct": 3,
       "explanation": "Severe agitation with hyperthermia is dangerous; use coordinated safety measures, avoid prone restraint, and monitor closely.",
@@ -10544,10 +10544,10 @@
       "module": "Operations",
       "question": "A child has fallen through thin ice 30 feet from shore. As an EMT without ice-rescue training, what is the preferred approach?",
       "options": [
-        "Call for specialized rescue, and from a safe position try to reach with a pole or throw a rope/flotation device without going onto the ice",
-        "Run onto the ice to grab the child",
-        "Send a bystander onto the ice because they weigh less",
-        "Wait on shore without calling for help until the child reaches you"
+        "Call for ice rescue and reach or throw from a safe place",
+        "Crawl out on your stomach and pull the child by the arms",
+        "Send the lightest bystander out with a rope around the waist",
+        "Wait at the edge and tell the child to swim toward you"
       ],
       "correct": 0,
       "explanation": "Awareness-level rescuers stay off the ice, call specialized teams, and use reach or throw techniques from a safe position.",
@@ -11160,10 +11160,10 @@
       "module": "Airway",
       "question": "Which patient can safely cooperate with CPAP?",
       "options": [
-        "Unresponsive and apneic",
-        "Actively vomiting",
-        "Unable to protect the airway",
-        "Alert, breathing spontaneously, and able to follow commands"
+        "One who is vomiting but wide awake",
+        "One who responds only to painful stimuli",
+        "One who is apneic but has a pulse",
+        "One who is alert and follows commands"
       ],
       "correct": 3,
       "explanation": "CPAP requires a spontaneously breathing patient who is alert enough to protect the airway and tolerate the mask.",
@@ -11286,10 +11286,10 @@
       "module": "Medical",
       "question": "A patient with a known pneumothorax becomes severely dyspneic and hypotensive, with absent breath sounds on one side and distended neck veins. What is the best EMT action?",
       "options": [
-        "Give oxygen, request ALS intercept, and transport rapidly for suspected tension pneumothorax",
-        "Perform needle decompression as a basic EMT",
-        "Give oral glucose and reassess in 15 minutes",
-        "Place him flat and encourage deep coughing"
+        "Suspect tension pneumothorax, request ALS, and transport",
+        "Suspect a heart attack, give aspirin, and transport slowly",
+        "Suspect an asthma attack, give albuterol, and wait on scene",
+        "Suspect a panic attack, coach slow breathing, and reassess"
       ],
       "correct": 0,
       "explanation": "Tension pneumothorax is life-threatening; basic EMT care is oxygen, rapid transport, and ALS intercept, not needle decompression.",
@@ -11622,10 +11622,10 @@
       "module": "Operations",
       "question": "A patient stung by a bee has a stinger still in the skin and is developing hives and wheezing. What should you do?",
       "options": [
-        "Leave the stinger in place and apply a tourniquet",
-        "Squeeze the venom sac with tweezers to empty it",
-        "Give oral antihistamine only and observe at home",
-        "Remove the stinger promptly by scraping, treat anaphylaxis with epinephrine per protocol, and transport"
+        "Squeeze out the stinger and give an oral antihistamine",
+        "Leave the stinger and apply a constricting band above it",
+        "Cool the site with ice and watch the breathing for an hour",
+        "Scrape out the stinger and give epinephrine per protocol"
       ],
       "correct": 3,
       "explanation": "Remove the stinger quickly without squeezing the venom sac, and treat anaphylaxis immediately with epinephrine and transport.",
@@ -11776,10 +11776,10 @@
       "module": "Medical",
       "question": "How should an epinephrine auto-injector be administered during anaphylaxis?",
       "options": [
-        "Into the deltoid muscle through a thick coat",
-        "Into the outer thigh, through clothing if needed, holding it in place as the device directs",
-        "Under the tongue",
-        "Into a vein in the forearm"
+        "Into the upper arm, through a coat if needed",
+        "Into the outer thigh, through clothing if needed",
+        "Into the buttock, after the skin has been cleaned",
+        "Into a forearm vein, after a tourniquet is placed"
       ],
       "correct": 1,
       "explanation": "Epinephrine auto-injectors are given intramuscularly into the lateral thigh, through clothing if necessary, per device instructions.",
@@ -12294,10 +12294,10 @@
       "module": "Special Populations",
       "question": "A patient with a tracheostomy tube is in distress and the tube has come completely out. The stoma is patent and the patient is breathing inadequately. What is the best EMT action?",
       "options": [
-        "Force the tube back in blindly at an angle",
-        "Ventilate only through the mouth and ignore the stoma",
-        "Ventilate through the stoma with a bag-valve mask sealed over it, cover the mouth and nose if air leaks, and transport rapidly",
-        "Cover the stoma completely and wait for the patient to improve"
+        "Push the old tube back in firmly at a downward angle",
+        "Cover the stoma tightly and wait for him to improve",
+        "Ventilate through the stoma with a mask sealed over it",
+        "Ventilate through the mouth and leave the stoma open"
       ],
       "correct": 2,
       "explanation": "If a tracheostomy tube is dislodged, ventilate via the stoma; blind reinsertion can create a false passage.",
@@ -12490,10 +12490,10 @@
       "module": "Special Populations",
       "question": "A patient's gastrostomy feeding tube has fallen out, with a small amount of leakage at the site. The patient is alert and stable. What should you do?",
       "options": [
-        "Cover the site with a sterile dressing, keep the patient from eating or drinking, bring the tube, and transport for replacement",
-        "Push the tube back in and resume feeding to confirm placement",
-        "Tell the patient to eat normally until the next appointment",
-        "Apply direct pressure for 30 minutes and leave at home"
+        "Cover the site, keep her NPO, and bring the tube along",
+        "Push the tube back in and test it with a little water",
+        "Cover the site and tell her to eat soft food until Monday",
+        "Press on the site for 30 minutes, then leave her at home"
       ],
       "correct": 0,
       "explanation": "A dislodged feeding tube should not be blindly replaced by EMTs; cover the site, keep the patient NPO, and transport.",
@@ -12882,10 +12882,10 @@
       "module": "Special Populations",
       "question": "A nonverbal autistic adult who communicates with a tablet has an ankle injury and keeps pointing to the leg while rocking. How should you assess pain?",
       "options": [
-        "Use the patient's communication device and caregiver input, observe behavior changes, and allow extra time for responses",
-        "Assume rocking means there is no pain",
-        "Take the tablet away to reduce distraction",
-        "Ask rapid yes-or-no questions without waiting for answers"
+        "Use his tablet and caregiver, and allow time to answer",
+        "Use rapid yes-or-no questions while holding the leg still",
+        "Use the size of the swelling, since he cannot rate pain",
+        "Use the caregiver alone and put the tablet out of reach"
       ],
       "correct": 0,
       "explanation": "Communication aids, caregiver knowledge, and behavior cues help assess pain in nonverbal autistic patients.",
@@ -12980,10 +12980,10 @@
       "module": "Special Populations",
       "question": "A bariatric patient with respiratory distress needs transport from a second-floor apartment. What planning is most important?",
       "options": [
-        "Attempt the move alone to save time",
-        "Request additional personnel and appropriate equipment early, position the patient ramped/upright for breathing, and protect dignity",
-        "Lay the patient flat to make lifting easier despite distress",
-        "Use equipment beyond its rated weight capacity if it seems sturdy"
+        "Lay her flat so that the lift down the stairs is easier",
+        "Request help and equipment early and keep her upright",
+        "Use the standard cot, since the distance is quite short",
+        "Carry her down quickly with two EMTs and a relative"
       ],
       "correct": 1,
       "explanation": "Bariatric transport requires early resources, rated equipment, positioning for ventilation, and respectful care.",
@@ -13176,10 +13176,10 @@
       "module": "Special Populations",
       "question": "An adult with cerebral palsy has chronic muscle spasticity and drooling at baseline, per family, but today has fever and increased secretions. How should you assess?",
       "options": [
-        "Assume all findings are baseline and do not transport",
-        "Diagnose a seizure based on spasticity alone",
-        "Avoid asking family because they cannot provide useful history",
-        "Compare findings with the family's description of baseline and treat the acute change, including airway suctioning and transport"
+        "Treat every finding as new and prepare for a seizure",
+        "Treat every finding as baseline and arrange a clinic visit",
+        "Rely on your own exam, since family reports are biased",
+        "Compare with his baseline and treat what has changed"
       ],
       "correct": 3,
       "explanation": "Caregivers help distinguish baseline findings from acute illness in patients with cerebral palsy.",
@@ -14437,10 +14437,10 @@
       "explanation": "Humidification adds moisture to dry medical oxygen, improving comfort and reducing airway drying on longer transports.",
       "module": "Airway",
       "options": [
-        "Increase the delivered oxygen concentration",
-        "Sterilize the oxygen",
-        "Moisten oxygen and reduce drying of the patient's airway during prolonged administration",
-        "Measure end-tidal carbon dioxide"
+        "Raise the oxygen concentration",
+        "Remove bacteria from the oxygen",
+        "Reduce drying of the airway",
+        "Warm the gas to body temperature"
       ],
       "question": "A humidifier bottle attached to an oxygen flowmeter is used mainly to:",
       "source": "Play to Pass NREMT Prep"
@@ -14759,10 +14759,10 @@
       "explanation": "PEEP prevents alveolar collapse, recruiting more alveoli for oxygen exchange.",
       "module": "Airway",
       "options": [
-        "Speeding up the respiratory rate",
-        "Keeping alveoli open at the end of exhalation so more surface area is available for gas exchange",
-        "Removing carbon dioxide from the blood directly",
-        "Relaxing bronchial smooth muscle"
+        "Speeding up the rate of each exhalation",
+        "Keeping alveoli open at the end of exhalation",
+        "Removing carbon dioxide directly from blood",
+        "Relaxing the smooth muscle of the bronchi"
       ],
       "question": "Positive end-expiratory pressure (PEEP) improves oxygenation mainly by:",
       "source": "Play to Pass NREMT Prep"
@@ -15893,10 +15893,10 @@
       "explanation": "Very brief vertigo triggered by head position is characteristic of benign paroxysmal positional vertigo. EMTs should still assess for stroke and metabolic causes and use fall precautions during transport.",
       "module": "Medical",
       "options": [
-        "Diagnose a posterior stroke and give aspirin immediately",
-        "Start antibiotics for an inner-ear infection",
-        "Consider benign positional vertigo, check vital signs and glucose, use fall precautions, and transport for evaluation",
-        "Give oral glucose regardless of the glucose reading"
+        "Consider a stroke, give aspirin, and start CPR precautions",
+        "Consider an ear infection and advise leftover antibiotics",
+        "Consider positional vertigo, prevent falls, and transport",
+        "Consider low glucose and give a full tube of oral glucose"
       ],
       "question": "A 60-year-old reports 20-second episodes of intense room-spinning and nausea whenever she rolls over in bed. Between episodes she feels well and has no weakness, speech change, double vision, or gait difficulty. What is the best EMT approach?",
       "source": "Play to Pass NREMT Prep"
@@ -15949,10 +15949,10 @@
       "explanation": "Fever, chest pain, cough, and hypoxia in sickle cell disease may indicate acute chest syndrome, which can be fatal. Oxygen, warmth, ALS support, and prompt transport are appropriate.",
       "module": "Medical",
       "options": [
-        "A simple muscle strain; apply ice and leave him at home",
-        "Dehydration only; encourage him to exercise the painful limbs",
-        "A panic attack; coach rapid breathing",
-        "Possible acute chest syndrome; give oxygen, keep him warm, request ALS for analgesia and monitoring, and transport promptly"
+        "Muscle strain; apply ice to the back and advise rest at home",
+        "Dehydration; give oral fluids and encourage him to walk around",
+        "Panic attack; coach slow breathing and stay until he is calm",
+        "Acute chest syndrome; give oxygen, request ALS, and transport"
       ],
       "question": "A 24-year-old with sickle cell disease has severe back and leg pain, fever, cough, chest pain, and an oxygen saturation of 89%. What is the greatest concern and best action?",
       "source": "Play to Pass NREMT Prep"
@@ -16117,10 +16117,10 @@
       "explanation": "Descending paralysis with cranial nerve findings after home-canned food suggests botulism. Airway and ventilatory monitoring, ALS assistance, rapid transport, and exposure notification are priorities.",
       "module": "Medical",
       "options": [
-        "Give activated charcoal and leave them at home",
-        "Suspect botulism, monitor airway and ventilation closely, request ALS, transport rapidly, and notify the hospital of the shared food exposure",
-        "Encourage them to taste the remaining food to confirm it is spoiled",
-        "Give oral fluids to flush out the toxin"
+        "Suspect two strokes, note the onset, and give aspirin",
+        "Suspect botulism, watch the breathing, and request ALS",
+        "Suspect food poisoning, give fluids, and advise rest",
+        "Suspect carbon monoxide, open windows, and recheck"
       ],
       "question": "Two adults who ate home-canned food develop double vision, drooping eyelids, difficulty swallowing, and symmetric weakness progressing downward. They are afebrile and alert. What is the priority?",
       "source": "Play to Pass NREMT Prep"
@@ -16257,10 +16257,10 @@
       "explanation": "Delayed visual disturbance after windshield-washer fluid ingestion suggests methanol poisoning, which can cause blindness and severe acidosis. Rapid transport and poison-control guidance are essential; EMTs should not give alcohol as an antidote.",
       "module": "Medical",
       "options": [
-        "Suspect methanol poisoning, contact poison control or medical control, request ALS, bring the container information, and transport rapidly",
-        "Induce vomiting because the ingestion was yesterday",
-        "Give oral alcohol as an antidote",
-        "Reassure him that delayed symptoms are not related to the ingestion"
+        "Suspect methanol poisoning and contact poison control",
+        "Suspect food poisoning and advise small sips of water",
+        "Suspect a migraine and keep him in a dark, quiet room",
+        "Suspect alcohol withdrawal and give him a small drink"
       ],
       "question": "A man who drank windshield-washer fluid yesterday now has abdominal pain, rapid breathing, and blurred vision described as looking through a snowfield. What is the best action?",
       "source": "Play to Pass NREMT Prep"
@@ -16299,10 +16299,10 @@
       "explanation": "Substance identity, amount, timing, co-ingestants, symptoms, and prior treatment help poison control and the hospital direct care. Gathering this information should not delay transport of an unstable patient.",
       "module": "Medical",
       "options": [
-        "The patient's favorite foods",
-        "The substance and container or label, amount, time taken, co-ingestants, symptoms, and treatments already given",
-        "A complete family history going back three generations",
-        "The names of everyone who has ever visited the home"
+        "The pharmacy, price, date bought, and prescriber's name",
+        "The substance, amount, time, and any treatment given",
+        "The family history, diet, occupation, and last checkup",
+        "The names of all visitors and the layout of the home"
       ],
       "question": "At an overdose scene, which information is most useful to obtain without delaying transport?",
       "source": "Play to Pass NREMT Prep"
@@ -16383,10 +16383,10 @@
       "explanation": "Confusion and vomiting after prolonged exercise and excessive water intake suggest hyponatremia, which can progress to seizures. Avoiding more oral water, airway protection, ALS support, and rapid transport are appropriate.",
       "module": "Medical",
       "options": [
-        "Give more oral water to replace sweat losses",
-        "Give oral glucose because confusion always means hypoglycemia",
-        "Encourage him to finish cooling in a hot shower",
-        "Suspect exercise-associated hyponatremia, protect the airway, avoid additional oral water, request ALS, and transport rapidly"
+        "Suspect heat stroke, give cold water to drink, and fan him",
+        "Suspect low glucose, give a full tube of gel, and recheck",
+        "Suspect dehydration, give a liter of water, and let him rest",
+        "Suspect low sodium, give no more water, and request ALS"
       ],
       "question": "After a marathon, a runner who drank large amounts of water is confused, vomiting, and has a severe headache. His glucose is normal. What is the best EMT care?",
       "source": "Play to Pass NREMT Prep"
@@ -16397,10 +16397,10 @@
       "explanation": "Muscle pain, weakness, and tea-colored urine after exertion suggest rhabdomyolysis, which can cause hyperkalemia and kidney failure. ALS support and transport are appropriate.",
       "module": "Medical",
       "options": [
-        "Simple soreness; advise another workout tomorrow",
-        "Kidney stone; encourage him to strain his urine at home",
-        "Rhabdomyolysis; assess perfusion and cardiac rhythm concerns, request ALS for fluids and monitoring, and transport",
-        "Urinary infection; give antibiotics from a family member"
+        "Muscle soreness; advise stretching and rest",
+        "Kidney stone; give fluids and strain the urine",
+        "Rhabdomyolysis; request ALS and transport",
+        "Bladder infection; advise a visit to a clinic"
       ],
       "question": "A man develops severe muscle pain and weakness with dark tea-colored urine after an intense workout in extreme heat. What condition should you suspect and what care is appropriate?",
       "source": "Play to Pass NREMT Prep"
@@ -16802,10 +16802,10 @@
       "module": "Trauma",
       "question": "A commercial adult tourniquet will not tighten enough on a small child's arm with severe bleeding. What is the best approach?",
       "options": [
-        "Loosen it so it does not hurt the child",
-        "Use direct pressure and wound packing, plus a pediatric tourniquet if available and within protocol",
-        "Use thin cord because the limb is small",
-        "Stop bleeding control and wait for ALS on scene"
+        "A thin cord twisted with a stick",
+        "Direct pressure and wound packing",
+        "The same tourniquet, left loose",
+        "A cold pack under a dry dressing"
       ],
       "correct": 1,
       "explanation": "An ill-fitting tourniquet may fail to occlude flow. Maintain pressure or packing and use appropriately sized equipment per protocol while transporting.",
@@ -16816,10 +16816,10 @@
       "module": "Trauma",
       "question": "A deep wound cavity in the thigh continues to bleed and a tourniquet is already tightened but oozing persists from the cavity. What additional step may help?",
       "options": [
-        "Pack gauze tightly into the cavity against the bleeding source and maintain firm pressure",
-        "Place loose gauze on top without pressure",
-        "Remove the tourniquet to inspect the cavity",
-        "Pour water into the wound to wash out clots"
+        "Pack the cavity tightly and hold firm pressure",
+        "Lay loose gauze over it and check every minute",
+        "Loosen the tourniquet to look for the vessel",
+        "Rinse out the clots and apply a dry dressing"
       ],
       "correct": 0,
       "explanation": "Tight packing fills dead space and applies pressure at the source. Do not remove an effective tourniquet to inspect the wound.",
@@ -17082,10 +17082,10 @@
       "module": "Trauma",
       "question": "A front-seat passenger survived a crash in which the driver in the same compartment died. The passenger has chest soreness but stable vitals. This history should prompt:",
       "options": [
-        "Trauma-center evaluation because death in the same compartment signals high energy transfer",
-        "Reassurance that survival proves minor injury",
-        "Delayed transport until symptoms worsen",
-        "Refusal paperwork without assessment"
+        "Evaluation at a trauma center",
+        "A routine visit to a local clinic",
+        "A refusal form after the exam",
+        "Transport only if pain increases"
       ],
       "correct": 0,
       "explanation": "Death of another occupant in the same compartment is a recognized high-risk mechanism criterion. Evaluate and transport accordingly.",
@@ -17292,10 +17292,10 @@
       "module": "Trauma",
       "question": "A hiker has white, waxy, numb fingers after prolonged cold exposure. Rewarming in the field is appropriate only if:",
       "options": [
-        "Hot water above 50 degrees Celsius is available",
-        "The part will not refreeze, using warm water around 37 to 39 degrees Celsius and gentle handling",
-        "You can rub the fingers vigorously with snow",
-        "Blisters are broken open first"
+        "Hot water above 50°C is available",
+        "There is no chance of refreezing",
+        "The blisters have been opened first",
+        "The fingers can be rubbed with snow"
       ],
       "correct": 1,
       "explanation": "Frostbitten tissue should be protected and rewarmed gently only when refreezing can be prevented. Avoid rubbing and dry heat.",
@@ -17376,10 +17376,10 @@
       "module": "Trauma",
       "question": "A burn patient's shirt is adhered to a partial-thickness burn on the back, and he wears a tight ring on a burned, swelling finger. What should you do?",
       "options": [
-        "Peel the shirt off the burn to inspect it fully",
-        "Leave adhered clothing in place, cut around it, and remove the ring before swelling worsens if it comes off easily",
-        "Leave the ring on because swelling protects the finger",
-        "Apply ice directly to the burn for 30 minutes"
+        "Peel off the cloth gently with water and leave the ring on",
+        "Leave the stuck cloth, cut around it, and remove the ring",
+        "Leave both in place and cover the hand and back with ice",
+        "Remove both quickly, then apply a thin layer of ointment"
       ],
       "correct": 1,
       "explanation": "Removing adhered material tears injured tissue, while constricting jewelry can impair circulation as swelling increases. Cover burns with dry sterile dressings after cooling per protocol.",
@@ -18090,10 +18090,10 @@
       "module": "Special Populations",
       "question": "A patient with an insulin pump is hypoglycemic and confused. After treating the low glucose per protocol, what additional step is important?",
       "options": [
-        "Remove and discard the pump",
-        "Give extra insulin through the pump",
-        "Ignore the pump because it cannot contribute",
-        "Contact medical control about suspending or disconnecting the pump and bring pump information"
+        "Give a small bolus once the glucose is normal",
+        "Leave the pump running and note its last setting",
+        "Remove the pump and leave it with the family",
+        "Ask medical control about suspending the pump"
       ],
       "correct": 3,
       "explanation": "A malfunctioning or inappropriately delivering insulin pump can cause recurrent hypoglycemia. Follow protocol and medical control direction about suspending it, and transport pump details with the patient.",
@@ -18104,10 +18104,10 @@
       "module": "Special Populations",
       "question": "A patient with an indwelling urinary catheter has lower abdominal pain and no urine output. You find the drainage bag on the bed beside the patient. What should you do first?",
       "options": [
-        "Disconnect the catheter to check flow",
-        "Clamp the catheter for transport",
-        "Lower the bag below bladder level and check for kinks without disconnecting the system",
-        "Push the catheter farther into the bladder"
+        "Disconnect the tubing to test flow",
+        "Clamp the tubing until you arrive",
+        "Lower the bag and check for kinks",
+        "Advance the catheter a little more"
       ],
       "correct": 2,
       "explanation": "A drainage bag at or above bladder level and tubing kinks can prevent urine flow and increase infection risk. Keep the closed system intact, lower the bag, and transport if retention persists.",
@@ -18595,10 +18595,10 @@
       "explanation": "Prolonged crush release can trigger hypotension and metabolic complications, so advanced care and medical direction should be involved.",
       "module": "Operations",
       "options": [
-        "Immediate release with no preparation",
-        "Medical direction or ALS involvement because sudden release can cause deterioration",
-        "A bystander to pull the leg free quickly",
-        "Transport of other patients first"
+        "A quick release by bystanders, since time is short",
+        "Medical direction or ALS, since release can cause collapse",
+        "A tourniquet for every patient, since bleeding is certain",
+        "Transport of other patients, since this one is stable"
       ],
       "question": "A worker's leg has been pinned under machinery for over an hour and release is imminent. What should EMS coordinate before the weight is lifted?",
       "source": "Play to Pass NREMT Prep"
@@ -18665,10 +18665,10 @@
       "explanation": "Orange guide pages give initial response actions, PPE, evacuation guidance, and first aid.",
       "module": "Operations",
       "options": [
-        "Only chemical names in alphabetical order",
-        "Hospital phone numbers",
-        "Initial actions, protective clothing, evacuation, and first aid for a material or group",
-        "Detailed cleanup contracts"
+        "An alphabetical index of the names of all chemicals",
+        "Telephone numbers of regional burn and poison centers",
+        "Hazards, protective clothing and first aid for a group",
+        "Isolation distances for large nighttime spills only"
       ],
       "question": "In the Emergency Response Guidebook, what do the orange-bordered guide pages provide?",
       "source": "Play to Pass NREMT Prep"
