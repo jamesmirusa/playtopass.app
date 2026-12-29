@@ -730,10 +730,10 @@
       "module": "Trauma",
       "question": "Splinting should immobilize:",
       "options": [
-        "Only the wound",
-        "Joints above and below injury",
-        "Nothing",
-        "Whole body always"
+        "The wound itself only",
+        "Joints above and below",
+        "No part of the limb",
+        "The whole body always"
       ],
       "correct": 1,
       "explanation": "Immobilize joints above and below.",
@@ -787,9 +787,9 @@
       "question": "Fruity breath, deep rapid breathing, high glucose suggest:",
       "options": [
         "Hypoglycemia",
-        "Diabetic ketoacidosis",
-        "Stroke",
-        "Asthma"
+        "Ketoacidosis",
+        "Ischemic stroke",
+        "Asthma attack"
       ],
       "correct": 1,
       "explanation": "Kussmaul breathing and fruity odor fit DKA.",
@@ -1402,10 +1402,10 @@
       "module": "Airway",
       "question": "A conscious patient with respiratory distress and SpO2 89% tolerates a mask. Which oxygen device is most appropriate initially?",
       "options": [
-        "Nasal cannula at 1 L/min",
-        "No oxygen because the patient is conscious",
+        "Nasal cannula at a flow of 1 L/min",
+        "No oxygen, as the patient is conscious",
         "Blow-by oxygen held far from the face",
-        "Nonrebreather mask at 15 L/min, titrated to maintain adequate saturation"
+        "Nonrebreather mask at 15 L/min"
       ],
       "correct": 3,
       "explanation": "Significant hypoxia with distress warrants high-flow oxygen via nonrebreather, then titration per protocol to target saturation.",
@@ -1598,10 +1598,10 @@
       "module": "Medical",
       "question": "A patient with asthma is wheezing, speaking in short phrases, and has a prescribed albuterol inhaler. What is appropriate EMT care?",
       "options": [
-        "Withhold inhaler until hospital arrival",
-        "Assist with the prescribed albuterol inhaler per protocol, give oxygen, monitor, and transport",
-        "Give aspirin",
-        "Have the patient lie flat and breathe into a paper bag"
+        "Withhold the inhaler until arrival at the hospital",
+        "Assist with his inhaler, give oxygen, and transport",
+        "Give four chewable aspirin tablets and reassess",
+        "Have him lie flat and breathe into a paper bag"
       ],
       "correct": 1,
       "explanation": "EMTs may assist with a patient's prescribed albuterol inhaler for bronchospasm, with oxygen and monitoring.",
@@ -2312,9 +2312,9 @@
       "explanation": "An infant with a pulse but inadequate breathing needs assisted ventilations at 20-30 per minute.",
       "module": "Airway",
       "options": [
-        "Assist ventilations at 20-30/min with an infant BVM and oxygen",
-        "Ventilate at 10/min like an adult",
-        "Give blow-by oxygen only and wait",
+        "Ventilate at 20-30/min with an infant BVM",
+        "Ventilate at 10/min, the same as for an adult",
+        "Give blow-by oxygen only and wait for a change",
         "Start chest compressions immediately"
       ],
       "question": "An 8-month-old infant has a pulse of 110 but is breathing only occasionally with poor chest rise. What is the correct ventilation approach?",
@@ -2452,10 +2452,10 @@
       "explanation": "Deterioration with vomiting and altered mentation means CPAP has failed; remove it, clear the airway, and ventilate.",
       "module": "Airway",
       "options": [
-        "Increase CPAP pressure",
-        "Leave the mask sealed to contain vomit",
-        "Remove CPAP, suction as needed, and assist ventilations with a BVM",
-        "Switch to a nasal cannula and observe"
+        "Increase the CPAP pressure by 5 cm H2O",
+        "Leave the mask sealed to contain the vomit",
+        "Remove CPAP, suction, and assist with a BVM",
+        "Switch to a nasal cannula and observe him"
       ],
       "question": "Ten minutes after CPAP is applied, your patient becomes drowsy, vomits, and SpO2 falls. What should you do?",
       "source": "Play to Pass NREMT Prep",
@@ -2494,10 +2494,10 @@
       "explanation": "In distress the patient compensates; in failure compensation is inadequate and mental status and gas exchange deteriorate.",
       "module": "Airway",
       "options": [
-        "Distress involves accessory muscles; failure never does",
-        "Failure means oxygenation/ventilation is inadequate despite effort, often with altered mentation",
-        "Failure only occurs in children",
-        "Distress always has a low respiratory rate"
+        "Distress uses accessory muscles, while failure never does",
+        "In failure, breathing is no longer adequate despite effort",
+        "Failure occurs in children and never in healthy adults",
+        "Distress always comes with a low respiratory rate"
       ],
       "question": "What best distinguishes respiratory failure from respiratory distress?",
       "source": "Play to Pass NREMT Prep",
@@ -2703,10 +2703,10 @@
       "module": "Assessment",
       "question": "You arrive at a two-car collision. One vehicle is leaking fuel and a bystander is smoking nearby. Before approaching the patients, you should first:",
       "options": [
-        "Begin a primary assessment on the closest driver",
-        "Ask the bystander to move away and request fire department response for the hazard",
-        "Apply a cervical collar to the passenger",
-        "Obtain a SAMPLE history from witnesses"
+        "Begin a primary assessment of the closest driver",
+        "Move the bystander away and call the fire department",
+        "Apply a cervical collar to the front passenger",
+        "Obtain a SAMPLE history from the witnesses"
       ],
       "correct": 1,
       "explanation": "Scene size-up starts with safety. Fuel plus an ignition source is an immediate hazard; remove people from danger and request fire resources before patient contact.",
@@ -2983,10 +2983,10 @@
       "module": "Assessment",
       "question": "Which vital sign finding in an infant is most concerning?",
       "options": [
-        "Heart rate 140 while crying",
-        "Respiratory rate 30",
-        "Heart rate 70 with poor perfusion and lethargy",
-        "Warm pink skin"
+        "Heart rate of 140 while crying",
+        "Respiratory rate of 30 at rest",
+        "Heart rate of 70 with lethargy",
+        "Warm and pink skin on the trunk"
       ],
       "correct": 2,
       "explanation": "Bradycardia in an infant, especially with poor perfusion and lethargy, is ominous and often reflects hypoxia.",
@@ -3235,10 +3235,10 @@
       "module": "Assessment",
       "question": "After applying oxygen to a patient in respiratory distress, the best way to evaluate effectiveness is to reassess:",
       "options": [
-        "Only the oxygen tank pressure",
+        "The oxygen tank pressure only",
         "The patient's pain rating alone",
-        "Capillary refill only",
-        "Work of breathing, SpO2, mental status, and lung sounds"
+        "Capillary refill and nothing else",
+        "Work of breathing and SpO2"
       ],
       "correct": 3,
       "explanation": "Effectiveness is judged by breathing effort, oxygenation, mentation, and breath sounds together.",
@@ -3446,10 +3446,10 @@
       "explanation": "Possible acute coronary syndrome requires prompt ABC assessment, oxygen titrated to saturation, cardiac monitoring by ALS when available, and rapid transport. Exertion and delay worsen myocardial oxygen demand.",
       "module": "Medical",
       "options": [
-        "Assess airway, breathing, and circulation, apply oxygen if hypoxic, and request ALS/transport promptly",
+        "Assess the airway, breathing, and circulation, and request ALS",
         "Wait 10 minutes to see whether the pain resolves on its own",
         "Give oral glucose because cardiac pain can mimic diabetes",
-        "Have her walk to the ambulance to save time"
+        "Have her walk to the ambulance in order to save time"
       ],
       "question": "A 58-year-old woman describes heavy pressure in the center of her chest for 20 minutes, with pain into her left arm and shortness of breath. She is pale and clammy. What is your first priority after scene safety?",
       "source": "Play to Pass NREMT Prep",
@@ -3614,10 +3614,10 @@
       "explanation": "After return of spontaneous circulation, support airway and ventilation, monitor closely for rearrest, keep AED pads in place, and transport promptly.",
       "module": "Medical",
       "options": [
-        "Remove the AED pads and sit him up",
+        "Remove the AED pads and sit the patient up",
         "Stop monitoring because the arrest is over",
-        "Give oral glucose immediately",
-        "Support ventilation, monitor pulse and breathing, and transport rapidly"
+        "Give oral glucose to the patient immediately",
+        "Support ventilation and transport rapidly"
       ],
       "question": "A patient regains a pulse after CPR and an AED shock but remains unresponsive with inadequate breathing. What is your next priority?",
       "source": "Play to Pass NREMT Prep",
@@ -3630,8 +3630,8 @@
       "options": [
         "Both pads on the left side of the chest",
         "One on the forehead and one on the chest",
-        "One on the upper right chest and one on the lower left lateral chest",
-        "Both pads over the sternum"
+        "Upper right chest and lower left side",
+        "Both pads side by side over the sternum"
       ],
       "question": "Where are AED pads placed on an adult when using standard anterior placement?",
       "source": "Play to Pass NREMT Prep",
@@ -3866,9 +3866,9 @@
       "explanation": "Persistent anaphylaxis may require repeat intramuscular epinephrine every 5-15 minutes per protocol. Antihistamines are adjuncts, not substitutes.",
       "module": "Medical",
       "options": [
-        "Give a second epinephrine dose if authorized, support airway/breathing, and transport rapidly",
-        "Wait an hour before any further treatment",
-        "Give an antihistamine and stop monitoring",
+        "Give a second epinephrine dose if authorized and transport",
+        "Wait for one hour before giving any further treatment",
+        "Give an antihistamine and then stop the monitoring",
         "Have the patient stand and walk to improve circulation"
       ],
       "question": "A patient with anaphylaxis remains hypotensive and wheezing 7 minutes after a first epinephrine auto-injector dose. What is appropriate per protocol?",
@@ -4370,10 +4370,10 @@
       "explanation": "Orange cables indicate high-voltage systems. Do not touch, cut, or crush them; keep clear of damaged battery areas and follow fire/rescue direction because EV fires can reignite.",
       "module": "Operations",
       "options": [
-        "Pull the cables away from the patient with gloved hands",
-        "Pour water on the battery pack",
-        "Avoid touching or cutting high-voltage components and let trained responders disable the system",
-        "Cut the cables to make the car safe"
+        "Pull the cables away from the patient with gloves",
+        "Pour a large amount of water on the battery pack",
+        "Stay clear of them and call trained responders",
+        "Cut the cables in order to make the car safe"
       ],
       "question": "A crashed electric vehicle has exposed bright-orange cables. What should the EMT do?",
       "source": "Play to Pass NREMT Prep",
@@ -4412,9 +4412,9 @@
       "explanation": "Trench walls can collapse again without warning and soil is extremely heavy. Prevent entry, account for utilities and atmosphere, and wait for trained trench-rescue personnel to shore and ventilate.",
       "module": "Operations",
       "options": [
-        "Enter quickly before more soil falls",
-        "Lower a ladder and stand on the trench wall",
-        "Keep people out of the unsupported trench and request technical rescue with shoring",
+        "Enter quickly before more of the soil can fall",
+        "Lower a ladder and stand on the wall of the trench",
+        "Keep everyone out and request technical rescue",
         "Use the ambulance winch to pull the worker free"
       ],
       "question": "A worker is buried to the waist in a collapsed trench and coworkers want to climb in to dig. What should you do?",
@@ -4763,9 +4763,9 @@
       "module": "Operations",
       "options": [
         "Send all green patients first because they load fastest",
-        "Transport red patients first to appropriate facilities while distributing patients to avoid overwhelming one hospital",
-        "Hold red patients until all yellow patients leave",
-        "Send every patient to the closest hospital regardless of capability"
+        "Send red patients first and spread them among hospitals",
+        "Hold red patients until all of the yellow patients leave",
+        "Send every patient to the closest hospital available"
       ],
       "question": "Which transport decision best uses resources at a mass-casualty incident?",
       "source": "Play to Pass NREMT Prep",
@@ -5532,10 +5532,10 @@
       "explanation": "Certification attests to meeting educational/competency standards, while licensure is legal permission from the state to practice.",
       "module": "Preparatory",
       "options": [
-        "Certification shows competency requirements were met; licensure is state authorization to practice",
-        "Licensure is issued by a hospital",
-        "Certification allows practice in any state automatically",
-        "They are identical in every state"
+        "Certification shows competence; licensure is permission from the state",
+        "Certification is given by a hospital; licensure is given by a school",
+        "Certification allows practice in any state without a further step",
+        "There is no difference between them in any state"
       ],
       "question": "What is the key difference between certification and licensure for an EMT?",
       "source": "Play to Pass NREMT Prep",
@@ -6329,10 +6329,10 @@
       "module": "Special Populations",
       "question": "A 4-month-old who is not yet rolling has bruising on the ear and cheek, and the caregiver gives an inconsistent explanation. What should you do?",
       "options": [
-        "Accept the explanation because infants bruise easily",
-        "Document objectively, treat as needed, transport, and report suspected abuse as required",
+        "Accept the explanation because infants bruise very easily",
+        "Document objectively, transport, and report suspected abuse",
         "Confront the caregiver and accuse them at the scene",
-        "Wait to see whether more bruises appear"
+        "Wait to see whether more bruises appear in a few days"
       ],
       "correct": 1,
       "explanation": "Bruising in a non-mobile infant, especially on the ear or cheek, is concerning for abuse. Document objectively and follow mandatory reporting requirements without accusing at the scene.",
@@ -6471,9 +6471,9 @@
       "module": "Trauma",
       "options": [
         "Remove the tourniquet because it has failed",
-        "Loosen it completely and start over with direct pressure alone",
-        "Tighten the tourniquet further until bleeding stops, or apply a second one just above the first if needed",
-        "Lower the arm below heart level and wait"
+        "Loosen it completely and use direct pressure alone",
+        "Tighten it, or apply a second one just above it",
+        "Lower the arm below the heart and wait"
       ],
       "question": "During reassessment of a patient with a tourniquet on the arm, you notice blood has begun trickling past it again. What is the best response?",
       "source": "Play to Pass NREMT Prep",
@@ -6554,9 +6554,9 @@
       "explanation": "Children compensate well and can maintain blood pressure despite significant blood loss, then deteriorate abruptly. Tachycardia, pallor, and delayed refill demand prompt treatment and transport.",
       "module": "Trauma",
       "options": [
-        "The child may be in compensated shock; children maintain blood pressure until sudden decompensation",
-        "Capillary refill is unreliable in all children",
-        "The child is stable because the blood pressure is normal",
+        "The child may be in compensated shock",
+        "Capillary refill is unreliable in every child",
+        "The child is stable as the pressure is normal",
         "Shock cannot occur without hypotension"
       ],
       "question": "A child struck by a car is pale with a rapid pulse and delayed capillary refill, but the blood pressure is normal. What should you conclude?",
@@ -6624,10 +6624,10 @@
       "explanation": "Circumferential burns can act like a tourniquet as tissue swells. Remove jewelry and constricting items, reassess distal circulation, and transport urgently.",
       "module": "Trauma",
       "options": [
-        "Constricting eschar impairing circulation, requiring urgent transport and notification",
-        "That a tourniquet should be applied above the burn",
-        "That the burn is only superficial",
-        "Normal healing"
+        "Eschar cutting off the circulation",
+        "The need for a tourniquet above the burn",
+        "A burn that is only superficial in depth",
+        "Normal healing of the injured tissue"
       ],
       "question": "A patient has a circumferential full-thickness burn around the lower leg and now reports numbness with a weakening distal pulse. This suggests:",
       "source": "Play to Pass NREMT Prep",
@@ -6666,10 +6666,10 @@
       "explanation": "Open fractures need bleeding control, a sterile covering, splinting, and rapid transport. Never replace protruding bone; traction splints are for femur fractures.",
       "module": "Trauma",
       "options": [
-        "Push the bone ends back under the skin",
-        "Wash the wound with high-pressure water on scene",
-        "Control bleeding, cover with a sterile dressing, splint, and do not push bone back in",
-        "Apply a traction splint to the lower leg"
+        "Push the bone ends back under the skin before splinting",
+        "Wash the wound with high-pressure water at the scene",
+        "Control bleeding, cover with a sterile dressing, and splint",
+        "Apply a traction splint to the lower part of the leg"
       ],
       "question": "A patient has an open fracture of the lower leg with bone ends visible and moderate bleeding. What is appropriate?",
       "source": "Play to Pass NREMT Prep",
@@ -6750,8 +6750,8 @@
       "explanation": "A lucid interval followed by deterioration after a temporal head strike suggests an expanding epidural hematoma, a surgical emergency requiring rapid transport.",
       "module": "Trauma",
       "options": [
-        "An epidural hematoma with a lucid interval",
-        "Hypoglycemia",
+        "An epidural hematoma",
+        "Hypoglycemia after exertion",
         "A tension pneumothorax",
         "A simple scalp contusion"
       ],
@@ -6988,10 +6988,10 @@
       "explanation": "Chemical eye injuries need immediate, prolonged irrigation — at least 20 minutes and continuing during transport when possible — to limit tissue damage.",
       "module": "Trauma",
       "options": [
-        "Have the patient rub the eyes to clear the chemical",
-        "Apply antibiotic ointment",
-        "Begin continuous irrigation with clean water or saline, removing contact lenses if present",
-        "Patch both eyes and transport without irrigating"
+        "Have the patient rub both of the eyes",
+        "Apply an antibiotic ointment to the eyes",
+        "Irrigate continuously with clean water",
+        "Patch both eyes and transport at once"
       ],
       "question": "A patient splashed a chemical cleaner into both eyes. What is the immediate priority?",
       "source": "Play to Pass NREMT Prep",
@@ -7408,10 +7408,10 @@
       "module": "Operations",
       "question": "During the morning vehicle check you find the onboard suction unit will not hold vacuum, although the portable unit works. The ambulance is due to go in service in five minutes. What is the best action?",
       "options": [
-        "Go in service and rely only on the portable unit without reporting it",
-        "Tag the onboard unit, notify a supervisor/mechanic, and follow agency policy on whether the ambulance stays in service",
-        "Remove the suction unit so no one tries to use it",
-        "Wait to report it at the end of the shift if it is not needed"
+        "Go in service with the portable unit and tell nobody about it",
+        "Tag the unit, notify a supervisor, and follow agency policy",
+        "Remove the suction unit so that no one tries to use it",
+        "Wait to report the problem until the end of the shift"
       ],
       "correct": 1,
       "explanation": "Defective essential equipment must be reported and documented before the unit is relied on; agency policy determines whether the ambulance remains in service with a working backup.",
@@ -7688,10 +7688,10 @@
       "module": "Special Populations",
       "question": "At 40 weeks, a patient's membranes rupture and the fluid is greenish-brown. She has no urge to push and no part of the baby is visible. What is most appropriate?",
       "options": [
-        "Stay on scene until contractions are 2 minutes apart",
+        "Stay on scene until the contractions are 2 minutes apart",
         "Insert gloved fingers to check whether the cord is presenting",
-        "Tell her the color is normal and that transport can wait until morning",
-        "Transport promptly, notify the receiving facility of meconium-stained fluid, and prepare newborn resuscitation equipment"
+        "Tell her that the color is normal and that transport can wait",
+        "Transport, report the fluid color, and prepare newborn equipment"
       ],
       "correct": 3,
       "explanation": "Meconium-stained fluid raises concern for fetal distress and newborn airway problems, so prompt transport and newborn preparation are indicated.",
@@ -8444,10 +8444,10 @@
       "module": "Medical",
       "question": "A 20-year-old college student has fever, severe headache, neck stiffness, confusion, and a nonblanching purple rash. What precautions and action are appropriate?",
       "options": [
-        "No precautions are needed because the rash is not contagious",
-        "Give oral glucose and reassess after 30 minutes",
-        "Apply CPAP before assessing his airway",
-        "Use droplet precautions/mask as protocol directs and transport urgently for possible meningococcal disease"
+        "Take no precautions because the rash is not contagious",
+        "Give oral glucose and then reassess after 30 minutes",
+        "Apply CPAP before any assessment of the airway",
+        "Put on a mask and transport urgently for possible meningitis"
       ],
       "correct": 3,
       "explanation": "Fever, meningismus, altered mentation, and a purpuric rash suggest meningococcal disease, requiring precautions and urgent transport.",
@@ -8836,10 +8836,10 @@
       "module": "Medical",
       "question": "A 63-year-old man shoveling snow develops pain between his shoulder blades, nausea, and profuse sweating. He denies chest pain. What is the best action?",
       "options": [
-        "Treat it as a muscle strain and apply heat",
-        "Give albuterol because he is sweating",
-        "Ask him to finish shoveling slowly and reassess",
-        "Consider ACS, assess vitals, give aspirin per protocol if eligible, and transport"
+        "Treat it as a muscle strain and apply heat to the back",
+        "Give albuterol because he is sweating so profusely",
+        "Ask him to finish shoveling slowly and then reassess",
+        "Consider ACS, give aspirin per protocol, and transport"
       ],
       "correct": 3,
       "explanation": "ACS can present with back pain, nausea, and diaphoresis without classic chest pain, especially during exertion.",
@@ -9046,10 +9046,10 @@
       "module": "Trauma",
       "question": "A driver with a seat-belt mark develops worsening abdominal rigidity, guarding, and pain hours after a crash. This suggests:",
       "options": [
-        "A minor abdominal wall bruise only",
-        "Normal digestion after trauma",
-        "Peritoneal irritation, possibly from a hollow-organ injury",
-        "A urinary tract infection"
+        "A minor bruise of the abdominal wall",
+        "Normal digestion after an injury",
+        "Irritation of the peritoneum",
+        "An infection of the urinary tract"
       ],
       "correct": 2,
       "explanation": "Rigidity and guarding indicate peritonitis, which can follow perforation of bowel or stomach. This patient needs rapid transport for surgical evaluation.",
@@ -9410,7 +9410,7 @@
       "module": "Assessment",
       "question": "A pulse oximeter reads 99% on a patient rescued from a garage with a running car. Why should you still be cautious?",
       "options": [
-        "Standard pulse oximetry can read falsely reassuring in carbon monoxide poisoning",
+        "It can be falsely normal with carbon monoxide",
         "Oxygen saturation is never useful in assessment",
         "A reading of 99% proves there is no poisoning",
         "Pulse oximeters measure blood pressure instead"
@@ -9956,10 +9956,10 @@
       "module": "Operations",
       "question": "A placard shows an oxidizer symbol on a leaking container. Why is this information important to responders?",
       "options": [
-        "Oxidizers are always harmless to skin",
-        "Oxidizers can only burn if they are frozen",
-        "Oxidizers can intensify fire and react violently with fuels and other materials",
-        "Oxidizers must be mixed with water immediately"
+        "They are always harmless to the skin",
+        "They can only burn if they are frozen",
+        "They can make a fire much more intense",
+        "They must be mixed with water at once"
       ],
       "correct": 2,
       "explanation": "Oxidizers supply oxygen or otherwise promote combustion and can react dangerously with fuels and incompatible materials.",
@@ -10320,10 +10320,10 @@
       "module": "Trauma",
       "question": "A flap of skin is partially torn from the shin but still attached. Proper soft-tissue care is to:",
       "options": [
-        "Cut the flap off so the wound is flat",
-        "Fold the flap back to its normal position, cover sterilely, and bandage",
+        "Cut the flap off so that the wound is flat",
+        "Lay the flap back in place and bandage it",
         "Leave the flap folded under the dressing",
-        "Apply a tourniquet above the flap"
+        "Apply a tourniquet just above the flap"
       ],
       "correct": 1,
       "explanation": "Preserve an attached avulsion flap by returning it to its anatomic position before dressing. This improves the chance of tissue survival.",
@@ -11048,10 +11048,10 @@
       "module": "Preparatory",
       "question": "Before lifting a patient from a bed to a stretcher, the team leader should ensure everyone knows the plan and moves on a coordinated count mainly to:",
       "options": [
-        "Make the lift look professional for bystanders",
-        "Prevent uneven loading, twisting, and sudden shifts that injure crew or patient",
-        "Avoid using leg muscles",
-        "Speed up so assessment can be skipped"
+        "Make the lift look professional to bystanders",
+        "Prevent sudden shifts that cause injury",
+        "Avoid any use of the leg muscles",
+        "Speed up so that assessment can be skipped"
       ],
       "correct": 1,
       "explanation": "Coordinated lifting with clear commands distributes weight evenly and reduces twisting injuries. Speed without coordination increases risk to both patient and crew.",
@@ -11426,10 +11426,10 @@
       "module": "Operations",
       "question": "Lightning strikes a soccer field and several players are down, one pulseless and others with burns and confusion. After confirming the scene is safe, which patient is treated first?",
       "options": [
-        "The walking patient with a small burn",
-        "The pulseless patient, because cardiac arrest from lightning often responds to prompt CPR/defibrillation",
-        "The patient who is shouting the loudest",
-        "No one, because lightning victims remain electrically charged"
+        "The walking patient, who has only a small burn",
+        "The pulseless patient, who may respond to prompt CPR",
+        "The patient who is shouting the loudest for help",
+        "No one, because the victims are still electrically charged"
       ],
       "correct": 1,
       "explanation": "Lightning victims do not retain charge, and those in cardiac arrest are prioritized because prompt resuscitation is often successful.",
@@ -11804,10 +11804,10 @@
       "module": "Special Populations",
       "question": "During assessment, an older patient's adult child answers every question, refuses to leave the room, and the patient appears fearful and withdrawn. What should you consider?",
       "options": [
-        "Normal family support requiring no action",
-        "Possible elder abuse or coercion; try to interview the patient privately and report concerns per protocol",
-        "That the patient has dementia and cannot be interviewed",
-        "That you should confront the adult child aggressively on scene"
+        "Normal family support that requires no action at all",
+        "Possible elder abuse; try to interview the patient privately",
+        "A patient with dementia who cannot be interviewed at all",
+        "A need to confront the adult child loudly at the scene"
       ],
       "correct": 1,
       "explanation": "A controlling caregiver and fearful patient raise concern for elder abuse; private interview and reporting are indicated.",
@@ -11930,10 +11930,10 @@
       "module": "Preparatory",
       "question": "You notice patterned bruising on a 4-year-old child, and the caregivers give inconsistent explanations. Your legal and ethical duty is to:",
       "options": [
-        "Prove who caused the injury before reporting",
-        "Confront the suspected abuser at the scene",
-        "Report suspected child abuse to the designated authority as required by law",
-        "Document nothing to avoid family conflict"
+        "Prove who caused the injury before reporting it",
+        "Confront the suspected abuser while at the scene",
+        "Report the suspected abuse as the law requires",
+        "Document nothing in order to avoid a conflict"
       ],
       "correct": 2,
       "explanation": "EMTs are mandatory reporters of suspected child abuse; suspicion triggers reporting, not proof. Confronting a suspected abuser can endanger the patient and crew.",
@@ -12266,9 +12266,9 @@
       "module": "Medical",
       "question": "A dialysis patient who missed treatment is confused, hypertensive, and has crackles with an SpO2 of 89%. What care is most appropriate?",
       "options": [
-        "Lay him flat and give oral fluids",
+        "Lay him flat and give small amounts of oral fluid",
         "Take blood pressure repeatedly on the fistula arm",
-        "Sit him upright, give oxygen, consider CPAP per protocol if eligible, and transport promptly",
+        "Sit him upright, give oxygen, and transport promptly",
         "Tell him confusion is expected and leave him at home"
       ],
       "correct": 2,
@@ -12308,10 +12308,10 @@
       "module": "Operations",
       "question": "A patient with an endotracheal tube and IV infusions is being flown at altitude. Why should the ground EMT alert the flight crew about air in IV bags and the tube cuff?",
       "options": [
-        "Air has no effect at altitude",
-        "The flight crew must remove all IVs before flight",
-        "Trapped air expands as altitude increases, which can affect IV flow and cuff pressure",
-        "Altitude makes all medications inactive"
+        "Air has no effect at any altitude",
+        "The crew must remove all IVs first",
+        "Trapped air expands at altitude",
+        "Altitude makes all drugs inactive"
       ],
       "correct": 2,
       "explanation": "Gas expands with decreasing pressure at altitude, affecting IV bags, cuffs, and air-filled splints; the flight crew must manage these.",
@@ -12714,9 +12714,9 @@
       "module": "Preparatory",
       "question": "When explaining return precautions to a patient with limited health literacy, the best method is to:",
       "options": [
-        "Use plain language and ask the patient to teach back the key points in his own words",
+        "Use plain words and have him teach it back",
         "Hand him a dense medical pamphlet and leave",
-        "Use abbreviations to save time",
+        "Use abbreviations in order to save some time",
         "Ask only yes-or-no questions about understanding"
       ],
       "correct": 0,
@@ -13078,10 +13078,10 @@
       "module": "Special Populations",
       "question": "A child with Down syndrome is involved in a minor crash and complains of neck pain. Why is careful spinal assessment especially important?",
       "options": [
-        "Children with Down syndrome cannot feel neck pain",
-        "Neck pain in these children is always muscular",
-        "Atlantoaxial instability is more common and increases risk of cervical spine injury",
-        "Spinal precautions are never needed in children"
+        "These children cannot feel any neck pain",
+        "Neck pain in them is always muscular",
+        "The upper neck joints are often unstable",
+        "Precautions are never needed in a child"
       ],
       "correct": 2,
       "explanation": "Down syndrome is associated with atlantoaxial instability, raising cervical injury risk.",
@@ -13527,10 +13527,10 @@
       "explanation": "Ball-and-socket joints, such as the shoulder and hip, allow movement in multiple directions.",
       "module": "Preparatory",
       "options": [
-        "Hinge joint",
-        "Pivot joint",
-        "Saddle joint",
-        "Ball-and-socket joint"
+        "Simple hinge",
+        "Rotating pivot",
+        "Double saddle",
+        "Ball-and-socket"
       ],
       "question": "The shoulder and hip are examples of which type of joint?",
       "source": "Play to Pass NREMT Prep"
@@ -14661,10 +14661,10 @@
       "explanation": "Standard pulse oximeters cannot distinguish carbon monoxide-bound hemoglobin, so readings may be falsely normal; treat based on the exposure history.",
       "module": "Airway",
       "options": [
-        "Rule out a gas problem because saturations are normal",
-        "Have them re-enter the home to ventilate it",
-        "Give each patient a nasal cannula at 1 L/min",
-        "Suspect carbon monoxide poisoning, remove them from the environment, and give high-flow oxygen"
+        "Rule out a gas problem because the three readings are all normal",
+        "Have them re-enter the home in order to open all the windows",
+        "Give each patient oxygen by nasal cannula at 1 L/min and wait",
+        "Suspect carbon monoxide, move them out, and give high-flow oxygen"
       ],
       "question": "Three family members from a home with a malfunctioning furnace have headaches and nausea, but their SpO2 readings are 98% to 100%. You should:",
       "source": "Play to Pass NREMT Prep"
@@ -14689,10 +14689,10 @@
       "explanation": "The alveolar plateau reflects gas from the alveoli, and its end point is the end-tidal CO2 value.",
       "module": "Airway",
       "options": [
-        "Inhalation of fresh gas",
+        "Inhalation of fresh gas from the mask",
         "Dead-space gas from the trachea",
-        "Alveolar gas leaving the lungs at the end of exhalation",
-        "The moment the heart beats"
+        "Alveolar gas during exhalation",
+        "The moment when the heart beats"
       ],
       "question": "The flat plateau portion at the top of a normal capnography waveform represents:",
       "source": "Play to Pass NREMT Prep"
@@ -14703,10 +14703,10 @@
       "explanation": "Special nasal cannulas deliver oxygen while sampling exhaled gas for waveform capnography.",
       "module": "Airway",
       "options": [
-        "A nonrebreather mask alone",
-        "A nasal cannula with a built-in CO2 sampling line",
+        "A nonrebreather mask on its own",
+        "A nasal cannula with a CO2 line",
         "A simple face mask at 6 L/min",
-        "An oropharyngeal airway"
+        "An oropharyngeal airway alone"
       ],
       "question": "A spontaneously breathing patient needs both supplemental oxygen and continuous capnography. This can be accomplished with:",
       "source": "Play to Pass NREMT Prep"
@@ -14816,9 +14816,9 @@
       "module": "Airway",
       "options": [
         "Inflate the cuff with more air",
-        "Have the patient hum to clear the valve",
+        "Have the patient hum to clear it",
         "Cover the tube opening with gauze",
-        "Remove the speaking valve, which blocks exhalation through the tube"
+        "Remove the valve"
       ],
       "question": "A tracheostomy patient with an inflated cuff has a one-way speaking valve attached and is now in severe distress. Before ventilating through the tube, you must:",
       "source": "Play to Pass NREMT Prep"
@@ -14871,10 +14871,10 @@
       "explanation": "The patient's little finger approximates the appropriate NPA diameter, and the device should not blanch the nostril.",
       "module": "Airway",
       "options": [
-        "Thumb",
-        "Wrist",
+        "Thumb at its base",
+        "Wrist at the pulse",
         "Index finger",
-        "Little finger (pinky)"
+        "Little finger"
       ],
       "question": "To choose the correct diameter of a nasopharyngeal airway, a common guide is to select one whose diameter is about the size of the patient's:",
       "source": "Play to Pass NREMT Prep"
@@ -14913,10 +14913,10 @@
       "explanation": "Apparatus blocking, high-visibility clothing, and traffic control devices reduce the risk of a secondary collision during assessment.",
       "module": "Assessment",
       "options": [
-        "Park beyond the crash so headlights shine into oncoming traffic",
+        "Park beyond the crash so headlights face oncoming traffic",
         "Stand in the travel lane to wave vehicles around the scene",
-        "Position the ambulance as a protective block, wear high-visibility vests, and use cones or flares as directed",
-        "Turn off all emergency lights so drivers are not distracted"
+        "Block with the ambulance and wear high-visibility vests",
+        "Turn off all lights so that drivers are not distracted"
       ],
       "question": "During size-up of a highway crash at night, which action best protects the crew while assessing patients?",
       "source": "Play to Pass NREMT Prep"
@@ -15545,8 +15545,8 @@
       "options": [
         "A slow pulse and warm pink skin",
         "No change in capillary refill",
-        "A strong bounding pulse only",
-        "Tachycardia, delayed capillary refill, and mottled skin"
+        "A strong and bounding pulse only",
+        "Tachycardia with mottled skin"
       ],
       "question": "A young child in shock may maintain a normal blood pressure while showing:",
       "source": "Play to Pass NREMT Prep"
@@ -15879,10 +15879,10 @@
       "explanation": "Bell palsy typically affects the forehead as well as the lower face, whereas many strokes spare forehead movement. Because stroke remains possible, prompt transport for evaluation is still required.",
       "module": "Medical",
       "options": [
-        "Recognize that forehead involvement suggests Bell palsy, but still transport promptly for stroke evaluation and protect the affected eye",
-        "Diagnose a completed stroke and tell the family no hospital evaluation is needed",
-        "Reassure him that facial weakness never requires transport if speech is normal",
-        "Give aspirin and leave him at home"
+        "Suspect Bell palsy, but still transport for a stroke evaluation",
+        "Diagnose a completed stroke and say that no hospital can help",
+        "Say that no evaluation is ever needed if the speech is normal",
+        "Treat it as an allergic reaction and give oral medication"
       ],
       "question": "A 45-year-old awakens with weakness of the entire right side of the face, including inability to raise the right eyebrow or fully close the right eye. Arm and leg strength and speech are normal. How should you proceed?",
       "source": "Play to Pass NREMT Prep"
@@ -16061,10 +16061,10 @@
       "explanation": "A painful irreducible hernia with vomiting may be incarcerated or strangulated. EMTs should not force reduction; NPO status and prompt transport are appropriate.",
       "module": "Medical",
       "options": [
-        "Force the bulge back into the abdomen",
-        "Give oral fluids and a laxative",
+        "Force the bulge back into the abdomen with steady pressure",
+        "Give oral fluids together with a laxative and reassess",
         "Apply a tight belt over the bulge and leave him at home",
-        "Suspect an incarcerated hernia, avoid forceful reduction, keep him NPO, and transport promptly"
+        "Do not push it back, keep him NPO, and transport promptly"
       ],
       "question": "An older man has a painful groin bulge that cannot be pushed back, abdominal distension, and vomiting. What should the EMT do?",
       "source": "Play to Pass NREMT Prep"
@@ -16648,10 +16648,10 @@
       "module": "Trauma",
       "question": "A patient was bitten on the hand during an altercation, leaving puncture wounds over a knuckle. Bleeding is minor. Why is prompt medical evaluation important?",
       "options": [
-        "Human bites to the hand carry high infection risk, including joint involvement",
-        "Human bites are sterile if bleeding is minor",
+        "Human bites to the hand often become infected",
+        "Human bites are sterile if the bleeding is minor",
         "The main risk is immediate hemorrhagic shock",
-        "Bites over joints never need irrigation"
+        "Bites over a joint never need any irrigation"
       ],
       "correct": 0,
       "explanation": "Oral bacteria can infect tendons and joints after a clenched-fist bite. Irrigate as protocol allows, cover, splint, and transport for evaluation.",
@@ -16704,10 +16704,10 @@
       "module": "Trauma",
       "question": "Part of a patient's ear is nearly severed but still attached after a fall, with steady bleeding. What should you do?",
       "options": [
-        "Complete the amputation so the part can be cooled",
-        "Apply gentle pressure around the injury, preserve attached tissue, cover, and transport",
-        "Apply a clamp directly to the ear cartilage",
-        "Leave the wound uncovered so it can dry"
+        "Complete the amputation so that the part can be cooled",
+        "Apply gentle pressure, keep the attached part, and transport",
+        "Apply a clamp directly to the cartilage of the ear",
+        "Leave the wound uncovered so that it can dry"
       ],
       "correct": 1,
       "explanation": "Attached tissue may survive if protected and not crushed. Control bleeding gently, cover with sterile dressing, and transport any separated tissue properly.",
@@ -17222,10 +17222,10 @@
       "module": "Trauma",
       "question": "A patient's knee was grossly deformed after a collision but now looks aligned, and the foot pulse is weaker than the other side. Why is this urgent?",
       "options": [
-        "A normal-looking knee excludes vascular injury",
-        "Weak pulse is expected after any knee injury",
-        "Only ligament injury matters in knee trauma",
-        "Knee dislocation can injure the popliteal artery even if the joint has reduced"
+        "A normal-looking knee excludes any injury",
+        "A weak pulse is expected after knee trauma",
+        "Only the ligaments matter in this injury",
+        "The popliteal artery may be injured"
       ],
       "correct": 3,
       "explanation": "Knee dislocation carries high risk of popliteal artery injury. Immobilize, reassess perfusion, and transport rapidly.",
@@ -17265,9 +17265,9 @@
       "question": "Several occupants rescued from a house fire have headache, nausea, and confusion, but pulse oximetry reads 99%. What must you remember about carbon monoxide?",
       "options": [
         "A normal SpO2 excludes carbon monoxide poisoning",
-        "Cherry-red skin must be present to suspect it",
-        "Oxygen should be withheld until blood testing",
-        "Standard pulse oximetry can read falsely normal; give high-flow oxygen and transport"
+        "Cherry-red skin must be present before you suspect it",
+        "Oxygen should be withheld until the blood is tested",
+        "The reading can be falsely normal; give high-flow oxygen"
       ],
       "correct": 3,
       "explanation": "Pulse oximeters cannot reliably distinguish carboxyhemoglobin from oxyhemoglobin. Treat based on exposure and symptoms with high-flow oxygen.",
@@ -17600,10 +17600,10 @@
       "module": "Special Populations",
       "question": "Which statement about the Apgar score is correct?",
       "options": [
-        "It determines whether to start resuscitation",
-        "It documents newborn condition at set times but should not delay resuscitation",
-        "A score of 10 is required before transport",
-        "It replaces heart-rate assessment"
+        "It decides when to start resuscitation",
+        "It must not delay resuscitation",
+        "A score of 10 is required for transport",
+        "It replaces the check of the heart rate"
       ],
       "correct": 1,
       "explanation": "Apgar scoring is an assessment and documentation tool, not a trigger to begin or withhold resuscitation. Resuscitation decisions are based on breathing, heart rate, and response to initial steps.",
@@ -18427,9 +18427,9 @@
       "explanation": "Objective documentation of assessment, informed refusal discussion, capacity, and witnesses protects the patient and crew.",
       "module": "Operations",
       "options": [
-        "'Patient was difficult and uncooperative'",
-        "Objective findings, risks explained, capacity assessment, and witness information",
-        "Only the patient's signature with no narrative",
+        "A note that the patient was difficult and rude",
+        "Findings, risks explained, and capacity",
+        "The patient's signature with no narrative at all",
         "A diagnosis stated with certainty by the EMT"
       ],
       "question": "Which entry best belongs in a patient care report after a refusal of transport?",
@@ -18623,10 +18623,10 @@
       "explanation": "Elevator rescue requires trained personnel and proper controls; forcing doors creates fall and crushing hazards.",
       "module": "Operations",
       "options": [
-        "Force the doors open with a pry bar",
-        "Have occupants climb out through the ceiling hatch",
-        "Enter the shaft from above",
-        "Maintain communication, reassure occupants, and wait for fire or elevator technicians"
+        "Force the doors open with a long pry bar",
+        "Have them climb out through the ceiling hatch",
+        "Enter the shaft from the floor above",
+        "Keep talking to them and wait for technicians"
       ],
       "question": "People are trapped in a stalled elevator between floors and are medically stable. What is the EMT's best action?",
       "source": "Play to Pass NREMT Prep"
@@ -19044,9 +19044,9 @@
       "module": "Operations",
       "options": [
         "Interview the patient only in front of the partner",
-        "Ensure scene safety, involve law enforcement, and try to assess the patient separately",
+        "Involve police and assess the patient separately",
         "Accuse the partner and attempt an arrest yourself",
-        "Leave without assessing the patient"
+        "Leave the scene without assessing the patient"
       ],
       "question": "At a suspected domestic-violence scene, an agitated partner answers every question for the injured patient. What is the best approach?",
       "source": "Play to Pass NREMT Prep"
