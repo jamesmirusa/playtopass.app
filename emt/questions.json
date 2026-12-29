@@ -3849,7 +3849,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Epinephrine auto-injectors are given intramuscularly into the mid-outer thigh and can be used through clothing.",
+      "explanation": "The muscle of the outer thigh is large and well supplied with blood, so the drug works within minutes. Press the device firmly through clothing and hold it for the time printed on it.",
       "module": "Medical",
       "options": [
         "Into the deltoid muscle of the upper arm only",
@@ -3961,7 +3961,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Hypoventilation is the immediate life threat. Ventilate first or concurrently while preparing naloxone per protocol.",
+      "explanation": "At 6 breaths a minute the brain is starved of oxygen now. Ventilate with the bag first; naloxone takes minutes to work and is given while the breathing is supported.",
       "module": "Medical",
       "options": [
         "Naloxone before any airway care",
@@ -4017,7 +4017,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Fever, tachycardia, tachypnea, hypotension, and altered mentation with a known infection indicate severe sepsis physiology.",
+      "explanation": "A known infection with a fast pulse, fast breathing, low pressure and new confusion means that organs are failing. Give oxygen, transport quickly and warn the hospital of possible sepsis.",
       "module": "Medical",
       "options": [
         "Heart rate 70, respirations 14, systolic BP 124, fully alert",
@@ -4059,7 +4059,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Renal colic from a kidney stone commonly causes severe flank-to-groin pain, restlessness, nausea, and hematuria.",
+      "explanation": "A stone that moves down the ureter causes waves of pain from flank to groin, and the patient cannot lie still. Blood in the urine fits; a dissecting aneurysm must be kept in mind in older people.",
       "module": "Medical",
       "options": [
         "Heat stroke",
@@ -5081,7 +5081,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Standing orders and protocols established in advance by the medical director are offline medical direction.",
+      "explanation": "The medical director wrote the rule in advance, so nobody has to be called. Online direction means talking to a physician by radio or phone during the call.",
       "module": "Preparatory",
       "options": [
         "Online medical direction",
@@ -5691,7 +5691,7 @@
         "Bradycardia should be expected before any other change"
       ],
       "correct": 1,
-      "explanation": "Children compensate for shock with tachycardia and vasoconstriction. Hypotension often appears late and signals decompensation.",
+      "explanation": "A child narrows the vessels and speeds up the heart for a long time before the pressure falls. A fast pulse, weak radial pulses and slow refill already mean shock, so act now.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-406"
     },
@@ -6153,7 +6153,7 @@
         "Give small sips of a sugary drink"
       ],
       "correct": 0,
-      "explanation": "Eclampsia requires airway protection, oxygen, left lateral positioning when possible, seizure precautions, and rapid transport.",
+      "explanation": "During a seizure she cannot protect her airway, and both she and the child lack oxygen. Turn her on the left side, suction, give oxygen, keep her safe from injury and transport quickly.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-439"
     },
@@ -6181,7 +6181,7 @@
         "Occasional fetal movement"
       ],
       "correct": 1,
-      "explanation": "Epigastric or right upper quadrant pain in preeclampsia can indicate liver involvement and severe disease.",
+      "explanation": "Pain under the right ribs can mean that the liver is swelling in severe preeclampsia. A seizure may follow, so keep her calm and quiet, on her left side, and transport.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-441"
     },
@@ -7358,7 +7358,7 @@
         "Whether each of the patients has health insurance"
       ],
       "correct": 0,
-      "explanation": "Scene size-up begins with safety, hazards, number of patients, and resource needs before patient contact.",
+      "explanation": "Traffic at night kills rescuers. Look for moving cars, fuel, wires and the number of vehicles before you open the door, and ask for police, fire crews and more ambulances early.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7554,7 +7554,7 @@
         "A patient who is refusing all care"
       ],
       "correct": 1,
-      "explanation": "Tripod positioning and very short speech are visual cues of respiratory distress before hands-on assessment.",
+      "explanation": "Leaning on the arms and speaking only two words at a time shows from a distance that breathing is failing. Go straight to airway and breathing, give oxygen and postpone the long history.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8240,7 +8240,7 @@
         "A secondary-assessment finding from palpation"
       ],
       "correct": 0,
-      "explanation": "The chief complaint is the patient's main problem as reported, not the EMT's diagnostic conclusion.",
+      "explanation": "The chief complaint is what the patient says is wrong, written in his own words. What you feel on examination and what you suspect belong in other parts of the report.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8338,7 +8338,7 @@
         "It replaces the need to ask about food allergies"
       ],
       "correct": 2,
-      "explanation": "Last oral intake matters for aspiration risk and for hospital decisions about procedures and anesthesia.",
+      "explanation": "Food in the stomach can come up and enter the lungs when a patient is sedated for surgery. The hospital plans anesthesia with this in mind, so write down what was eaten and when.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8436,7 +8436,7 @@
         "Past surgical history only"
       ],
       "correct": 0,
-      "explanation": "The E in SAMPLE covers events surrounding the onset of the present illness or injury.",
+      "explanation": "The letter E stands for events: what the patient was doing and feeling before the illness began. The answer can point to exertion, heat, food, a fall or a heart problem.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8688,7 +8688,7 @@
         "Black (deceased/expectant)"
       ],
       "correct": 1,
-      "explanation": "JumpSTART categorizes a child with respirations under 15 or over 45 per minute as red/immediate.",
+      "explanation": "In JumpSTART a breathing rate below 15 or above 45 means immediate. This child cannot walk and breathes 52 times a minute, so the tag is red without further checks.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8716,7 +8716,7 @@
         "Give five quick abdominal thrusts"
       ],
       "correct": 2,
-      "explanation": "Suctioning can stimulate the vagus nerve and cause bradycardia in infants; stop and restore oxygenation.",
+      "explanation": "The catheter irritates the vagus nerve and takes air away, and both slow an infant's heart. Stop at once, ventilate with oxygen and wait until the rate has recovered.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9010,7 +9010,7 @@
         "Entering the esophagus"
       ],
       "correct": 1,
-      "explanation": "An oversized OPA can press on the epiglottis, provoke gagging or laryngospasm, and obstruct ventilation.",
+      "explanation": "A tube that is too long pushes the epiglottis down over the airway and irritates the throat. Remove it, suction if needed and measure again from the corner of the mouth to the earlobe.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9276,7 +9276,7 @@
         "Transport officer"
       ],
       "correct": 3,
-      "explanation": "The transport officer assigns patients to transport units by priority and tracks destinations for accountability.",
+      "explanation": "The transport officer decides which patient goes in which ambulance to which hospital, so no hospital is flooded and nobody is lost. The triage officer only sorts and tags.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9528,7 +9528,7 @@
         "Febrile seizure"
       ],
       "correct": 2,
-      "explanation": "Staring, automatisms such as lip-smacking, impaired awareness, and post-event confusion suggest a focal impaired-awareness seizure.",
+      "explanation": "Lip-smacking and staring for a minute with confusion afterward come from one part of the brain. An absence seizure lasts only seconds and ends with immediate full alertness.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9696,7 +9696,7 @@
         "No oxygen because she is crying"
       ],
       "correct": 0,
-      "explanation": "Blow-by oxygen near the face is often tolerated by young children who refuse a mask.",
+      "explanation": "Crying and fighting use up oxygen and make breathing harder. Oxygen held near the face by the parent is less exact, but it is better than a mask that the child tears off.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9794,7 +9794,7 @@
         "By an oropharyngeal airway and BVM"
       ],
       "correct": 1,
-      "explanation": "Oxygen for a tracheostomy patient is delivered to the stoma, typically with a tracheostomy collar.",
+      "explanation": "This patient breathes through the opening in the neck, so oxygen at the nose or mouth may never reach the lungs. Place the mask or collar over the stoma and suction it if it gurgles.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9948,7 +9948,7 @@
         "Wheezing that clears up after a spell of coughing"
       ],
       "correct": 2,
-      "explanation": "Epiglottitis typically presents with high fever, drooling, tripod positioning, and absence of a barking cough.",
+      "explanation": "In epiglottitis swallowing hurts, so the child drools, leans forward and stays quiet. Croup brings a barking cough. Do not look into the throat, keep the child calm and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10116,7 +10116,7 @@
         "Encourage him to vomit until the stomach is empty"
       ],
       "correct": 0,
-      "explanation": "Variceal bleeding can be massive; protect the airway, prepare suction, treat shock, and transport rapidly.",
+      "explanation": "Blood can block the airway, and he can lose several liters. Sit him up or turn him on the side, suction, give oxygen, treat for shock and give nothing by mouth.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10214,7 +10214,7 @@
         "Place the arm in a dependent position without pressure"
       ],
       "correct": 1,
-      "explanation": "Firm direct pressure is the initial treatment for bleeding from dialysis access, with prompt transport.",
+      "explanation": "Arterial pressure pushes blood out of the fistula, so press a finger or gauze exactly on the point that bleeds. A tourniquet is used only if direct pressure fails.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10270,7 +10270,7 @@
         "Within a cell"
       ],
       "correct": 0,
-      "explanation": "Hypo- means below or deficient, so hypoglycemia is low blood glucose. Hyper- means above normal.",
+      "explanation": "The prefix hypo- means below normal, as in hypoglycemia or hypothermia. Its opposite, hyper-, means above normal; peri- means around and intra- means within.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10340,7 +10340,7 @@
         "Self-inflicted injury; restrain the child for transport"
       ],
       "correct": 2,
-      "explanation": "Stocking-distribution burns with a changing story raise concern for inflicted immersion injury and require reporting.",
+      "explanation": "A clear upper line on both legs suggests that the feet were held in hot water, and a story that changes adds suspicion. Treat, record facts and exact words, and report as the law requires.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10690,7 +10690,7 @@
         "Work of breathing, speech, and lung sounds"
       ],
       "correct": 3,
-      "explanation": "Reassessment after an intervention focuses on whether the targeted problem — breathing — is improving.",
+      "explanation": "You changed the position to make breathing easier, so check exactly that: effort, length of phrases and lung sounds. If nothing is better, take the next step without delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10844,7 +10844,7 @@
         "Cold-water immersion of most of the body"
       ],
       "correct": 3,
-      "explanation": "Cold-water immersion cools exertional heat stroke fastest; cooling should begin immediately and not be delayed.",
+      "explanation": "Water carries heat away many times faster than air, so immersion saves the brain and organs. Cool first and transport second when a tub is at hand; packs are a weaker substitute.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11334,7 +11334,7 @@
         "He needs transport only if he remembers swallowing a lot of water"
       ],
       "correct": 0,
-      "explanation": "Even apparently recovered submersion patients can develop delayed respiratory deterioration and need evaluation and monitoring.",
+      "explanation": "Water in the lungs damages them, and swelling may grow over several hours. A person who coughs after submersion can worsen later, so he should be watched at a hospital.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11390,7 +11390,7 @@
         "No time is needed because he slept through symptom onset"
       ],
       "correct": 1,
-      "explanation": "For wake-up stroke, report both last known well and discovery time to the receiving facility.",
+      "explanation": "Stroke treatment depends on when the patient was last seen well, not on when he was found. Report both times; imaging may still allow treatment after a stroke during sleep.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11712,7 +11712,7 @@
         "Normal effects of aging that need no evaluation"
       ],
       "correct": 0,
-      "explanation": "Anticholinergic drugs can add up in older adults, causing dry mouth, retention, constipation, and delirium.",
+      "explanation": "Several drugs that block acetylcholine add up, and an older brain is sensitive to them. Dry mouth, full bladder, constipation and confusion fit; bring all medicine containers to the hospital.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12076,7 +12076,7 @@
         "Pancreatitis"
       ],
       "correct": 0,
-      "explanation": "Migrating pain to the right lower quadrant with fever and guarding is classic for appendicitis.",
+      "explanation": "Pain that begins at the navel and settles in the lower right side fits an inflamed appendix. Stone pain comes in waves without guarding, and gallbladder pain sits under the right ribs.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12160,7 +12160,7 @@
         "Brachial pulse on the inner upper arm"
       ],
       "correct": 3,
-      "explanation": "The brachial pulse is the standard site for infant circulation assessment and CPR pulse checks.",
+      "explanation": "An infant's neck is short and fat, and the wrist pulse is weak. Feel the inner side of the upper arm between elbow and shoulder for no more than 10 seconds.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12650,7 +12650,7 @@
         "Dehydration with no other concern"
       ],
       "correct": 2,
-      "explanation": "Jugular venous distention with distress after chest trauma is a concerning sign of obstructed circulation.",
+      "explanation": "Blood backs up in the neck when the heart cannot fill. After chest trauma think of tension pneumothorax or blood around the heart, both of which can kill within minutes.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12762,7 +12762,7 @@
         "Report the ulcer and the earlier dose to medical control first"
       ],
       "correct": 3,
-      "explanation": "Active or prior GI bleeding and recent aspirin use require medical-control guidance before additional aspirin.",
+      "explanation": "Aspirin can make an ulcer bleed, and he has already had a dose today. The physician on the line weighs the danger to the heart against the bleeding, and you report both facts.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12832,7 +12832,7 @@
         "Lowers the oxygen in the reservoir bag"
       ],
       "correct": 0,
-      "explanation": "Air in the stomach promotes vomiting and aspiration and splints the diaphragm, making ventilation harder.",
+      "explanation": "Air that enters the stomach pushes the contents up, and vomit may reach the lungs. Squeeze slowly for about one second, only until the chest rises, with a good head position.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13126,7 +13126,7 @@
         "Work of breathing, SpO2, and mental status"
       ],
       "correct": 3,
-      "explanation": "Reassessment of breathing effort, saturation, mentation, and lung sounds shows whether oxygen therapy is working.",
+      "explanation": "Oxygen is a treatment, so check whether it works: is breathing easier, is the saturation higher, is the patient more alert? If not, look for the cause and assist ventilation.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13196,7 +13196,7 @@
         "Go promptly to a stroke center and prenotify with the last-known-well time"
       ],
       "correct": 3,
-      "explanation": "Suspected stroke patients need rapid transport to a stroke-capable center with prenotification including last-known-well time.",
+      "explanation": "A stroke center can start clot treatment within minutes when it knows the last known well time in advance. A nearer hospital without this ability may cost more time than it saves.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13272,7 +13272,7 @@
     {
       "id": "NREMT-948",
       "correct": 1,
-      "explanation": "Restraints in the patient compartment reduce injury risk to providers during sudden stops or collisions.",
+      "explanation": "An unbelted rider is thrown forward in a sudden stop and can hurt both himself and the patient. Buckle up whenever your hands are not needed, and plan care before departure.",
       "module": "Preparatory",
       "options": [
         "Sit on the squad bench without a belt for faster access",
@@ -13342,7 +13342,7 @@
     {
       "id": "NREMT-953",
       "correct": 2,
-      "explanation": "Assault involves creating a reasonable fear of imminent harmful contact; battery requires actual unwanted touching.",
+      "explanation": "Assault is the threat that makes a person fear being hit; battery is the touch itself. No contact took place here, so the threat alone counts.",
       "module": "Preparatory",
       "options": [
         "Battery",
@@ -13468,7 +13468,7 @@
     {
       "id": "NREMT-962",
       "correct": 3,
-      "explanation": "Semi-Fowler position places the patient supine with the head elevated roughly 30 to 45 degrees.",
+      "explanation": "With the head raised 30 to 45 degrees the position is called semi-Fowler. It eases breathing and lowers the danger of aspiration; a full Fowler position is steeper.",
       "module": "Preparatory",
       "options": [
         "Prone position",
@@ -13510,7 +13510,7 @@
     {
       "id": "NREMT-965",
       "correct": 2,
-      "explanation": "Retroperitoneal structures, including the kidneys, lie behind the peritoneal lining along the posterior abdominal wall.",
+      "explanation": "The kidneys lie behind the smooth lining of the abdomen, against the back muscles. Injury there can bleed without a tense belly, but with flank pain and blood in the urine.",
       "module": "Preparatory",
       "options": [
         "Inside the chest cavity, above the diaphragm",
@@ -13552,7 +13552,7 @@
     {
       "id": "NREMT-968",
       "correct": 1,
-      "explanation": "Cardiac muscle is striated like skeletal muscle but involuntary and specialized for pumping the heart.",
+      "explanation": "Heart muscle has stripes like skeletal muscle, but it works without the will and starts its own beats. Smooth muscle without stripes surrounds vessels and gut.",
       "module": "Preparatory",
       "options": [
         "It is voluntary and attaches to bones by tendons",
@@ -13566,7 +13566,7 @@
     {
       "id": "NREMT-969",
       "correct": 2,
-      "explanation": "The parasympathetic division supports rest-and-digest functions, including a slower heart rate and increased gastrointestinal activity.",
+      "explanation": "The parasympathetic system works at rest: it slows the heart, narrows the pupils and drives digestion. Wide pupils, fast pulse and sweating belong to the sympathetic response.",
       "module": "Preparatory",
       "options": [
         "Pupil dilation and increased heart rate",
@@ -13748,7 +13748,7 @@
     {
       "id": "NREMT-982",
       "correct": 3,
-      "explanation": "Dys- means difficult or painful and -pnea refers to breathing, so dyspnea is difficulty breathing.",
+      "explanation": "Dyspnea joins dys-, difficult, with -pnea, breathing. Compare: dysuria is painful urination, dysphagia is trouble swallowing, and dysrhythmia is an abnormal heart rhythm.",
       "module": "Preparatory",
       "options": [
         "Painful urination",
@@ -13930,7 +13930,7 @@
     {
       "id": "NREMT-995",
       "correct": 0,
-      "explanation": "Objective documentation records observable facts and the patient's own statements without judgmental labels or assumptions.",
+      "explanation": "A report should hold facts and the patient's own words in quotation marks. Labels such as faking or uncooperative are opinions, can harm his care and look bad in court.",
       "module": "Preparatory",
       "options": [
         "'Patient states he drank two beers this evening.'",
