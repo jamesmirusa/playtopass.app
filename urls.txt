@@ -326,6 +326,7 @@ https://playtopass.app/questions/life-threatening-digoxin-toxicity-after-amiodar
 https://playtopass.app/questions/limited-plaque-psoriasis-under-about-5-of-body-surface-area/
 https://playtopass.app/questions/liquefactive-necrosis-in-brain-infarction-hydrolytic/
 https://playtopass.app/questions/listeria-monocytogenes-in-pregnancy-actin-based-cell-to-cell/
+https://playtopass.app/questions/loss-of-smell-and-fatal-meningitis-five-days-after-diving/
 https://playtopass.app/questions/low-libido-with-a-low-morning-androgen-level-and-pituitary/
 https://playtopass.app/questions/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
 https://playtopass.app/questions/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
@@ -423,6 +424,7 @@ https://playtopass.app/questions/pyruvate-kinase-deficiency-low-red-cell-atp-cau
 https://playtopass.app/questions/q-fever-coxiella-burnetii-atypical-pneumonia-with-hepatitis/
 https://playtopass.app/questions/rash-on-the-palms-1400-ml-of-diarrhea-a-day-and-a-bilirubin/
 https://playtopass.app/questions/recurrence-of-a-de-novo-dominant-disorder-in-siblings-of/
+https://playtopass.app/questions/recurrent-lip-vesicles-after-sun-exposure-and-the-motor-that/
 https://playtopass.app/questions/recurrent-meningococcal-infection-suggesting-terminal/
 https://playtopass.app/questions/recurrent-pancreatitis-with-most-of-the-gland-draining/
 https://playtopass.app/questions/recurrent-radiolucent-stones-with-a-urine-ph-of-5-1/
@@ -436,6 +438,7 @@ https://playtopass.app/questions/regression-to-the-mean-apparent-improvement-aft
 https://playtopass.app/questions/relapse-at-30-months-on-a-daily-kinase-inhibitor-with-a/
 https://playtopass.app/questions/relapsed-hyperthyroidism-in-a-smoker-whose-eyes-are-red/
 https://playtopass.app/questions/renal-plasma-and-blood-flow-from-pah-clearance-renal-blood/
+https://playtopass.app/questions/renin-rises-after-furosemide-although-every-lost-milliliter/
 https://playtopass.app/questions/request-to-treat-a-close-relative-routine-care-for-family/
 https://playtopass.app/questions/research-participant-who-wants-to-leave-a-trial-may/
 https://playtopass.app/questions/reye-syndrome-after-aspirin-during-a-viral-illness/
@@ -896,6 +899,7 @@ https://playtopass.app/ru/voprosy/life-threatening-digoxin-toxicity-after-amioda
 https://playtopass.app/ru/voprosy/limited-plaque-psoriasis-under-about-5-of-body-surface-area/
 https://playtopass.app/ru/voprosy/liquefactive-necrosis-in-brain-infarction-hydrolytic/
 https://playtopass.app/ru/voprosy/listeria-monocytogenes-in-pregnancy-actin-based-cell-to-cell/
+https://playtopass.app/ru/voprosy/loss-of-smell-and-fatal-meningitis-five-days-after-diving/
 https://playtopass.app/ru/voprosy/low-libido-with-a-low-morning-androgen-level-and-pituitary/
 https://playtopass.app/ru/voprosy/low-risk-polycythemia-vera-phlebotomy-to-a-hematocrit-below/
 https://playtopass.app/ru/voprosy/low-sodium-on-the-sixth-day-after-bleeding-around-the-brain/
@@ -993,6 +997,7 @@ https://playtopass.app/ru/voprosy/pyruvate-kinase-deficiency-low-red-cell-atp-ca
 https://playtopass.app/ru/voprosy/q-fever-coxiella-burnetii-atypical-pneumonia-with-hepatitis/
 https://playtopass.app/ru/voprosy/rash-on-the-palms-1400-ml-of-diarrhea-a-day-and-a-bilirubin/
 https://playtopass.app/ru/voprosy/recurrence-of-a-de-novo-dominant-disorder-in-siblings-of/
+https://playtopass.app/ru/voprosy/recurrent-lip-vesicles-after-sun-exposure-and-the-motor-that/
 https://playtopass.app/ru/voprosy/recurrent-meningococcal-infection-suggesting-terminal/
 https://playtopass.app/ru/voprosy/recurrent-pancreatitis-with-most-of-the-gland-draining/
 https://playtopass.app/ru/voprosy/recurrent-radiolucent-stones-with-a-urine-ph-of-5-1/
@@ -1006,6 +1011,7 @@ https://playtopass.app/ru/voprosy/regression-to-the-mean-apparent-improvement-af
 https://playtopass.app/ru/voprosy/relapse-at-30-months-on-a-daily-kinase-inhibitor-with-a/
 https://playtopass.app/ru/voprosy/relapsed-hyperthyroidism-in-a-smoker-whose-eyes-are-red/
 https://playtopass.app/ru/voprosy/renal-plasma-and-blood-flow-from-pah-clearance-renal-blood/
+https://playtopass.app/ru/voprosy/renin-rises-after-furosemide-although-every-lost-milliliter/
 https://playtopass.app/ru/voprosy/request-to-treat-a-close-relative-routine-care-for-family/
 https://playtopass.app/ru/voprosy/research-participant-who-wants-to-leave-a-trial-may/
 https://playtopass.app/ru/voprosy/reye-syndrome-after-aspirin-during-a-viral-illness/
