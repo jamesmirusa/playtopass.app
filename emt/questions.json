@@ -50,7 +50,7 @@
         "Warm, pink skin with a strong pulse"
       ],
       "correct": 1,
-      "explanation": "Very slow, shallow breathing cannot maintain ventilation.",
+      "explanation": "Six shallow breaths a minute move too little air, so carbon dioxide rises and oxygen falls. Assist with a bag-valve mask. The other findings show good breathing and perfusion.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -148,7 +148,7 @@
         "0.5 L/min only"
       ],
       "correct": 0,
-      "explanation": "Nasal cannula range is 1–6 L/min.",
+      "explanation": "A nasal cannula runs at 1 to 6 L/min and gives about 24 to 44 percent oxygen. A nonrebreather mask needs 10 to 15 L/min.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -190,7 +190,7 @@
         "Disability, circulation, exposure, airway, breathing"
       ],
       "correct": 1,
-      "explanation": "ABCDE finds and treats life threats first.",
+      "explanation": "The order is airway, breathing, circulation, disability, exposure. Each threat to life is treated when it is found, before you go on to the next letter.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -204,7 +204,7 @@
         "Back pain lasting two years"
       ],
       "correct": 1,
-      "explanation": "Significant mechanism warrants rapid head-to-toe assessment.",
+      "explanation": "A dangerous mechanism can hide injuries, so a quick head-to-toe check follows the primary assessment. A single minor injury needs only a focused examination.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -246,7 +246,7 @@
         "Fever"
       ],
       "correct": 1,
-      "explanation": "Hypotension with poor skin signs indicates shock.",
+      "explanation": "Low blood pressure with pale, clammy skin shows that the organs are not getting enough blood. Control bleeding, give oxygen, keep the patient warm, and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -288,7 +288,7 @@
         "Favorite hospital"
       ],
       "correct": 0,
-      "explanation": "Last known well drives time-sensitive stroke treatment.",
+      "explanation": "Clot-dissolving treatment and clot removal are allowed only within set hours after the patient was last known well. Ask family or bystanders for the exact time.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -330,7 +330,7 @@
         "Nitroglycerin"
       ],
       "correct": 1,
-      "explanation": "Epinephrine is the life-saving drug in anaphylaxis.",
+      "explanation": "Epinephrine narrows vessels, opens the bronchi, and reduces swelling; it goes into the outer thigh. Antihistamines act slowly and do not treat airway swelling or shock.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -386,7 +386,7 @@
         "Clear urine"
       ],
       "correct": 1,
-      "explanation": "Shock signs suggest internal blood loss.",
+      "explanation": "Blood lost inside the body gives the signs of shock: fast weak pulse, pale cool clammy skin, thirst, and anxiety. Low blood pressure comes late.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -442,7 +442,7 @@
         "8–10"
       ],
       "correct": 1,
-      "explanation": "Newborns breathe 30–60 times per minute.",
+      "explanation": "Newborns breathe 30 to 60 times a minute, and pauses of a few seconds are normal. The adult range of 12 to 20 would be far too slow for a baby.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -456,7 +456,7 @@
         "Cooled in a bath of ice water"
       ],
       "correct": 1,
-      "explanation": "Young febrile infants need prompt medical evaluation.",
+      "explanation": "A young infant can have a serious bacterial infection with fever as the only sign, so evaluation is needed. Never give aspirin to a child or use an ice bath.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -498,7 +498,7 @@
         "Dry skin"
       ],
       "correct": 0,
-      "explanation": "Beta blockers blunt heart-rate response.",
+      "explanation": "Beta blockers hold the heart rate down, so a pulse of 80 may hide serious blood loss. Rely on skin, mental status, blood pressure, and mechanism as well.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -526,7 +526,7 @@
         "Move quickly to limit time on the stairs"
       ],
       "correct": 1,
-      "explanation": "Safe lifting requires planning and communication.",
+      "explanation": "Know the route, clear it, agree on commands, and strap the patient in before you lift. Loose straps, haste, or a patient who grabs the railing can cause a fall.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -596,7 +596,7 @@
         "Age, suspected diagnosis, room request, ETA"
       ],
       "correct": 1,
-      "explanation": "Concise structured report helps hospital prepare.",
+      "explanation": "The hospital needs age, chief complaint, vital signs, treatment, and arrival time to prepare. Names and addresses are not sent by radio, because others can hear them.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -638,7 +638,7 @@
         "Dehydration only"
       ],
       "correct": 1,
-      "explanation": "Blue discoloration signals inadequate oxygenation.",
+      "explanation": "Blue lips mean that much of the hemoglobin carries no oxygen. Check airway and breathing and give oxygen; fever flushes the skin, and dehydration dries the mouth.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -680,7 +680,7 @@
         "Past history"
       ],
       "correct": 1,
-      "explanation": "Onset, Provocation, Quality, Radiation, Severity, Time.",
+      "explanation": "P stands for provocation (and palliation): what makes it worse or better. The pain level is S for severity, and past history belongs to SAMPLE.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -708,7 +708,7 @@
         "A vasovagal syncope"
       ],
       "correct": 1,
-      "explanation": "Prolonged seizure is a life threat.",
+      "explanation": "A seizure of more than 5 minutes, or repeated seizures without waking between them, is status epilepticus. Protect the airway, give oxygen, check glucose, and transport at once.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -722,7 +722,7 @@
         "Infection"
       ],
       "correct": 1,
-      "explanation": "Grating and deformity point to fracture.",
+      "explanation": "Grating bone ends and an abnormal shape point to a fracture. Do not try to produce crepitus on purpose; splint the limb and check pulse, movement, and sensation.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -736,7 +736,7 @@
         "The whole body always"
       ],
       "correct": 1,
-      "explanation": "Immobilize joints above and below.",
+      "explanation": "Movement at either joint shifts the broken ends, so the splint must hold the joint above and the joint below. Check pulse, movement, and sensation before and after.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -750,7 +750,7 @@
         "10 and 60 minutes"
       ],
       "correct": 0,
-      "explanation": "Apgar at 1 and 5 minutes.",
+      "explanation": "The score is taken at 1 minute and at 5 minutes after birth. Do not delay ventilation of a baby who is not breathing in order to calculate it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -764,7 +764,7 @@
         "Expectant"
       ],
       "correct": 1,
-      "explanation": "Red = immediate.",
+      "explanation": "Red means immediate: a threat to life that quick treatment can fix. Yellow is delayed, green is minor, and black is dead or expected to die.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -778,7 +778,7 @@
         "Pleura"
       ],
       "correct": 1,
-      "explanation": "Stridor is an upper-airway sound.",
+      "explanation": "Stridor is a harsh sound on breathing in from a narrow larynx or trachea. Narrow bronchioles wheeze, and fluid in the alveoli crackles.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -806,7 +806,7 @@
         "Dislocated neck"
       ],
       "correct": 0,
-      "explanation": "Mastoid bruising suggests basilar skull fracture.",
+      "explanation": "Bruising over the mastoid bone behind the ear suggests a fracture of the skull base; it often appears hours later. Do not use a nasal airway in this patient.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -834,7 +834,7 @@
         "Thins blood"
       ],
       "correct": 1,
-      "explanation": "Albuterol is a bronchodilator.",
+      "explanation": "Albuterol relaxes the smooth muscle around the bronchi, so the airways widen and wheezing eases. It does not lower glucose or thin blood; tremor and a fast pulse are common side effects.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -862,7 +862,7 @@
         "Harm, malice and a written complaint"
       ],
       "correct": 0,
-      "explanation": "All four elements are required.",
+      "explanation": "All four parts must be proven: a duty to act, a breach of that duty, harm, and a link between the breach and the harm. Intent and malice are not needed.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -876,7 +876,7 @@
         "Black"
       ],
       "correct": 2,
-      "explanation": "Walking = green/minor.",
+      "explanation": "Patients who can walk are tagged green (minor) and moved to one area first. Red needs care now, yellow can wait, and black is not breathing after the airway is opened.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -890,7 +890,7 @@
         "Early closure of the skull bones"
       ],
       "correct": 1,
-      "explanation": "Bulging fontanelle can signal raised ICP.",
+      "explanation": "A bulging, tense soft spot in a calm, upright infant suggests raised pressure in the skull from bleeding or meningitis. A sunken one suggests dehydration.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -904,7 +904,7 @@
         "Pain, fever, rash"
       ],
       "correct": 0,
-      "explanation": "Facial droop, arm drift, speech.",
+      "explanation": "The scale checks for facial droop, arm drift, and abnormal speech; one new abnormal sign makes stroke likely. Glucose is checked too, but it is not a part of the scale.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -918,7 +918,7 @@
         "Glucose"
       ],
       "correct": 0,
-      "explanation": "Gurgling means fluid in airway; suction.",
+      "explanation": "Gurgling means liquid in the upper airway, so suction first. Ventilation before suction would push blood or vomit into the lungs.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -932,7 +932,7 @@
         "A lung infection"
       ],
       "correct": 1,
-      "explanation": "Paradoxical movement defines flail segment.",
+      "explanation": "Two or more neighboring ribs broken in two or more places leave a loose segment that moves in when the rest of the chest moves out. The bruised lung beneath causes most of the hypoxia.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -946,7 +946,7 @@
         "30–40"
       ],
       "correct": 1,
-      "explanation": "Adult normal is 12–20/min.",
+      "explanation": "A healthy resting adult breathes 12 to 20 times a minute. A rate below 10 or above 30 should make you check depth and mental status and be ready to assist ventilation.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -960,7 +960,7 @@
         "Pinpoint pupils, wet lungs, tearing and drooling"
       ],
       "correct": 0,
-      "explanation": "Classic opioid toxidrome.",
+      "explanation": "Opioids slow breathing, shrink the pupils, and depress consciousness. Wide pupils with agitation suggest stimulants, dry hot skin suggests anticholinergics, and wet lungs with drooling suggest a cholinergic poison.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -974,7 +974,7 @@
         "Bubbling blood from a chest wound"
       ],
       "correct": 0,
-      "explanation": "Tension physiology obstructs venous return.",
+      "explanation": "Trapped air presses on the lung and great veins, so blood cannot return to the heart: severe distress, absent breath sounds on one side, and falling pressure. Equal wheezes suggest asthma.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -988,7 +988,7 @@
         "Working extra shifts to stay busy"
       ],
       "correct": 1,
-      "explanation": "Use support resources early.",
+      "explanation": "Talking with peers and trained professionals early helps after a hard call. Silence, alcohol, and extra shifts hide the stress and make it worse.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1002,7 +1002,7 @@
         "A shorter time on the scene"
       ],
       "correct": 0,
-      "explanation": "Due regard is always required.",
+      "explanation": "Lights and sirens only ask for the right of way. The driver must still show due regard, slow or stop at intersections, and be sure that others have yielded.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1016,7 +1016,7 @@
         "Crying when a stranger comes near"
       ],
       "correct": 0,
-      "explanation": "Inconsistent history is a warning sign.",
+      "explanation": "A story that changes or does not match the injury or the child's age is a warning sign. A single shin bruise in an active child is common. Report your concern as the law requires.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1044,7 +1044,7 @@
         "Active walking"
       ],
       "correct": 1,
-      "explanation": "Rough handling can trigger arrhythmia.",
+      "explanation": "A cold heart is irritable, and rough handling may trigger ventricular fibrillation. Move the patient gently, remove wet clothes, and do not rub the limbs or let the patient walk.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1058,7 +1058,7 @@
         "15 seconds"
       ],
       "correct": 1,
-      "explanation": "Adult ventilation about 10/min.",
+      "explanation": "An adult with a pulse gets one breath every 6 seconds, about 10 a minute. Every 3 seconds is too fast and pushes air into the stomach; 10 to 15 seconds is too slow.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1072,7 +1072,7 @@
         "The mechanism of injury noted by dispatch"
       ],
       "correct": 1,
-      "explanation": "Record what patient reports.",
+      "explanation": "The chief complaint is what the patient says is wrong, in the patient's own words. The diagnosis, vital signs, and mechanism are recorded elsewhere in the report.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1086,7 +1086,7 @@
         "Simple anxiety"
       ],
       "correct": 1,
-      "explanation": "Cardiac syncope can be lethal.",
+      "explanation": "Fainting with chest pain may come from a dangerous rhythm or a heart attack. Treat it as cardiac: oxygen if needed, aspirin per protocol, monitoring, and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1114,7 +1114,7 @@
         "Given after you have left"
       ],
       "correct": 1,
-      "explanation": "Complete handoff prevents errors.",
+      "explanation": "A handoff in a set order (who, what happened, findings, treatment, response) keeps facts from being lost. It is given face to face before you leave, and the written report follows.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1128,7 +1128,7 @@
         "Suction the stomach first"
       ],
       "correct": 1,
-      "explanation": "Ventilation is key in newborn resuscitation.",
+      "explanation": "If a newborn does not breathe or the heart rate is below 100 after drying and stimulation, begin bag-mask ventilation within the first minute. Compressions follow only if the rate stays below 60 despite effective ventilation.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1142,7 +1142,7 @@
         "An asthma attack until proven otherwise"
       ],
       "correct": 1,
-      "explanation": "Airway involvement = emergency.",
+      "explanation": "Swelling of the tongue or throat after an allergen can close the airway in minutes, so treat it as anaphylaxis: epinephrine, oxygen, and transport. Do not wait for low blood pressure.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1156,7 +1156,7 @@
         "Fracture of arm"
       ],
       "correct": 0,
-      "explanation": "Belt sign can hide bowel/mesenteric injury.",
+      "explanation": "The belt can crush the bowel, its mesentery, or the spine beneath the mark, even when the belly is soft at first. Suspect internal injury and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -1170,7 +1170,7 @@
         "Start CPR regardless always"
       ],
       "correct": 1,
-      "explanation": "Honor valid DNR per protocol/medical control.",
+      "explanation": "A valid DNR order is the patient's own decision and is followed according to protocol; comfort care continues. If the order is missing or in doubt, start resuscitation and call medical control.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -3129,7 +3129,7 @@
         "Provocation"
       ],
       "correct": 1,
-      "explanation": "A numeric pain rating is severity.",
+      "explanation": "A number from 0 to 10 describes severity. Quality is the kind of pain (sharp, dull), onset is how it began, and provocation is what changes it.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-223"
     },
