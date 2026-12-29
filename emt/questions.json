@@ -1724,10 +1724,10 @@
       "module": "Trauma",
       "question": "Which mechanism and finding most strongly suggest spinal injury requiring motion restriction per protocol?",
       "options": [
-        "Minor ankle twist with no neck pain",
-        "Isolated finger cut",
-        "High-speed rollover with midline neck tenderness and tingling in hands",
-        "Chronic back ache for months"
+        "Twisted ankle while walking, with no neck pain at all",
+        "A cut finger with bleeding controlled by a small dressing",
+        "Rollover crash, midline neck tenderness, hand tingling",
+        "A dull backache for months that is unchanged today"
       ],
       "correct": 2,
       "explanation": "Significant mechanism plus midline tenderness and neurologic symptoms warrants spinal motion restriction per protocol.",
@@ -2060,10 +2060,10 @@
       "explanation": "An OPA sized from mouth corner to jaw angle/earlobe reaches past the tongue without pressing on the larynx.",
       "module": "Airway",
       "options": [
-        "Measure from the nose to the earlobe",
-        "Estimate by patient weight",
-        "Measure from the corner of the mouth to the angle of the jaw or earlobe",
-        "Use the largest size available"
+        "From the tip of the nose to the lobe of the ear",
+        "By the patient's weight, using a printed table",
+        "From the corner of the mouth to the angle of the jaw",
+        "By choosing the largest size found in the kit"
       ],
       "question": "How do you select the correct size oropharyngeal airway for an adult?",
       "source": "Play to Pass NREMT Prep",
@@ -2410,10 +2410,10 @@
       "explanation": "CPAP suits alert, spontaneously breathing patients in respiratory distress, such as pulmonary edema, who can protect their airway.",
       "module": "Airway",
       "options": [
-        "Unresponsive patient who is vomiting",
-        "Patient with facial fractures and bleeding",
+        "Unresponsive patient who is vomiting repeatedly",
+        "Patient with facial fractures and nasal bleeding",
         "Hypotensive patient with suspected pneumothorax",
-        "Alert patient with pulmonary edema, severe distress, and low SpO2 who can protect the airway"
+        "Alert patient with pulmonary edema and low SpO2"
       ],
       "question": "Which patient is the best candidate for CPAP in the field?",
       "source": "Play to Pass NREMT Prep",
@@ -2676,10 +2676,10 @@
       "explanation": "Oxygen is titrated to need; a comfortable patient saturating 97% does not require routine supplemental oxygen.",
       "module": "Airway",
       "options": [
-        "Apply a nonrebreather at 15 L/min routinely",
-        "Apply CPAP",
-        "Withhold routine oxygen, monitor saturation, and give oxygen only if hypoxia or distress develops",
-        "Give oxygen by nasal cannula at 6 L/min regardless"
+        "Apply a nonrebreather mask at 15 L/min routinely",
+        "Apply CPAP at the lowest pressure that is available",
+        "Withhold oxygen unless hypoxia or distress develops",
+        "Give 6 L/min by nasal cannula whatever the reading"
       ],
       "question": "A patient with chest discomfort is alert, breathing comfortably, and has an SpO2 of 97% on room air. What is the appropriate oxygen decision?",
       "source": "Play to Pass NREMT Prep",
@@ -2759,10 +2759,10 @@
       "module": "Assessment",
       "question": "At a shooting scene, police tell you the scene is secure but you notice a firearm on the ground next to the patient. You should:",
       "options": [
-        "Pick up the firearm and hand it to your partner",
-        "Move the firearm under the stretcher",
-        "Avoid touching the firearm, alert police, and assess the patient without disturbing it if safe",
-        "Delay all care until detectives arrive"
+        "Pick it up and hand it to your partner for safekeeping",
+        "Slide it under the stretcher so nobody trips over it",
+        "Leave it alone, tell police, and assess the patient",
+        "Wait outside until the detectives have finished their work"
       ],
       "correct": 2,
       "explanation": "Do not handle a weapon or disturb evidence. Alert law enforcement and provide care while avoiding the firearm.",
@@ -3053,10 +3053,10 @@
       "module": "Assessment",
       "question": "Skin that is pale, cool, and clammy in a patient with chest pain most suggests:",
       "options": [
-        "Sympathetic response and possible poor perfusion",
-        "Normal perfusion",
-        "Fever",
-        "An allergic reaction only"
+        "A sympathetic response to poor perfusion",
+        "Normal perfusion of the skin and organs",
+        "Fever that started only a short time ago",
+        "An allergic reaction limited to the skin"
       ],
       "correct": 0,
       "explanation": "Pale, cool, clammy skin reflects vasoconstriction and possible inadequate perfusion.",
@@ -4426,9 +4426,9 @@
       "explanation": "Confined spaces may contain oxygen-deficient or toxic atmospheres that incapacitate rescuers instantly. Only trained, equipped teams with monitoring, ventilation, retrieval systems, and respiratory protection should enter.",
       "module": "Operations",
       "options": [
-        "Do not enter; call confined-space rescue for atmospheric testing, ventilation, and SCBA entry",
-        "Enter holding your breath to drag them out",
-        "Send the smaller partner in with a dust mask",
+        "Stay out and call the confined-space rescue team",
+        "Enter while holding your breath to drag them out",
+        "Send the smaller partner in wearing a dust mask",
         "Reach in with a hook while standing at the hatch"
       ],
       "question": "Two workers are unconscious inside a storage tank with an open hatch. What is the safest EMT action?",
@@ -4748,10 +4748,10 @@
       "explanation": "Triage is dynamic. Reassessment in treatment and before transport identifies deterioration or improvement and adjusts priority as resources arrive.",
       "module": "Operations",
       "options": [
-        "Triage tags expire every 5 minutes",
-        "To assign every patient a hospital room",
-        "To avoid documenting initial findings",
-        "Patient conditions and available resources change, so priorities may change"
+        "Triage tags expire after every five minutes",
+        "Every patient needs a hospital room assigned",
+        "It avoids documenting the initial findings",
+        "Conditions and resources change over time"
       ],
       "question": "Why are patients re-triaged after initial sorting at a mass-casualty incident?",
       "source": "Play to Pass NREMT Prep",
@@ -5490,10 +5490,10 @@
       "explanation": "EMTs focus on patient care and follow notification protocols; donation decisions and procurement are handled by authorized hospital and procurement teams.",
       "module": "Preparatory",
       "options": [
-        "Organs should be removed in the field if the patient has a donor card",
-        "Donation discussions replace resuscitation decisions",
-        "EMTs should treat the patient, preserve options when appropriate, and notify the hospital/organ procurement organization per protocol",
-        "EMTs should pressure families to donate"
+        "Organs are removed in the field if there is a donor card",
+        "Donation discussions replace decisions about resuscitation",
+        "EMTs treat the patient and notify the hospital per protocol",
+        "EMTs should encourage families firmly to agree to donation"
       ],
       "question": "Which statement about organ donation is most appropriate for an EMT?",
       "source": "Play to Pass NREMT Prep",
@@ -5699,10 +5699,10 @@
       "module": "Special Populations",
       "question": "When positioning an infant's airway, why might a small towel under the shoulders help?",
       "options": [
-        "It flexes the neck forward",
-        "It prevents the tongue from moving",
-        "It offsets the large occiput and helps achieve a neutral airway position",
-        "It raises the infant's blood pressure"
+        "It flexes the neck forward onto the chest",
+        "It prevents the tongue from moving at all",
+        "It keeps the airway in a neutral position",
+        "It raises the infant's blood pressure slightly"
       ],
       "correct": 2,
       "explanation": "An infant's relatively large occiput can flex the neck when supine. Padding under the shoulders helps maintain a neutral airway position.",
@@ -6288,9 +6288,9 @@
       "question": "A child with a tracheostomy has increased work of breathing and thick secretions at the stoma. What should you do?",
       "options": [
         "Suction the mouth only and ignore the stoma",
-        "Suction the tracheostomy tube as trained and ventilate through the stoma if needed",
-        "Remove the tube and cover the stoma",
-        "Give oral fluids to thin secretions"
+        "Suction the tube and ventilate through the stoma",
+        "Remove the tube and cover the stoma with gauze",
+        "Give oral fluids in order to thin the secretions"
       ],
       "correct": 1,
       "explanation": "Airway problems in a child with a tracheostomy often involve tube obstruction. Suction the tube and ventilate through the stoma as trained and per protocol.",
@@ -6301,10 +6301,10 @@
       "module": "Special Populations",
       "question": "You are assessing a nonverbal adult with cerebral palsy who is ill. What is the most useful first step for understanding baseline and communication?",
       "options": [
-        "Assume the patient cannot understand anything",
-        "Ask the caregiver about baseline function, communication methods, and what has changed",
-        "Use painful stimuli to test awareness first",
-        "Avoid touching the patient during assessment"
+        "Assume that the patient cannot understand anything",
+        "Ask the caregiver about baseline and communication",
+        "Use painful stimuli to test the awareness first",
+        "Avoid touching the patient during the assessment"
       ],
       "correct": 1,
       "explanation": "Caregivers often know baseline function and communication methods. Asking what has changed helps distinguish acute illness from chronic disability.",
@@ -6806,10 +6806,10 @@
       "explanation": "Selective criteria allow omitting spinal motion restriction in reliable patients without pain, tenderness, neurologic findings, or concerning mechanism, per local protocol.",
       "module": "Trauma",
       "options": [
-        "Always requires a collar and long board",
-        "May not require spinal motion restriction if protocol criteria are met and assessment is reliable",
-        "Must be transported lying flat with the head taped",
-        "Requires a collar only if the car was damaged"
+        "Always requires a collar and a long board",
+        "May not require spinal motion restriction",
+        "Must be transported flat with the head taped",
+        "Requires a collar if the car was damaged"
       ],
       "question": "An alert, ambulatory patient after a minor rear-end collision has no neck pain, no midline tenderness, no neurologic symptoms, and no distracting injury. Per selective spinal motion restriction criteria, this patient:",
       "source": "Play to Pass NREMT Prep",
@@ -6974,10 +6974,10 @@
       "explanation": "Do not complete a partial amputation. Control bleeding, protect the tissue, splint, reassess circulation, and transport rapidly to a facility capable of revascularization.",
       "module": "Trauma",
       "options": [
-        "Control bleeding, dress, splint in anatomic alignment as protocol allows, and transport rapidly",
-        "Warm the foot with hot packs",
-        "Apply a tight tourniquet below the injury",
-        "Complete the amputation to make splinting easier"
+        "Control bleeding, dress and splint it, and transport rapidly",
+        "Warm the foot with hot packs until the color comes back",
+        "Apply a tight tourniquet below the level of the injury",
+        "Complete the amputation so that splinting becomes easier"
       ],
       "question": "A partial amputation of the foot remains attached by a strip of skin, with the foot pale and pulseless. What is appropriate?",
       "source": "Play to Pass NREMT Prep",
@@ -8150,10 +8150,10 @@
       "module": "Medical",
       "question": "An 82-year-old man has sudden tearing abdominal and back pain, a pulsating abdominal mass, pale skin, and a blood pressure of 82/54 mmHg. What should you do?",
       "options": [
-        "Handle him gently, avoid vigorous abdominal palpation, give oxygen as needed, and transport rapidly",
-        "Press firmly on the mass to confirm its size",
-        "Give oral fluids to raise his blood pressure",
-        "Delay transport for a detailed abdominal examination"
+        "Handle him gently, give oxygen as needed, and transport rapidly",
+        "Press firmly on the mass to confirm its size and its borders",
+        "Give oral fluids in small sips to raise his blood pressure",
+        "Delay transport for a detailed examination of the abdomen"
       ],
       "correct": 0,
       "explanation": "Sudden abdominal/back pain with a pulsatile mass and hypotension suggests a ruptured abdominal aortic aneurysm and requires gentle handling and rapid transport.",
@@ -8640,10 +8640,10 @@
       "module": "Medical",
       "question": "A 73-year-old woman fainted after standing quickly from bed. She had brief lightheadedness, recovered within a minute, and now feels well. What is the best approach?",
       "options": [
-        "Assume it was harmless and obtain a refusal without assessment",
-        "Assess vitals and glucose, ask about chest pain, palpitations, bleeding, and medications, and recommend transport for evaluation",
-        "Give nitroglycerin because she fainted",
-        "Have her stand repeatedly until she faints again for observation"
+        "Accept that it was harmless and have her sign a refusal right away",
+        "Assess her, ask about chest pain and bleeding, and advise transport",
+        "Give nitroglycerin because fainting suggests a heart attack",
+        "Have her stand repeatedly until the fainting happens again"
       ],
       "correct": 1,
       "explanation": "Syncope in an older adult requires assessment for cardiac, neurologic, metabolic, medication, and bleeding causes, with transport recommended.",
@@ -8976,10 +8976,10 @@
       "module": "Operations",
       "question": "Which situation best illustrates overtriage at a mass-casualty incident?",
       "options": [
-        "A patient with minor injuries is tagged red and transported before more seriously injured patients",
-        "A critically injured patient is tagged green",
-        "All patients receive exactly the care they need",
-        "Walking wounded are directed to a collection point"
+        "A patient with minor injuries is tagged red and goes first",
+        "A critically injured patient is tagged green and has to wait",
+        "All patients receive exactly the care that they need on time",
+        "Walking wounded are directed to a separate collection point"
       ],
       "correct": 0,
       "explanation": "Overtriage assigns a higher priority than warranted, which can divert scarce resources from more seriously injured patients.",
@@ -9270,10 +9270,10 @@
       "module": "Operations",
       "question": "Which officer coordinates which patients are loaded into which ambulances and tracks their destinations at a mass-casualty incident?",
       "options": [
-        "The safety officer",
-        "The liaison officer",
-        "The triage officer",
-        "The transport officer/group supervisor"
+        "Safety officer",
+        "Liaison officer",
+        "Triage officer",
+        "Transport officer"
       ],
       "correct": 3,
       "explanation": "The transport officer assigns patients to transport units by priority and tracks destinations for accountability.",
@@ -9606,8 +9606,8 @@
       "module": "Assessment",
       "question": "When you shine a light in each eye, both pupils constrict briskly and are equal in size. This is documented as:",
       "options": [
-        "Fixed and dilated",
-        "PERRL — pupils equal, round, and reactive to light",
+        "Fixed and dilated in both eyes",
+        "Equal, round, and reactive",
         "Unequal and nonreactive",
         "Pinpoint and unresponsive"
       ],
@@ -9676,10 +9676,10 @@
       "module": "Preparatory",
       "question": "A diver strikes the pool bottom and cannot move his legs. He is hypotensive with warm skin, but you also find a distended, tender abdomen. What is the safest interpretation?",
       "options": [
-        "All hypotension must be neurogenic, so bleeding need not be considered",
-        "Treat as possible internal bleeding as well as spinal injury; keep him warm, minimize movement, and transport rapidly to a trauma center",
-        "Give oral fluids to raise his blood pressure",
-        "Sit him upright to improve venous return"
+        "Assume a neurogenic cause, so bleeding need not be considered",
+        "Treat for both bleeding and spinal injury, and transport rapidly",
+        "Give oral fluids in small sips to raise his blood pressure",
+        "Sit him upright on the stretcher to improve venous return"
       ],
       "correct": 1,
       "explanation": "Neurogenic shock can coexist with hemorrhage. A tender distended abdomen after trauma suggests internal bleeding, so rapid trauma-center transport takes priority over assuming a single cause.",
@@ -9760,10 +9760,10 @@
       "module": "Operations",
       "question": "A hazmat team member asks you, an awareness-level EMT, to enter the hot zone in turnout gear to drag out a patient. What is the correct response?",
       "options": [
-        "Decline entry; only properly trained and equipped hazmat personnel enter the hot zone, and patients must be brought to decon",
-        "Enter quickly because turnout gear protects against all chemicals",
-        "Enter if you hold your breath",
-        "Enter only if the patient is conscious"
+        "Decline; only trained and equipped personnel may enter",
+        "Enter quickly because turnout gear stops all chemicals",
+        "Enter if you can hold your breath for the whole rescue",
+        "Enter only if the patient is conscious and can talk"
       ],
       "correct": 0,
       "explanation": "Awareness-level responders do not enter the hot zone; entry requires hazmat training and chemical-protective equipment, not structural turnout gear.",
@@ -9816,10 +9816,10 @@
       "module": "Medical",
       "question": "Three family members in a home with a running furnace have headache, nausea, and dizziness. Their pulse oximetry readings are 98%. What is the best action?",
       "options": [
-        "Trust the oximetry and leave them inside",
-        "Move them to fresh air, request fire/hazmat response as needed, give high-flow oxygen, and transport",
-        "Give oral glucose to all three",
-        "Ask them to open one window and remain in the home"
+        "Trust the oximeter readings and leave the family inside the home",
+        "Move everyone to fresh air, give high-flow oxygen, and transport",
+        "Give oral glucose to all three and recheck in ten minutes",
+        "Ask them to open one window and stay in the room"
       ],
       "correct": 1,
       "explanation": "Multiple occupants with similar symptoms suggest carbon monoxide poisoning; standard pulse oximetry can be falsely reassuring.",
@@ -9872,10 +9872,10 @@
       "module": "Preparatory",
       "question": "Capillary refill longer than 2 seconds in a cold outdoor environment should be interpreted:",
       "options": [
-        "As definite proof of shock by itself",
-        "With caution, because cold can delay refill; assess overall perfusion",
-        "As a sign of high blood pressure",
-        "Only in children, never in adults"
+        "As definite proof of shock without other signs",
+        "With caution, because cold alone delays refill",
+        "As a reliable sign of high blood pressure",
+        "Only in children and never in an adult patient"
       ],
       "correct": 1,
       "explanation": "Cold exposure can prolong capillary refill, so it must be interpreted with pulse, skin, mentation, and other perfusion signs. A single finding does not prove shock.",
@@ -10026,9 +10026,9 @@
       "module": "Trauma",
       "question": "A fire victim's voice becomes progressively hoarser during transport and stridor develops. What does this warn of?",
       "options": [
-        "Improving airway edema",
-        "Progressive upper-airway swelling that may obstruct the airway",
-        "A simple sore throat",
+        "Improvement of the airway swelling",
+        "Swelling that may block the airway",
+        "A simple sore throat from the smoke",
         "Carbon monoxide leaving the body"
       ],
       "correct": 1,
@@ -10559,9 +10559,9 @@
       "question": "The diaphragm is important in breathing because it:",
       "options": [
         "Produces surfactant in the alveoli",
-        "Carries oxygen in the blood",
-        "Is the primary muscle of inhalation and separates chest from abdomen",
-        "Controls heart rate directly"
+        "Carries oxygen in the bloodstream",
+        "Is the main muscle of inhalation",
+        "Controls the heart rate directly"
       ],
       "correct": 2,
       "explanation": "Contraction of the diaphragm expands the thoracic cavity for inhalation, and it separates the thoracic and abdominal cavities. Surfactant is produced in the alveoli.",
@@ -10768,10 +10768,10 @@
       "module": "Airway",
       "question": "Occasional agonal gasps in an unresponsive patient with a weak pulse should be treated as:",
       "options": [
-        "Adequate breathing",
-        "A sign to give oral fluids",
-        "Normal sleep breathing",
-        "Inadequate breathing requiring assisted ventilation"
+        "Adequate breathing that needs only oxygen",
+        "A sign that oral fluids should be given",
+        "Normal breathing during a deep sleep",
+        "Inadequate breathing that needs ventilation"
       ],
       "correct": 3,
       "explanation": "Agonal gasps do not move enough air and require assisted ventilation while pulse and CPR needs are assessed.",
@@ -10796,9 +10796,9 @@
       "module": "Medical",
       "question": "A patient in severe respiratory distress is alert but vomiting repeatedly and cannot keep a tight mask seal. Why is CPAP inappropriate here?",
       "options": [
-        "CPAP is only used for children",
-        "Vomiting and a poor seal create aspiration risk and prevent effective pressure delivery",
-        "CPAP requires the patient to be unresponsive",
+        "CPAP is approved only for use in children",
+        "Vomiting and a poor seal risk aspiration",
+        "CPAP requires an unresponsive patient",
         "CPAP always raises blood pressure too much"
       ],
       "correct": 1,
@@ -10866,9 +10866,9 @@
       "module": "Airway",
       "question": "CPAP in the prehospital setting is commonly applied at pressures in the range of:",
       "options": [
-        "5-10 cm H2O per protocol",
+        "5-10 cm H2O",
         "50-60 cm H2O",
-        "1-2 mmHg",
+        "1-2 mm Hg",
         "100 cm H2O"
       ],
       "correct": 0,
@@ -11174,10 +11174,10 @@
       "module": "Assessment",
       "question": "The primary assessment is best described as:",
       "options": [
-        "A rapid check for immediate life threats to airway, breathing, circulation, and major bleeding",
-        "A complete head-to-toe exam of every body region",
-        "A detailed social history",
-        "A substitute for hospital diagnostics"
+        "A rapid check for immediate threats to life",
+        "A complete exam of every body region in order",
+        "A detailed social and family medical history",
+        "A substitute for the hospital's diagnostic tests"
       ],
       "correct": 0,
       "explanation": "Primary assessment identifies and treats immediate life threats before detailed secondary assessment.",
@@ -11258,10 +11258,10 @@
       "module": "Airway",
       "question": "Pulse oximetry primarily measures:",
       "options": [
-        "The percentage of hemoglobin saturated with oxygen",
-        "Carbon dioxide elimination",
-        "Tidal volume",
-        "Blood pressure"
+        "Hemoglobin saturated with oxygen",
+        "Carbon dioxide being eliminated",
+        "Tidal volume of each breath",
+        "Arterial blood pressure"
       ],
       "correct": 0,
       "explanation": "A pulse oximeter estimates hemoglobin oxygen saturation; it does not measure ventilation or carbon dioxide removal.",
@@ -11454,10 +11454,10 @@
       "module": "Airway",
       "question": "A patient on supplemental oxygen has an SpO2 of 99% but is breathing slowly and shallowly with a rising EtCO2. This combination indicates:",
       "options": [
-        "Excellent ventilation",
-        "A broken capnograph only",
-        "Hypoventilation despite good oxygen saturation",
-        "Hyperventilation"
+        "Excellent ventilation and oxygenation",
+        "A capnograph that must be broken",
+        "Hypoventilation despite good saturation",
+        "Hyperventilation caused by anxiety"
       ],
       "correct": 2,
       "explanation": "Supplemental oxygen can keep saturation normal while inadequate ventilation allows carbon dioxide to rise.",
@@ -11986,10 +11986,10 @@
       "module": "Trauma",
       "question": "A patient with a pelvic fracture has minimal external bleeding but is pale, tachycardic, and hypotensive. The most likely explanation is:",
       "options": [
-        "Dehydration from missing breakfast",
-        "Anxiety alone",
-        "Significant internal blood loss into the pelvis and retroperitoneum",
-        "A vasovagal reaction only"
+        "Dehydration from a missed breakfast",
+        "Anxiety alone after the accident",
+        "Heavy bleeding inside the pelvis",
+        "A simple vasovagal reaction to pain"
       ],
       "correct": 2,
       "explanation": "Pelvic fractures can bleed massively internally with little external sign. Treat for shock, apply a binder as indicated, and transport rapidly.",
@@ -12112,10 +12112,10 @@
       "module": "Operations",
       "question": "Which patient is the strongest candidate for air medical transport when ground transport would take over an hour?",
       "options": [
-        "A time-critical trauma patient with signs of shock who needs a distant trauma center, if weather and landing conditions permit",
+        "A trauma patient in shock who needs a distant trauma center",
         "A stable patient with a sprained ankle who prefers to fly",
-        "A patient who refuses all transport",
-        "A patient needing only a routine interfacility transfer next week"
+        "A patient with full capacity who refuses all transport today",
+        "A patient needing only a routine transfer planned for next week"
       ],
       "correct": 0,
       "explanation": "Air transport is considered for time-critical patients when ground time is prolonged and flight can be conducted safely.",
@@ -12280,10 +12280,10 @@
       "module": "Trauma",
       "question": "A patient has burns over 40 percent of the body. Why should you avoid prolonged wet dressings over the whole area?",
       "options": [
-        "Wet dressings increase burn depth",
-        "They can cause hypothermia; cover large burns with dry sterile dressings",
-        "They prevent pain relief",
-        "They make TBSA estimation impossible"
+        "They make the burn deeper",
+        "They can cause hypothermia",
+        "They block all pain relief",
+        "They hide the true burn size"
       ],
       "correct": 1,
       "explanation": "Large burn patients lose heat rapidly. Cool only small burns briefly; cover extensive burns with dry sterile dressings and keep the patient warm.",
@@ -12644,9 +12644,9 @@
       "module": "Assessment",
       "question": "Distended neck veins in a seated patient with chest trauma and worsening distress may indicate:",
       "options": [
-        "Normal circulation in all trauma patients",
-        "A minor neck strain",
-        "Impaired blood return to the heart, such as from tension pneumothorax or tamponade",
+        "Normal circulation after an injury",
+        "A minor strain of the neck muscles",
+        "Blocked blood return to the heart",
         "Dehydration with no other concern"
       ],
       "correct": 2,
@@ -12841,9 +12841,9 @@
       "question": "An abdomen that feels rigid and board-like with guarding during gentle palpation suggests:",
       "options": [
         "Normal relaxed abdominal muscles",
-        "Only hunger",
-        "Adequate perfusion with no concern",
-        "Peritoneal irritation, possibly from internal injury or inflammation"
+        "Hunger after a long missed meal",
+        "Good perfusion with no concern",
+        "Irritation of the peritoneum"
       ],
       "correct": 3,
       "explanation": "Rigidity and guarding are concerning abdominal findings that raise transport priority.",
@@ -14367,10 +14367,10 @@
       "explanation": "The jaw thrust lifts the mandible forward from behind its angles, pulling the tongue away from the pharynx with minimal neck movement.",
       "module": "Airway",
       "options": [
-        "On the forehead and chin",
-        "On both cheeks and squeeze inward",
-        "Inside the mouth under the tongue",
-        "Behind the angles of the lower jaw and lift the mandible forward"
+        "On the forehead and chin and tilt the head back",
+        "On both cheeks and squeeze them firmly inward",
+        "Inside the mouth beneath the tongue and pull",
+        "Behind the angles of the jaw and lift it forward"
       ],
       "question": "To perform a jaw-thrust maneuver correctly, you place your fingers:",
       "source": "Play to Pass NREMT Prep"
@@ -15109,10 +15109,10 @@
       "explanation": "Cold extremities, poor perfusion, and motion degrade pulse oximetry; correlate with the patient's appearance and breathing and fix probe conditions.",
       "module": "Assessment",
       "options": [
-        "The reading may be unreliable because of poor perfusion and motion; assess the patient and improve probe placement",
-        "The true saturation is the lowest number shown",
-        "The true saturation is the highest number shown",
-        "The patient definitely needs CPR based on the 82% reading"
+        "Unreliable reading; assess the patient and reposition the probe",
+        "The true saturation is the lowest number shown, so treat for 82%",
+        "The true saturation is the highest number shown, so no care is needed",
+        "The patient needs CPR at once because a value of 82% was displayed"
       ],
       "question": "A pulse oximeter shows an erratic waveform and readings that jump between 82% and 98% in a cold, shivering patient. The best interpretation is:",
       "source": "Play to Pass NREMT Prep"
@@ -15249,9 +15249,9 @@
       "explanation": "Left shoulder-tip pain with LUQ trauma can indicate splenic injury and diaphragmatic irritation from blood.",
       "module": "Assessment",
       "options": [
-        "A dislocated shoulder only",
+        "A dislocated shoulder",
         "A kidney stone",
-        "Splenic injury with blood irritating the diaphragm",
+        "An injured spleen",
         "A fractured clavicle"
       ],
       "question": "After a bicycle crash, a patient has left upper abdominal pain and pain at the tip of the left shoulder. This referred shoulder pain raises concern for:",
@@ -15557,10 +15557,10 @@
       "explanation": "Beta blockers can prevent compensatory tachycardia, so absence of a fast pulse does not exclude shock in these patients.",
       "module": "Assessment",
       "options": [
-        "Medication blunting the expected tachycardic response to shock",
-        "Proof that shock is absent",
-        "A normal response to blood loss",
-        "Dehydration being ruled out"
+        "The drug blunting the usual fast pulse",
+        "Clear proof that shock is not present",
+        "The normal response to losing blood",
+        "Dehydration having been ruled out"
       ],
       "question": "An older adult taking a beta blocker is pale and hypotensive after a fall but has a pulse of only 68/min. The relatively slow pulse may reflect:",
       "source": "Play to Pass NREMT Prep"
@@ -15571,10 +15571,10 @@
       "explanation": "Supine hypotension from vena caval compression by the uterus improves with left lateral tilt or manual uterine displacement.",
       "module": "Assessment",
       "options": [
-        "Sit her fully upright with legs dangling",
-        "Tilt her to the left side or displace the uterus leftward if spinal precautions allow",
-        "Give oral fluids and reassess in 15 minutes",
-        "Place her prone to relieve pressure"
+        "Sit her fully upright with her legs dangling down",
+        "Tilt her to the left or push the uterus leftward",
+        "Give oral fluids and reassess her in 15 minutes",
+        "Place her prone to relieve pressure on the back"
       ],
       "question": "A pregnant trauma patient becomes hypotensive and dizzy while lying flat on her back. The best assessment-based action is to:",
       "source": "Play to Pass NREMT Prep"
@@ -15613,10 +15613,10 @@
       "explanation": "Acute worsening from a known baseline suggests a superimposed medical problem such as infection rather than dementia alone.",
       "module": "Assessment",
       "options": [
-        "An acute change from baseline that may signal infection or another medical cause",
+        "An acute change that may signal infection",
         "Expected dementia that needs no evaluation",
-        "The patient cannot be assessed at all",
-        "Transport is unnecessary if she is calm"
+        "That the patient cannot be assessed at all",
+        "That transport is unnecessary if she is calm"
       ],
       "question": "Family reports an older adult with dementia is 'much more confused than usual today' and febrile. This history is important because it indicates:",
       "source": "Play to Pass NREMT Prep"
@@ -15824,9 +15824,9 @@
       "module": "Medical",
       "options": [
         "Insert a tongue depressor to confirm swelling below the vocal cords",
-        "Keep him calm with a caregiver, provide oxygen as tolerated, monitor for worsening stridor or fatigue, and transport for evaluation",
-        "Give oral glucose because stridor indicates hypoglycemia",
-        "Encourage vigorous crying to clear the airway"
+        "Keep him calm with a caregiver, give oxygen as tolerated, and transport",
+        "Give oral glucose because stridor indicates a low blood glucose",
+        "Encourage vigorous crying so that the airway clears itself"
       ],
       "question": "A 2-year-old awakens at night with a barking, seal-like cough, inspiratory stridor, and low-grade fever. He is alert and consolable. Which approach is most appropriate?",
       "source": "Play to Pass NREMT Prep"
@@ -16019,10 +16019,10 @@
       "explanation": "Amenorrhea with pelvic pain, shoulder pain, and shock suggests ruptured ectopic pregnancy with internal bleeding. Rapid transport, warmth, NPO status, and ALS support are priorities.",
       "module": "Medical",
       "options": [
-        "Give oral fluids and advise her to see a clinician tomorrow",
+        "Give oral fluids and advise her to see a clinician tomorrow morning",
         "Apply heat to the abdomen and have her walk to the ambulance",
-        "Assume a urinary infection and leave her at home",
-        "Suspect ruptured ectopic pregnancy, give oxygen if indicated, keep her warm and NPO, request ALS, and transport rapidly"
+        "Assume a urinary infection and leave her at home with advice",
+        "Suspect ectopic rupture, keep her warm and NPO, and transport rapidly"
       ],
       "question": "A 29-year-old who missed two menstrual periods has sudden right pelvic pain, shoulder-tip pain, dizziness, pale skin, and blood pressure 88/54 mmHg. What should you do?",
       "source": "Play to Pass NREMT Prep"
@@ -16034,7 +16034,7 @@
       "module": "Medical",
       "options": [
         "Appendicitis; give a laxative before transport",
-        "Diverticulitis; assess for sepsis, keep him NPO if significantly ill, and transport for evaluation",
+        "Diverticulitis; assess for sepsis and transport",
         "Kidney stone; encourage large oral fluid intake",
         "Gastroenteritis; leave him at home if he can drink"
       ],
@@ -16187,10 +16187,10 @@
       "explanation": "Beta-blocker overdose can cause bradycardia, hypotension, and hypoglycemia. EMT care is supportive with glucose assessment, ALS intercept, and transport.",
       "module": "Medical",
       "options": [
-        "Assist with nitroglycerin",
-        "Give oral fluids and leave him at home",
-        "Support airway and breathing, check glucose, monitor closely, request ALS, and transport",
-        "Encourage vigorous exercise to raise the pulse"
+        "Assist him with a dose of his nitroglycerin and reassess the pulse",
+        "Give oral fluids and leave him at home with a family member",
+        "Support breathing, check glucose again, request ALS, and transport",
+        "Encourage vigorous exercise in order to raise the pulse"
       ],
       "question": "An older adult who took extra metoprolol is bradycardic, hypotensive, dizzy, and mildly hypoglycemic. What is the best EMT care?",
       "source": "Play to Pass NREMT Prep"
@@ -16453,9 +16453,9 @@
       "explanation": "Fatigable ocular, bulbar, and respiratory weakness suggests myasthenic crisis. Airway and ventilatory support, suction readiness, ALS assistance, and transport are essential.",
       "module": "Medical",
       "options": [
-        "Give a sedative to reduce anxiety",
-        "Encourage her to eat a large meal to regain strength",
-        "Support airway and breathing, have suction ready, request ALS, bring her medication list, and transport",
+        "Give her a sedative to reduce anxiety and slow her breathing down",
+        "Encourage her to eat a large meal so that her strength returns",
+        "Support breathing, have suction ready, request ALS, and transport",
         "Tell her to rest at home because weakness is expected"
       ],
       "question": "A woman with myasthenia gravis has drooping eyelids, double vision, difficulty chewing, and shortness of breath that worsens with activity. What is the best EMT care?",
@@ -16481,10 +16481,10 @@
       "explanation": "Increased sputum, fever, and dyspnea in cystic fibrosis suggest a pulmonary exacerbation. Oxygen as indicated, positioning for secretion clearance, infection precautions, and transport are appropriate.",
       "module": "Medical",
       "options": [
-        "Give oxygen titrated to saturation and work of breathing, allow a position that helps airway clearance, use infection precautions, and transport",
-        "Lay him flat and discourage coughing",
-        "Give oral glucose to thin secretions",
-        "Withhold oxygen because chronic lung disease always means oxygen is harmful"
+        "Give titrated oxygen, let him sit up to clear sputum, and transport",
+        "Lay him flat and discourage coughing so that he can save his strength",
+        "Give oral glucose in order to thin the secretions in the airways",
+        "Withhold oxygen because it is always harmful in chronic lung disease"
       ],
       "question": "A young adult with cystic fibrosis has increased thick sputum, chronic cough, fever, and worsening dyspnea. What care is most appropriate?",
       "source": "Play to Pass NREMT Prep"
@@ -16509,10 +16509,10 @@
       "explanation": "Fever and rigors associated with a central line suggest bloodstream infection and possible sepsis. EMTs should assess perfusion, protect the site, avoid manipulating the line, and transport promptly.",
       "module": "Medical",
       "options": [
-        "Remove the PICC line in the field",
-        "Forcefully flush the line to clear infection",
-        "Assess for sepsis, avoid removing or forcefully flushing the line, cover the site, and transport promptly with hospital notification",
-        "Tell her to wait a week because line infections resolve on their own"
+        "Remove the PICC line in the field and apply firm pressure to it",
+        "Forcefully flush the line until the infection has been cleared",
+        "Assess for sepsis, cover the site, leave the line, and transport",
+        "Tell her to wait a week because line infections resolve alone"
       ],
       "question": "A patient with a PICC line develops fever, rigors after flushing the line, and redness at the insertion site. What should you do?",
       "source": "Play to Pass NREMT Prep"
@@ -16844,10 +16844,10 @@
       "module": "Trauma",
       "question": "At a crash scene, blood is spread across pavement and soaked into clothing, but the amount is hard to estimate. What is the best way to judge severity?",
       "options": [
-        "Assume each soaked towel equals exactly one liter",
-        "Ignore bleeding if blood is spread thinly",
-        "Wait for hypotension before treating for shock",
-        "Use vital-sign trends, mentation, skin signs, and ongoing bleeding rather than scene volume alone"
+        "Count each soaked towel as exactly one liter of blood lost",
+        "Ignore the bleeding if the blood is spread thinly on the road",
+        "Wait for hypotension before treating the patient for shock",
+        "Follow vital signs, mentation, skin, and ongoing bleeding"
       ],
       "correct": 3,
       "explanation": "Scene blood volume is notoriously unreliable. Physiologic findings and trends better indicate shock severity.",
@@ -16872,10 +16872,10 @@
       "module": "Trauma",
       "question": "Two days after a flank blow, a patient has bruising over the flank and worsening back pain with dizziness. This delayed flank ecchymosis is associated with:",
       "options": [
-        "A superficial sunburn",
-        "Simple muscle strain only",
-        "Retroperitoneal bleeding, possibly from kidney injury",
-        "An allergic reaction to ice"
+        "A superficial sunburn of the flank",
+        "A simple strain of a back muscle",
+        "Bleeding behind the peritoneum",
+        "An allergic reaction to an ice pack"
       ],
       "correct": 2,
       "explanation": "Flank bruising after trauma can signal retroperitoneal hemorrhage. Dizziness raises concern for blood loss and needs urgent evaluation.",
@@ -17012,10 +17012,10 @@
       "module": "Trauma",
       "question": "A cervical collar is so tall that it forces the patient's chin upward and hyperextends the neck. What should you do?",
       "options": [
-        "Leave it because any collar is better than none",
-        "Tighten it further to prevent movement",
-        "Resize or replace it with a correctly fitting collar while maintaining manual stabilization",
-        "Remove all spinal precautions permanently"
+        "Leave it in place because any collar is better than none",
+        "Tighten it further so that the neck cannot move at all",
+        "Replace it with one that fits while holding the head still",
+        "Remove all spinal precautions for the rest of the call"
       ],
       "correct": 2,
       "explanation": "An ill-fitting collar can worsen alignment and impair airway care. Maintain manual stabilization and apply a properly sized device per protocol.",
@@ -17617,7 +17617,7 @@
         "Choanal atresia",
         "Pyloric stenosis",
         "Intussusception",
-        "Congenital diaphragmatic hernia"
+        "Diaphragmatic hernia"
       ],
       "correct": 3,
       "explanation": "A scaphoid abdomen with respiratory distress and bowel sounds in the chest suggests congenital diaphragmatic hernia. Avoid prolonged bag-mask ventilation when possible, request ALS, and transport rapidly to a specialized center.",
@@ -17824,10 +17824,10 @@
       "module": "Special Populations",
       "question": "You need to apply AED pads to a small infant and the pads would touch if both are placed on the chest. What placement is appropriate?",
       "options": [
-        "Place both pads on the abdomen",
-        "Place one pad on each arm",
-        "Do not use an AED on any infant",
-        "Place one pad on the center of the chest and one on the back"
+        "Both pads side by side on the abdomen",
+        "One pad on each arm near the shoulder",
+        "No pads, because infants cannot have an AED",
+        "One pad on the chest and one on the back"
       ],
       "correct": 3,
       "explanation": "Anterior-posterior pad placement prevents pads from touching in small infants. Follow AED prompts and continue high-quality CPR with minimal interruptions.",
@@ -17852,10 +17852,10 @@
       "module": "Special Populations",
       "question": "A child with hemophilia strikes his head and initially feels well. What is the best plan?",
       "options": [
-        "Observe at home for a week",
-        "Transport for evaluation because intracranial bleeding risk is increased",
-        "Give aspirin for headache",
-        "Apply a tight head bandage and leave"
+        "Keep him at home and watch him for one full week",
+        "Transport him because bleeding in the head is a risk",
+        "Give aspirin for the headache and recheck tomorrow",
+        "Apply a tight bandage around the head and leave"
       ],
       "correct": 1,
       "explanation": "Head trauma in hemophilia can lead to delayed intracranial hemorrhage. Transport for evaluation and avoid aspirin and other drugs that impair clotting unless directed.",
@@ -17908,10 +17908,10 @@
       "module": "Special Populations",
       "question": "A 76-year-old man has sudden severe back and abdominal pain, pale clammy skin, hypotension, and a pulsatile abdominal mass. What should you suspect?",
       "options": [
-        "Kidney stone only",
-        "Constipation",
-        "Muscle strain",
-        "Ruptured abdominal aortic aneurysm"
+        "Kidney stone in the ureter",
+        "Constipation with bloating",
+        "Muscle strain of the back",
+        "Ruptured aortic aneurysm"
       ],
       "correct": 3,
       "explanation": "Sudden abdominal or back pain with shock and a pulsatile mass suggests ruptured abdominal aortic aneurysm. Minimize scene time, avoid aggressive palpation, and transport rapidly with notification.",
@@ -18188,10 +18188,10 @@
       "module": "Special Populations",
       "question": "A blind patient with a service animal needs transport after a fall. What is the best approach?",
       "options": [
-        "Separate the patient from the service animal without explanation",
+        "Separate the patient from the animal without any explanation",
         "Grab the patient's arm and pull them toward the stretcher",
-        "Refuse transport because of the animal",
-        "Describe surroundings and each step, offer an arm for guidance, and accommodate the service animal when safe and permitted"
+        "Refuse the transport because an animal is present",
+        "Describe each step, offer an arm, and bring the animal when safe"
       ],
       "correct": 3,
       "explanation": "Verbal description and offered guidance preserve safety and independence for a blind patient. Service animals should generally remain with the patient when safe and consistent with policy.",
@@ -18721,9 +18721,9 @@
       "explanation": "Responders keep distance and limit radio transmissions near suspected explosive devices according to bomb-squad protocol.",
       "module": "Operations",
       "options": [
-        "Radios drain the device battery",
-        "Transmissions improve detonation accuracy",
-        "Radio signals could potentially trigger a device, so crews move away per protocol",
+        "Radios drain the battery of the device",
+        "Transmissions improve its accuracy",
+        "Radio signals could set the device off",
         "It interferes with television coverage"
       ],
       "question": "Police identify a suspected explosive device near your staging area. Why should crews avoid transmitting on radios close to it?",
@@ -19001,10 +19001,10 @@
       "explanation": "Informed refusal requires capacity assessment, clear risk explanation, medical-control involvement per protocol, and documentation.",
       "module": "Operations",
       "options": [
-        "Leave immediately after obtaining a signature",
-        "Tell the patient police will force transport",
-        "Assess capacity, explain risks including death, involve medical control per protocol, and document thoroughly",
-        "Refuse to assess because the patient declined transport"
+        "Leave immediately after obtaining a signature on the form",
+        "Tell the patient that police will force the transport",
+        "Assess capacity, explain the risk of death, and document",
+        "Decline to assess because transport was already refused"
       ],
       "question": "An alert adult with chest pain wants to refuse transport. What is the best EMT approach?",
       "source": "Play to Pass NREMT Prep"
