@@ -5109,7 +5109,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Distal means farther from the trunk or point of origin; the wrist is distal to the elbow.",
+      "explanation": "Distal means farther from the trunk along a limb, proximal means nearer. The wrist is distal to the elbow, and the elbow is distal to the shoulder.",
       "module": "Preparatory",
       "options": [
         "Distal",
@@ -5235,7 +5235,7 @@
     },
     {
       "correct": 2,
-      "explanation": "Patients must be secured and the stretcher checked for locking and stability before movement to prevent falls.",
+      "explanation": "A stretcher that is not locked can fold or roll, and a person without straps can fall. Check both every time, keep the height low and one hand on the stretcher.",
       "module": "Preparatory",
       "options": [
         "Raise it to the highest level for easier rolling",
@@ -5291,7 +5291,7 @@
     },
     {
       "correct": 0,
-      "explanation": "Objective documentation records observable findings and the patient's own words in quotes rather than judgments or speculation.",
+      "explanation": "Write down what you saw and measured, and give the patient's words in quotation marks. Guesses about motives or character do not help care and can harm you in court.",
       "module": "Preparatory",
       "options": [
         "Patient stated, \"My chest feels tight\"; pulse 112",
@@ -5403,7 +5403,7 @@
     },
     {
       "correct": 3,
-      "explanation": "Do not enter a potentially violent scene. Stage safely and wait for law enforcement to secure it.",
+      "explanation": "The person who strikes another may turn on you, and a hurt rescuer helps nobody. Wait out of sight with the engine running until the police say it is safe.",
       "module": "Preparatory",
       "options": [
         "Knock loudly and announce that EMS is in charge",
@@ -5417,7 +5417,7 @@
     },
     {
       "correct": 2,
-      "explanation": "For hazardous materials, approach and stage uphill and upwind at a safe distance and await specialized resources.",
+      "explanation": "Heavy vapor flows downhill, and wind carries it along. From above and with the wind behind you, read the placard through binoculars and look it up in the guidebook.",
       "module": "Preparatory",
       "options": [
         "Beside the tanker to read the placard closely",
@@ -5501,7 +5501,7 @@
     },
     {
       "correct": 2,
-      "explanation": "On-duty EMS providers who are dispatched generally have a duty to act within their scope and protocols.",
+      "explanation": "Once you are on duty and sent out, you must respond and give care to the standard of your training. Failing to do so can count as negligence.",
       "module": "Preparatory",
       "options": [
         "Implied consent",
@@ -5663,7 +5663,7 @@
         "A strong cry when examined"
       ],
       "correct": 0,
-      "explanation": "Nasal flaring, retractions, grunting, head bobbing, and accessory muscle use are signs of increased work of breathing.",
+      "explanation": "A small child breathes with a soft chest wall, so effort shows as skin pulled in between the ribs and wide nostrils. Grunting or head bobbing means that failure is near.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-404"
     },
@@ -5677,7 +5677,7 @@
         "Poor peripheral perfusion"
       ],
       "correct": 3,
-      "explanation": "Cool, mottled skin and delayed capillary refill indicate abnormal circulation to the skin and possible poor perfusion.",
+      "explanation": "When blood is short, the body closes the skin vessels first, so hands and feet turn cool and blotchy. With fever think of sepsis, although the child still talks.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-405"
     },
@@ -5929,7 +5929,7 @@
         "A primary emergency of a psychiatric nature"
       ],
       "correct": 2,
-      "explanation": "Older adults with sepsis may not mount a fever and may present with confusion, tachypnea, and hypotension.",
+      "explanation": "In old age the immune answer is weaker, so fever may be missing, and confusion can be the first sign. Fast breathing with low pressure needs oxygen, transport and early notice.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-423"
     },
@@ -5971,7 +5971,7 @@
         "Give a little alcohol so that the blood vessels widen"
       ],
       "correct": 0,
-      "explanation": "Older adults are vulnerable to hypothermia. Gentle handling, insulation, airway and breathing support, and transport are appropriate.",
+      "explanation": "A cold heart beats irregularly and can fibrillate when the body is jolted. Move him flat and gently, take off wet clothes, cover him and warm the trunk, not the limbs.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-426"
     },
@@ -6013,7 +6013,7 @@
         "Ruptured ectopic pregnancy"
       ],
       "correct": 3,
-      "explanation": "Early pregnancy with unilateral pain, spotting, shoulder pain from internal bleeding, and shock suggests ruptured ectopic pregnancy.",
+      "explanation": "The embryo has settled in the tube, and the tube has torn. Blood under the diaphragm hurts in the shoulder; treat for shock and drive at once to a surgical hospital.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-429"
     },
@@ -6041,7 +6041,7 @@
         "Simple constipation"
       ],
       "correct": 2,
-      "explanation": "Abruptio placentae causes painful bleeding, uterine tenderness or rigidity, and possible shock from concealed or visible hemorrhage.",
+      "explanation": "The placenta has come loose before birth, and blood collects behind it, so the loss you see may be small. In placenta previa the bleeding is bright red and painless.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-431"
     },
@@ -6069,7 +6069,7 @@
         "Loss of the mucus plug the day before"
       ],
       "correct": 1,
-      "explanation": "Crowning and an involuntary urge to push indicate imminent delivery and the need to prepare for birth.",
+      "explanation": "When the head stays visible between contractions, the birth is minutes away. Stop the vehicle in a safe place, open the kit and support the head with a gloved hand.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-433"
     },
@@ -6139,7 +6139,7 @@
         "Normal late pregnancy"
       ],
       "correct": 2,
-      "explanation": "After 20 weeks, hypertension with headache, visual changes, and edema suggests preeclampsia, which can progress to seizures.",
+      "explanation": "High pressure after week 20 with headache and blurred vision can turn into a seizure at any time. Keep her on the left side, dim the lights and call for ALS.",
       "source": "Play to Pass NREMT Prep",
       "id": "NREMT-438"
     },
@@ -6915,7 +6915,7 @@
     },
     {
       "correct": 1,
-      "explanation": "Impaled objects may be tamponading vessels; removing them can cause severe bleeding. Stabilize in place and transport.",
+      "explanation": "The blade may be closing the very vessel it has cut. Leave it in, build thick dressings around it, cut the clothes away and keep the patient still on the way.",
       "module": "Trauma",
       "options": [
         "Have the patient hold it while walking to the ambulance",
@@ -7456,7 +7456,7 @@
         "A nature-of-illness problem requiring medical assessment"
       ],
       "correct": 3,
-      "explanation": "Without trauma, the nature of illness guides the medical assessment and questions about onset and associated symptoms.",
+      "explanation": "No fall and no injury means that you look for an illness: stroke, infection, heart, sugar or medicines. Ask when the weakness began and what came with it.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7568,7 +7568,7 @@
         "Give oral glucose first, before you listen to her lungs"
       ],
       "correct": 2,
-      "explanation": "A prescribed albuterol inhaler may be assisted for bronchospasm when protocol criteria are met, followed by reassessment.",
+      "explanation": "Cold air and exercise tighten her airways, and albuterol opens them within minutes. Check name, date and dose, ask how many puffs she took, and listen to the lungs again afterward.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7736,7 +7736,7 @@
         "Hemoglobin concentration"
       ],
       "correct": 0,
-      "explanation": "Rising carbon dioxide is the primary stimulus that increases respiratory rate and depth in a healthy person.",
+      "explanation": "Carbon dioxide forms acid in the brain fluid, and sensors there speed up breathing. In some people with long-standing COPD low oxygen plays a larger part.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7750,7 +7750,7 @@
         "The tongue is partly blocking the airway"
       ],
       "correct": 3,
-      "explanation": "Snoring in an unresponsive patient suggests the tongue or soft tissues are partially obstructing the upper airway.",
+      "explanation": "Without muscle tone the tongue drops against the back of the throat, and air rattles past it. After a fall open the airway with a jaw thrust, so that the neck stays still.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7806,7 +7806,7 @@
         "Open the side door so that the oxygen can clear"
       ],
       "correct": 0,
-      "explanation": "Oxygen greatly accelerates combustion; ignition sources must be kept away from oxygen equipment and the patient area.",
+      "explanation": "Oxygen does not burn by itself, but it makes everything else burn fiercely, and it soaks into blankets and clothes. Remove the flame first, then check the patient.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7834,7 +7834,7 @@
         "Improved lung compliance"
       ],
       "correct": 1,
-      "explanation": "Visible neck-muscle use shows the patient is recruiting accessory muscles because normal breathing effort is not enough.",
+      "explanation": "Quiet breathing needs only the diaphragm and the muscles between the ribs. When the neck muscles lift the chest as well, reserves are being used up, and he may soon tire.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7876,7 +7876,7 @@
         "It shows that the bleeding is outside the body, not inside"
       ],
       "correct": 2,
-      "explanation": "Children maintain blood pressure through vasoconstriction and tachycardia until significant volume is lost. Hypotension signals decompensated shock.",
+      "explanation": "A child narrows the vessels and speeds up the heart, so pressure can stay normal until about a third of the blood is gone. Treat fast pulse and cool skin early.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7890,7 +7890,7 @@
         "Press on the fundus with each contraction to speed up the delivery"
       ],
       "correct": 1,
-      "explanation": "Manually elevating the presenting part relieves cord compression and preserves blood flow to the fetus until delivery.",
+      "explanation": "The head presses the cord against the pelvis and cuts off the baby's oxygen. Hold the head up with two gloved fingers all the way to the hospital, and never push the cord back.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -7960,7 +7960,7 @@
         "Half of an adult dose drawn from the auto-injector"
       ],
       "correct": 2,
-      "explanation": "Children in this weight range generally receive a 0.15 mg epinephrine auto-injector for anaphylaxis, according to protocol.",
+      "explanation": "Two or more body systems are involved, so this is anaphylaxis. Devices with 0.15 mg are made for about 15 to 30 kg; press into the outer thigh and note the time.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8352,7 +8352,7 @@
         "Tell him to wait for the next scheduled dialysis session"
       ],
       "correct": 2,
-      "explanation": "Missed dialysis can cause dangerous fluid and electrolyte problems; protect the vascular access arm and transport promptly.",
+      "explanation": "Without dialysis water and potassium build up, and the heart can stop suddenly. A cuff or a needle on the fistula arm can clot the vessel that keeps him alive.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8674,7 +8674,7 @@
         "Transport to the closest facility regardless of newborn capability even if a NICU is only slightly farther"
       ],
       "correct": 1,
-      "explanation": "Preterm labor without imminent delivery is best transported promptly to a center equipped for a premature newborn.",
+      "explanation": "There is time to reach a hospital with a newborn unit, and that gives an early baby the best chance. Lying on the left side keeps the womb off the large vein.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8744,7 +8744,7 @@
         "Migraine that needs no evaluation"
       ],
       "correct": 2,
-      "explanation": "A thunderclap headache with vomiting and neck stiffness is concerning for subarachnoid hemorrhage and needs urgent transport.",
+      "explanation": "Pain that is at its worst within seconds points to a burst vessel at the base of the brain. Note the exact time, watch the pupils and avoid any strain or delay.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8772,7 +8772,7 @@
         "Leave the first baby with a neighbor so that the crew can focus on the mother"
       ],
       "correct": 2,
-      "explanation": "A second twin may deliver soon after the first; prepare for another birth while monitoring both patients.",
+      "explanation": "Twins may come only minutes apart, and the second one often lies feet first. Clamp the first cord, keep that baby warm on the skin, and call for a second crew.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8814,7 +8814,7 @@
         "A kinked tube or a loose canister connection"
       ],
       "correct": 3,
-      "explanation": "Kinked tubing, a loose canister lid, or a disconnected hose commonly prevents vacuum despite the motor running.",
+      "explanation": "A running motor shows that power is there, so air must be leaking in or the way is blocked. Check tubing, lid and canister, and test the unit at every shift start.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8856,7 +8856,7 @@
         "Take slow deep breaths with a pillow over the ribs"
       ],
       "correct": 3,
-      "explanation": "Pain-limited shallow breathing promotes atelectasis. Pillow splinting plus periodic deep breaths and coughing helps keep alveoli open.",
+      "explanation": "Shallow breaths let small air sacs collapse, and mucus stays behind. Holding a pillow against the ribs eases the pain, so deep breaths and coughing become possible.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -8982,7 +8982,7 @@
         "Walking wounded are directed to a separate collection point"
       ],
       "correct": 0,
-      "explanation": "Overtriage assigns a higher priority than warranted, which can divert scarce resources from more seriously injured patients.",
+      "explanation": "Here a scarce place goes to someone who could have waited. A little of this is accepted so that nobody seriously hurt is missed; the opposite error, undertriage, costs lives.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9066,7 +9066,7 @@
         "Ventilate only when the heart rate falls below 60"
       ],
       "correct": 1,
-      "explanation": "Newborn ventilation is given at 30-60 per minute (2025 AHA and AAP), titrated to visible chest rise.",
+      "explanation": "Newborns stop because of missing air, not because of the heart, so good breaths matter most. If the chest does not rise, correct the mask and head position before anything else.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9234,7 +9234,7 @@
         "Pulmonary embolism"
       ],
       "correct": 3,
-      "explanation": "Sudden dyspnea and tachycardia with clear lungs after surgery and unilateral calf swelling strongly suggest pulmonary embolism.",
+      "explanation": "A clot from the calf has traveled to the lung: air gets in, so the lungs sound clear, but blood does not. Give oxygen, keep her still and transport quickly.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9332,7 +9332,7 @@
         "Pneumonia of the right lung"
       ],
       "correct": 0,
-      "explanation": "Sudden pleuritic pain and unilateral diminished breath sounds in a tall, thin young adult suggest spontaneous pneumothorax.",
+      "explanation": "A small blister at the top of the lung has burst, and air fills the space around it. Watch for falling pressure and swollen neck veins, which would mean tension.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9514,7 +9514,7 @@
         "Dehydration with no other cause"
       ],
       "correct": 1,
-      "explanation": "Pinpoint pupils with respiratory depression are a classic clue to opioid toxicity, though other causes are possible.",
+      "explanation": "Opioids act on the brain center for breathing and on the nerve that narrows the pupil. Ventilate first, then give naloxone; some other drugs and a brainstem stroke can look alike.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -9626,7 +9626,7 @@
         "Support breathing and transport for a hyperosmolar state"
       ],
       "correct": 3,
-      "explanation": "Severe hyperglycemia and dehydration without Kussmaul breathing suggest hyperosmolar hyperglycemic state; EMT care is supportive with transport.",
+      "explanation": "High sugar has pulled out several liters of water, but there is little acid, so breathing stays calm. He needs fluid in a vein and the hospital, not more sugar or insulin from you.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10102,7 +10102,7 @@
         "Ask the patient to cough forcefully for several minutes and recheck"
       ],
       "correct": 2,
-      "explanation": "Worsening crackles with falling saturation mean deterioration. Maintain upright positioning and CPAP, reassess frequently, and expedite transport.",
+      "explanation": "Fluid is rising in the lungs although the mask fits, so he is getting worse. Sitting up and pressure hold it back; if he becomes drowsy, take off CPAP and ventilate.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10438,7 +10438,7 @@
         "Transport for hospital evaluation even though the episode has resolved"
       ],
       "correct": 3,
-      "explanation": "A brief resolved unexplained event in an infant requires hospital evaluation to look for a serious cause.",
+      "explanation": "A baby who looks well may still have an infection, a heart rhythm problem, a seizure disorder or an injury. Write down color, tone, breathing and how long it lasted.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10578,7 +10578,7 @@
         "A mask that is far too small"
       ],
       "correct": 1,
-      "explanation": "A stiff bag suggests the lungs are hard to inflate, as with obstruction, pulmonary edema, or pneumothorax.",
+      "explanation": "Something resists the air: tongue, vomit, a foreign body, tight bronchi or air around the lung. Reposition the head first, then suck out, and listen on both sides.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10606,7 +10606,7 @@
         "High-flow oxygen, a stroke alert, and lights-and-sirens transport"
       ],
       "correct": 1,
-      "explanation": "A typical migraine presentation still warrants assessment for red flags, supportive care, and transport or protocol-based disposition.",
+      "explanation": "A familiar pattern makes migraine likely, yet stroke and low sugar can imitate it. A sudden worst pain, fever, weakness or confusion would change the plan at once.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -10634,7 +10634,7 @@
         "Give five more back blows, then recheck"
       ],
       "correct": 1,
-      "explanation": "An unresponsive choking infant receives CPR with visual checks for the object; blind finger sweeps are avoided.",
+      "explanation": "Chest compressions also raise pressure in the airway and can push the object out. Look into the mouth before each breath, and take out only what you can see.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11292,7 +11292,7 @@
         "Suspect a panic attack, coach slow breathing, and reassess"
       ],
       "correct": 0,
-      "explanation": "Tension pneumothorax is life-threatening; basic EMT care is oxygen, rapid transport, and ALS intercept, not needle decompression.",
+      "explanation": "Air is trapped under pressure, pushes the heart aside and stops blood from returning. Only a needle or tube helps, so meet ALS on the way and squeeze the bag gently.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11320,7 +11320,7 @@
         "Silent ischemia occurs only in younger patients"
       ],
       "correct": 0,
-      "explanation": "Atypical presentations such as fatigue, nausea, or epigastric discomfort are common in older adults with myocardial ischemia.",
+      "explanation": "Nerves that report heart pain grow dull with age and with diabetes, so tiredness, nausea or breathlessness may be all there is. Treat it as a heart problem until an ECG shows otherwise.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11376,7 +11376,7 @@
         "3 points for abnormal flexion"
       ],
       "correct": 2,
-      "explanation": "GCS motor scores: obeys 6, localizes pain 5, withdraws 4, abnormal flexion 3, extension 2, none 1.",
+      "explanation": "His hand travels to the spot that hurts, which needs more brain function than just pulling away. Six is for obeying, four for pulling away, one for no movement.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11628,7 +11628,7 @@
         "Scrape out the stinger and give epinephrine per protocol"
       ],
       "correct": 3,
-      "explanation": "Remove the stinger quickly without squeezing the venom sac, and treat anaphylaxis immediately with epinephrine and transport.",
+      "explanation": "The sac at the end keeps pumping venom, so flick it off with a card at once. Hives together with wheezing mean anaphylaxis, and only epinephrine treats that.",
       "source": "Play to Pass NREMT Prep"
     },
     {
