@@ -11670,7 +11670,7 @@
         "'Do you like taking medicine?'"
       ],
       "correct": 1,
-      "explanation": "Knowing the reaction — rash versus airway swelling or anaphylaxis — guides risk assessment and hospital care.",
+      "explanation": "Many people call nausea an allergy, while hives, swelling or trouble breathing are a real danger. Ask what happened, how fast, and what treatment was needed, and write it in the report.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -11810,7 +11810,7 @@
         "A need to confront the adult child loudly at the scene"
       ],
       "correct": 1,
-      "explanation": "A controlling caregiver and fearful patient raise concern for elder abuse; private interview and reporting are indicated.",
+      "explanation": "The child's control and the patient's fear are warning signs. Find a reason to talk alone, for example in the ambulance, write down exact words and injuries, and report as the law demands.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12020,7 +12020,7 @@
         "Leave it in place, clear the area, and notify law enforcement"
       ],
       "correct": 3,
-      "explanation": "Suspicious powder incidents require isolation, minimal handling, hand washing, and notification of law enforcement and hazmat responders.",
+      "explanation": "Every movement spreads the powder further. Leave it, close the door, switch off fans if possible, wash hands with soap, and keep the exposed people together until specialists arrive.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12174,7 +12174,7 @@
         "Pulmonary embolism"
       ],
       "correct": 1,
-      "explanation": "Severe epigastric pain radiating to the back with vomiting in a patient with alcohol use suggests pancreatitis.",
+      "explanation": "The pancreas lies behind the stomach, so the pain bores through to the back, and leaning forward eases it. Alcohol and gallstones are the main causes; watch for shock.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12258,7 +12258,7 @@
         "Cautiously, because cold exposure can delay refill without shock"
       ],
       "correct": 3,
-      "explanation": "Cold environments can prolong capillary refill, so it must be interpreted with pulse, skin, and mental status.",
+      "explanation": "Cold narrows skin vessels even in a healthy child. Press on the breastbone or forehead instead, and look at pulse, breathing and alertness before you call it shock.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12300,7 +12300,7 @@
         "Ventilate through the mouth and leave the stoma open"
       ],
       "correct": 2,
-      "explanation": "If a tracheostomy tube is dislodged, ventilate via the stoma; blind reinsertion can create a false passage.",
+      "explanation": "The opening in the neck is his airway now, so air must go in there. A small child's mask fits over it; close mouth and nose if air escapes above.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12440,7 +12440,7 @@
         "Keep the patient flat and suction the mouth"
       ],
       "correct": 0,
-      "explanation": "Vomiting with suspected spinal injury is managed by log-rolling as a unit with spinal precautions and suctioning.",
+      "explanation": "Vomit in the lungs kills faster than a stable neck injury. Turn head, neck and trunk together like a log, clear the mouth, and roll him back when it is clean.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12734,7 +12734,7 @@
         "Clean or replace the inner cannula and suction the tube"
       ],
       "correct": 3,
-      "explanation": "A plugged inner cannula can be removed, cleaned or replaced, and the tube suctioned to restore airflow.",
+      "explanation": "Most tubes have an inner part that slides out for cleaning, so the way becomes free without losing the outer tube. If air still does not pass, ventilate and call ALS.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -12776,7 +12776,7 @@
         "Pericardial tamponade ruled out by bruising"
       ],
       "correct": 0,
-      "explanation": "Blunt cardiac injury can cause dysrhythmias hours after impact. Request ALS cardiac monitoring and transport for evaluation.",
+      "explanation": "The bruised heart muscle can lose its rhythm even hours later, though the pulse looks harmless at first. Give oxygen as needed, watch the pulse and ask for ECG monitoring.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13154,7 +13154,7 @@
         "ACS is still possible; continue and transport"
       ],
       "correct": 3,
-      "explanation": "Relief with nitroglycerin does not rule out ACS or myocardial infarction, so transport for evaluation remains necessary.",
+      "explanation": "Nitroglycerin also relaxes the esophagus, so relief proves nothing about the cause. A blocked artery may have opened only for a moment; give aspirin if allowed, and transport.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -13328,7 +13328,7 @@
     {
       "id": "NREMT-952",
       "correct": 1,
-      "explanation": "Maintaining an escape route and avoiding trapping an agitated patient reduces the chance of a physical confrontation.",
+      "explanation": "A cornered person fights, and a blocked door traps you as well. Stay two arm lengths away, stand at an angle, speak calmly, and leave if a weapon appears.",
       "module": "Preparatory",
       "options": [
         "Stand between the patient and the only door in the room",
@@ -13538,7 +13538,7 @@
     {
       "id": "NREMT-967",
       "correct": 0,
-      "explanation": "Flat bones such as the sternum and skull bones provide protection and broad surfaces for muscle attachment.",
+      "explanation": "Flat bones are plates that shield organs and give muscles a broad hold: skull, ribs, breastbone, shoulder blade. They also make blood cells, which long bones hardly do in adults.",
       "module": "Preparatory",
       "options": [
         "Has a broad surface that protects underlying organs",
@@ -13692,7 +13692,7 @@
     {
       "id": "NREMT-978",
       "correct": 3,
-      "explanation": "Lymph nodes filter lymph and contain lymphocytes and other immune cells that help identify and fight infection.",
+      "explanation": "Lymph passes through the node like water through a filter, and white cells there meet germs and multiply. That is why nodes near an infection swell and hurt.",
       "module": "Preparatory",
       "options": [
         "Producing bile for fat digestion",
@@ -13818,7 +13818,7 @@
     {
       "id": "NREMT-987",
       "correct": 0,
-      "explanation": "Toddlers commonly fear separation and strangers; keeping a trusted caregiver close usually improves cooperation and assessment quality.",
+      "explanation": "At this age strangers are frightening, and crying changes pulse and breathing. Watch color, breathing and movement from the door, then begin at the feet, with a toy if you have one.",
       "module": "Preparatory",
       "options": [
         "Let the parent hold the child while you observe from a distance",
@@ -13832,7 +13832,7 @@
     {
       "id": "NREMT-988",
       "correct": 1,
-      "explanation": "School-age children understand concrete explanations and cope better when told honestly, in simple terms, what to expect.",
+      "explanation": "At eight a child understands cause and effect and fears pain and loss of control. Say honestly what will be felt, let her choose the arm, and praise her help.",
       "module": "Preparatory",
       "options": [
         "Use detailed medical terminology to show expertise",
@@ -13860,7 +13860,7 @@
     {
       "id": "NREMT-990",
       "correct": 3,
-      "explanation": "Older adults may present atypically, with confusion, weakness, or falls instead of classic fever or chest pain.",
+      "explanation": "With age the body answers illness less loudly. A sudden fall, new confusion or loss of appetite may be the only sign, so compare with how the person was yesterday.",
       "module": "Preparatory",
       "options": [
         "Symptoms are always more dramatic than in younger adults",
@@ -14028,7 +14028,7 @@
     {
       "id": "NREMT-1002",
       "correct": 3,
-      "explanation": "Fatigue impairs driving like alcohol; stopping safely and notifying a supervisor protects the crew, patient, and public.",
+      "explanation": "Being awake for a whole night slows reactions about as much as alcohol does. Coffee and cold air help for minutes only; stop, tell the supervisor and let someone else drive.",
       "module": "Preparatory",
       "options": [
         "Open the window and continue driving at highway speed",
@@ -14126,7 +14126,7 @@
     {
       "id": "NREMT-1009",
       "correct": 2,
-      "explanation": "A normal adult breath moves about 500 mL of air, only part of which reaches the alveoli.",
+      "explanation": "Multiply 500 mL by 12 breaths and you get 6 liters a minute. About 150 mL of each breath stays in the airways, so very shallow breathing brings almost no fresh air.",
       "module": "Airway",
       "options": [
         "150 mL",
@@ -14350,7 +14350,7 @@
     {
       "id": "NREMT-1025",
       "correct": 0,
-      "explanation": "Lateral positioning lets blood drain out of the mouth rather than into the trachea while you suction.",
+      "explanation": "Gravity then carries blood out of the mouth instead of down the windpipe. If he is awake and can sit leaning forward, that works too; keep the suction in your hand.",
       "module": "Airway",
       "options": [
         "On his side, so that blood drains from the mouth",
@@ -14406,7 +14406,7 @@
     {
       "id": "NREMT-1029",
       "correct": 1,
-      "explanation": "A D cylinder holds roughly 350 liters, so at 15 L/min it lasts only about 20 minutes.",
+      "explanation": "Divide by the flow: 350 liters at 15 liters a minute last little more than 20 minutes. Check the gauge before every call and carry a spare cylinder.",
       "module": "Airway",
       "options": [
         "About 1,600 liters",
@@ -14462,7 +14462,7 @@
     {
       "id": "NREMT-1033",
       "correct": 0,
-      "explanation": "Venturi masks mix room air through entrainment ports; blocking them alters the mixture and the delivered FiO2.",
+      "explanation": "The jet of oxygen draws in room air through the side ports in a fixed proportion. If a blanket covers them, less air enters, and the oxygen share becomes higher than set.",
       "module": "Airway",
       "options": [
         "Bedding or clothing blocks its side ports",
@@ -14672,7 +14672,7 @@
     {
       "id": "NREMT-1048",
       "correct": 0,
-      "explanation": "A baseline above zero means carbon dioxide is present during inhalation, indicating rebreathing or a sampling problem.",
+      "explanation": "Between breaths the line should fall to zero, because fresh air holds almost no carbon dioxide. If it does not, look for a stuck valve, low oxygen flow or a covered mask.",
       "module": "Airway",
       "options": [
         "Rebreathing of exhaled carbon dioxide",
@@ -14686,7 +14686,7 @@
     {
       "id": "NREMT-1049",
       "correct": 2,
-      "explanation": "The alveolar plateau reflects gas from the alveoli, and its end point is the end-tidal CO2 value.",
+      "explanation": "First comes air from the windpipe without carbon dioxide, then the curve climbs, then flat air from the alveoli follows. In asthma the plateau slopes like a shark fin.",
       "module": "Airway",
       "options": [
         "Inhalation of fresh gas from the mask",
@@ -14742,7 +14742,7 @@
     {
       "id": "NREMT-1053",
       "correct": 0,
-      "explanation": "CPAP is commonly started around 5 cmH2O and titrated within protocol limits based on oxygenation and tolerance.",
+      "explanation": "Low pressure lets the patient get used to the mask and spares the blood pressure. Raise it step by step up to about 10, and stop if pressure falls or he becomes drowsy.",
       "module": "Airway",
       "options": [
         "5 cmH2O, then adjusted per protocol",
@@ -14868,7 +14868,7 @@
     {
       "id": "NREMT-1062",
       "correct": 3,
-      "explanation": "The patient's little finger approximates the appropriate NPA diameter, and the device should not blanch the nostril.",
+      "explanation": "A tube that is too thick injures the nose and bleeds; one that is too thin does little. Measure the length from nostril to earlobe, and use a water-based gel.",
       "module": "Airway",
       "options": [
         "Thumb at its base",
@@ -14910,7 +14910,7 @@
     {
       "id": "NREMT-1065",
       "correct": 2,
-      "explanation": "Apparatus blocking, high-visibility clothing, and traffic control devices reduce the risk of a secondary collision during assessment.",
+      "explanation": "The most dangerous thing at a night crash is the next car. The ambulance shields the work area, reflecting vests make you visible, and nobody turns their back to traffic.",
       "module": "Assessment",
       "options": [
         "Park beyond the crash so headlights face oncoming traffic",
@@ -14938,7 +14938,7 @@
     {
       "id": "NREMT-1067",
       "correct": 0,
-      "explanation": "Early recognition that patient numbers exceed resources allows dispatch to send enough help and start MCI organization.",
+      "explanation": "Two people cannot care for nine, so the call for help comes before any treatment. Give the number, the kind of accident and the best way in, then start sorting.",
       "module": "Assessment",
       "options": [
         "Request additional ambulances and notify dispatch of the patient count",
@@ -15022,7 +15022,7 @@
     {
       "id": "NREMT-1073",
       "correct": 2,
-      "explanation": "Rate alone does not equal adequate ventilation; shallow chest rise with altered mentation suggests insufficient tidal volume.",
+      "explanation": "Sixteen breaths of 150 mL never get past the windpipe. Look at chest rise, skin color and alertness together, and help with the bag when they do not fit.",
       "module": "Assessment",
       "options": [
         "Adequate because the rate is within the normal adult range",
@@ -15386,7 +15386,7 @@
     {
       "id": "NREMT-1099",
       "correct": 0,
-      "explanation": "Validated faces scales and behavioral cues allow pain assessment in children who cannot use a numeric scale.",
+      "explanation": "Children without words speak with face, legs and crying. Choose a scale made for this, ask the parents what is unusual, and repeat it after each treatment.",
       "module": "Assessment",
       "options": [
         "Using an age-appropriate faces scale plus observed behavior",
@@ -15638,7 +15638,7 @@
     {
       "id": "NREMT-1117",
       "correct": 2,
-      "explanation": "Anticoagulant use increases bleeding risk after head strike, even from a ground-level fall, warranting evaluation and monitoring.",
+      "explanation": "With a blood thinner a small vein can go on bleeding for hours before the first headache comes. Note the drug and the time, repeat the neurologic check, and transport her.",
       "module": "Assessment",
       "options": [
         "Reassurance that a fall from standing cannot cause serious injury",
@@ -15694,7 +15694,7 @@
     {
       "id": "NREMT-1121",
       "correct": 2,
-      "explanation": "Prolonged shaking, tongue biting, incontinence, and post-event confusion fit a generalized seizure; still assess airway and glucose.",
+      "explanation": "Deep sleepiness after the shaking and a bite at the side of the tongue point to a seizure; after fainting people are clear within a minute. Check breathing and sugar.",
       "module": "Assessment",
       "options": [
         "Syncope with immediate recovery",
@@ -16976,7 +16976,7 @@
         "Decerebrate posturing, generally indicating more severe brainstem involvement"
       ],
       "correct": 3,
-      "explanation": "Decerebrate extension is an ominous sign of severe brain injury. Prioritize airway, ventilation, oxygenation, and rapid transport.",
+      "explanation": "Arms stretched and turned inward mean that the damage reaches the brainstem, worse than bent arms. Keep oxygen high and pressure normal, and do not breathe too fast for him.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -17004,7 +17004,7 @@
         "Cut the chin strap and shake the helmet loose"
       ],
       "correct": 2,
-      "explanation": "Airway access takes priority when the helmet prevents care. Two-person removal with inline stabilization minimizes spinal movement.",
+      "explanation": "One rescuer holds jaw and neck from below, and the other spreads the helmet and slides it off. A helmet that sits well and leaves the airway free may stay on.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -17074,7 +17074,7 @@
         "Treat the scrapes and advise him to drive himself in later"
       ],
       "correct": 1,
-      "explanation": "Ejection greatly increases risk of occult multisystem injury. Normal initial vitals do not rule out serious trauma.",
+      "explanation": "People thrown from a car die far more often than those who stay inside, and bleeding in the belly may show only after an hour. The mechanism alone decides here.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -17270,7 +17270,7 @@
         "The reading can be falsely normal; give high-flow oxygen"
       ],
       "correct": 3,
-      "explanation": "Pulse oximeters cannot reliably distinguish carboxyhemoglobin from oxyhemoglobin. Treat based on exposure and symptoms with high-flow oxygen.",
+      "explanation": "The clip on the finger takes carbon monoxide for oxygen. Trust the story and the complaints, give oxygen by a tight mask, and ask about others in the house.",
       "source": "Play to Pass NREMT Prep"
     },
     {
@@ -18242,7 +18242,7 @@
     {
       "id": "NREMT-1303",
       "correct": 0,
-      "explanation": "A single leader and a coordinated count synchronize the lift, reducing sudden load shifts and injury risk.",
+      "explanation": "If one corner rises first, the weight shifts to a single back. The person at the head counts aloud, everyone lifts with straight backs and bent knees, and all lower on command.",
       "module": "Operations",
       "options": [
         "One rescuer gives a clear count and all lift together",
@@ -18340,7 +18340,7 @@
     {
       "id": "NREMT-1310",
       "correct": 3,
-      "explanation": "Recognizing patient numbers that exceed available resources and requesting help early is a core scene size-up function.",
+      "explanation": "One crew can hold two hands, not six patients. The sooner more units are called, the sooner they arrive; report number, danger and access, then begin triage.",
       "module": "Operations",
       "options": [
         "Begin transporting the closest patient immediately",
@@ -18536,7 +18536,7 @@
     {
       "id": "NREMT-1324",
       "correct": 1,
-      "explanation": "Opened kits must be checked and restocked so the next crew can trust the seal and contents.",
+      "explanation": "The seal promises the next crew that everything is there. If one item is missing, it will be missed at the worst moment, so restock, check dates and sign.",
       "module": "Operations",
       "options": [
         "Reseal the kit as it is, because most items still remain",
@@ -18704,7 +18704,7 @@
     {
       "id": "NREMT-1336",
       "correct": 1,
-      "explanation": "Tertiary blast injuries result from the body being thrown by blast wind into objects or the ground.",
+      "explanation": "Primary is the pressure wave (ears, lungs, bowel), secondary flying fragments, tertiary the body thrown against something, quaternary burns, smoke and crushing. One victim can have all four.",
       "module": "Operations",
       "options": [
         "Primary",
@@ -19026,7 +19026,7 @@
     {
       "id": "NREMT-1359",
       "correct": 0,
-      "explanation": "Prone hogtie restraint restricts ventilation and is associated with positional asphyxia; airway and breathing must be monitored.",
+      "explanation": "On his belly with tied limbs the chest cannot expand, and struggling uses up oxygen until the heart stops. Restrain face up, watch breathing all the time and write down why.",
       "module": "Operations",
       "options": [
         "It can stop his breathing and cause death",
