@@ -10772,6 +10772,31 @@ const Royal = (() => {
       const said = SAID[id] = (SAID[id] || []).slice(-Math.floor(pool.length * 0.7)), fresh = pool.filter(x => said.indexOf(x) < 0), from = fresh.length ? fresh : pool;
       const x = from[Math.floor(Math.random() * from.length)]; said.push(x); return x;
     }
+    /* what the student may say to him and what he answers: assets/royal/mentor_talk.json, read once when the office opens */
+    let TOPICS = null, talkAt = null;
+    function talk() {
+      if (talkAt) return talkAt; if (typeof fetch !== 'function') return Promise.resolve(null);
+      return (talkAt = fetch(new URL('mentor_talk.json', new URL(CFG().royalBase || 'royal/', location.href)).href).then(r => (r.ok ? r.json() : null)).then(j => { if (j && j.topics && j.lines) { Object.assign(RY_LINES, j.lines); FAM = null; TOPICS = j.topics; } return TOPICS; }).catch(() => { talkAt = null; return null; }));
+    }
+    /* one of his answers on a topic, in the chosen manner, without repeats */
+    function reply(topic) {
+      const re = new RegExp('^t_' + topic + '@(' + tone() + '|any)~'), all = Object.keys(RY_LINES).filter(k => re.test(k)); if (!all.length) return '';
+      const rec = all.filter(k => clip(k)), pool = rec.length ? rec : all, id = 't_' + topic + '@' + tone();
+      const said = SAID[id] = (SAID[id] || []).slice(-Math.max(1, Math.floor(pool.length * 0.7))), fresh = pool.filter(k => said.indexOf(k) < 0), from = fresh.length ? fresh : pool;
+      const x = from[Math.floor(Math.random() * from.length)]; said.push(x); return x;
+    }
+    /* which topic the student's words are about. Only short, plain phrases match: the phrase must be most of what was said, so a
+       medical answer ("not sure, but I think anemia") goes on to the model. Words about ending one's life are looked for first and anywhere. */
+    const plain = t => String(t).toLowerCase().replace(/ё/g, 'е').replace(/[’`]/g, "'").replace(/[^a-zа-я0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const FILL = /^(ну|а|и|же|вот|блин|профессор|пожалуйста|мне|так|просто|очень|уже|сегодня|вообще|please|professor|well|so|um|uh|just|really|very|now|today|oh)$/;
+    function topic(words) {
+      if (!TOPICS) return null; const full = plain(words), tx = ' ' + full + ' '; if (!full) return null;
+      const all = t => (TOPICS[t].ru || []).concat(TOPICS[t].en || []).map(plain);
+      if (TOPICS.crisis && !/пациент|больн|patient/.test(full) && all('crisis').some(p => tx.indexOf(' ' + p + ' ') >= 0)) return {t: 'crisis', own: false};
+      const bare = full.split(' ').filter(w => !FILL.test(w)), size = Math.max(1, bare.length), core = ' ' + (bare.join(' ') || full) + ' '; let best = null, score = 0;
+      for (const t in TOPICS) all(t).forEach(p => { const n = p.split(' ').length, hit = tx.indexOf(' ' + p + ' ') >= 0 || core.indexOf(' ' + p + ' ') >= 0; if (!hit) return; const sc = tx === ' ' + p + ' ' ? 9 : n / size; if (sc >= 0.6 && (sc > score || (sc === score && n > best.n))) { best = {t, n}; score = sc; } });
+      return best ? {t: best.t, own: !!TOPICS[best.t].case} : null;
+    }
     const text = k0 => { const k = toned(k0); if (k && k.t != null) return String(k.t); const L = typeof RY_LINES !== 'undefined' && RY_LINES[k]; return L ? L[lg() === 'ru' ? 0 : 1] : ''; };
     const h32 = t => { let h = 0x811c9dc5; const b = new TextEncoder().encode(t); for (let i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); };
     const soundOn = () => !!S.sound && !U().mute;
@@ -10805,7 +10830,7 @@ const Royal = (() => {
     }
     function say(keys, onLine) { stop(); const my = seq; let pr = Promise.resolve(); keys.forEach((k, i) => { pr = pr.then(() => { if (my !== seq) return null; if (onLine) { try { onLine(i); } catch (e) {} } return one(k, my); }).then(() => (my === seq && i < keys.length - 1 ? new Promise(r => setTimeout(r, 240)) : null)); }); return pr; }
     const missing = () => { const L = lg(), b = typeof RY_AUDIO !== 'undefined' && RY_AUDIO[L] || {}, r = REMOTE && REMOTE[L] || {}; return Object.keys(RY_LINES).some(k => { const h = h32(L + '|' + RY_LINES[k][L === 'en' ? 1 : 0]); return !b[h] && !r[h]; }); };
-    return {say, stop, unlock, text, clip, remote, missing, vary, dur: k => { const c = clip(k); return c ? c.ms : Math.min(15000, 600 + text(k).length * 62); }, hash: k => h32(lg() + '|' + text(k)), get how() { return how; }, get clips() { const m = typeof RY_AUDIO !== 'undefined' && RY_AUDIO[lg()]; return m ? Object.keys(m).length : 0; }};
+    return {say, stop, unlock, text, clip, remote, missing, vary, talk, reply, topic, dur: k => { const c = clip(k); return c ? c.ms : Math.min(15000, 600 + text(k).length * 62); }, hash: k => h32(lg() + '|' + text(k)), get how() { return how; }, get clips() { const m = typeof RY_AUDIO !== 'undefined' && RY_AUDIO[lg()]; return m ? Object.keys(m).length : 0; }};
   })();
   const stopVoice = () => Voice.stop();
   const Mentor = (() => {
@@ -10860,7 +10885,7 @@ const Royal = (() => {
       if (!talkOK()) return '';
       const T = talkSt(k), who = {right: R2('верно', 'right'), partial: R2('почти', 'almost'), wrong: R2('нет', 'no')};
       return `<div class="ry-talk"><div class="lbl">${ic('chat', 17)} ${esc(R2('Ответьте Профессору своими словами', 'Answer the Professor in your own words'))}</div>
-        ${T.log.map(x => `<p class="me">${esc(x.me)}</p><p class="he"><em class="${x.v}">${esc(who[x.v] || '')}</em> ${esc(x.say)}</p>`).join('')}
+        ${T.log.map(x => `<p class="me">${esc(x.me)}</p><p class="he">${x.v ? `<em class="${x.v}">${esc(who[x.v] || '')}</em> ` : ''}${esc(x.say)}</p>`).join('')}
         ${T.note ? `<p class="note" role="status">${esc(T.note)}</p>` : ''}
         <label class="sr-only" for="ryTalk">${esc(R2('Ваши слова Профессору', 'Your words to the Professor'))}</label>
         <textarea id="ryTalk" rows="2" maxlength="400" ${T.busy ? 'disabled' : ''} placeholder="${esc(R2('Почему верный ответ именно такой? Или задайте вопрос по этой задаче.', 'Why is the right answer right? Or ask about this question.'))}"></textarea>
@@ -10869,7 +10894,15 @@ const Royal = (() => {
     async function talkSend() {
       if (!M || M.phase !== 'review') return; const el = document.getElementById('ryTalk'), me = el ? el.value.replace(/\s+/g, ' ').trim() : ''; if (me.length < 2) return;
       const q = QMAP[M.ids[M.i]], c = q[qLang(q)], ex = c.optionExplanations || [], T = talkSt((M.rt ? 'r' : 'q') + M.i); if (T.busy) return;
-      T.busy = true; T.note = ''; paint();
+      /* small talk and feelings are answered at once from his own lines; what is about this question goes to the model first */
+      T.busy = true; T.note = ''; await Promise.race([Voice.talk(), new Promise(r => setTimeout(r, 2500))]); if (!M || !M.talk || M.talk !== T) return; const hit = Voice.topic(me);
+      const own = () => {
+        const ks = hit.t === 'crisis' ? Object.keys(RY_LINES).filter(k => /^t_crisis@/.test(k)) : [Voice.reply(hit.t)]; if (!ks[0]) return false;
+        const again = hit.t === 'repeat' && SAY && SAY.keys ? SAY.keys.slice() : [], tail = again.length ? (SAY.all.slice(joined(again, '').length).trim()) : '';
+        T.busy = false; T.log.push({me, say: ks.map(Voice.text).join(' '), v: ''}); paint(); speak(ks.concat(again), tail); return true;
+      };
+      if (hit && !hit.own && own()) return;
+      paint();
       const body = {lang: R2('ru', 'en'), tone: tone(), stem: c.stem, correct: c.options[q.answer], explanation: ex[q.answer] || c.explanation || '', rule: c.objective || '', picked: M.sel >= 0 ? c.options[M.sel] : '', student: me, voice: S.sound !== false};
       let d = null, code = '';
       try { const {sb} = await window.USMLE_AUTH.boot(); const r = await sb.functions.invoke('mentor-talk', {body}); if (r.error) { code = 'server'; try { code = (await r.error.context.json()).error || code; } catch (e) {} } else d = r.data; } catch (e) { code = 'net'; }
@@ -10877,6 +10910,7 @@ const Royal = (() => {
       if (d && d.say) { T.log.push({me, say: String(d.say), v: d.verdict}); paint();
         let played = false; if (d.audio && S.sound !== false) { try { const a = new Audio(d.audio); a.play().catch(() => {}); played = true; } catch (e) {} }
         speak(played ? [{t: String(d.say), mute: true}] : [d.verdict === 'right' ? 'ok2' : d.verdict === 'wrong' ? 'bad1' : '', {t: String(d.say)}]); }
+      else if (hit && own()) return;
       else { T.note = code === 'auth' ? R2('Войдите в аккаунт: живые ответы Профессора доступны после входа.', 'Sign in: the Professor answers your words after you sign in.') : code === 'limit' ? R2('На сегодня лимит живых ответов исчерпан. Разбор на доске остаётся с вами.', 'Today’s limit of live answers is used up. The review on the board stays with you.') : code === 'not_configured' ? R2('Живые ответы Профессора скоро включим. Пока разбор — на доске.', 'The Professor’s live answers will be turned on soon. For now the review is on the board.') : R2('Профессор не расслышал: нет связи. Попробуйте ещё раз.', 'The Professor did not catch that: no connection. Try again.'); paint(); const e2 = document.getElementById('ryTalk'); if (e2) e2.value = me; }
     }
     function talkMic() {
@@ -10907,7 +10941,7 @@ const Royal = (() => {
     function idleOn(ms, fn) { idleOff(); T1 = setTimeout(() => { T1 = 0; if (VIEW === 'mentor' && !document.hidden && !document.querySelector('.mscrim')) fn(); }, ms); }
     /* he greets whoever walks in, reminds a silent student that he is waiting, and answers a tap */
     function enter() {
-      try { Voice.remote().then(() => warm()); } catch (e) {}
+      try { Promise.all([Voice.remote(), Voice.talk()]).then(() => warm()); } catch (e) {}
       try { R3.onTap = tap; } catch (e) {} board();
       if (M) return;
       const p = plan(); speak([greetKey(), planKey(p)], planTail(p));
